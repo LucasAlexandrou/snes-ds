@@ -14,6 +14,7 @@
 #include "esinteg.h"
 #include "game.h"
 #include "library.h"
+#include "logo.h"
 #include "paths.h"
 #include "look.h"
 #include "ui.h"
@@ -211,6 +212,7 @@ int main(int argc, char** argv) {
 	trace_phase("exit");
 	trace("main: shutting down (quit flag %d)", (int) uiQuit);
 	tMain = trace_ms();
+	logo_shutdown();
 	ra_shutdown();
 	tMain = trace_since("exit: RetroAchievements stopped", tMain);
 	ui_shutdown();

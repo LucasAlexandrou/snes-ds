@@ -7,7 +7,7 @@ Each source file in `src/`, `games/` and `tools/harness.c` says at its top where
 
 | Part | By | License | Where |
 |---|---|---|---|
-| [GBA DS](https://github.com/kyannon/gba-ds) | kyannon and contributors | GPL-3.0 | Most of `src/`: settings, game list, pause menu, input, RetroAchievements, BananaOS support, translations. Changed in December 2026 |
+| [GBA DS](https://github.com/kyannon/gba-ds) | kyannon and contributors | GPL-3.0 | Most of `src/`: settings, game list, pause menu, input, RetroAchievements, BananaOS support, translations, and the way games' logos are made from their title screens (`logo.*`). Changed in December 2026 |
 | [SNES-DS](https://github.com/lunasvalle02-design/SNES-DS) | lunasvalle02-design | GPL-3.0 or later | `src/core.*`, `mapcap.*`, `screen2.*`, `profiles.*`, `romfile.*`, `fileutil.*`, five of the games in `games/`, `tools/harness.c`, the changes to LakeSnes. Changed in December 2026 |
 | [LakeSnes](https://github.com/angelo-wf/LakeSnes) | © 2021-2023 angelo_wf and contributors | MIT | `third_party/lakesnes`, changed: [PATCHES.md](third_party/lakesnes/PATCHES.md) |
 | [ares](https://github.com/ares-emulator/ares) | © 2004-2025 ares team, Near et al | ISC | `third_party/lakesnes/gsu.c` (Super FX) is modelled on it: [license](third_party/ares/LICENSE) |

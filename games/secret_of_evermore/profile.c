@@ -21,6 +21,8 @@ const Profile game_secret_of_evermore = {
 	},
 	.header = "SECRET OF EVERMORE",
 	.crc32 = { 0xA5C0045E }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 2050 } }, .layers = LAYER_BG1 | LAYER_BG2, .y1 = 100, .dark = 40 },
 	/* the health bars stay on the game screen: the charge of an attack is
 	 * read there while fighting */
 	/* the title: the menu's tables, filled once from the name entry on and

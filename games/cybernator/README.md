@@ -15,7 +15,7 @@
 - **CYB-2** The HUD is taken off the game screen; notices ("GOOD LUCK") and radio messages stay there.
 - **CYB-3** The marker is shown steadily: it blinks on the pause screen.
 - **CYB-4** Where the game can't pause (a stage's opening, some messages) the last map stays.
-- **CYB-5** Title, briefings, the ship's scenes: the game's title, two seconds after the HUD has gone.
+- **CYB-5** Title, briefings, the ship's scenes: the game's logo, two seconds after the HUD has gone.
 - **CYB-6** The player pauses: the pause map comes up on the game screen as always; the second screen stays as it is.
 
 ## Memory (WRAM, checked with the harness)

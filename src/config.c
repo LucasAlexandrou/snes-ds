@@ -449,7 +449,7 @@ static const Setting settingsTable[] = {
 	{ "language", "Language", SF_STR, OFFB(language), ARR(chLanguage), 0, 0, 0, NULL, "Automatic follows the system. Text that isn't translated yet stays in English." },
 	{ "show_all", "Games shown", SF_BOOL, OFFB(showAll), ARR(chShown), 0, 0, 0, NULL, "Games without second-screen support play on one screen." },
 	{ "name_tags", "Game names", SF_BOOL, OFFB(nameTags), ARR(chTags), 0, 0, 0, NULL, "Tags in a ROM's file name, like (USA) or (En,Fr,De)." },
-	{ "library_view", "Game list", SF_STR, OFFB(libraryView), ARR(chView), 0, 0, 0, NULL, "Names, or the logos from your logo folder." },
+	{ "library_view", "Game list", SF_STR, OFFB(libraryView), ARR(chView), 0, 0, 0, NULL, "Names, or logos: from your logo folder, or made from the game's title screen." },
 	{ "save_on_quit", "Save on quit", SF_BOOL, OFFB(autoSave), ARR(chOnOff), 0, 0, 0, NULL, "Closing a game saves where you are." },
 	{ "auto_load", "Auto-load", SF_BOOL, OFFB(autoLoad), ARR(chOnOff), 0, 0, 0, NULL, "Starting a game picks up where you closed it." },
 	{ "quick_bar_hint", "Quick bar hint", SF_BOOL, OFFB(barHint), ARR(chOnOff), 0, 0, 0, NULL, "\"Swipe up for quick menu\" at a game's start." },
@@ -498,7 +498,7 @@ static const Setting settingsTable[] = {
 	{ "performance", "Performance", SF_BOOL, OFFB(perfMax), ARR(chPerf), 0, 0, 0, NULL, "Max: full speed, a warmer device and a shorter battery." },
 
 	{ "map", "Second screen", SF_BOOL, OFFB(map), ARR(chOnOff), 0, 0, 0, NULL, "Off: every game plays like an ordinary SNES game." },
-	{ "logo_background", "Empty screen", SF_BOOL, OFFB(logoBlack), ARR(chLogoBg), 0, 0, 0, NULL, "Behind the game's name when the second screen has nothing to show." },
+	{ "logo_background", "Empty screen", SF_BOOL, OFFB(logoBlack), ARR(chLogoBg), 0, 0, 0, NULL, "Behind the game's logo when the second screen has nothing to show." },
 	{ "map_interval", "Map refresh", SF_INT, OFFB(mapInterval), ARR(chInterval), 0, 0, 0, NULL, "Shorter can make the sound crackle on a slow device." },
 };
 

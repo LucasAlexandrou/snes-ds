@@ -10,10 +10,10 @@
 
 ## Rules: what the second screen shows
 
-- **INC-1** In a stage: the whole HUD (lives, energy, a boss's power, feathers, coins, potions), over the game's title.
+- **INC-1** In a stage: the whole HUD (lives, energy, a boss's power, feathers, coins, potions), over the game's logo.
 - **INC-2** It is taken off the game screen. "Stage 1, get ready" stays there.
 - **INC-3** Paused, dying and starting again: the HUD stays.
-- **INC-4** Title and "Press Start to continue": the game's title, two seconds after the HUD has gone.
+- **INC-4** Title and "Press Start to continue": the game's logo, two seconds after the HUD has gone.
 - The game has no map and no inventory screen, so there is nothing for a silent copy to open.
 
 ## Memory (WRAM, checked with the harness)

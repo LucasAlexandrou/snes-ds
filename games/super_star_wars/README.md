@@ -10,10 +10,10 @@
 
 ## Rules: what the second screen shows
 
-- **SSW-1** In a stage: the whole HUD (character, lives, health, score, time, weapon), over the game's title.
+- **SSW-1** In a stage: the whole HUD (character, lives, health, score, time, weapon), over the game's logo.
 - **SSW-2** It is taken off the game screen. The stage's title card and the enemies that fly behind the HUD stay there.
 - **SSW-3** Paused: the HUD stays. Dying, while the stage starts again: the last whole HUD stays, without fading.
-- **SSW-4** Title, opening and game over: the game's title, five seconds after the HUD has gone.
+- **SSW-4** Title, opening and game over: the game's logo, five seconds after the HUD has gone.
 - The game has no map and no inventory screen, so there is nothing for a silent copy to open.
 
 ## Memory (WRAM, checked with the harness)

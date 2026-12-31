@@ -16,7 +16,7 @@
 - **SOE-3** The ring of icons in the game stays as the player left it: only the silent copy's cursor is moved.
 - **SOE-4** While someone talks, in scenes and in the game's own menus: the last page stays.
 - **SOE-6** No picture of a scene, and once a page has been shown it stays up while playing.
-- **SOE-5** Title and name entry: the game's title.
+- **SOE-5** Title and name entry: the game's logo.
 - The health bars stay on the game screen: an attack's charge is read there while fighting.
 
 ## Memory (WRAM, checked with the harness)

@@ -24,6 +24,8 @@ const Profile game_cybernator = {
 	},
 	.header = "CYBERNATOR",
 	.crc32 = { 0x4DFA05B3 }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 2050 } }, .layers = LAYER_BG1, .y1 = 92 },
 	/* BG3: the HUD on lines 5-22. A stage's short notices ("GOOD LUCK",
 	 * lines 24-29), the pause map (from line 34) and the radio messages (from line 160) are on BG3 too and stay */
 	.split = {

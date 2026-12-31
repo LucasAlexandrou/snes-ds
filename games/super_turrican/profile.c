@@ -20,6 +20,8 @@ const Profile game_super_turrican = {
 	},
 	.header = "SUPER TURRICAN",
 	.crc32 = { 0x3A7E8215 }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 900 }, { PAD_START, 4 }, { 0, 300 } }, .layers = LAYER_BG1 | LAYER_OBJ, .y1 = 118 },
 	/* the HUD is the first 20 sprites (palette 1, in front of everything), at
 	 * the top and the bottom of the screen; the shots, of the same palette,
 	 * come after them */

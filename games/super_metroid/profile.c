@@ -28,6 +28,8 @@ const Profile game_super_metroid = {
 	},
 	.header = "Super Metroid",
 	.crc32 = { 0xD63ED5F8 }, /* Japan and USA (the same ROM), v1.0 */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 2100 } }, .layers = LAYER_OBJ, .y1 = 100 },
 	/* the frames where the HUD isn't drawn (0D/0E and 11 load with the
 	 * screen off; the first frame of 12 too) are left out, so the second
 	 * screen keeps the last HUD instead of blinking; the HUD is on the pause

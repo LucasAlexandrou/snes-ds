@@ -44,6 +44,8 @@ const Profile game_illusion_of_gaia = {
 	},
 	.header = "ILLUSION OF GAIA USA",
 	.crc32 = { 0x1C3848C0 },
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 1100 } }, .layers = LAYER_BG2 | LAYER_OBJ, .y1 = 148 },
 	/* BG3: the HUD on lines 4-38; text boxes start at line 41 and stay on
 	 * the game screen, and so does the radar when the player opens it */
 	.split = {

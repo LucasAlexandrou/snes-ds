@@ -34,6 +34,7 @@ struct Screen2 {
 	uint32_t hud[CORE_W * CORE_H];
 	bool haveHud;
 	int hudY0, hudY1;
+	bool hudLine[CORE_H]; /* it has had something on this line since it came up */
 	int noHud;    /* frames without the HUD */
 	int cropHold; /* frames the game screen keeps gameShowY0/Y1 */
 	uint32_t menu[CORE_W * CORE_H];
@@ -263,11 +264,15 @@ void screen2_after_frame(Screen2* s, Core* game) {
 				goto no_hud;
 			}
 			memcpy(s->hud, f, sizeof(s->hud));
+			if (!s->haveHud) memset(s->hudLine, 0, sizeof(s->hudLine));
 			s->haveHud = true;
 			s->noHud = -1;
 			bool show = s->p->hudShowY1 > s->p->hudShowY0;
 			s->hudY0 = show ? s->p->hudShowY0 : r->y0 < 0 ? 0 : r->y0;
 			s->hudY1 = show ? s->p->hudShowY1 : r->y1 > CORE_H ? CORE_H : r->y1;
+			for (int y = s->hudY0; y < s->hudY1; y++) {
+				for (int x = 0; x < CORE_W && !s->hudLine[y]; x++) s->hudLine[y] = f[y * CORE_W + x] >> 24;
+			}
 		}
 	}
 no_hud:
@@ -326,6 +331,18 @@ void screen2_set_delay(Screen2* s, int frames) { s->delay = frames; }
 const uint32_t* screen2_picture(Screen2* s) { return s->picture; }
 
 bool screen2_empty(Screen2* s) { return !s->menuUp && !(s->haveMap && s->map->frames); }
+
+void screen2_free_lines(Screen2* s, int* y0, int* y1) {
+	*y0 = 0;
+	*y1 = CORE_H;
+	if (!s->haveHud) return;
+	int best = 0;
+	for (int y = 0, from = 0; y <= CORE_H; y++) {
+		if (y < CORE_H && !s->hudLine[y]) continue;
+		if (y - from > best) best = y - from, *y0 = from, *y1 = y;
+		from = y + 1;
+	}
+}
 
 void screen2_set_backdrop(Screen2* s, uint32_t rgb) { s->backdrop = rgb; }
 

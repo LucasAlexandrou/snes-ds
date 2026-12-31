@@ -6,6 +6,12 @@
   Incantation, Super Star Wars and Super Turrican (their HUDs). Tested on a PC only.
 - Overlays around the picture where it leaves room (Square pixels, Whole number): four of SNES DS's own, light and
   dark, or your PNG files, several sets if you like, for every game or one. Display > Overlay and Overlay on. See [docs/OVERLAYS.md](docs/OVERLAYS.md).
+- The game's logo instead of its name on the second screen while there's nothing else, or only the HUD, and in the game
+  list's logo view. SNES DS makes it from your own copy's title screen, once per game, in the background; none are
+  included. For ten games; Super Mario World and Yoshi's Island still show their names.
+- Fixed: Secret of Evermore showed pictures of cutscenes on the second screen, and its status page went away now and
+  then. Super Star Wars' HUD jumped back to the game screen when it got busy, Super Metroid's while pausing.
+- The log says when and why the second screen changes.
 - The logs of the last 10 starts are kept, not 2: `snes-dual.log`, `snes-dual.old.log`, then `old2.log` to `old9.log`.
 
 ## 0.1.0 (2026-12-31)

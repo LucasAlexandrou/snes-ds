@@ -1,0 +1,2 @@
+# the logo on the title screen (the profile's `logo`), its size and the CRC32 of its pixels
+logo logo 224x98 735EECAC

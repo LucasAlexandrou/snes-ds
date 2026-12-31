@@ -2,6 +2,7 @@
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 #include <limits.h>
 #include "ui.h"
+#include "logo.h"
 #include "look.h"
 #include "trace.h"
 
@@ -2025,13 +2026,51 @@ void ui_notice(const char* title, const char* line) {
 	ui_events();
 }
 
-/* The game's logo in tex: the player's own file, else a scraped one, made no
- * larger than it's ever drawn. */
+/* s (freed) at w x h: sharp (logo_scale) */
+SDL_Surface* ui_logo_sized(SDL_Surface* s, int w, int h) {
+	uint8_t* px = s && s->pitch == s->w * 4 ? logo_scale(s->pixels, s->w, s->h, w, h) : NULL;
+	SDL_FreeSurface(s);
+	SDL_Surface* o = px ? SDL_CreateRGBSurfaceWithFormat(0, w, h, 32, SDL_PIXELFORMAT_RGBA32) : NULL;
+	for (int y = 0; o && y < h; ++y) memcpy((uint8_t*) o->pixels + (size_t) y * o->pitch, px + (size_t) y * w * 4, (size_t) w * 4);
+	free(px);
+	return o;
+}
+
+/* states/logos/<CODE>-<rev>.png, made from the game (logo.c) */
+SDL_Surface* ui_made_logo(const Config* c, const char* rom, const char* code) {
+	uint32_t crc = (uint32_t) strtoul(code, NULL, 16);
+	const Profile* p = crc ? profile_find_crc(crc) : NULL;
+	char path[1200];
+	if (!p || !p->logo.layers || own_logo(c, code, path, sizeof(path)) || scraped_logo(c, rom, path, sizeof(path))) return NULL;
+	snprintf(path, sizeof(path), "%s/logos", c->stateDir);
+	mkdirs(path);
+	snprintf(path, sizeof(path), "%s/logos/%.8s-%d.png", c->stateDir, code, p->logo.rev);
+	if (!file_there(path)) {
+		logo_request(rom, crc, path);
+		return NULL;
+	}
+	SDL_Surface* s = image_load(path);
+	if (!s) {
+		fprintf(stderr, "logo: %s can't be read, made again\n", path);
+		remove(path);
+		logo_request(rom, crc, path);
+	}
+	return s;
+}
+
+/* The game's logo in tex: the player's own file, else a scraped one, else the
+ * one made from the game, made no larger than it's ever drawn. */
 #define LOGO_MAX_W 640
 #define LOGO_MAX_H 256
 bool ui_load_logo(const Config* c, const char* rom, const char* code, SDL_Texture* tex[2], int* w, int* h) {
 	char path[1200];
-	if (!own_logo(c, code, path, sizeof(path)) && !scraped_logo(c, rom, path, sizeof(path))) return false;
+	if (!own_logo(c, code, path, sizeof(path)) && !scraped_logo(c, rom, path, sizeof(path))) {
+		/* (large and sharp: the lists draw it smaller. A TV's pixels are 7/6 as wide as high) */
+		SDL_Surface* s = ui_made_logo(c, rom, code);
+		if (!s) return false;
+		int k = SDL_max(1, SDL_min(LOGO_MAX_W * 6 / 7 / s->w, LOGO_MAX_H / s->h));
+		return textures_from(ui_logo_sized(s, s->w * k * 7 / 6, s->h * k), tex, w, h, true);
+	}
 	SDL_Surface* img = image_load(path);
 	if (!img) {
 		fprintf(stderr, "logo: %s can't be read: %s\n", path, image_why(path));

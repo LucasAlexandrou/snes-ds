@@ -11,9 +11,9 @@
 ## Rules: what the second screen shows
 
 - **ST-1** In a stage: the whole HUD where the game has it (score, time, energy and special weapon at the top, lives and
-  power lines at the bottom), over the game's title.
+  power lines at the bottom), over the game's logo.
 - **ST-2** It is taken off the game screen; every other sprite stays there, whole.
-- **ST-3** Paused: the HUD stays. Title, continue and game over: the game's title, two seconds later.
+- **ST-3** Paused: the HUD stays. Title, continue and game over: the game's logo, two seconds later.
 - The game has no map and no inventory screen, so there is nothing for a silent copy to open.
 
 ## Memory (WRAM, checked with the harness)

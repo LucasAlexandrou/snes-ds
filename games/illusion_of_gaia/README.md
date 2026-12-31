@@ -17,7 +17,7 @@
 - **IOG-4** Will is shown steadily on the radar: there he fades between blue and white.
 - **IOG-5** While someone talks, neither opens: the last picture stays. Text boxes stay on the game screen.
 - **IOG-6** The player opens the radar or the item screen: it comes up on the game screen as always.
-- **IOG-7** Title and diaries: the game's title.
+- **IOG-7** Title and diaries: the game's logo.
 
 ## Memory (WRAM, checked with the harness)
 

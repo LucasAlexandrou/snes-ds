@@ -1,6 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 #include "library.h"
+#include "logo.h"
 #include "trace.h"
 #include "paths.h"
 #include "profiles.h"
@@ -1369,6 +1370,11 @@ bool library_run(Config* cfg, char* outPath, size_t outSize) {
 		trace_since("library: list kept (folders unchanged)", tLib);
 	}
 	thumbFor = -2;
+	/* the logos not made yet, one after the other while the list is up */
+	uint32_t logoGen = logo_generation();
+	for (int i = 0; i < nGames; ++i) {
+		if (games[i].supported) SDL_FreeSurface(ui_made_logo(cfg, games[i].path, games[i].code));
+	}
 
 	int sel = nGames ? 0 : -1;
 	for (int i = 0; i < nGames; ++i) {
@@ -1394,6 +1400,11 @@ bool library_run(Config* cfg, char* outPath, size_t outSize) {
 		ui_read_buttons();
 		if (btn_pressed(B_HOME)) homeCarried = false;
 		ra_idle(); /* sign-in answers (at start-up, or from Settings) */
+		if (logoGen != logo_generation()) {
+			logoGen = logo_generation();
+			free_tiles();
+			thumbFor = -2;
+		}
 		{
 			/* on one display, Settings and its screens take the whole of
 			 * it; the list and the preview come back when they close */

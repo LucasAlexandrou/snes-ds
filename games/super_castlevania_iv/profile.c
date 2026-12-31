@@ -30,6 +30,8 @@ const Profile game_super_castlevania_iv = {
 	},
 	.header = "SUPER CASTLEVANIA 4",
 	.crc32 = { 0xB64FFB12 }, /* USA, v1.0 */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 2300 } }, .layers = LAYER_BG1 },
 	/* while the HUD is drawn; state 03 (and the first frames of 04) load
 	 * with the screen off and have no rule, so the second screen keeps the
 	 * last HUD instead of going blank */

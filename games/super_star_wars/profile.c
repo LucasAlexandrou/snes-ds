@@ -14,6 +14,8 @@ const Profile game_super_star_wars = {
 	},
 	.header = "SUPER STAR WARS",
 	.crc32 = { 0xACBCAE7C }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 1000 } }, .layers = LAYER_OBJ },
 	/* BG3 lines 7-30, and the character's face, always the first sprite; the
 	 * stage's title card is on BG3 too, from line 32, and stays */
 	/* $7E00BB counts up and down as parts of a frame nest: 3 in a stage, 2

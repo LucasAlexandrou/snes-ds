@@ -33,6 +33,10 @@ const uint32_t* screen2_picture(Screen2* s);
 /* nothing of its own behind the HUD now: no map (a game without one, or
  * before the first capture) and no menu */
 bool screen2_empty(Screen2* s);
+/* the lines [*y0, *y1) without the HUD: the largest such part, for what is
+ * drawn where it's empty. It only ever gets smaller while the HUD is up, so
+ * what's there doesn't move about */
+void screen2_free_lines(Screen2* s, int* y0, int* y1);
 /* see-through: while empty, the picture leaves that space clear (and the
  * HUD's lines half dark), for a background drawn under it */
 void screen2_set_see_through(Screen2* s, bool on);

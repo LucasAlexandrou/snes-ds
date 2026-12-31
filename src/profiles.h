@@ -111,6 +111,19 @@ typedef struct MapSpec {
 	const struct MapSpec* orElse;
 } MapSpec;
 
+#define LOGO_STEPS 8
+
+/* where the game's own logo is (logo.c): from power-on to its title screen,
+ * then the layers it's drawn on, without what else is on them. Only this is
+ * in snes-ds: the picture comes from the player's ROM */
+typedef struct {
+	Step steps[LOGO_STEPS];
+	uint8_t layers;     /* LAYER_*; 0: not known, the game's name instead */
+	int x0, y0, x1, y1; /* the part of the picture it's in (x1, y1 0: to the edge) */
+	uint8_t dark;       /* pixels no brighter than this (red, green and blue) are the background */
+	int rev;            /* one more when this changes, so it's made again */
+} LogoSpec;
+
 typedef struct {
 	const char* id;    /* its directory under games/ */
 	const char* title;
@@ -147,6 +160,7 @@ typedef struct {
 	 * that makes a noise while it starts up, before anything is shown
 	 * (0: none) */
 	int bootMuteFrames;
+	LogoSpec logo;
 	MapSpec map;
 } Profile;
 

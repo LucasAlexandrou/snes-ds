@@ -19,6 +19,8 @@ const Profile game_metal_warriors = {
 	},
 	.header = "METAL WARRIORS",
 	.crc32 = { 0xF2AB92D4 }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 900 }, { PAD_START, 4 }, { 0, 244 }, { PAD_START, 4 }, { 0, 244 }, { PAD_START, 4 }, { 0, 240 } }, .layers = LAYER_BG1 },
 	/* the game has no HUD, and nothing of it is taken off its screen */
 	.home = { PROBE(0x7E0036, 0) },
 	.map = {

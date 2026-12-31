@@ -18,6 +18,10 @@ CRC32. **Any other version of these games plays on one screen.**
 | [Super Star Wars](games/super_star_wars/README.md) | USA<br>`ACBCAE7C` | In a stage: the character, lives, health, score, time and weapon | On a PC only | The game has no map to show. Only the first stage was checked. The landspeeder and X-wing stages may differ |
 | [Super Turrican](games/super_turrican/README.md) | USA<br>`3A7E8215` | In a stage: score, time, energy, special weapon, lives and power lines | On a PC only | The game has no map to show |
 
+While the second screen has nothing else to show, or only the HUD, it shows the game's logo, taken from your own copy's
+title screen. Super Mario World and Yoshi's Island show their name instead: their logos weren't looked up yet. Your own
+picture, `logos/<CRC32>.png` in SNES DS's folder, comes first.
+
 Each game's own page (the links in the table) has its SHA-1 and the technical details. A `.sfc`, `.smc` or `.zip` works.
 An extra 512-byte header at the start of the file, which some copies have, makes no difference.
 

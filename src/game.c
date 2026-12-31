@@ -8,6 +8,7 @@
 #include "hotkeys.h"
 #include "i18n.h"
 #include "library.h"
+#include "logo.h"
 #include "look.h"
 #include "overlay.h"
 #include "paths.h"
@@ -126,12 +127,17 @@ static struct {
 	uint32_t second[SNES_W * SNES_H];
 	int y0, y1;       /* the lines of the game's picture its screen shows */
 	bool empty;       /* the second screen has nothing of its own behind the HUD */
+	int freeY0, freeY1; /* the lines the HUD leaves then */
 	bool have, secondNew;
 } shown;
 static SDL_Texture *gameTex[2], *secondTex[2]; /* per view */
 static int gameTexH;
 static SDL_Texture* logoTex[2]; /* the player's own logo for the game, if any */
 static int logoW, logoH;
+static SDL_Surface* madeLogo;    /* else the one made from the game, in its own pixels (logo.h) */
+static SDL_Texture* madeTex[2];  /* and at the size it's drawn, */
+static int madeW, madeH;         /* this one */
+static uint32_t logoGen;
 static bool singleShowsMap;     /* one screen: the second screen's picture is on it */
 
 static uint32_t swap_rb(uint32_t c) {
@@ -149,7 +155,10 @@ static void take_pictures(void) {
 		shown.second[i] = c;
 	}
 	bool empty = screen2_empty(s2);
-	if (diff || empty != shown.empty || !shown.have) shown.secondNew = true;
+	int y0, y1;
+	screen2_free_lines(s2, &y0, &y1);
+	if (diff || empty != shown.empty || !shown.have || y0 != shown.freeY0 || y1 != shown.freeY1) shown.secondNew = true;
+	shown.freeY0 = y0, shown.freeY1 = y1;
 	shown.empty = empty;
 	shown.have = true;
 }
@@ -853,11 +862,26 @@ static void upload(void) {
 	if (texAll) redrawSecond = true;
 	texAll = false;
 }
+static void logo_drop(void) {
+	ui_free_image(logoTex);
+	ui_free_image(madeTex);
+	SDL_FreeSurface(madeLogo);
+	madeLogo = NULL;
+	madeW = madeH = 0;
+}
+
+static void logo_load(void) {
+	logo_drop();
+	logoGen = logo_generation();
+	madeLogo = ui_made_logo(cfg, romPath, emu.code);
+	if (!madeLogo) ui_load_logo(cfg, romPath, emu.code, logoTex, &logoW, &logoH);
+	redrawSecond = true;
+}
+
 static void rebuild_textures(void) {
 	free_textures();
 	overlay_forget();
-	ui_free_image(logoTex);
-	ui_load_logo(cfg, romPath, emu.code, logoTex, &logoW, &logoH);
+	logo_load();
 	ui_textures_reset();
 	if (shown.have) upload();
 }
@@ -909,9 +933,33 @@ static const char* profile_title_or(const char* base) {
 
 /* the second screen with nothing of the game's own on it: its logo or name */
 static void draw_idle(int s) {
-	SDL_Rect a = ui_image_rect(s, SNES_W, SNES_H, cfg->mapScale);
-	int in = a.w / 8;
-	a = (SDL_Rect) { a.x + in, a.y + a.h / 4, a.w - in * 2, a.h / 2 };
+	const SDL_Rect pic = ui_image_rect(s, SNES_W, SNES_H, cfg->mapScale);
+	/* in the middle, or as near to it as the HUD leaves room */
+	int top = pic.h * shown.freeY0 / SNES_H, end = pic.h * shown.freeY1 / SNES_H, gap = pic.h / 24;
+	int h = SDL_max(0, SDL_min(pic.h / 2, end - top - gap * 2));
+	int y = SDL_clamp((pic.h - h) / 2, top + gap, SDL_max(top + gap, end - gap - h));
+	if (madeLogo && h > 0) {
+		/* the game's own pixels, as wide and high as in its picture: a whole
+		 * number of lines each, unless that leaves it much smaller */
+		double wide = (double) pic.w / SNES_W / ((double) pic.h / SNES_H) * madeLogo->w; /* at a line a pixel */
+		double fit = SDL_min(pic.w * 0.875 / wide, (double) SDL_min(pic.h * 0.6, end - top - gap * 2) / madeLogo->h);
+		double k = (int) fit >= fit * 0.7 ? (int) fit : fit;
+		int w = SDL_max(1, (int) (wide * k + 0.5)), lh = SDL_max(1, (int) (madeLogo->h * k + 0.5));
+		if (w != madeW || lh != madeH) {
+			ui_free_image(madeTex);
+			int tw, th;
+			SDL_Surface* copy = SDL_ConvertSurface(madeLogo, madeLogo->format, 0);
+			ui_load_surface(ui_logo_sized(copy, w, lh), madeTex, &tw, &th, false);
+			madeW = w, madeH = lh;
+		}
+		if (madeTex[0] || madeTex[1]) {
+			SDL_Rect to = { pic.x + (pic.w - w) / 2, pic.y + SDL_clamp((pic.h - lh) / 2, top + gap, SDL_max(top + gap, end - gap - lh)), w, lh };
+			ui_image(s, madeTex, w, lh, "stretch", &to);
+			return;
+		}
+	}
+	int in = pic.w / 8;
+	SDL_Rect a = { pic.x + in, pic.y + y, pic.w - in * 2, h };
 	if (logoTex[0] || logoTex[1]) {
 		ui_image(s, logoTex, logoW, logoH, "fit", &a);
 		return;
@@ -1504,7 +1552,8 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	texAll = redrawSecond = true;
 	rewindBox = 0, wasRewinding = false;
 	pacedFallback = false;
-	ui_load_logo(cfg, rom, emu.code, logoTex, &logoW, &logoH);
+	logo_playing(emu.crc);
+	logo_load();
 	overlay_setup(cfg, gp.base);
 	menu_rows(fromLibrary);
 	pacing_update();
@@ -1555,6 +1604,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 
 	while (!done) {
 		double top = now_s();
+		if (logoGen != logo_generation()) logo_load(); /* (its logo has just been made) */
 		ahead_sync(); /* the core is the loop's again */
 		double synced = now_s();
 		{
@@ -1874,6 +1924,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	emu_close(&emu); /* writes the battery save */
 	free_textures();
 	overlay_setup(cfg, NULL);
-	ui_free_image(logoTex);
+	logo_drop();
+	logo_playing(0);
 	return exitTo;
 }

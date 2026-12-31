@@ -198,6 +198,12 @@ void ui_free_image(SDL_Texture* tex[2]);
  * player put one there, else a scraped one in logo_folder named after the ROM
  * file. False: none. */
 bool ui_load_logo(const Config* cfg, const char* rom, const char* code, SDL_Texture* tex[2], int* w, int* h);
+/* the logo made from the game itself (logo.h), in the game's own pixels
+ * (RGBA32): asked for if it isn't there yet (NULL then). NULL too if the
+ * player has one of their own for the game */
+SDL_Surface* ui_made_logo(const Config* cfg, const char* rom, const char* code);
+/* s (freed) at w x h, sharp however it is enlarged */
+SDL_Surface* ui_logo_sized(SDL_Surface* s, int w, int h);
 void ui_notice(const char* title, const char* line); /* a two-line screen on every screen, shown until the next frame is drawn */
 /* An RGBA32 picture resampled to w x h (averaged down; nearest pixel up). */
 SDL_Surface* ui_resample(const SDL_Surface* s, int w, int h);

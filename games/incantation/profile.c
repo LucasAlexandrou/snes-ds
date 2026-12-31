@@ -18,6 +18,8 @@ const Profile game_incantation = {
 	},
 	.header = "INCANTATION",
 	.crc32 = { 0xD0FF7E9F }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 600 } }, .layers = LAYER_OBJ, .y0 = 100, .y1 = 200 },
 	/* the HUD is all there is on BG3: lines 4-18, to 27 with a boss's power bar.
 	 * "Stage 1, get ready" is made of sprites and stays with the game */
 	.split = {

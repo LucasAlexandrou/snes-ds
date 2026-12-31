@@ -14,7 +14,7 @@
   second from the silent copy, without pausing the game.
 - **MW-2** Only the window: not the darkened mission behind it, nor its robots.
 - **MW-3** Paused, or during a radio message (the game won't pause then): the last map stays.
-- **MW-4** Title, menus and between missions: the game's title.
+- **MW-4** Title, menus and between missions: the game's logo.
 - The game has no HUD: nothing is taken off its screen.
 
 ## Memory (WRAM, checked with the harness)

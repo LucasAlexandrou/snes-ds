@@ -46,6 +46,8 @@
  *                              being handed over DELAY frames after it was asked
  *                              for (as on a slower device); prints each change,
  *                              and pictures of both screens at it (chg_*.png)
+ *   logo NAME [WxH CRC]        the game's logo as the app makes it (logo.h), NAME.png; fail
+ *                              unless it has this size and this CRC32 of its pixels
  *   counts [MAXTITLE MAXGAPS]  what changed since the last counts; fail if it
  *                              went back to the title, or the HUD to the game
  *                              screen, more often
@@ -64,6 +66,7 @@
 #include <time.h>
 
 #include "core.h"
+#include "logo.h"
 #include "mapcap.h"
 #include "profiles.h"
 #include "romfile.h"
@@ -523,6 +526,20 @@ static void command(char* line) {
 		}
 		core_set_pad(core, 0, 0);
 		core_split_layers(core, 0, 0, 240);
+	} else if (!strcmp(cmd, "logo")) {
+		int w, h;
+		uint8_t* px = profile ? logo_make(romData, romSize, profile, &w, &h, NULL, NULL) : NULL;
+		if (!px) fail("no logo", NULL);
+		char p[1024];
+		snprintf(p, sizeof(p), "%s/%s.png", outdir, argv[1]);
+		stbi_write_png(p, w, h, 4, px, w * 4);
+		char is[40];
+		snprintf(is, sizeof(is), "%dx%d %08X", w, h, rom_crc32(px, (size_t)w * h * 4));
+		printf("logo: %s\n", is);
+		char want[40];
+		snprintf(want, sizeof(want), "%s %s", argv[2] ? argv[2] : "", argv[3] ? argv[3] : "");
+		if (argv[2] && strcmp(is, want)) fail("another logo", is);
+		free(px);
 	} else if (!strcmp(cmd, "counts")) {
 		static Screen2Counts was;
 		Screen2Counts c;

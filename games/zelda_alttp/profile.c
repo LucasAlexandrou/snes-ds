@@ -16,6 +16,8 @@ const Profile game_zelda_alttp = {
 	},
 	.header = "THE LEGEND OF ZELDA",
 	.crc32 = { 0x777AAC2F }, /* USA */
+	/* the title screen's logo */
+	.logo = { .steps = { { 0, 1100 } }, .layers = LAYER_BG1 | LAYER_OBJ, .y1 = 170 },
 	/* $7E0010 is the main module, $7E0011 the sub-module: 07 indoors,
 	 * 09 outdoors, 0E the menus (01 items, 02 text, 03 dungeon map,
 	 * 07 world map). BG3 holds the HUD (lines 15-59), the text box and the

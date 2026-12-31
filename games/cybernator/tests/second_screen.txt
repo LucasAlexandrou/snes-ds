@@ -1,0 +1,18 @@
+# Cybernator: the second screen in play, paused and in the opening, from
+# new_game.txt's states (exits 1 if something is off).
+load play
+map stage ok       # the pause map, without pausing the game
+expect 0x1FC 00
+split 4 0 23       # BG3 alone: the HUD
+wait 1
+splitbox
+split 0
+both 150 play full
+# the player pauses: the pause map comes up where the game has it, and the
+# second screen keeps its own
+both 4 press START
+both 90 paused full
+expect 0x1FC 01
+expect 0x7E8378 6C 20   # the window's top left corner
+expect 0x7E8538 6E 20   # and its bottom left
+map paused not_live

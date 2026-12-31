@@ -1,0 +1,15 @@
+# Changelog
+
+## 0.1.0 (2026-12-31)
+
+The first public release. Test versions before it were numbered up to 0.3.1-dev; this is newer than all of them, and
+keeps their settings and saves.
+
+- The game on one screen and its own map, HUD or items on the other, for A Link to the Past, Super Metroid, Super
+  Castlevania IV, Cybernator, Illusion of Gaia, Super Mario World and Yoshi's Island. Other games play on one screen.
+- Two looks for the menus: Purple and Four colors.
+- Settings for this game or for all games, changed while playing.
+- Four picture sizes and eight shaders.
+- Save states, rewind, fast forward, touch, button mapping and hotkeys.
+- RetroAchievements (casual) with BananaOS's account.
+- Starting supported games from BananaOS's own Super Nintendo list.

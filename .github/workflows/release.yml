@@ -1,0 +1,28 @@
+# A tag v<VERSION> makes a release: the zip built here from the source, its SHA-256 and docs/releases/v<VERSION>.md.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: The tag, VERSION and the notes agree
+        run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)" && test -s "docs/releases/$GITHUB_REF_NAME.md"
+      - name: Tools
+        run: command -v ninja || { sudo apt-get update -q && sudo apt-get install -yq ninja-build; }
+      - name: Build and test
+        run: bash tools/ci.sh
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "SNES DS $(cat VERSION)" --notes-file "docs/releases/$GITHUB_REF_NAME.md" \
+            build/snes-ds-v*-bananaos-aarch64.zip build/SHA256SUMS.txt

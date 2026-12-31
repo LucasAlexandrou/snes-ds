@@ -1,0 +1,179 @@
+<p align="center">
+  <img src="docs/images/banner.png" alt="SNES DS: the game on one screen, its map on the other" width="820">
+</p>
+
+<p align="center">
+  <b>A SNES emulator for the Anbernic RG DS that puts each game's own map, HUD or items on the second screen.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/LucasAlexandrou/snes-ds/releases/latest">Download</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#supported-games">Supported games</a> ·
+  <a href="#credits">Credits</a> ·
+  <a href="#ai-disclosure">AI disclosure</a>
+</p>
+
+> [!NOTE]
+> This is a separate project from [lunasvalle02-design/SNES-DS](https://github.com/lunasvalle02-design/SNES-DS), which
+> has almost the same name. It builds on that project's work and on [GBA DS](https://github.com/kyannon/gba-ds), with
+> thanks to both. Please report problems with this app here, not to them.
+
+## Games
+
+| A Link to the Past | Super Metroid | Super Castlevania IV |
+|:---:|:---:|:---:|
+| <img src="docs/images/zelda.png" alt="A Link to the Past: Link's house above, the world map with Link on it below" width="260"> | <img src="docs/images/super-metroid.png" alt="Super Metroid: Samus on her ship above, the area map and the HUD below" width="260"> | <img src="docs/images/super-castlevania-iv.png" alt="Super Castlevania IV: the first stage above, the HUD below" width="260"> |
+| **Cybernator** | **Illusion of Gaia** | **A Link to the Past, in a dungeon** |
+| <img src="docs/images/cybernator.png" alt="Cybernator: the first stage above, its map and the HUD below" width="260"> | <img src="docs/images/illusion-of-gaia.png" alt="Illusion of Gaia: a dungeon above, its radar and the HUD below" width="260"> | <img src="docs/images/zelda-dungeon.png" alt="A Link to the Past: the Sanctuary above, the dungeon map below" width="260"> |
+
+## Menus
+
+Two looks, after the two SNES color schemes. Switch between them in **Settings > Display > Look**.
+
+| | Game list | Pause menu | Display settings |
+|:---:|:---:|:---:|:---:|
+| **Purple** | <img src="docs/images/menu-list-purple.png" alt="The game list in the Purple look" width="220"> | <img src="docs/images/menu-pause-purple.png" alt="The pause menu in the Purple look" width="220"> | <img src="docs/images/menu-display-purple.png" alt="The display settings in the Purple look" width="220"> |
+| **Four colors** | <img src="docs/images/menu-list-four-colors.png" alt="The game list in the Four colors look" width="220"> | <img src="docs/images/menu-pause-four-colors.png" alt="The pause menu in the Four colors look" width="220"> | <img src="docs/images/menu-display-four-colors.png" alt="The display settings in the Four colors look" width="220"> |
+
+## What it does
+
+A second, silent copy of the game runs in the background. It opens the map (or the item screen) there, and you see it on
+the second screen while you keep playing. Everything on that screen is the game's own graphics, drawn from your own copy
+of the game.
+
+- **Picture:** fills the 4:3 screen with every pixel the same size, or square pixels, whole-number or stretched.
+- **Shaders:** Sharp, Sharp + grid, Sharp + scanlines, LCD, LCD subpixels, CRT, Soft and Plain.
+- **Settings for this game or for all games,** changed while you play, with the picture showing each change.
+- **Save states, rewind and fast forward.** Hold L2 to rewind and R2 to fast forward.
+- **RetroAchievements** with the account you're already signed in to on BananaOS.
+- **Starts from BananaOS's own Super Nintendo list,** if you switch that on.
+- Touch, button mapping, hotkeys, favorites, and menus in ten languages. The translations are by machine, and many of
+  the longer explanations are still in English.
+
+## Supported games
+
+| Game | Second screen | Checked |
+|---|---|---|
+| The Legend of Zelda: A Link to the Past | World map, dungeon map, item menu | On a real RG DS |
+| Cybernator | Stage map, score, armor and weapon | On a real RG DS (only the first stage's map was checked closely) |
+| Super Castlevania IV | Score, health, hearts, time and subweapon | On a real RG DS |
+| Super Metroid | Area map, energy, ammo and minimap | On a PC only |
+| Illusion of Gaia | Dungeon radar, items, health | On a PC only |
+| Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
+| Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |
+
+These are the USA versions. Each game's exact version is in its folder in [`games/`](games). Other SNES games are listed
+too and play on one screen. Games that need an extra chip in the cartridge don't work, except the Super FX.
+
+## Devices
+
+| Device | System | Status |
+|---|---|---|
+| Anbernic RG DS | BananaOS | Tested: Zelda, Cybernator and Super Castlevania IV run at 60 frames a second |
+| Anbernic RG DS Plus | BananaOS | Should work, but nobody has tested it yet |
+
+## Install
+
+1. Download `snes-ds-v0.1.0-bananaos-aarch64.zip` from the
+   [releases page](https://github.com/LucasAlexandrou/snes-ds/releases/latest).
+2. Unzip it into the `roms/ports` folder of your SD card. `SNES DS Dual.sh` and the folder `snes-dual` should both be
+   directly inside `ports`.
+3. Put your own games (`.sfc`, `.smc` or `.zip`) in `roms/snes`.
+4. On the device, start **SNES DS Dual** from Ports.
+
+In a game, press **HOME** for the menu, or swipe up on the bottom screen.
+
+The app's folder is called `snes-dual`, so it can sit next to the older SNES-DS without the two mixing.
+
+**Update:** unzip the new version over the old one. Your settings and save states are in `snes-dual/states` and stay. If
+you used one of the test versions (up to 0.3.1-dev), 0.1.0 is newer: only the numbering started again.
+
+**Your saves:** the app uses BananaOS's own battery saves in `/data/saves/snes`, so you can carry on in either emulator.
+Before it writes to one for the first time, it keeps a copy in `snes-dual/states/save-backups`.
+
+**Remove:** if you switched on starting from BananaOS's list, switch that off first. Then delete `SNES DS Dual.sh` and the
+folder `snes-dual`.
+
+### Start games from BananaOS's Super Nintendo list
+
+In SNES DS, switch on **Settings > System > Start from BananaOS's list**, then restart BananaOS. Games with second screen
+support now open in SNES DS. All others keep opening in BananaOS's usual emulator. The same switch turns it off again.
+
+### RetroAchievements
+
+Sign in on BananaOS and SNES DS uses that account. Achievements are **casual (softcore) only**: RetroAchievements hasn't
+approved this app for hardcore.
+
+## Known issues
+
+- The RG DS Plus hasn't been tested, and Super Metroid and Illusion of Gaia haven't been tested on a real device.
+- In Cybernator, later stages may not show everything correctly.
+- Yoshi's Island is heavy to emulate and may slow down.
+- The first start of a shader can take a moment.
+
+If something goes wrong, [open an issue](https://github.com/LucasAlexandrou/snes-ds/issues) and attach
+`snes-dual/snes-dual.log`. Please don't attach games.
+
+## Build it yourself
+
+You need Python 3, [Zig](https://ziglang.org/download/) 0.17 (used as the C compiler) and SDL2 built for the target.
+
+```sh
+python build.py arm --sdl PATH_TO_ARM64_SDL2     # the RG DS program
+python tools/package.py                          # the release zip
+python build.py linux --sdl PATH_TO_X86_64_SDL2  # for a Linux PC
+```
+
+The SDL2 folder needs `include/SDL2` and `lib`. On Linux, `bash tools/ci.sh` does all of it: it downloads Zig and SDL2, runs the tests that need
+no game, and makes the zip. The releases here are made that way, by GitHub. To run the games' tests with your own copies:
+
+```sh
+python build.py harness
+python tools/check.py PATH_TO_YOUR_GAMES
+```
+
+## Credits
+
+SNES DS is mostly built on other people's work:
+
+- **[GBA DS](https://github.com/kyannon/gba-ds)** by kyannon and contributors: the idea, and the base of the settings,
+  game list, pause menu, RetroAchievements and BananaOS support. The menus here have a new design on top of its code.
+- **[SNES-DS](https://github.com/lunasvalle02-design/SNES-DS)** by lunasvalle02-design: the second screen for SNES games,
+  five of the seven supported games, the Super FX and a much faster core.
+- **[LakeSnes](https://github.com/angelo-wf/LakeSnes)** by angelo_wf and contributors: the SNES emulator itself.
+- **[ares](https://github.com/ares-emulator/ares)**, which the Super FX emulation is modelled on.
+- **[rcheevos](https://github.com/RetroAchievements/rcheevos)** and the RetroAchievements team.
+- **[Sharp-Shimmerless](https://github.com/Woohyun-Kang/Sharp-Shimmerless-Shader)** by Woohyun Kang: the scaling method.
+- **[SDL](https://www.libsdl.org)**, [libwebp](https://github.com/webmproject/libwebp),
+  [stb](https://github.com/nothings/stb) by Sean Barrett, [zip](https://github.com/kuba--/zip) and miniz.
+- **[Barlow](https://github.com/jpt/barlow)** by Jeremy Tribby, [Jost](https://github.com/indestructible-type/Jost) and
+  [Noto Sans CJK](https://github.com/notofonts/noto-cjk): the lettering.
+- **[snesrev/zelda3](https://github.com/snesrev/zelda3)** and the SNES community's memory maps.
+- **[BananaOS](https://github.com/JorreFog/BananaLinux)**, the system it runs on, and
+  **[ROCKNIX](https://rocknix.org)** for the RG DS button numbers.
+
+Every part's license is in [CREDITS.md](CREDITS.md).
+
+## AI disclosure
+
+This project was made with AI, almost entirely.
+
+- **Claude, Anthropic's AI, wrote** the code that is new or changed here, the menus, the documentation (this page too),
+  the translations and the tests, and did the testing on a PC. The screenshots are real pictures from the app.
+- **LucasAlexandrou directed it:** decided what to build, chose the design, and tests it on a real RG DS.
+- **No human programmer has fully reviewed the code.** Expect bugs, and keep copies of saves you care about.
+- **What it builds on:** GBA DS says in its own README that it is written almost entirely by Claude. Most of SNES-DS's
+  commits list Claude as co-author. LakeSnes, rcheevos, SDL and the other libraries are projects of their own; the
+  changes made to LakeSnes are listed in [PATCHES.md](third_party/lakesnes/PATCHES.md).
+
+## License and legal
+
+SNES DS is free software under the [GNU General Public License, version 3](LICENSE), without any warranty. Parts by others
+keep their own licenses, listed in [CREDITS.md](CREDITS.md).
+
+**No games are included.** Use your own legally obtained copies. The screenshots show games running in the app; the games,
+their names and their graphics belong to their owners.
+
+This project is not affiliated with or endorsed by Nintendo, Anbernic, BananaOS, RetroAchievements or the games'
+publishers.

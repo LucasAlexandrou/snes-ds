@@ -1,0 +1,1204 @@
+# SNES DS: Portuguese (Brazil) (machine translation, not yet reviewed).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-GBADS-Autonym: Português\n"
+"X-GBADS-Script: latin\n"
+"X-GBADS-Status: machine\n"
+"X-GBADS-Locales: pt_BR pt_PT\n"
+
+msgid " ms"
+msgstr " ms"
+
+msgid " s"
+msgstr " s"
+
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "%d tecla definida, guardada em keys.txt ao lado dos estados salvos do SNES DS. Ela também está no snes-dual.log: envie-a para incluí-la no SNES DS para este aparelho."
+msgstr[1] "%d teclas definidas, guardadas em keys.txt ao lado dos estados salvos do SNES DS. Elas também estão no snes-dual.log: envie-as para incluí-las no SNES DS para este aparelho."
+
+msgid "Press Back to finish, keeping the keys set so far"
+msgstr "Pressione Voltar para terminar, mantendo as teclas definidas até agora"
+
+msgid "Push the stick: keys don't count for this one."
+msgstr "Mova o analógico: teclas não valem para este."
+
+msgid "That's a keyboard key, and this is setting a controller's buttons. Tap to skip."
+msgstr "Essa é uma tecla do teclado, e aqui estão sendo definidos os botões de um controle. Toque para pular."
+
+msgid "\"Swipe up for quick menu\" at a game's start."
+msgstr "\"Deslize para cima para o menu rápido\" ao iniciar um jogo."
+
+msgid "%ca%d"
+msgstr "%ca%d"
+
+msgid "%d file checked"
+msgid_plural "%d files checked"
+msgstr[0] "%d arquivo verificado"
+msgstr[1] "%d arquivos verificados"
+
+msgid "%d game found"
+msgid_plural "%d games found"
+msgstr[0] "%d jogo encontrado"
+msgstr[1] "%d jogos encontrados"
+
+msgid "%d of %d"
+msgstr "%d de %d"
+
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgstr "%d de %d definidos para %s, guardados em controllers.txt ao lado dos estados do SNES DS. A linha também está em snes-dual.log: envie-a para que seja incluída no SNES DS para este dispositivo."
+
+msgid "%s"
+msgstr "%s"
+
+msgid "%s has no button now"
+msgstr "%s ficou sem botão"
+
+msgid "%s is now Start + Select"
+msgstr "%s agora é Start + Select"
+
+msgid "%s opens the menu: press another button"
+msgstr "%s abre o menu: pressione outro botão"
+
+msgid "%s was %s's: that has no button now"
+msgstr "%s era de %s: agora não tem botão"
+
+msgid "%s, %s"
+msgstr "%s, %s"
+
+msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
+msgstr "%s, Select, Start, L3 ou R3. Toque para deixar como está"
+
+msgid "%u of %u achievements unlocked"
+msgstr "%u de %u conquistas desbloqueadas"
+
+msgid "1 minute"
+msgstr "1 minuto"
+
+msgid "10 s"
+msgstr "10 s"
+
+msgid "128 ms"
+msgstr "128 ms"
+
+msgid "15 s"
+msgstr "15 s"
+
+msgid "192 ms"
+msgstr "192 ms"
+
+msgid "2 minutes"
+msgstr "2 minutos"
+
+msgid "2x"
+msgstr "2x"
+
+msgid "30 s"
+msgstr "30 s"
+
+msgid "32 ms"
+msgstr "32 ms"
+
+msgid "3x"
+msgstr "3x"
+
+msgid "4x"
+msgstr "4x"
+
+msgid "5 minutes"
+msgstr "5 minutos"
+
+msgid "5x"
+msgstr "5x"
+
+msgid "64 ms"
+msgstr "64 ms"
+
+msgid "96 ms"
+msgstr "96 ms"
+
+msgid "A button (right)"
+msgstr "Botão A (direita)"
+
+msgid "ACHIEVEMENT UNLOCKED"
+msgstr "CONQUISTA DESBLOQUEADA"
+
+msgid "Achievements"
+msgstr "Conquistas"
+
+msgid "All %u achievements unlocked"
+msgstr "Todas as %u conquistas desbloqueadas"
+
+msgid "All games"
+msgstr "Todos os jogos"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "Apr"
+msgstr "abr"
+
+msgid "As fast as it goes"
+msgstr "O mais rápido possível"
+
+msgid "Aug"
+msgstr "ago"
+
+msgid "Auto-load"
+msgstr "Carregamento automático"
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Automatic follows the system. Text that isn't translated yet stays in English."
+msgstr "Automático segue o idioma do sistema. O texto ainda não traduzido continua em inglês."
+
+msgid "B button (bottom)"
+msgstr "Botão B (embaixo)"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Back online"
+msgstr "De volta online"
+
+msgid "Back to %s and the buttons it started with"
+msgstr "Voltar a %s e aos botões com que ele começou"
+
+msgid "Bottom brightness"
+msgstr "Brilho da tela de baixo"
+
+msgid "Buttons mapped"
+msgstr "Botões mapeados"
+
+msgid "Can't reach SNES DS's folder, using %s for now: %s"
+msgstr "Não foi possível acessar a pasta do SNES DS, usando %s por enquanto: %s"
+
+msgid "Can't rewind further"
+msgstr "Não é possível retroceder mais"
+
+msgid "Can't save in the chosen folder, files not moved: %s"
+msgstr "Não é possível salvar na pasta escolhida, arquivos não movidos: %s"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Centered"
+msgstr "Centralizado"
+
+msgid "Check ra_username and ra_password in snes-dual.cfg"
+msgstr "Verifique ra_username e ra_password em snes-dual.cfg"
+
+msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
+msgstr "A pasta escolhida está dentro da própria pasta do SNES DS, arquivos não movidos: %s"
+
+msgid "Chosen folder not found, files not moved: %s"
+msgstr "Pasta escolhida não encontrada, arquivos não movidos: %s"
+
+msgid "Close SNES DS"
+msgstr "Fechar o SNES DS"
+
+msgid "Closest to gap"
+msgstr "Mais perto do vão"
+
+msgid "Closing a game saves where you are."
+msgstr "Fechar um jogo salva onde você está."
+
+msgid "Controls"
+msgstr "Controles"
+
+msgid "Couldn't change %s."
+msgstr "Não foi possível alterar %s."
+
+msgid "Couldn't connect"
+msgstr "Não foi possível conectar"
+
+msgid "Couldn't load the achievements"
+msgstr "Não foi possível carregar as conquistas"
+
+msgid "Couldn't load the game"
+msgstr "Não foi possível carregar o jogo"
+
+msgid "Couldn't move SNES DS's files, they stay in %s"
+msgstr "Não foi possível mover os arquivos do SNES DS, eles continuam em %s"
+
+msgid "Couldn't save"
+msgstr "Não foi possível salvar"
+
+msgid "Couldn't write %s."
+msgstr "Não foi possível gravar %s."
+
+msgid "D-pad down"
+msgstr "Direcional para baixo"
+
+msgid "D-pad left"
+msgstr "Direcional para a esquerda"
+
+msgid "D-pad right"
+msgstr "Direcional para a direita"
+
+msgid "D-pad up"
+msgstr "Direcional para cima"
+
+msgid "Darkens the bottom screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "Escurece a tela de baixo, só neste aplicativo: o brilho do próprio dispositivo não é alterado (e este valor não pode ultrapassá-lo)."
+
+msgid "Darkens the top screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "Escurece a tela de cima, só neste aplicativo: o brilho do próprio dispositivo não é alterado (e este valor não pode ultrapassá-lo)."
+
+msgid "Dec"
+msgstr "dez"
+
+msgid "Deleted the settings of %d games."
+msgstr "As configurações de %d jogos foram apagadas."
+
+msgid "Deleted the settings of 1 game."
+msgstr "As configurações de 1 jogo foram apagadas."
+
+msgid "Display"
+msgstr "Tela"
+
+msgid "Done"
+msgstr "Pronto"
+
+msgid "Down"
+msgstr "Baixo"
+
+msgid "English"
+msgstr "English"
+
+msgid "Every 0.5 s"
+msgstr "A cada 0,5 s"
+
+msgid "Every 1.5 s"
+msgstr "A cada 1,5 s"
+
+msgid "Every 3 s"
+msgstr "A cada 3 s"
+
+msgid "Every button was skipped, so nothing changed."
+msgstr "Todos os botões foram ignorados, então nada mudou."
+
+msgid "Every second"
+msgstr "A cada segundo"
+
+msgid "Fast, 20 a second"
+msgstr "Rápido (20 por segundo)"
+
+msgid "Fast forward"
+msgstr "Avanço rápido"
+
+msgid "Fast forwarding..."
+msgstr "Avançando rápido..."
+
+msgid "Feb"
+msgstr "fev"
+
+msgid "Frame buffer"
+msgstr "Frame buffer"
+
+msgid "Frames a second above the game, all the time."
+msgstr "Os quadros por segundo sobre o jogo, o tempo todo."
+
+msgid "Game"
+msgstr "Jogo"
+
+msgid "Game below"
+msgstr "Jogo embaixo"
+
+msgid "Game names"
+msgstr "Nomes dos jogos"
+
+msgid "Game on top"
+msgstr "Jogo em cima"
+
+msgid "Game restarted"
+msgstr "Jogo reiniciado"
+
+msgid "Picture size"
+msgstr "Escala da tela do jogo"
+
+msgid "Games"
+msgstr "Jogos"
+
+msgid "Games shown"
+msgstr "Jogos mostrados"
+
+msgid "Games without second-screen support play on one screen."
+msgstr "Os jogos sem suporte à segunda tela rodam em uma tela só."
+
+msgid "Hold L2 to go back in time."
+msgstr "Segure L2 para voltar no tempo."
+
+msgid "Hold R2 to play faster."
+msgstr "Segure R2 para jogar mais rápido."
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Hotkey button"
+msgstr "Botão de atalho"
+
+msgid "Hotkeys"
+msgstr "Atalhos"
+
+msgid "How far back it goes."
+msgstr "Até onde dá para voltar."
+
+msgid "How fast Turbo A and Turbo B press."
+msgstr "A velocidade com que Turbo A e Turbo B pressionam."
+
+msgid "How the game's picture fills its screen."
+msgstr "Como a imagem do jogo preenche a tela."
+
+msgid "In a game, hold the hotkey button and press another"
+msgstr "Em um jogo, segure o botão de atalho e pressione outro"
+
+msgid "Jan"
+msgstr "jan"
+
+msgid "Jul"
+msgstr "jul"
+
+msgid "Jun"
+msgstr "jun"
+
+msgid "Keep device shapes"
+msgstr "Manter os formatos do dispositivo"
+
+msgid "Kept as it was in %d s if nothing is pressed"
+msgstr "Mantido como estava em %d s se nada for pressionado"
+
+msgid "L button"
+msgstr "Botão L"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Left"
+msgstr "Esquerda"
+
+msgid "Left stick as D-pad"
+msgstr "Analógico esquerdo como direcional"
+
+msgid "Left stick: left"
+msgstr "Analógico esquerdo: esquerda"
+
+msgid "Left stick: up"
+msgstr "Analógico esquerdo: cima"
+
+msgid "Up to the system"
+msgstr "Deixar o sistema decidir"
+
+msgid "Loading games..."
+msgstr "Carregando jogos..."
+
+msgid "Loading the achievements..."
+msgstr "Carregando as conquistas..."
+
+msgid "machine translated"
+msgstr "tradução automática"
+
+msgid "Map buttons"
+msgstr "Mapear botões"
+
+msgid "Map refresh"
+msgstr "Atualização do mapa"
+
+msgid "Mar"
+msgstr "mar"
+
+msgid "Match aspect ratios"
+msgstr "Igualar proporções"
+
+msgid "Match display rate"
+msgstr "Igualar taxa de atualização"
+
+msgid "Match sizes and shapes"
+msgstr "Igualar tamanhos e formatos"
+
+msgid "Max: full speed, a warmer device and a shorter battery."
+msgstr "Máx.: velocidade total, um dispositivo mais quente e bateria mais curta."
+
+msgid "May"
+msgstr "mai"
+
+msgid "Medium, 15 a second"
+msgstr "Média (15 por segundo)"
+
+msgid "Move"
+msgstr "Mover"
+
+msgid "No achievements for this ROM (MD5 %s)"
+msgstr "Nenhuma conquista para esta ROM (MD5 %s)"
+
+msgid "No game has settings of its own."
+msgstr "Nenhum jogo tem configurações próprias."
+
+msgid "None"
+msgstr "Nenhum"
+
+msgid "Nothing"
+msgstr "Nada"
+
+msgid "Nothing mapped"
+msgstr "Nada mapeado"
+
+msgid "Nothing saved in slot %d yet"
+msgstr "Nada salvo no slot %d ainda"
+
+msgid "Nov"
+msgstr "nov"
+
+msgid "Oct"
+msgstr "out"
+
+msgid "Off"
+msgstr "Não"
+
+msgid "off"
+msgstr "desativado"
+
+msgid "Off while a patch is on"
+msgstr "Desativado enquanto um patch está ativado"
+
+msgid "Off. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "Não. Reinicie o BananaOS (Configurações > Sistema) para que o menu dele use isto."
+
+msgid "Off: the left stick does nothing in games."
+msgstr "Não: o analógico esquerdo não faz nada nos jogos."
+
+msgid "Offline"
+msgstr "Offline"
+
+msgid "On"
+msgstr "Sim"
+
+msgid "On. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "Sim. Reinicie o BananaOS (Configurações > Sistema) para que o menu dele use isto."
+
+msgid "Only when your two screens differ in shape. Experimental."
+msgstr "Só quando suas duas telas têm formatos diferentes. Experimental."
+
+msgid "Open quick menu"
+msgstr "Abrir o menu rápido"
+
+msgid "Pattern strength"
+msgstr "Intensidade do padrão"
+
+msgid "Paused"
+msgstr "Pausado"
+
+msgid "Performance"
+msgstr "Desempenho"
+
+msgid "Pictures in the middle of their screens, or close together."
+msgstr "Imagens no meio das telas, ou juntas."
+
+msgid "Pinned: the bar stays up."
+msgstr "Fixada: a barra fica visível."
+
+msgid "Plain"
+msgstr "Simples"
+
+msgid "Play"
+msgstr "Jogar"
+
+msgid "Playing without achievements this time"
+msgstr "Jogando sem conquistas desta vez"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "point"
+msgstr "ponto"
+
+msgid "points"
+msgstr "pontos"
+
+msgid "Press %s"
+msgstr "Pressione %s"
+
+msgid "Press a button"
+msgstr "Pressione um botão"
+
+msgid "press the left stick in"
+msgstr "pressione o analógico esquerdo"
+
+msgid "press the right stick in"
+msgstr "pressione o analógico direito"
+
+msgid "Purple"
+msgstr "Roxo"
+
+msgid "push the left stick left"
+msgstr "empurre o analógico esquerdo para a esquerda"
+
+msgid "push the left stick up"
+msgstr "empurre o analógico esquerdo para cima"
+
+msgid "Push the stick: buttons don't count for this one."
+msgstr "Empurre o analógico: botões não valem para este."
+
+msgid "Quick bar hint"
+msgstr "Dica da barra rápida"
+
+msgid "Quick load state"
+msgstr "Carregamento rápido de estado"
+
+msgid "Quick save state"
+msgstr "Salvamento rápido de estado"
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "R button"
+msgstr "Botão R"
+
+msgid "Raise it if the sound crackles."
+msgstr "Aumente se o som estiver estalando."
+
+msgid "Reset"
+msgstr "Redefinir"
+
+msgid "Restart"
+msgstr "Reiniciar"
+
+msgid "Resume"
+msgstr "Continuar"
+
+msgid "Resumed. Tap or HOME for the menu"
+msgstr "Retomado. Toque ou HOME para o menu"
+
+msgid "RetroAchievements couldn't start"
+msgstr "O RetroAchievements não conseguiu iniciar"
+
+msgid "RetroAchievements doesn't allow patched games"
+msgstr "O RetroAchievements não permite jogos com patch"
+
+msgid "RetroAchievements is off"
+msgstr "O RetroAchievements está desativado"
+
+msgid "RETROACHIEVEMENTS · CASUAL"
+msgstr "RETROACHIEVEMENTS · CASUAL"
+
+msgid "Rewind"
+msgstr "Retroceder"
+
+msgid "Rewind length"
+msgstr "Duração do retrocesso"
+
+msgid "Rewinding..."
+msgstr "Retrocedendo..."
+
+msgid "Right"
+msgstr "Direita"
+
+msgid "Run at the display's rate: no small regular stutter."
+msgstr "Roda na taxa da tela: sem pequenos engasgos regulares."
+
+msgid "Save failed"
+msgstr "Falha ao salvar"
+
+msgid "Save failed."
+msgstr "Falha ao salvar."
+
+msgid "Save on quit"
+msgstr "Salvar ao sair"
+
+msgid "Screen placement"
+msgstr "Posicionamento das telas"
+
+msgid "Screen shapes"
+msgstr "Formatos das telas"
+
+msgid "Screens"
+msgstr "Telas"
+
+msgid "Screenshot failed"
+msgstr "Falha na captura de tela"
+
+msgid "Screenshot saved"
+msgstr "Captura de tela salva"
+
+msgid "Second screen"
+msgstr "Segunda tela"
+
+msgid "Map size"
+msgstr "Escala da segunda tela"
+
+msgid "Select"
+msgstr "Select"
+
+msgid "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu"
+msgstr "Select ou Start ainda chegam ao jogo quando tocados sozinhos, e L3 ainda abre o menu rápido"
+
+msgid "Sep"
+msgstr "set"
+
+msgid "Set for now, but %s couldn't be written."
+msgstr "Definido por ora, mas não foi possível gravar %s."
+
+msgid "Maximum"
+msgstr "Definir no máximo"
+
+msgid "Sets the shortcuts: the hotkey button held with another."
+msgstr "Define os atalhos: o botão de atalho segurado com outro."
+
+msgid "Sets which of this device's buttons does what."
+msgstr "Define o que cada botão deste dispositivo faz."
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Settings are back to their defaults."
+msgstr "As configurações voltaram ao padrão."
+
+msgid "Shader"
+msgstr "Shader"
+
+msgid "Shorter can make the sound crackle on a slow device."
+msgstr "Menos pode fazer o som estalar em um dispositivo lento."
+
+msgid "Show FPS"
+msgstr "Mostrar FPS"
+
+msgid "Sign-in failed"
+msgstr "Falha ao entrar"
+
+msgid "Skipped in %d s if nothing is pressed"
+msgstr "Pulado em %d s se nada for pressionado"
+
+msgid "Slot %d loaded"
+msgstr "Slot %d carregado"
+
+msgid "Slot %d: Empty"
+msgstr "Slot %d: vazio"
+
+msgid "Slow, 10 a second"
+msgstr "Lenta (10 por segundo)"
+
+msgid "Smoother, one frame more input delay."
+msgstr "Mais suave, um quadro a mais de atraso de entrada."
+
+msgid "Some files couldn't be moved, they're still in %s"
+msgstr "Alguns arquivos não puderam ser movidos, continuam em %s"
+
+msgid "Sound delay"
+msgstr "Atraso do som"
+
+msgid "Speed"
+msgstr "Velocidade"
+
+msgid "Speed and sound"
+msgstr "Velocidade e som"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Starting a game picks up where you closed it."
+msgstr "Iniciar um jogo continua de onde você o fechou."
+
+msgid "State loaded."
+msgstr "Estado carregado."
+
+msgid "State saved to slot %d"
+msgstr "Estado salvo no slot %d"
+
+msgid "State saved."
+msgstr "Estado salvo."
+
+msgid "Stretch"
+msgstr "Esticar"
+
+msgid "With a second screen"
+msgstr "Só jogos suportados"
+
+msgid "Swap screens"
+msgstr "Trocar as telas"
+
+msgid "Swipe up for quick menu"
+msgstr "Deslize para cima para o menu rápido"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "Tags in a ROM's file name, like (USA) or (En,Fr,De)."
+msgstr "As tags no nome do arquivo de uma ROM, como (USA) ou (En,Fr,De)."
+
+msgid "Take screenshot"
+msgstr "Tirar captura de tela"
+
+msgid "Tap again to close SNES DS."
+msgstr "Toque de novo para fechar o SNES DS."
+
+msgid "Tap the screen or press HOME for the menu"
+msgstr "Toque na tela ou pressione HOME para o menu"
+
+msgid "Tap to set none"
+msgstr "Toque para não definir nenhum"
+
+msgid "Tap to skip a button this device doesn't have"
+msgstr "Toque para pular um botão que este dispositivo não tem"
+
+msgid "That one is already %s. Press another, or tap to skip."
+msgstr "Este já é %s. Pressione outro, ou toque para pular."
+
+msgid "That's the hotkey button: press another"
+msgstr "Esse é o botão de atalho: pressione outro"
+
+msgid "the bottom face button"
+msgstr "o botão de baixo"
+
+msgid "the button that opens SNES DS's menu (Home, Menu or Function)"
+msgstr "o botão que abre o menu do SNES DS (Home, Menu ou Function)"
+
+msgid "The hotkey button can be %s, Select, Start, L3 or R3"
+msgstr "O botão de atalho pode ser %s, Select, Start, L3 ou R3"
+
+msgid "the left face button"
+msgstr "o botão da esquerda"
+
+msgid "the left shoulder button"
+msgstr "o botão de ombro esquerdo"
+
+msgid "the right face button"
+msgstr "o botão da direita"
+
+msgid "the right shoulder button"
+msgstr "o botão de ombro direito"
+
+msgid "the second left shoulder button"
+msgstr "o segundo botão de ombro esquerdo"
+
+msgid "the second right shoulder button"
+msgstr "o segundo botão de ombro direito"
+
+msgid "the top face button"
+msgstr "o botão de cima"
+
+msgid "This game"
+msgstr "Este jogo"
+
+msgid "This game has no achievements yet"
+msgstr "Este jogo ainda não tem conquistas"
+
+msgid "Toggle selected shader"
+msgstr "Alternar o shader selecionado"
+
+msgid "Top brightness"
+msgstr "Brilho da tela de cima"
+
+msgid "Turbo A"
+msgstr "Turbo A"
+
+msgid "Turbo B"
+msgstr "Turbo B"
+
+msgid "Turbo speed"
+msgstr "Velocidade do turbo"
+
+msgid "Unknown version of this game"
+msgstr "Versão desconhecida deste jogo"
+
+msgid "Unlocked"
+msgstr "Desbloqueado"
+
+msgid "Unlocks sent"
+msgstr "Desbloqueios enviados"
+
+msgid "Unlocks will be sent when the connection is back"
+msgstr "Os desbloqueios serão enviados quando a conexão voltar"
+
+msgid "Unpinned: the bar hides after 5 seconds."
+msgstr "Solta: a barra se esconde após 5 segundos."
+
+msgid "Up"
+msgstr "Cima"
+
+msgid "Volume %d%%"
+msgstr "Volume %d%%"
+
+msgid "What D-pad down gives the game."
+msgstr "O que o direcional para baixo dá ao jogo."
+
+msgid "What D-pad left gives the game."
+msgstr "O que o direcional para a esquerda dá ao jogo."
+
+msgid "What D-pad right gives the game."
+msgstr "O que o direcional para a direita dá ao jogo."
+
+msgid "What D-pad up gives the game."
+msgstr "O que o direcional para cima dá ao jogo."
+
+msgid "What the bottom face button gives the game."
+msgstr "O que o botão de baixo dá ao jogo."
+
+msgid "What the L shoulder button gives the game."
+msgstr "O que o botão de ombro L dá ao jogo."
+
+msgid "What the left face button gives the game."
+msgstr "O que o botão da esquerda dá ao jogo."
+
+msgid "What the R shoulder button gives the game."
+msgstr "O que o botão de ombro R dá ao jogo."
+
+msgid "What the right face button gives the game."
+msgstr "O que o botão da direita dá ao jogo."
+
+msgid "What the top face button gives the game."
+msgstr "O que o botão de cima dá ao jogo."
+
+msgid "Which screen the game is on."
+msgstr "Em qual tela o jogo fica."
+
+msgid "With tags, like (USA)"
+msgstr "Com tags, como (USA)"
+
+msgid "X button (top)"
+msgstr "Botão X (cima)"
+
+msgid "Y button (left)"
+msgstr "Botão Y (esquerda)"
+
+# issue 92: the first-run language screen
+msgid "Choose the language for SNES DS's menus."
+msgstr "Escolha o idioma dos menus do SNES DS."
+
+# issue 92: the first-run language screen
+msgid "You can change it later in Settings > System."
+msgstr "Você pode mudar depois em Configurações > Sistema."
+
+# issue 92: the first-run language screen
+msgid "Choose"
+msgstr "Escolher"
+
+# issue 92: the first-run language screen
+#, c-format
+msgid "System: %s"
+msgstr "Sistema: %s"
+
+msgid "Sharp"
+msgstr "Nítido"
+
+# issue 109: mute while fast forwarding
+msgid "Mute fast forward"
+msgstr "Silenciar ao avançar rápido"
+
+msgid "No sound while the game is fast-forwarded."
+msgstr "Sem som enquanto o jogo avança rápido."
+
+msgid "GAME COMPLETED"
+msgstr "JOGO CONCLUÍDO"
+
+msgid "%u of %u unlocked · %u of %u points · casual"
+msgstr "%u de %u desbloqueadas · %u de %u pontos · casual"
+
+msgid "%u of %u unlocked · %u of %u points · hardcore"
+msgstr "%u de %u desbloqueadas · %u de %u pontos · hardcore"
+
+msgid "Dark grey"
+msgstr "Cinza-escuro"
+
+msgid "Black"
+msgstr "Preto"
+
+msgid "Menu opens with"
+msgstr "Menu de pausa no jogo"
+
+msgid "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game."
+msgstr "O que abre este menu durante um jogo. Só a tecla HOME: tocar na tela não pausa o jogo."
+
+msgid "Touch or HOME"
+msgstr "Tocar na tela ou tecla HOME"
+
+msgid "HOME only"
+msgstr "Só a tecla HOME"
+
+msgid "A few seconds"
+msgstr "Alguns segundos"
+
+#, c-format
+msgid "%s as the hotkey button, with Start, B, R1, L1, X, Up, Down and A; L2 and R2 held"
+msgstr "%s como botão de atalho, com Start, B, R1, L1, X, Cima, Baixo e A; L2 e R2 segurados"
+
+msgid "A controller that folds over the bottom of a phone held upright, such as the 8BitDo FlipPad: the screens move up above it. Automatic: while one is plugged in."
+msgstr "Um controle que se dobra sobre a parte de baixo de um celular na vertical, como o 8BitDo FlipPad: as telas sobem acima dele. Automático: enquanto um estiver conectado."
+
+msgid "A to Z"
+msgstr "De A a Z"
+
+msgid "Both, automatic"
+msgstr "Ambas, automático"
+
+msgid "Close emulator"
+msgstr "Fechar emulador"
+
+msgid "Close game"
+msgstr "Fechar jogo"
+
+msgid "Controller over screen"
+msgstr "Controle sobre a tela"
+
+msgid "Equal"
+msgstr "Igual"
+
+msgid "Fast forward (hold)"
+msgstr "Avanço rápido (segurar)"
+
+msgid "Fast forward is off in the settings."
+msgstr "O avanço rápido está desativado nas configurações."
+
+msgid "Fast forward on/off"
+msgstr "Avanço rápido sim/não"
+
+msgid "Game only"
+msgstr "Só o jogo"
+
+msgid "Held on its own or with the hotkey button. The game doesn't get this button"
+msgstr "Segurado sozinho ou com o botão de atalho. O jogo não recebe este botão"
+
+msgid "LEADERBOARD ATTEMPT FAILED"
+msgstr "TENTATIVA NO PLACAR FALHOU"
+
+msgid "LEADERBOARD ATTEMPT STARTED"
+msgstr "TENTATIVA NO PLACAR INICIADA"
+
+msgid "LEADERBOARD RANK"
+msgstr "POSIÇÃO NO PLACAR"
+
+msgid "LEADERBOARD SUBMITTED"
+msgstr "ENVIADO AO PLACAR"
+
+msgid "Medium"
+msgstr "Médio"
+
+msgid "One display"
+msgstr "Uma tela"
+
+msgid "Press once to start, again to stop"
+msgstr "Pressione uma vez para começar, de novo para parar"
+
+#, c-format
+msgid "Rank %u of %u · your score %s · best %s"
+msgstr "Posição %u de %u · sua pontuação %s · melhor %s"
+
+msgid "Recently played"
+msgstr "Jogados recentemente"
+
+msgid "RETROACHIEVEMENTS · HARDCORE"
+msgstr "RETROACHIEVEMENTS · HARDCORE"
+
+msgid "Rewind (hold)"
+msgstr "Retroceder (segurar)"
+
+msgid "Rewind is off in the settings."
+msgstr "Retroceder está desativado nas configurações."
+
+msgid "Rewind on/off"
+msgstr "Retroceder sim/não"
+
+#, c-format
+msgid "Score: %s"
+msgstr "Pontuação: %s"
+
+msgid "Second screen size"
+msgstr "Tamanho da segunda tela"
+
+msgid "Side by side"
+msgstr "Lado a lado"
+
+msgid "Small"
+msgstr "Pequeno"
+
+msgid "Stacked"
+msgstr "Empilhadas"
+
+msgid "Turn second screen"
+msgstr "Alternar a segunda tela"
+
+msgid "With both screens on one display: how much of it the second screen gets."
+msgstr "Com as duas telas numa só tela: quanto dela a segunda tela recebe."
+
+msgid "With one display: the game alone (flip to the second screen), or both screens on it."
+msgstr "Com uma tela: só o jogo (alterne para a segunda tela), ou as duas telas nela."
+
+msgid "Loading achievements..."
+msgstr "Carregando conquistas..."
+
+# ff_rewind_signs: the rewind / fast-forward sign (one screen: a corner)
+msgid "Rewind and speed signs"
+msgstr "Indicadores na tela de retrocesso/avanço rápido"
+
+msgid "About SNES DS"
+msgstr "Sobre o SNES DS"
+
+msgid "Applies to"
+msgstr "Vale para"
+
+msgid "Are you sure?"
+msgstr "Tem certeza?"
+
+msgid "Back to game"
+msgstr "Voltar ao jogo"
+
+msgid "Change"
+msgstr "Mudar"
+
+msgid "Changes are for this game only. All the others stay as they are."
+msgstr "As mudanças valem só para este jogo. Os outros ficam como estão."
+
+msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
+msgstr "As mudanças valem para todos os jogos, este também. Os outros mantêm os valores próprios."
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Close?"
+msgstr "Fechar?"
+
+msgid "Continues your game"
+msgstr "Continua seu jogo"
+
+msgid "Delete games' own settings"
+msgstr "Apagar ajustes de cada jogo"
+
+msgid "Delete"
+msgstr "Apagar"
+
+msgid "Exit"
+msgstr "Sair"
+
+msgid "Favorite"
+msgstr "Favorito"
+
+msgid "For all games"
+msgstr "Para todos os jogos"
+
+msgid "Four colors"
+msgstr "Quatro cores"
+
+msgid "Game list"
+msgstr "Lista de jogos"
+
+msgid "Load"
+msgstr "Carregar"
+
+msgid "Look"
+msgstr "Aparência"
+
+msgid "Made from"
+msgstr "Feito a partir de"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Move and change"
+msgstr "Mover e mudar"
+
+msgid "Names"
+msgstr "Nomes"
+
+msgid "None yet"
+msgstr "Nenhum ainda"
+
+msgid "Not for this game"
+msgstr "Não neste jogo"
+
+msgid "Not played yet: its picture comes here after the first time."
+msgstr "Ainda não jogado: depois a imagem aparece aqui."
+
+msgid "One screen"
+msgstr "Uma tela"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "Pin"
+msgstr "Fixar"
+
+msgid "Pinned"
+msgstr "Fixo"
+
+msgid "Quit game"
+msgstr "Sair do jogo"
+
+msgid "Quit?"
+msgstr "Sair?"
+
+msgid "Reset hotkeys"
+msgstr "Restaurar atalhos"
+
+msgid "Reset settings"
+msgstr "Restaurar ajustes"
+
+msgid "Restart?"
+msgstr "Reiniciar?"
+
+msgid "Same as all games"
+msgstr "Igual a todos"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Scroll"
+msgstr "Rolar"
+
+msgid "Set"
+msgstr "Definir"
+
+msgid "Show ROM path"
+msgstr "Mostrar caminho da ROM"
+
+#, c-format
+msgid "Size %d"
+msgstr "Tamanho %d"
+
+#, c-format
+msgid "Slot %d"
+msgstr "Espaço %d"
+
+msgid "Sort"
+msgstr "Ordenar"
+
+msgid "Square pixels"
+msgstr "Pixels quadrados"
+
+msgid "Fill, 4:3"
+msgstr "Preencher, 4:3"
+
+msgid "Start from BananaOS's list"
+msgstr "Abrir pela lista do BananaOS"
+
+msgid "Tabs"
+msgstr "Abas"
+
+msgid "Take"
+msgstr "Capturar"
+
+msgid "Tap again"
+msgstr "Toque de novo"
+
+msgid "The game's own save"
+msgstr "Save do próprio jogo"
+
+msgid "This game differs"
+msgstr "Este jogo é diferente"
+
+msgid "Unsaved progress is lost"
+msgstr "O não salvo se perde"
+
+msgid "Version"
+msgstr "Versão"
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid "Your place is saved"
+msgstr "Seu ponto é salvo"

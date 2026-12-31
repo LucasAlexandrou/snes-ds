@@ -1,0 +1,17 @@
+# Illusion of Gaia: the second screen in a town, from new_game.txt's states
+# (exits 1 if something is off). No radar there: the item stone.
+load talk
+map talk no_map         # neither opens while someone talks
+load play
+map stone ok
+split 4 0 40            # BG3 alone: the HUD
+wait 1
+splitbox
+split 0
+both 200 play full
+# the player opens the item screen, which has no HUD: the second screen
+# stays as it was
+both 4 press SELECT
+both 120 items full
+expect 0x7F0786 49 20 74 20
+map items not_live

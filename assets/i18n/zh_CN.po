@@ -1,0 +1,1201 @@
+# SNES DS: Chinese (Simplified). Translations from PR #62 (DokiOnjouji) with the strings it lacked added; not yet reviewed by a second speaker.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-GBADS-Autonym: 简体中文\n"
+"X-GBADS-Script: han-sc\n"
+"X-GBADS-Status: machine\n"
+"X-GBADS-Locales: zh_CN zh_SG zh_Hans zh\n"
+
+msgid " ms"
+msgstr " 毫秒"
+
+msgid " s"
+msgstr " 秒"
+
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "已设置 %d 个按键，保存在 SNES DS 即时存档旁的 keys.txt 中。snes-dual.log 里也有记录：发给我们即可为此设备内置到 SNES DS 中。"
+
+msgid "Press Back to finish, keeping the keys set so far"
+msgstr "按返回键结束，保留已设置的按键"
+
+msgid "Push the stick: keys don't count for this one."
+msgstr "请推动摇杆：此项不能用按键。"
+
+msgid "That's a keyboard key, and this is setting a controller's buttons. Tap to skip."
+msgstr "这是键盘按键，而这里设置的是手柄的按钮。轻触跳过。"
+
+msgid "\"Swipe up for quick menu\" at a game's start."
+msgstr "游戏开始时显示“上滑打开快捷菜单”。"
+
+msgid "%ca%d"
+msgstr "%ca%d"
+
+msgid "%d file checked"
+msgid_plural "%d files checked"
+msgstr[0] "已检查 %d 个文件"
+
+msgid "%d game found"
+msgid_plural "%d games found"
+msgstr[0] "找到 %d 个游戏"
+
+msgid "%d of %d"
+msgstr "第 %d / %d 个"
+
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgstr "%d/%d 个按键设置好了（%s），保存在 SNES DS 即时存档旁边的 controllers.txt 里。snes-dual.log 里也有对应的行：把它发过来，就能为这台设备把它内置到 SNES DS 里。"
+
+msgid "%s"
+msgstr "%s"
+
+msgid "%s has no button now"
+msgstr "%s 现在没有按键"
+
+msgid "%s is now Start + Select"
+msgstr "%s 现在是 Start + Select"
+
+msgid "%s opens the menu: press another button"
+msgstr "%s 会打开菜单：请按另一个键"
+
+msgid "%s was %s's: that has no button now"
+msgstr "%s 原来是 %s 的：它现在没有按键"
+
+msgid "%s, %s"
+msgstr "%s，%s"
+
+msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
+msgstr "%s、Select、Start、L3 或 R3。点击可保持原样"
+
+msgid "%u of %u achievements unlocked"
+msgstr "已解锁 %u / %u 个成就"
+
+msgid "1 minute"
+msgstr "1 分钟"
+
+msgid "10 s"
+msgstr "10 秒"
+
+msgid "128 ms"
+msgstr "128 毫秒"
+
+msgid "15 s"
+msgstr "15 秒"
+
+msgid "192 ms"
+msgstr "192 毫秒"
+
+msgid "2 minutes"
+msgstr "2 分钟"
+
+msgid "2x"
+msgstr "2x"
+
+msgid "30 s"
+msgstr "30 秒"
+
+msgid "32 ms"
+msgstr "32 毫秒"
+
+msgid "3x"
+msgstr "3x"
+
+msgid "4x"
+msgstr "4x"
+
+msgid "5 minutes"
+msgstr "5 分钟"
+
+msgid "5x"
+msgstr "5x"
+
+msgid "64 ms"
+msgstr "64 毫秒"
+
+msgid "96 ms"
+msgstr "96 毫秒"
+
+msgid "A button (right)"
+msgstr "A（右）键"
+
+msgid "ACHIEVEMENT UNLOCKED"
+msgstr "成就解锁"
+
+msgid "Achievements"
+msgstr "成就"
+
+msgid "All %u achievements unlocked"
+msgstr "%u 个成就已全部解锁"
+
+msgid "All games"
+msgstr "所有游戏"
+
+msgid "AM"
+msgstr "上午"
+
+msgid "Apr"
+msgstr "4月"
+
+msgid "As fast as it goes"
+msgstr "尽可能快"
+
+msgid "Aug"
+msgstr "8月"
+
+msgid "Auto-load"
+msgstr "自动读取"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Automatic follows the system. Text that isn't translated yet stays in English."
+msgstr "“自动”跟随系统语言。尚未翻译的文字仍显示英文。"
+
+msgid "B button (bottom)"
+msgstr "B（下）键"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Back online"
+msgstr "已重新联网"
+
+msgid "Back to %s and the buttons it started with"
+msgstr "回到 %s 和它最初的按键"
+
+msgid "Bottom brightness"
+msgstr "下屏亮度"
+
+msgid "Buttons mapped"
+msgstr "按键已映射"
+
+msgid "Can't reach SNES DS's folder, using %s for now: %s"
+msgstr "无法访问 SNES DS 的文件夹，暂时使用 %s：%s"
+
+msgid "Can't rewind further"
+msgstr "不能再往前倒了"
+
+msgid "Can't save in the chosen folder, files not moved: %s"
+msgstr "无法保存到所选文件夹，文件未移动：%s"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Centered"
+msgstr "居中"
+
+msgid "Check ra_username and ra_password in snes-dual.cfg"
+msgstr "检查 snes-dual.cfg 里的 ra_username 和 ra_password"
+
+msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
+msgstr "所选文件夹在 SNES DS 自己的文件夹里面，文件未移动：%s"
+
+msgid "Chosen folder not found, files not moved: %s"
+msgstr "找不到所选文件夹，文件未移动：%s"
+
+msgid "Close SNES DS"
+msgstr "退出 SNES DS"
+
+msgid "Closest to gap"
+msgstr "靠近间隙"
+
+msgid "Closing a game saves where you are."
+msgstr "关闭游戏时会保存当前位置。"
+
+msgid "Controls"
+msgstr "控制"
+
+msgid "Couldn't change %s."
+msgstr "无法修改 %s。"
+
+msgid "Couldn't connect"
+msgstr "无法连接"
+
+msgid "Couldn't load the achievements"
+msgstr "无法载入成就"
+
+msgid "Couldn't load the game"
+msgstr "无法载入游戏"
+
+msgid "Couldn't move SNES DS's files, they stay in %s"
+msgstr "无法移动 SNES DS 的文件，它们仍在 %s"
+
+msgid "Couldn't save"
+msgstr "无法保存"
+
+msgid "Couldn't write %s."
+msgstr "无法写入 %s。"
+
+msgid "D-pad down"
+msgstr "十字键 下"
+
+msgid "D-pad left"
+msgstr "十字键 左"
+
+msgid "D-pad right"
+msgstr "十字键 右"
+
+msgid "D-pad up"
+msgstr "十字键 上"
+
+msgid "Darkens the bottom screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "只调暗本应用的下屏：不动机器本身的亮度（也不能超过它）。"
+
+msgid "Darkens the top screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "只调暗本应用的上屏：不动机器本身的亮度（也不能超过它）。"
+
+msgid "Dec"
+msgstr "12月"
+
+msgid "Deleted the settings of %d games."
+msgstr "已删除 %d 个游戏的设置。"
+
+msgid "Deleted the settings of 1 game."
+msgstr "已删除 1 个游戏的设置。"
+
+msgid "Display"
+msgstr "显示"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Down"
+msgstr "下"
+
+msgid "English"
+msgstr "英语"
+
+msgid "Every 0.5 s"
+msgstr "每 0.5 秒"
+
+msgid "Every 1.5 s"
+msgstr "每 1.5 秒"
+
+msgid "Every 3 s"
+msgstr "每 3 秒"
+
+msgid "Every button was skipped, so nothing changed."
+msgstr "所有按键都被跳过了，什么都没改。"
+
+msgid "Every second"
+msgstr "每秒"
+
+msgid "Fast, 20 a second"
+msgstr "快（每秒 20 次）"
+
+msgid "Fast forward"
+msgstr "快进"
+
+msgid "Fast forwarding..."
+msgstr "快进中…"
+
+msgid "Feb"
+msgstr "2月"
+
+msgid "Frame buffer"
+msgstr "帧缓冲"
+
+msgid "Frames a second above the game, all the time."
+msgstr "游戏上方一直显示每秒帧数。"
+
+msgid "Game"
+msgstr "游戏"
+
+msgid "Game below"
+msgstr "游戏在下屏"
+
+msgid "Game names"
+msgstr "游戏名称"
+
+msgid "Game on top"
+msgstr "游戏在上屏"
+
+msgid "Game restarted"
+msgstr "游戏已重新开始"
+
+msgid "Picture size"
+msgstr "游戏画面缩放"
+
+msgid "Games"
+msgstr "游戏"
+
+msgid "Games shown"
+msgstr "显示的游戏"
+
+msgid "Games without second-screen support play on one screen."
+msgstr "没有副屏支持的游戏只在单屏上玩。"
+
+msgid "Hold L2 to go back in time."
+msgstr "按住 L2 回到过去。"
+
+msgid "Hold R2 to play faster."
+msgstr "按住 R2 加快游戏。"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "Hotkey button"
+msgstr "热键键"
+
+msgid "Hotkeys"
+msgstr "热键"
+
+msgid "How far back it goes."
+msgstr "能往回倒多久。"
+
+msgid "How fast Turbo A and Turbo B press."
+msgstr "A、B 连发按多快。"
+
+msgid "How the game's picture fills its screen."
+msgstr "游戏画面如何填满它那块屏幕。"
+
+msgid "In a game, hold the hotkey button and press another"
+msgstr "游戏中按住热键键再按另一个键"
+
+msgid "Jan"
+msgstr "1月"
+
+msgid "Jul"
+msgstr "7月"
+
+msgid "Jun"
+msgstr "6月"
+
+msgid "Keep device shapes"
+msgstr "保持设备形状"
+
+msgid "Kept as it was in %d s if nothing is pressed"
+msgstr "%d 秒内没有按键就保持原样"
+
+msgid "L button"
+msgstr "L 键"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Left stick as D-pad"
+msgstr "左摇杆当十字键"
+
+msgid "Left stick: left"
+msgstr "左摇杆：左"
+
+msgid "Left stick: up"
+msgstr "左摇杆：上"
+
+msgid "Up to the system"
+msgstr "由系统决定"
+
+msgid "Loading games..."
+msgstr "正在载入游戏…"
+
+msgid "Loading the achievements..."
+msgstr "正在载入成就…"
+
+msgid "Map buttons"
+msgstr "按键映射"
+
+msgid "Map refresh"
+msgstr "地图刷新"
+
+msgid "Mar"
+msgstr "3月"
+
+msgid "Match aspect ratios"
+msgstr "匹配比例"
+
+msgid "Match display rate"
+msgstr "匹配屏幕刷新率"
+
+msgid "Match sizes and shapes"
+msgstr "匹配尺寸和形状"
+
+msgid "Max: full speed, a warmer device and a shorter battery."
+msgstr "最高：全速，机器更热、更费电。"
+
+msgid "May"
+msgstr "5月"
+
+msgid "Medium, 15 a second"
+msgstr "中（每秒 15 次）"
+
+msgid "Move"
+msgstr "移动"
+
+msgid "No achievements for this ROM (MD5 %s)"
+msgstr "这个 ROM 没有成就（MD5 %s）"
+
+msgid "No game has settings of its own."
+msgstr "没有游戏保存自己的设置。"
+
+msgid "None"
+msgstr "无"
+
+msgid "Nothing"
+msgstr "无"
+
+msgid "Nothing mapped"
+msgstr "没有映射任何按键"
+
+msgid "Nothing saved in slot %d yet"
+msgstr "%d 号状态还没有存档"
+
+msgid "Nov"
+msgstr "11月"
+
+msgid "Oct"
+msgstr "10月"
+
+msgid "Off"
+msgstr "关"
+
+msgid "off"
+msgstr "关"
+
+msgid "Off while a patch is on"
+msgstr "启用补丁时关闭"
+
+msgid "Off. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "已关闭。重启 BananaOS（设置 > 系统）后它的菜单才会用上。"
+
+msgid "Off: the left stick does nothing in games."
+msgstr "关：游戏中左摇杆不起作用。"
+
+msgid "Offline"
+msgstr "离线"
+
+msgid "On"
+msgstr "开"
+
+msgid "On. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "已开启。重启 BananaOS（设置 > 系统）后它的菜单才会用上。"
+
+msgid "Only when your two screens differ in shape. Experimental."
+msgstr "只在两块屏幕形状不同时用。实验性功能。"
+
+msgid "Open quick menu"
+msgstr "打开快捷菜单"
+
+msgid "Pattern strength"
+msgstr "图案强度"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "Performance"
+msgstr "性能"
+
+msgid "Pictures in the middle of their screens, or close together."
+msgstr "画面在各自屏幕中间，或彼此靠近。"
+
+msgid "Pinned: the bar stays up."
+msgstr "已固定：快捷栏会一直显示。"
+
+msgid "Plain"
+msgstr "简洁"
+
+msgid "Play"
+msgstr "开始"
+
+msgid "Playing without achievements this time"
+msgstr "这次玩的时候没有成就"
+
+msgid "PM"
+msgstr "下午"
+
+msgid "point"
+msgstr "分"
+
+msgid "points"
+msgstr "分"
+
+msgid "Press %s"
+msgstr "请按 %s"
+
+msgid "Press a button"
+msgstr "请按键"
+
+msgid "press the left stick in"
+msgstr "把左摇杆按下去"
+
+msgid "press the right stick in"
+msgstr "把右摇杆按下去"
+
+msgid "Purple"
+msgstr "紫"
+
+msgid "push the left stick left"
+msgstr "把左摇杆往左推"
+
+msgid "push the left stick up"
+msgstr "把左摇杆往上推"
+
+msgid "Push the stick: buttons don't count for this one."
+msgstr "请推动摇杆：这一项不接受按键。"
+
+msgid "Quick bar hint"
+msgstr "快捷栏提示"
+
+msgid "Quick load state"
+msgstr "快速读取状态"
+
+msgid "Quick save state"
+msgstr "快速保存状态"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "R button"
+msgstr "R 键"
+
+msgid "Raise it if the sound crackles."
+msgstr "声音有杂音就调高。"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Restart"
+msgstr "重新开始"
+
+msgid "Resume"
+msgstr "继续"
+
+msgid "Resumed. Tap or HOME for the menu"
+msgstr "已继续。点屏幕或按 HOME 打开菜单"
+
+msgid "RetroAchievements couldn't start"
+msgstr "RetroAchievements 无法启动"
+
+msgid "RetroAchievements doesn't allow patched games"
+msgstr "RetroAchievements 不允许打过补丁的游戏"
+
+msgid "RetroAchievements is off"
+msgstr "RetroAchievements 已关闭"
+
+msgid "RETROACHIEVEMENTS · CASUAL"
+msgstr "成就 · 休闲模式"
+
+msgid "Rewind"
+msgstr "倒带"
+
+msgid "Rewind length"
+msgstr "倒带时长"
+
+msgid "Rewinding..."
+msgstr "正在倒带…"
+
+msgid "Right"
+msgstr "右"
+
+msgid "Run at the display's rate: no small regular stutter."
+msgstr "按屏幕刷新率运行：没有规则的轻微卡顿。"
+
+msgid "Save failed"
+msgstr "保存失败"
+
+msgid "Save failed."
+msgstr "保存失败。"
+
+msgid "Save on quit"
+msgstr "退出时保存"
+
+msgid "Screen placement"
+msgstr "屏幕位置"
+
+msgid "Screen shapes"
+msgstr "屏幕形状"
+
+msgid "Screens"
+msgstr "屏幕"
+
+msgid "Screenshot failed"
+msgstr "截图失败"
+
+msgid "Screenshot saved"
+msgstr "截图已保存"
+
+msgid "Second screen"
+msgstr "副屏"
+
+msgid "Map size"
+msgstr "副屏缩放"
+
+msgid "Select"
+msgstr "Select"
+
+msgid "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu"
+msgstr "单独按 Select 或 Start 仍会传给游戏，L3 仍会打开快捷菜单"
+
+msgid "Sep"
+msgstr "9月"
+
+msgid "Set for now, but %s couldn't be written."
+msgstr "暂时可用，但无法写入 %s。"
+
+msgid "Maximum"
+msgstr "设为最高"
+
+msgid "Sets the shortcuts: the hotkey button held with another."
+msgstr "设置快捷键：按住热键键再按另一个键。"
+
+msgid "Sets which of this device's buttons does what."
+msgstr "设置这台设备的按键各自做什么。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Settings are back to their defaults."
+msgstr "设置已恢复默认。"
+
+msgid "Shader"
+msgstr "画面滤镜"
+
+msgid "Shorter can make the sound crackle on a slow device."
+msgstr "在慢的机器上调短可能让声音有杂音。"
+
+msgid "Show FPS"
+msgstr "显示帧率"
+
+msgid "Sign-in failed"
+msgstr "登录失败"
+
+msgid "Skipped in %d s if nothing is pressed"
+msgstr "%d 秒内没有按键就跳过"
+
+msgid "Slot %d loaded"
+msgstr "已读取 %d 号状态"
+
+msgid "Slot %d: Empty"
+msgstr "存档位 %d：空"
+
+msgid "Slow, 10 a second"
+msgstr "慢（每秒 10 次）"
+
+msgid "Smoother, one frame more input delay."
+msgstr "更平滑，但多一帧输入延迟。"
+
+msgid "Some files couldn't be moved, they're still in %s"
+msgstr "部分文件无法移动，仍在 %s"
+
+msgid "Sound delay"
+msgstr "声音延迟"
+
+msgid "Speed"
+msgstr "速度"
+
+msgid "Speed and sound"
+msgstr "速度和声音"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Starting a game picks up where you closed it."
+msgstr "启动游戏时从上次关闭的地方继续。"
+
+msgid "State loaded."
+msgstr "状态已读取。"
+
+msgid "State saved to slot %d"
+msgstr "已保存到 %d 号状态"
+
+msgid "State saved."
+msgstr "状态已保存。"
+
+msgid "Stretch"
+msgstr "拉伸"
+
+msgid "With a second screen"
+msgstr "仅支持的游戏"
+
+msgid "Swap screens"
+msgstr "交换屏幕"
+
+msgid "Swipe up for quick menu"
+msgstr "上滑打开快捷菜单"
+
+msgid "System"
+msgstr "系统"
+
+msgid "Tags in a ROM's file name, like (USA) or (En,Fr,De)."
+msgstr "ROM 文件名里的标签，例如 (USA) 或 (En,Fr,De)。"
+
+msgid "Take screenshot"
+msgstr "截图"
+
+msgid "Tap again to close SNES DS."
+msgstr "再点一次退出 SNES DS。"
+
+msgid "Tap the screen or press HOME for the menu"
+msgstr "点屏幕或按 HOME 打开菜单"
+
+msgid "Tap to set none"
+msgstr "点击可设为无"
+
+msgid "Tap to skip a button this device doesn't have"
+msgstr "点击可跳过这台设备上没有的按键"
+
+msgid "That one is already %s. Press another, or tap to skip."
+msgstr "那个已经是 %s 了。请按另一个，或点击跳过。"
+
+msgid "That's the hotkey button: press another"
+msgstr "那就是热键键：请按另一个"
+
+msgid "the bottom face button"
+msgstr "下面的主按键"
+
+msgid "the button that opens SNES DS's menu (Home, Menu or Function)"
+msgstr "打开 SNES DS 菜单的键（Home、Menu 或 Function）"
+
+msgid "The hotkey button can be %s, Select, Start, L3 or R3"
+msgstr "热键键可以是 %s、Select、Start、L3 或 R3"
+
+msgid "the left face button"
+msgstr "左边的主按键"
+
+msgid "the left shoulder button"
+msgstr "左肩键"
+
+msgid "the right face button"
+msgstr "右边的主按键"
+
+msgid "the right shoulder button"
+msgstr "右肩键"
+
+msgid "the second left shoulder button"
+msgstr "左边第二个肩键"
+
+msgid "the second right shoulder button"
+msgstr "右边第二个肩键"
+
+msgid "the top face button"
+msgstr "上面的主按键"
+
+msgid "This game"
+msgstr "本游戏"
+
+msgid "This game has no achievements yet"
+msgstr "这个游戏还没有成就"
+
+msgid "Toggle selected shader"
+msgstr "切换所选滤镜"
+
+msgid "Top brightness"
+msgstr "上屏亮度"
+
+msgid "Turbo A"
+msgstr "连发 A"
+
+msgid "Turbo B"
+msgstr "连发 B"
+
+msgid "Turbo speed"
+msgstr "连发速度"
+
+msgid "Unknown version of this game"
+msgstr "这个游戏的版本未知"
+
+msgid "Unlocked"
+msgstr "已解锁"
+
+msgid "Unlocks sent"
+msgstr "解锁记录已发送"
+
+msgid "Unlocks will be sent when the connection is back"
+msgstr "恢复联网后将发送解锁记录"
+
+msgid "Unpinned: the bar hides after 5 seconds."
+msgstr "已取消固定：快捷栏 5 秒后隐藏。"
+
+msgid "Up"
+msgstr "上"
+
+msgid "Volume %d%%"
+msgstr "音量 %d%%"
+
+msgid "What D-pad down gives the game."
+msgstr "十字键下给游戏什么。"
+
+msgid "What D-pad left gives the game."
+msgstr "十字键左给游戏什么。"
+
+msgid "What D-pad right gives the game."
+msgstr "十字键右给游戏什么。"
+
+msgid "What D-pad up gives the game."
+msgstr "十字键上给游戏什么。"
+
+msgid "What the bottom face button gives the game."
+msgstr "下键给游戏什么。"
+
+msgid "What the L shoulder button gives the game."
+msgstr "L 肩键给游戏什么。"
+
+msgid "What the left face button gives the game."
+msgstr "左键给游戏什么。"
+
+msgid "What the R shoulder button gives the game."
+msgstr "R 肩键给游戏什么。"
+
+msgid "What the right face button gives the game."
+msgstr "右面键给游戏什么。"
+
+msgid "What the top face button gives the game."
+msgstr "上键给游戏什么。"
+
+msgid "Which screen the game is on."
+msgstr "游戏在哪块屏幕上。"
+
+msgid "With tags, like (USA)"
+msgstr "带标签，如 (USA)"
+
+msgid "X button (top)"
+msgstr "X（上）键"
+
+msgid "Y button (left)"
+msgstr "Y（左）键"
+
+msgid "machine translated"
+msgstr "机器翻译"
+
+# issue 92: the first-run language screen
+msgid "Choose the language for SNES DS's menus."
+msgstr "选择 SNES DS 菜单的语言。"
+
+# issue 92: the first-run language screen
+msgid "You can change it later in Settings > System."
+msgstr "以后可以在 设置 > 系统 中更改。"
+
+# issue 92: the first-run language screen
+msgid "Choose"
+msgstr "选择"
+
+# issue 92: the first-run language screen
+#, c-format
+msgid "System: %s"
+msgstr "系统：%s"
+
+msgid "Sharp"
+msgstr "锐利"
+
+# issue 109: mute while fast forwarding
+msgid "Mute fast forward"
+msgstr "快进时关闭声音"
+
+msgid "No sound while the game is fast-forwarded."
+msgstr "游戏快进时不发出声音。"
+
+msgid "GAME COMPLETED"
+msgstr "游戏完成"
+
+msgid "%u of %u unlocked · %u of %u points · casual"
+msgstr "已解锁 %u / %u · %u / %u 分 · 休闲模式"
+
+msgid "%u of %u unlocked · %u of %u points · hardcore"
+msgstr "已解锁 %u / %u · %u / %u 分 · 硬核模式"
+
+msgid "Dark grey"
+msgstr "深灰"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "Menu opens with"
+msgstr "游戏中的暂停菜单"
+
+msgid "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game."
+msgstr "游戏中用什么打开这个菜单。仅 HOME 键：触摸屏幕不会暂停游戏。"
+
+msgid "Touch or HOME"
+msgstr "点屏幕或按 HOME 键"
+
+msgid "HOME only"
+msgstr "仅 HOME 键"
+
+msgid "A few seconds"
+msgstr "需要几秒钟"
+
+#, c-format
+msgid "%s as the hotkey button, with Start, B, R1, L1, X, Up, Down and A; L2 and R2 held"
+msgstr "%s 作为热键键，配合 Start、B、R1、L1、X、上、下和 A；L2 和 R2 按住"
+
+msgid "A controller that folds over the bottom of a phone held upright, such as the 8BitDo FlipPad: the screens move up above it. Automatic: while one is plugged in."
+msgstr "竖握手机时扣在手机下方的手柄（例如 8BitDo FlipPad）：画面移到它上方。自动：插着手柄时。"
+
+msgid "A to Z"
+msgstr "按名称"
+
+msgid "Both, automatic"
+msgstr "两者，自动"
+
+msgid "Close emulator"
+msgstr "关闭模拟器"
+
+msgid "Close game"
+msgstr "关闭游戏"
+
+msgid "Controller over screen"
+msgstr "手柄在屏幕上方"
+
+msgid "Equal"
+msgstr "相同"
+
+msgid "Fast forward (hold)"
+msgstr "快进（按住）"
+
+msgid "Fast forward is off in the settings."
+msgstr "快进已在设置中关闭。"
+
+msgid "Fast forward on/off"
+msgstr "快进开/关"
+
+msgid "Game only"
+msgstr "仅游戏"
+
+msgid "Held on its own or with the hotkey button. The game doesn't get this button"
+msgstr "单独按住或与热键键一起按住。游戏收不到这个键"
+
+msgid "LEADERBOARD ATTEMPT FAILED"
+msgstr "排行榜挑战失败"
+
+msgid "LEADERBOARD ATTEMPT STARTED"
+msgstr "排行榜挑战开始"
+
+msgid "LEADERBOARD RANK"
+msgstr "排行榜名次"
+
+msgid "LEADERBOARD SUBMITTED"
+msgstr "已提交到排行榜"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "One display"
+msgstr "单显示屏"
+
+msgid "Press once to start, again to stop"
+msgstr "按一次开始，再按一次停止"
+
+#, c-format
+msgid "Rank %u of %u · your score %s · best %s"
+msgstr "第 %u 名，共 %u 名 · 你的分数 %s · 最佳 %s"
+
+msgid "Recently played"
+msgstr "最近玩过"
+
+msgid "RETROACHIEVEMENTS · HARDCORE"
+msgstr "RETROACHIEVEMENTS · 硬核模式"
+
+msgid "Rewind (hold)"
+msgstr "倒带（按住）"
+
+msgid "Rewind is off in the settings."
+msgstr "倒带已在设置中关闭。"
+
+msgid "Rewind on/off"
+msgstr "倒带开/关"
+
+#, c-format
+msgid "Score: %s"
+msgstr "分数：%s"
+
+msgid "Second screen size"
+msgstr "副屏大小"
+
+msgid "Side by side"
+msgstr "左右并排"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Stacked"
+msgstr "上下叠放"
+
+msgid "Turn second screen"
+msgstr "切换副屏"
+
+msgid "With both screens on one display: how much of it the second screen gets."
+msgstr "两个屏幕在一个显示屏上时：副屏占多大。"
+
+msgid "With one display: the game alone (flip to the second screen), or both screens on it."
+msgstr "单个显示屏时：只显示游戏（可切到副屏），或两个屏幕都显示。"
+
+msgid "Loading achievements..."
+msgstr "正在载入成就..."
+
+# ff_rewind_signs: the rewind / fast-forward sign (one screen: a corner)
+msgid "Rewind and speed signs"
+msgstr "倒带/快进屏幕提示"
+
+msgid "About SNES DS"
+msgstr "关于 SNES DS"
+
+msgid "Applies to"
+msgstr "应用于"
+
+msgid "Are you sure?"
+msgstr "确定吗？"
+
+msgid "Back to game"
+msgstr "返回游戏"
+
+msgid "Change"
+msgstr "更改"
+
+msgid "Changes are for this game only. All the others stay as they are."
+msgstr "更改仅用于此游戏，其他游戏保持不变。"
+
+msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
+msgstr "更改会保存到所有游戏，包括此游戏。其他游戏单独设置的值保持不变。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Close?"
+msgstr "关闭？"
+
+msgid "Continues your game"
+msgstr "继续你的游戏"
+
+msgid "Delete games' own settings"
+msgstr "删除各游戏的设置"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Exit"
+msgstr "退出"
+
+msgid "Favorite"
+msgstr "收藏"
+
+msgid "For all games"
+msgstr "用于所有游戏"
+
+msgid "Four colors"
+msgstr "四色"
+
+msgid "Game list"
+msgstr "游戏列表"
+
+msgid "Load"
+msgstr "读取"
+
+msgid "Look"
+msgstr "外观"
+
+msgid "Made from"
+msgstr "基于"
+
+msgid "Menu"
+msgstr "菜单"
+
+msgid "Move and change"
+msgstr "移动和更改"
+
+msgid "Names"
+msgstr "名称"
+
+msgid "None yet"
+msgstr "还没有"
+
+msgid "Not for this game"
+msgstr "此游戏不支持"
+
+msgid "Not played yet: its picture comes here after the first time."
+msgstr "还没玩过：玩过后这里会显示画面。"
+
+msgid "One screen"
+msgstr "单屏"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Page"
+msgstr "翻页"
+
+msgid "Pin"
+msgstr "固定"
+
+msgid "Pinned"
+msgstr "已固定"
+
+msgid "Quit game"
+msgstr "退出游戏"
+
+msgid "Quit?"
+msgstr "退出？"
+
+msgid "Reset hotkeys"
+msgstr "重置快捷键"
+
+msgid "Reset settings"
+msgstr "重置设置"
+
+msgid "Restart?"
+msgstr "重新开始？"
+
+msgid "Same as all games"
+msgstr "与所有游戏相同"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Scroll"
+msgstr "滚动"
+
+msgid "Set"
+msgstr "设置"
+
+msgid "Show ROM path"
+msgstr "显示 ROM 路径"
+
+#, c-format
+msgid "Size %d"
+msgstr "大小 %d"
+
+#, c-format
+msgid "Slot %d"
+msgstr "存档位 %d"
+
+msgid "Sort"
+msgstr "排序"
+
+msgid "Square pixels"
+msgstr "方形像素"
+
+msgid "Fill, 4:3"
+msgstr "填满 4:3"
+
+msgid "Start from BananaOS's list"
+msgstr "从 BananaOS 列表启动"
+
+msgid "Tabs"
+msgstr "标签页"
+
+msgid "Take"
+msgstr "截取"
+
+msgid "Tap again"
+msgstr "再点一次"
+
+msgid "The game's own save"
+msgstr "游戏自带存档"
+
+msgid "This game differs"
+msgstr "此游戏不同"
+
+msgid "Unsaved progress is lost"
+msgstr "未保存的进度会丢失"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "Your place is saved"
+msgstr "会保存当前位置"

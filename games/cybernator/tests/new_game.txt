@@ -1,0 +1,41 @@
+# Cybernator: from power-on to the first stage, in control, checking what the
+# profile goes by on the way (exits 1 if one is off). Leaves in OUTDIR:
+#   opening  the first stage's opening, before the HUD
+#   play     the first stage, in control
+wait 1720
+tap START          # the intro -> title
+wait 130
+tap START          # "Press Start"
+wait 130
+tap START          # Game Start: the briefing, then the ship's scene
+wait 300
+both 30 briefing empty
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+tap START
+wait 130
+save opening
+until 0x7E8294 0xFF 0x1D 3000 # the HUD's tilemap (SCORE), written ahead of it
+expect 0x7E8294 1D 20
+expect 0x1FC 00
+untiltap 0x1FC 0xFF 0x01 3000 START   # the first pause it takes
+untiltap 0x1FC 0xFF 0x00 300 START
+wait 1200          # past Jake's words
+save play
+expect 0x1FC 00

@@ -1,0 +1,16 @@
+# built, or made by build.py
+build/
+sdl/
+src/fonts_data.c
+__pycache__/
+
+# never in the repository: games, saves, logs
+*.sfc
+*.smc
+*.zip
+*.sav
+*.srm
+*.state
+*.bmp
+*.log
+*.cfg

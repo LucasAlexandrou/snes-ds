@@ -1,0 +1,1201 @@
+# SNES DS: Korean (machine translation, not yet reviewed).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-GBADS-Autonym: 한국어\n"
+"X-GBADS-Script: ko\n"
+"X-GBADS-Status: machine\n"
+"X-GBADS-Locales: ko_KR ko\n"
+
+msgid " ms"
+msgstr " ms"
+
+msgid " s"
+msgstr " s"
+
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "키 %d개를 지정했습니다. SNES DS 상태 저장 파일 옆의 keys.txt에 저장됩니다. snes-dual.log에도 기록되니, 보내 주시면 이 기기용으로 SNES DS에 넣을 수 있습니다."
+
+msgid "Press Back to finish, keeping the keys set so far"
+msgstr "뒤로를 누르면 지금까지 지정한 키를 저장하고 끝냅니다"
+
+msgid "Push the stick: keys don't count for this one."
+msgstr "스틱을 움직이세요. 이 항목에는 키를 쓸 수 없습니다."
+
+msgid "That's a keyboard key, and this is setting a controller's buttons. Tap to skip."
+msgstr "키보드 키입니다. 여기서는 컨트롤러 버튼을 지정하고 있습니다. 탭하면 건너뜁니다."
+
+msgid "\"Swipe up for quick menu\" at a game's start."
+msgstr "게임을 시작할 때 \"위로 스와이프하여 빠른 메뉴\"."
+
+msgid "%ca%d"
+msgstr "%ca%d"
+
+msgid "%d file checked"
+msgid_plural "%d files checked"
+msgstr[0] "파일 %d개 확인"
+
+msgid "%d game found"
+msgid_plural "%d games found"
+msgstr[0] "게임 %d개 발견"
+
+msgid "%d of %d"
+msgstr "%d / %d"
+
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgstr "%3$s에 %2$d개 중 %1$d개를 설정했습니다. SNES DS 상태 파일 옆의 controllers.txt에 저장됩니다. 해당 줄은 snes-dual.log에도 있으니, 이 기기용으로 SNES DS에 반영할 수 있게 보내 주세요."
+
+msgid "%s"
+msgstr "%s"
+
+msgid "%s has no button now"
+msgstr "%s에 할당된 버튼이 없습니다"
+
+msgid "%s is now Start + Select"
+msgstr "%s은(는) 이제 Start + Select입니다"
+
+msgid "%s opens the menu: press another button"
+msgstr "%s(으)로 메뉴를 엽니다. 다른 버튼을 누르세요"
+
+msgid "%s was %s's: that has no button now"
+msgstr "%s은(는) %s의 것이었습니다. 이제 할당된 버튼이 없습니다"
+
+msgid "%s, %s"
+msgstr "%s, %s"
+
+msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
+msgstr "%s, Select, Start, L3 또는 R3. 눌러서 그대로 두기"
+
+msgid "%u of %u achievements unlocked"
+msgstr "업적 %2$u개 중 %1$u개 달성"
+
+msgid "1 minute"
+msgstr "1분"
+
+msgid "10 s"
+msgstr "10 s"
+
+msgid "128 ms"
+msgstr "128 ms"
+
+msgid "15 s"
+msgstr "15 s"
+
+msgid "192 ms"
+msgstr "192 ms"
+
+msgid "2 minutes"
+msgstr "2분"
+
+msgid "2x"
+msgstr "2x"
+
+msgid "30 s"
+msgstr "30 s"
+
+msgid "32 ms"
+msgstr "32 ms"
+
+msgid "3x"
+msgstr "3x"
+
+msgid "4x"
+msgstr "4x"
+
+msgid "5 minutes"
+msgstr "5분"
+
+msgid "5x"
+msgstr "5x"
+
+msgid "64 ms"
+msgstr "64 ms"
+
+msgid "96 ms"
+msgstr "96 ms"
+
+msgid "A button (right)"
+msgstr "A 버튼 (오른쪽)"
+
+msgid "ACHIEVEMENT UNLOCKED"
+msgstr "업적 달성"
+
+msgid "Achievements"
+msgstr "업적"
+
+msgid "All %u achievements unlocked"
+msgstr "업적 %u개 모두 달성"
+
+msgid "All games"
+msgstr "모든 게임"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "Apr"
+msgstr "4월"
+
+msgid "As fast as it goes"
+msgstr "가능한 한 빠르게"
+
+msgid "Aug"
+msgstr "8월"
+
+msgid "Auto-load"
+msgstr "자동 불러오기"
+
+msgid "Automatic"
+msgstr "자동"
+
+msgid "Automatic follows the system. Text that isn't translated yet stays in English."
+msgstr "자동은 시스템 언어를 따릅니다. 아직 번역되지 않은 텍스트는 영어로 표시됩니다."
+
+msgid "B button (bottom)"
+msgstr "B 버튼 (아래)"
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Back online"
+msgstr "다시 온라인"
+
+msgid "Back to %s and the buttons it started with"
+msgstr "%s 및 처음 버튼으로 되돌리기"
+
+msgid "Bottom brightness"
+msgstr "아래 화면 밝기"
+
+msgid "Buttons mapped"
+msgstr "버튼 매핑 완료"
+
+msgid "Can't reach SNES DS's folder, using %s for now: %s"
+msgstr "SNES DS 폴더에 접근할 수 없어 당분간 %s을(를) 사용합니다: %s"
+
+msgid "Can't rewind further"
+msgstr "더 이상 되감을 수 없습니다"
+
+msgid "Can't save in the chosen folder, files not moved: %s"
+msgstr "선택한 폴더에 저장할 수 없어 파일을 옮기지 않았습니다: %s"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Centered"
+msgstr "가운데"
+
+msgid "Check ra_username and ra_password in snes-dual.cfg"
+msgstr "snes-dual.cfg의 ra_username과 ra_password를 확인하세요"
+
+msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
+msgstr "선택한 폴더가 SNES DS 자체 폴더 안에 있어 파일을 옮기지 않았습니다: %s"
+
+msgid "Chosen folder not found, files not moved: %s"
+msgstr "선택한 폴더를 찾을 수 없어 파일을 옮기지 않았습니다: %s"
+
+msgid "Close SNES DS"
+msgstr "SNES DS 닫기"
+
+msgid "Closest to gap"
+msgstr "틈에 가깝게"
+
+msgid "Closing a game saves where you are."
+msgstr "게임을 닫으면 현재 위치가 저장됩니다."
+
+msgid "Controls"
+msgstr "조작"
+
+msgid "Couldn't change %s."
+msgstr "%s을(를) 변경할 수 없었습니다."
+
+msgid "Couldn't connect"
+msgstr "연결할 수 없었습니다"
+
+msgid "Couldn't load the achievements"
+msgstr "업적을 불러올 수 없었습니다"
+
+msgid "Couldn't load the game"
+msgstr "게임을 불러올 수 없었습니다"
+
+msgid "Couldn't move SNES DS's files, they stay in %s"
+msgstr "SNES DS 파일을 옮길 수 없어 %s에 남아 있습니다"
+
+msgid "Couldn't save"
+msgstr "저장할 수 없었습니다"
+
+msgid "Couldn't write %s."
+msgstr "%s에 쓸 수 없었습니다."
+
+msgid "D-pad down"
+msgstr "십자키 아래"
+
+msgid "D-pad left"
+msgstr "십자키 왼쪽"
+
+msgid "D-pad right"
+msgstr "십자키 오른쪽"
+
+msgid "D-pad up"
+msgstr "십자키 위"
+
+msgid "Darkens the bottom screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "이 앱에서만 아래 화면을 어둡게 합니다. 기기 자체 밝기는 그대로이며 이 값이 그보다 높아질 수 없습니다."
+
+msgid "Darkens the top screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "이 앱에서만 위 화면을 어둡게 합니다. 기기 자체 밝기는 그대로이며 이 값이 그보다 높아질 수 없습니다."
+
+msgid "Dec"
+msgstr "12월"
+
+msgid "Deleted the settings of %d games."
+msgstr "게임 %d개의 설정을 삭제했습니다."
+
+msgid "Deleted the settings of 1 game."
+msgstr "게임 1개의 설정을 삭제했습니다."
+
+msgid "Display"
+msgstr "화면 표시"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Down"
+msgstr "아래"
+
+msgid "English"
+msgstr "English"
+
+msgid "Every 0.5 s"
+msgstr "0.5초마다"
+
+msgid "Every 1.5 s"
+msgstr "1.5초마다"
+
+msgid "Every 3 s"
+msgstr "3초마다"
+
+msgid "Every button was skipped, so nothing changed."
+msgstr "모든 버튼을 건너뛰어서 아무것도 바뀌지 않았습니다."
+
+msgid "Every second"
+msgstr "1초마다"
+
+msgid "Fast, 20 a second"
+msgstr "빠름 (초당 20회)"
+
+msgid "Fast forward"
+msgstr "빨리 감기"
+
+msgid "Fast forwarding..."
+msgstr "빨리 감는 중..."
+
+msgid "Feb"
+msgstr "2월"
+
+msgid "Frame buffer"
+msgstr "프레임 버퍼"
+
+msgid "Frames a second above the game, all the time."
+msgstr "게임 위에 초당 프레임 수를 항상 표시합니다."
+
+msgid "Game"
+msgstr "게임"
+
+msgid "Game below"
+msgstr "게임을 아래에"
+
+msgid "Game names"
+msgstr "게임 이름"
+
+msgid "Game on top"
+msgstr "게임을 위에"
+
+msgid "Game restarted"
+msgstr "게임을 다시 시작했습니다"
+
+msgid "Picture size"
+msgstr "게임 화면 배율"
+
+msgid "Games"
+msgstr "게임"
+
+msgid "Games shown"
+msgstr "표시할 게임"
+
+msgid "Games without second-screen support play on one screen."
+msgstr "두 번째 화면을 지원하지 않는 게임은 한 화면으로 실행됩니다."
+
+msgid "Hold L2 to go back in time."
+msgstr "L2를 누르고 있으면 시간을 되감습니다."
+
+msgid "Hold R2 to play faster."
+msgstr "R2를 누르고 있으면 더 빠르게 플레이합니다."
+
+msgid "Home"
+msgstr "홈"
+
+msgid "Hotkey button"
+msgstr "핫키 버튼"
+
+msgid "Hotkeys"
+msgstr "핫키"
+
+msgid "How far back it goes."
+msgstr "얼마나 뒤로 갈 수 있는지."
+
+msgid "How fast Turbo A and Turbo B press."
+msgstr "터보 A와 터보 B가 눌리는 속도."
+
+msgid "How the game's picture fills its screen."
+msgstr "게임 화면이 자기 화면을 채우는 방식."
+
+msgid "In a game, hold the hotkey button and press another"
+msgstr "게임 중 핫키 버튼을 누른 채 다른 버튼을 누르세요"
+
+msgid "Jan"
+msgstr "1월"
+
+msgid "Jul"
+msgstr "7월"
+
+msgid "Jun"
+msgstr "6월"
+
+msgid "Keep device shapes"
+msgstr "기기 모양 유지"
+
+msgid "Kept as it was in %d s if nothing is pressed"
+msgstr "아무것도 누르지 않으면 %d초 후 원래대로 유지됩니다"
+
+msgid "L button"
+msgstr "L 버튼"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Left"
+msgstr "왼쪽"
+
+msgid "Left stick as D-pad"
+msgstr "왼쪽 스틱을 십자키로"
+
+msgid "Left stick: left"
+msgstr "왼쪽 스틱: 왼쪽"
+
+msgid "Left stick: up"
+msgstr "왼쪽 스틱: 위"
+
+msgid "Up to the system"
+msgstr "시스템이 결정"
+
+msgid "Loading games..."
+msgstr "게임을 불러오는 중..."
+
+msgid "Loading the achievements..."
+msgstr "업적을 불러오는 중..."
+
+msgid "machine translated"
+msgstr "기계 번역"
+
+msgid "Map buttons"
+msgstr "버튼 매핑"
+
+msgid "Map refresh"
+msgstr "지도 갱신"
+
+msgid "Mar"
+msgstr "3월"
+
+msgid "Match aspect ratios"
+msgstr "화면 비율 맞추기"
+
+msgid "Match display rate"
+msgstr "화면 주사율 맞추기"
+
+msgid "Match sizes and shapes"
+msgstr "크기와 모양 맞추기"
+
+msgid "Max: full speed, a warmer device and a shorter battery."
+msgstr "최대: 최고 속도, 기기가 더 뜨거워지고 배터리가 더 빨리 닳습니다."
+
+msgid "May"
+msgstr "5월"
+
+msgid "Medium, 15 a second"
+msgstr "보통 (초당 15회)"
+
+msgid "Move"
+msgstr "이동"
+
+msgid "No achievements for this ROM (MD5 %s)"
+msgstr "이 ROM에는 업적이 없습니다 (MD5 %s)"
+
+msgid "No game has settings of its own."
+msgstr "자체 설정이 있는 게임이 없습니다."
+
+msgid "None"
+msgstr "없음"
+
+msgid "Nothing"
+msgstr "없음"
+
+msgid "Nothing mapped"
+msgstr "할당된 것 없음"
+
+msgid "Nothing saved in slot %d yet"
+msgstr "슬롯 %d에 아직 저장된 것이 없습니다"
+
+msgid "Nov"
+msgstr "11월"
+
+msgid "Oct"
+msgstr "10월"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "off"
+msgstr "꺼짐"
+
+msgid "Off while a patch is on"
+msgstr "패치가 켜져 있는 동안 꺼짐"
+
+msgid "Off. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "아니요. 메뉴에 반영하려면 BananaOS(설정 > 시스템)를 다시 시작하세요."
+
+msgid "Off: the left stick does nothing in games."
+msgstr "아니요: 왼쪽 스틱은 게임에서 아무 일도 하지 않습니다."
+
+msgid "Offline"
+msgstr "오프라인"
+
+msgid "On"
+msgstr "예"
+
+msgid "On. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "예. 메뉴에 반영하려면 BananaOS(설정 > 시스템)를 다시 시작하세요."
+
+msgid "Only when your two screens differ in shape. Experimental."
+msgstr "두 화면의 모양이 다를 때만 적용됩니다. 실험적 기능."
+
+msgid "Open quick menu"
+msgstr "빠른 메뉴 열기"
+
+msgid "Pattern strength"
+msgstr "패턴 강도"
+
+msgid "Paused"
+msgstr "일시정지됨"
+
+msgid "Performance"
+msgstr "성능"
+
+msgid "Pictures in the middle of their screens, or close together."
+msgstr "화면 가운데 또는 함께 놓는 그림."
+
+msgid "Pinned: the bar stays up."
+msgstr "고정됨: 바가 계속 보입니다."
+
+msgid "Plain"
+msgstr "단순"
+
+msgid "Play"
+msgstr "플레이"
+
+msgid "Playing without achievements this time"
+msgstr "이번에는 업적 없이 플레이합니다"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "point"
+msgstr "점"
+
+msgid "points"
+msgstr "점"
+
+msgid "Press %s"
+msgstr "%s을(를) 누르세요"
+
+msgid "Press a button"
+msgstr "버튼을 누르세요"
+
+msgid "press the left stick in"
+msgstr "왼쪽 스틱을 누르세요"
+
+msgid "press the right stick in"
+msgstr "오른쪽 스틱을 누르세요"
+
+msgid "Purple"
+msgstr "보라"
+
+msgid "push the left stick left"
+msgstr "왼쪽 스틱을 왼쪽으로 미세요"
+
+msgid "push the left stick up"
+msgstr "왼쪽 스틱을 위로 미세요"
+
+msgid "Push the stick: buttons don't count for this one."
+msgstr "스틱을 미세요: 이것에는 버튼을 쓸 수 없습니다."
+
+msgid "Quick bar hint"
+msgstr "빠른 바 힌트"
+
+msgid "Quick load state"
+msgstr "빠른 상태 불러오기"
+
+msgid "Quick save state"
+msgstr "빠른 상태 저장"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "R button"
+msgstr "R 버튼"
+
+msgid "Raise it if the sound crackles."
+msgstr "소리가 갈라지면 올리세요."
+
+msgid "Reset"
+msgstr "초기화"
+
+msgid "Restart"
+msgstr "다시 시작"
+
+msgid "Resume"
+msgstr "계속"
+
+msgid "Resumed. Tap or HOME for the menu"
+msgstr "이어서 플레이합니다. 탭하거나 HOME으로 메뉴"
+
+msgid "RetroAchievements couldn't start"
+msgstr "RetroAchievements를 시작할 수 없었습니다"
+
+msgid "RetroAchievements doesn't allow patched games"
+msgstr "RetroAchievements는 패치된 게임을 허용하지 않습니다"
+
+msgid "RetroAchievements is off"
+msgstr "RetroAchievements가 꺼져 있습니다"
+
+msgid "RETROACHIEVEMENTS · CASUAL"
+msgstr "RETROACHIEVEMENTS · 캐주얼"
+
+msgid "Rewind"
+msgstr "되감기"
+
+msgid "Rewind length"
+msgstr "되감기 길이"
+
+msgid "Rewinding..."
+msgstr "되감는 중..."
+
+msgid "Right"
+msgstr "오른쪽"
+
+msgid "Run at the display's rate: no small regular stutter."
+msgstr "화면 주사율로 실행: 규칙적인 미세한 끊김이 없습니다."
+
+msgid "Save failed"
+msgstr "저장 실패"
+
+msgid "Save failed."
+msgstr "저장에 실패했습니다."
+
+msgid "Save on quit"
+msgstr "종료 시 저장"
+
+msgid "Screen placement"
+msgstr "화면 배치"
+
+msgid "Screen shapes"
+msgstr "화면 모양"
+
+msgid "Screens"
+msgstr "화면"
+
+msgid "Screenshot failed"
+msgstr "스크린샷 실패"
+
+msgid "Screenshot saved"
+msgstr "스크린샷 저장됨"
+
+msgid "Second screen"
+msgstr "두 번째 화면"
+
+msgid "Map size"
+msgstr "두 번째 화면 배율"
+
+msgid "Select"
+msgstr "Select"
+
+msgid "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu"
+msgstr "Select나 Start를 단독으로 누르면 여전히 게임에 전달되고, L3는 여전히 빠른 메뉴를 엽니다"
+
+msgid "Sep"
+msgstr "9월"
+
+msgid "Set for now, but %s couldn't be written."
+msgstr "지금은 설정되었지만 %s에 쓸 수 없었습니다."
+
+msgid "Maximum"
+msgstr "최대로 설정"
+
+msgid "Sets the shortcuts: the hotkey button held with another."
+msgstr "핫키를 설정합니다: 핫키 버튼을 누른 채 다른 버튼."
+
+msgid "Sets which of this device's buttons does what."
+msgstr "이 기기의 각 버튼이 하는 일을 설정합니다."
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Settings are back to their defaults."
+msgstr "설정이 기본값으로 돌아갔습니다."
+
+msgid "Shader"
+msgstr "셰이더"
+
+msgid "Shorter can make the sound crackle on a slow device."
+msgstr "낮추면 느린 기기에서 소리가 갈라질 수 있습니다."
+
+msgid "Show FPS"
+msgstr "FPS 표시"
+
+msgid "Sign-in failed"
+msgstr "로그인 실패"
+
+msgid "Skipped in %d s if nothing is pressed"
+msgstr "아무것도 누르지 않으면 %d초 후 건너뜁니다"
+
+msgid "Slot %d loaded"
+msgstr "슬롯 %d 불러옴"
+
+msgid "Slot %d: Empty"
+msgstr "슬롯 %d: 비어 있음"
+
+msgid "Slow, 10 a second"
+msgstr "느림 (초당 10회)"
+
+msgid "Smoother, one frame more input delay."
+msgstr "더 부드럽지만 입력 지연이 한 프레임 늘어납니다."
+
+msgid "Some files couldn't be moved, they're still in %s"
+msgstr "일부 파일을 옮길 수 없어 %s에 남아 있습니다"
+
+msgid "Sound delay"
+msgstr "소리 지연"
+
+msgid "Speed"
+msgstr "속도"
+
+msgid "Speed and sound"
+msgstr "속도와 소리"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Starting a game picks up where you closed it."
+msgstr "게임을 시작하면 닫았던 곳에서 이어집니다."
+
+msgid "State loaded."
+msgstr "상태를 불러왔습니다."
+
+msgid "State saved to slot %d"
+msgstr "슬롯 %d에 상태를 저장했습니다"
+
+msgid "State saved."
+msgstr "상태를 저장했습니다."
+
+msgid "Stretch"
+msgstr "늘이기"
+
+msgid "With a second screen"
+msgstr "지원되는 게임만"
+
+msgid "Swap screens"
+msgstr "화면 바꾸기"
+
+msgid "Swipe up for quick menu"
+msgstr "위로 스와이프하여 빠른 메뉴"
+
+msgid "System"
+msgstr "시스템"
+
+msgid "Tags in a ROM's file name, like (USA) or (En,Fr,De)."
+msgstr "ROM 파일 이름의 태그, 예: (USA) 또는 (En,Fr,De)."
+
+msgid "Take screenshot"
+msgstr "스크린샷 찍기"
+
+msgid "Tap again to close SNES DS."
+msgstr "SNES DS를 닫으려면 다시 탭하세요."
+
+msgid "Tap the screen or press HOME for the menu"
+msgstr "메뉴는 화면을 탭하거나 HOME을 누르세요"
+
+msgid "Tap to set none"
+msgstr "탭하여 아무것도 지정하지 않기"
+
+msgid "Tap to skip a button this device doesn't have"
+msgstr "이 기기에 없는 버튼은 탭하여 건너뛰세요"
+
+msgid "That one is already %s. Press another, or tap to skip."
+msgstr "이것은 이미 %s입니다. 다른 것을 누르거나 탭하여 건너뛰세요."
+
+msgid "That's the hotkey button: press another"
+msgstr "그것은 핫키 버튼입니다: 다른 것을 누르세요"
+
+msgid "the bottom face button"
+msgstr "아래 버튼"
+
+msgid "the button that opens SNES DS's menu (Home, Menu or Function)"
+msgstr "SNES DS 메뉴를 여는 버튼 (Home, Menu 또는 Function)"
+
+msgid "The hotkey button can be %s, Select, Start, L3 or R3"
+msgstr "핫키 버튼은 %s, Select, Start, L3 또는 R3일 수 있습니다"
+
+msgid "the left face button"
+msgstr "왼쪽 버튼"
+
+msgid "the left shoulder button"
+msgstr "왼쪽 어깨 버튼"
+
+msgid "the right face button"
+msgstr "오른쪽 버튼"
+
+msgid "the right shoulder button"
+msgstr "오른쪽 어깨 버튼"
+
+msgid "the second left shoulder button"
+msgstr "두 번째 왼쪽 어깨 버튼"
+
+msgid "the second right shoulder button"
+msgstr "두 번째 오른쪽 어깨 버튼"
+
+msgid "the top face button"
+msgstr "위 버튼"
+
+msgid "This game"
+msgstr "이 게임"
+
+msgid "This game has no achievements yet"
+msgstr "이 게임에는 아직 업적이 없습니다"
+
+msgid "Toggle selected shader"
+msgstr "선택한 셰이더 전환"
+
+msgid "Top brightness"
+msgstr "위 화면 밝기"
+
+msgid "Turbo A"
+msgstr "Turbo A"
+
+msgid "Turbo B"
+msgstr "Turbo B"
+
+msgid "Turbo speed"
+msgstr "터보 속도"
+
+msgid "Unknown version of this game"
+msgstr "이 게임의 알 수 없는 버전"
+
+msgid "Unlocked"
+msgstr "달성함"
+
+msgid "Unlocks sent"
+msgstr "달성 내역을 전송함"
+
+msgid "Unlocks will be sent when the connection is back"
+msgstr "연결이 돌아오면 달성 내역을 전송합니다"
+
+msgid "Unpinned: the bar hides after 5 seconds."
+msgstr "고정 해제됨: 바가 5초 후 숨겨집니다."
+
+msgid "Up"
+msgstr "위"
+
+msgid "Volume %d%%"
+msgstr "볼륨 %d%%"
+
+msgid "What D-pad down gives the game."
+msgstr "십자키 아래가 게임에 주는 것."
+
+msgid "What D-pad left gives the game."
+msgstr "십자키 왼쪽이 게임에 주는 것."
+
+msgid "What D-pad right gives the game."
+msgstr "십자키 오른쪽이 게임에 주는 것."
+
+msgid "What D-pad up gives the game."
+msgstr "십자키 위가 게임에 주는 것."
+
+msgid "What the bottom face button gives the game."
+msgstr "아래 버튼이 게임에 주는 것."
+
+msgid "What the L shoulder button gives the game."
+msgstr "L 어깨 버튼이 게임에 주는 것."
+
+msgid "What the left face button gives the game."
+msgstr "왼쪽 버튼이 게임에 주는 것."
+
+msgid "What the R shoulder button gives the game."
+msgstr "R 어깨 버튼이 게임에 주는 것."
+
+msgid "What the right face button gives the game."
+msgstr "오른쪽 버튼이 게임에 주는 것."
+
+msgid "What the top face button gives the game."
+msgstr "위 버튼이 게임에 주는 것."
+
+msgid "Which screen the game is on."
+msgstr "게임이 놓이는 화면."
+
+msgid "With tags, like (USA)"
+msgstr "태그 포함, 예: (USA)"
+
+msgid "X button (top)"
+msgstr "X 버튼 (위)"
+
+msgid "Y button (left)"
+msgstr "Y 버튼 (왼쪽)"
+
+# issue 92: the first-run language screen
+msgid "Choose the language for SNES DS's menus."
+msgstr "SNES DS 메뉴의 언어를 선택하세요."
+
+# issue 92: the first-run language screen
+msgid "You can change it later in Settings > System."
+msgstr "나중에 설정 > 시스템에서 변경할 수 있습니다."
+
+# issue 92: the first-run language screen
+msgid "Choose"
+msgstr "선택"
+
+# issue 92: the first-run language screen
+#, c-format
+msgid "System: %s"
+msgstr "시스템: %s"
+
+msgid "Sharp"
+msgstr "선명하게"
+
+# issue 109: mute while fast forwarding
+msgid "Mute fast forward"
+msgstr "빨리 감기 중 음소거"
+
+msgid "No sound while the game is fast-forwarded."
+msgstr "게임을 빨리 감는 동안 소리를 내지 않습니다."
+
+msgid "GAME COMPLETED"
+msgstr "게임 완료"
+
+msgid "%u of %u unlocked · %u of %u points · casual"
+msgstr "%2$u개 중 %1$u개 달성 · %4$u점 중 %3$u점 · 캐주얼"
+
+msgid "%u of %u unlocked · %u of %u points · hardcore"
+msgstr "%2$u개 중 %1$u개 달성 · %4$u점 중 %3$u점 · 하드코어"
+
+msgid "Dark grey"
+msgstr "어두운 회색"
+
+msgid "Black"
+msgstr "검정"
+
+msgid "Menu opens with"
+msgstr "게임 중 일시정지 메뉴"
+
+msgid "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game."
+msgstr "게임 중에 이 메뉴를 여는 방법. HOME 키만: 화면을 만져도 게임이 일시정지되지 않습니다."
+
+msgid "Touch or HOME"
+msgstr "화면 탭 또는 HOME 키"
+
+msgid "HOME only"
+msgstr "HOME 키만"
+
+msgid "A few seconds"
+msgstr "몇 초 걸립니다"
+
+#, c-format
+msgid "%s as the hotkey button, with Start, B, R1, L1, X, Up, Down and A; L2 and R2 held"
+msgstr "%s을(를) 핫키 버튼으로, Start, B, R1, L1, X, 위, 아래, A와 함께; L2와 R2는 누른 채"
+
+msgid "A controller that folds over the bottom of a phone held upright, such as the 8BitDo FlipPad: the screens move up above it. Automatic: while one is plugged in."
+msgstr "세로로 든 휴대폰 아래쪽에 접혀 끼우는 컨트롤러(8BitDo FlipPad 등): 화면이 그 위로 올라갑니다. 자동: 연결되어 있는 동안."
+
+msgid "A to Z"
+msgstr "가나다순"
+
+msgid "Both, automatic"
+msgstr "둘 다, 자동"
+
+msgid "Close emulator"
+msgstr "에뮬레이터 닫기"
+
+msgid "Close game"
+msgstr "게임 닫기"
+
+msgid "Controller over screen"
+msgstr "화면 위 컨트롤러"
+
+msgid "Equal"
+msgstr "같게"
+
+msgid "Fast forward (hold)"
+msgstr "빨리 감기(누르는 동안)"
+
+msgid "Fast forward is off in the settings."
+msgstr "빨리 감기가 설정에서 꺼져 있습니다."
+
+msgid "Fast forward on/off"
+msgstr "빨리 감기 켜기/끄기"
+
+msgid "Game only"
+msgstr "게임만"
+
+msgid "Held on its own or with the hotkey button. The game doesn't get this button"
+msgstr "단독으로 또는 핫키 버튼과 함께 누른 채. 게임에는 이 버튼이 전달되지 않습니다"
+
+msgid "LEADERBOARD ATTEMPT FAILED"
+msgstr "리더보드 도전 실패"
+
+msgid "LEADERBOARD ATTEMPT STARTED"
+msgstr "리더보드 도전 시작"
+
+msgid "LEADERBOARD RANK"
+msgstr "리더보드 순위"
+
+msgid "LEADERBOARD SUBMITTED"
+msgstr "리더보드 제출 완료"
+
+msgid "Medium"
+msgstr "중간"
+
+msgid "One display"
+msgstr "디스플레이 하나"
+
+msgid "Press once to start, again to stop"
+msgstr "한 번 누르면 시작, 다시 누르면 멈춤"
+
+#, c-format
+msgid "Rank %u of %u · your score %s · best %s"
+msgstr "%2$u명 중 %1$u위 · 내 점수 %3$s · 최고 %4$s"
+
+msgid "Recently played"
+msgstr "최근 플레이 순"
+
+msgid "RETROACHIEVEMENTS · HARDCORE"
+msgstr "RETROACHIEVEMENTS · 하드코어"
+
+msgid "Rewind (hold)"
+msgstr "되감기(누르는 동안)"
+
+msgid "Rewind is off in the settings."
+msgstr "되감기가 설정에서 꺼져 있습니다."
+
+msgid "Rewind on/off"
+msgstr "되감기 켜기/끄기"
+
+#, c-format
+msgid "Score: %s"
+msgstr "점수: %s"
+
+msgid "Second screen size"
+msgstr "두 번째 화면 크기"
+
+msgid "Side by side"
+msgstr "나란히"
+
+msgid "Small"
+msgstr "작게"
+
+msgid "Stacked"
+msgstr "위아래로"
+
+msgid "Turn second screen"
+msgstr "두 번째 화면 전환"
+
+msgid "With both screens on one display: how much of it the second screen gets."
+msgstr "두 화면을 디스플레이 하나에 보일 때: 두 번째 화면이 차지하는 크기."
+
+msgid "With one display: the game alone (flip to the second screen), or both screens on it."
+msgstr "디스플레이가 하나일 때: 게임만(두 번째 화면으로 넘길 수 있음), 또는 두 화면 모두."
+
+msgid "Loading achievements..."
+msgstr "업적 불러오는 중..."
+
+# ff_rewind_signs: the rewind / fast-forward sign (one screen: a corner)
+msgid "Rewind and speed signs"
+msgstr "되감기/빨리 감기 화면 표시"
+
+msgid "About SNES DS"
+msgstr "SNES DS 정보"
+
+msgid "Applies to"
+msgstr "적용 대상"
+
+msgid "Are you sure?"
+msgstr "확실합니까?"
+
+msgid "Back to game"
+msgstr "게임으로"
+
+msgid "Change"
+msgstr "변경"
+
+msgid "Changes are for this game only. All the others stay as they are."
+msgstr "변경 사항은 이 게임에만 적용됩니다. 다른 게임은 그대로입니다."
+
+msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
+msgstr "변경 사항은 이 게임을 포함한 모든 게임에 저장됩니다. 다른 게임에 따로 정한 값은 유지됩니다."
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Close?"
+msgstr "닫을까요?"
+
+msgid "Continues your game"
+msgstr "이어서 시작"
+
+msgid "Delete games' own settings"
+msgstr "게임별 설정 삭제"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Exit"
+msgstr "종료"
+
+msgid "Favorite"
+msgstr "즐겨찾기"
+
+msgid "For all games"
+msgstr "모든 게임용"
+
+msgid "Four colors"
+msgstr "네 가지 색"
+
+msgid "Game list"
+msgstr "게임 목록"
+
+msgid "Load"
+msgstr "불러오기"
+
+msgid "Look"
+msgstr "디자인"
+
+msgid "Made from"
+msgstr "기반"
+
+msgid "Menu"
+msgstr "메뉴"
+
+msgid "Move and change"
+msgstr "이동 및 변경"
+
+msgid "Names"
+msgstr "이름"
+
+msgid "None yet"
+msgstr "아직 없음"
+
+msgid "Not for this game"
+msgstr "이 게임은 미지원"
+
+msgid "Not played yet: its picture comes here after the first time."
+msgstr "아직 플레이하지 않았습니다. 플레이하면 여기에 화면이 나옵니다."
+
+msgid "One screen"
+msgstr "화면 하나"
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Page"
+msgstr "페이지"
+
+msgid "Pin"
+msgstr "고정"
+
+msgid "Pinned"
+msgstr "고정됨"
+
+msgid "Quit game"
+msgstr "게임 종료"
+
+msgid "Quit?"
+msgstr "종료할까요?"
+
+msgid "Reset hotkeys"
+msgstr "단축키 초기화"
+
+msgid "Reset settings"
+msgstr "설정 초기화"
+
+msgid "Restart?"
+msgstr "다시 시작할까요?"
+
+msgid "Same as all games"
+msgstr "모든 게임과 같게"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Scroll"
+msgstr "스크롤"
+
+msgid "Set"
+msgstr "설정"
+
+msgid "Show ROM path"
+msgstr "ROM 경로 표시"
+
+#, c-format
+msgid "Size %d"
+msgstr "크기 %d"
+
+#, c-format
+msgid "Slot %d"
+msgstr "슬롯 %d"
+
+msgid "Sort"
+msgstr "정렬"
+
+msgid "Square pixels"
+msgstr "정사각 픽셀"
+
+msgid "Fill, 4:3"
+msgstr "채우기, 4:3"
+
+msgid "Start from BananaOS's list"
+msgstr "BananaOS 목록에서 시작"
+
+msgid "Tabs"
+msgstr "탭"
+
+msgid "Take"
+msgstr "촬영"
+
+msgid "Tap again"
+msgstr "한 번 더"
+
+msgid "The game's own save"
+msgstr "게임 자체 저장"
+
+msgid "This game differs"
+msgstr "이 게임은 다름"
+
+msgid "Unsaved progress is lost"
+msgstr "저장 안 된 진행은 사라짐"
+
+msgid "Version"
+msgstr "버전"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "Your place is saved"
+msgstr "진행 위치가 저장됨"

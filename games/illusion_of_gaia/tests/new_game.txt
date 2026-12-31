@@ -1,0 +1,75 @@
+# Illusion of Gaia: from power-on to Will in the school at South Cape, free to
+# walk (exits 1 if something is off). Leaves in OUTDIR:
+#   talk     the school's first lines, a text box up
+#   play     in control
+wait 1950
+tap START          # title
+wait 455
+tap A              # an empty diary
+wait 495
+tap A
+wait 200
+tap A
+wait 400
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 200
+save talk
+expect 0x7F0248 01 34   # the HUD's P
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 80
+tap A
+wait 300
+save play
+expect 0x7F0248 01 34

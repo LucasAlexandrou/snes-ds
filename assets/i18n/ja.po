@@ -1,0 +1,1201 @@
+# SNES DS: Japanese (machine translation, not yet reviewed).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-GBADS-Autonym: 日本語\n"
+"X-GBADS-Script: jp\n"
+"X-GBADS-Status: machine\n"
+"X-GBADS-Locales: ja_JP ja\n"
+
+msgid " ms"
+msgstr " ms"
+
+msgid " s"
+msgstr " s"
+
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "%d 個のキーを設定しました。SNES DS のステートセーブと同じ場所の keys.txt に保存されています。snes-dual.log にも記録されているので、送ってもらえればこの端末用に SNES DS に組み込めます。"
+
+msgid "Press Back to finish, keeping the keys set so far"
+msgstr "戻るを押すと、ここまで設定したキーを保存して終了します"
+
+msgid "Push the stick: keys don't count for this one."
+msgstr "スティックを倒してください。この項目にはキーを使えません。"
+
+msgid "That's a keyboard key, and this is setting a controller's buttons. Tap to skip."
+msgstr "これはキーボードのキーです。ここではコントローラーのボタンを設定しています。タップでスキップ。"
+
+msgid "\"Swipe up for quick menu\" at a game's start."
+msgstr "ゲーム開始時の「上にスワイプでクイックメニュー」。"
+
+msgid "%ca%d"
+msgstr "%ca%d"
+
+msgid "%d file checked"
+msgid_plural "%d files checked"
+msgstr[0] "%d 個のファイルを確認"
+
+msgid "%d game found"
+msgid_plural "%d games found"
+msgstr[0] "%d 個のゲームを検出"
+
+msgid "%d of %d"
+msgstr "%d / %d"
+
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgstr "%2$d 個中 %1$d 個を %3$s に設定しました。SNES DS のステートの隣にある controllers.txt に保存されています。その行は snes-dual.log にもあります。この端末用に SNES DS へ組み込むため、送ってください。"
+
+msgid "%s"
+msgstr "%s"
+
+msgid "%s has no button now"
+msgstr "%s にボタンが割り当てられていません"
+
+msgid "%s is now Start + Select"
+msgstr "%s は Start + Select になりました"
+
+msgid "%s opens the menu: press another button"
+msgstr "%s でメニューを開きます。別のボタンを押してください"
+
+msgid "%s was %s's: that has no button now"
+msgstr "%s は %s のものでした。ボタンが割り当てられていません"
+
+msgid "%s, %s"
+msgstr "%s、%s"
+
+msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
+msgstr "%s、Select、Start、L3、R3。タップするとそのままにします"
+
+msgid "%u of %u achievements unlocked"
+msgstr "実績 %u / %u 解除済み"
+
+msgid "1 minute"
+msgstr "1 分"
+
+msgid "10 s"
+msgstr "10 s"
+
+msgid "128 ms"
+msgstr "128 ms"
+
+msgid "15 s"
+msgstr "15 s"
+
+msgid "192 ms"
+msgstr "192 ms"
+
+msgid "2 minutes"
+msgstr "2 分"
+
+msgid "2x"
+msgstr "2x"
+
+msgid "30 s"
+msgstr "30 s"
+
+msgid "32 ms"
+msgstr "32 ms"
+
+msgid "3x"
+msgstr "3x"
+
+msgid "4x"
+msgstr "4x"
+
+msgid "5 minutes"
+msgstr "5 分"
+
+msgid "5x"
+msgstr "5x"
+
+msgid "64 ms"
+msgstr "64 ms"
+
+msgid "96 ms"
+msgstr "96 ms"
+
+msgid "A button (right)"
+msgstr "A ボタン (右)"
+
+msgid "ACHIEVEMENT UNLOCKED"
+msgstr "実績を解除しました"
+
+msgid "Achievements"
+msgstr "実績"
+
+msgid "All %u achievements unlocked"
+msgstr "%u 個の実績をすべて解除"
+
+msgid "All games"
+msgstr "すべてのゲーム"
+
+msgid "AM"
+msgstr "午前"
+
+msgid "Apr"
+msgstr "4月"
+
+msgid "As fast as it goes"
+msgstr "可能な限り速く"
+
+msgid "Aug"
+msgstr "8月"
+
+msgid "Auto-load"
+msgstr "自動ロード"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Automatic follows the system. Text that isn't translated yet stays in English."
+msgstr "「自動」はシステムの言語に従います。まだ翻訳されていない文章は英語のままです。"
+
+msgid "B button (bottom)"
+msgstr "B ボタン (下)"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Back online"
+msgstr "オンラインに復帰"
+
+msgid "Back to %s and the buttons it started with"
+msgstr "%s と、開始時のボタンに戻す"
+
+msgid "Bottom brightness"
+msgstr "下画面の明るさ"
+
+msgid "Buttons mapped"
+msgstr "ボタンを割り当てました"
+
+msgid "Can't reach SNES DS's folder, using %s for now: %s"
+msgstr "SNES DS のフォルダにアクセスできないため、当面 %s を使います: %s"
+
+msgid "Can't rewind further"
+msgstr "これ以上巻き戻せません"
+
+msgid "Can't save in the chosen folder, files not moved: %s"
+msgstr "選択したフォルダに保存できないため、ファイルは移動していません: %s"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Centered"
+msgstr "中央"
+
+msgid "Check ra_username and ra_password in snes-dual.cfg"
+msgstr "snes-dual.cfg の ra_username と ra_password を確認してください"
+
+msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
+msgstr "選択したフォルダは SNES DS 自身のフォルダ内にあるため、ファイルは移動していません: %s"
+
+msgid "Chosen folder not found, files not moved: %s"
+msgstr "選択したフォルダが見つからないため、ファイルは移動していません: %s"
+
+msgid "Close SNES DS"
+msgstr "SNES DS を終了"
+
+msgid "Closest to gap"
+msgstr "隙間に寄せる"
+
+msgid "Closing a game saves where you are."
+msgstr "ゲームを閉じると現在位置がセーブされます。"
+
+msgid "Controls"
+msgstr "操作"
+
+msgid "Couldn't change %s."
+msgstr "%s を変更できませんでした。"
+
+msgid "Couldn't connect"
+msgstr "接続できませんでした"
+
+msgid "Couldn't load the achievements"
+msgstr "実績を読み込めませんでした"
+
+msgid "Couldn't load the game"
+msgstr "ゲームを読み込めませんでした"
+
+msgid "Couldn't move SNES DS's files, they stay in %s"
+msgstr "SNES DS のファイルを移動できませんでした。%s に残っています"
+
+msgid "Couldn't save"
+msgstr "セーブできませんでした"
+
+msgid "Couldn't write %s."
+msgstr "%s に書き込めませんでした。"
+
+msgid "D-pad down"
+msgstr "十字キー 下"
+
+msgid "D-pad left"
+msgstr "十字キー 左"
+
+msgid "D-pad right"
+msgstr "十字キー 右"
+
+msgid "D-pad up"
+msgstr "十字キー 上"
+
+msgid "Darkens the bottom screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "下画面を暗くします (このアプリ内のみ)。端末本体の明るさはそのままで、それを超えることはできません。"
+
+msgid "Darkens the top screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
+msgstr "上画面を暗くします (このアプリ内のみ)。端末本体の明るさはそのままで、それを超えることはできません。"
+
+msgid "Dec"
+msgstr "12月"
+
+msgid "Deleted the settings of %d games."
+msgstr "%d 本のゲームの設定を削除しました。"
+
+msgid "Deleted the settings of 1 game."
+msgstr "1 本のゲームの設定を削除しました。"
+
+msgid "Display"
+msgstr "表示"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Down"
+msgstr "下"
+
+msgid "English"
+msgstr "English"
+
+msgid "Every 0.5 s"
+msgstr "0.5 秒ごと"
+
+msgid "Every 1.5 s"
+msgstr "1.5 秒ごと"
+
+msgid "Every 3 s"
+msgstr "3 秒ごと"
+
+msgid "Every button was skipped, so nothing changed."
+msgstr "すべてのボタンをスキップしたため、何も変わりませんでした。"
+
+msgid "Every second"
+msgstr "1 秒ごと"
+
+msgid "Fast, 20 a second"
+msgstr "速い (毎秒 20 回)"
+
+msgid "Fast forward"
+msgstr "早送り"
+
+msgid "Fast forwarding..."
+msgstr "早送り中..."
+
+msgid "Feb"
+msgstr "2月"
+
+msgid "Frame buffer"
+msgstr "フレームバッファ"
+
+msgid "Frames a second above the game, all the time."
+msgstr "ゲームの上に常にフレームレートを表示します。"
+
+msgid "Game"
+msgstr "ゲーム"
+
+msgid "Game below"
+msgstr "ゲームを下に"
+
+msgid "Game names"
+msgstr "ゲーム名"
+
+msgid "Game on top"
+msgstr "ゲームを上に"
+
+msgid "Game restarted"
+msgstr "ゲームを再起動しました"
+
+msgid "Picture size"
+msgstr "ゲーム画面の拡大率"
+
+msgid "Games"
+msgstr "ゲーム"
+
+msgid "Games shown"
+msgstr "表示するゲーム"
+
+msgid "Games without second-screen support play on one screen."
+msgstr "2 画面に対応していないゲームは 1 画面で動作します。"
+
+msgid "Hold L2 to go back in time."
+msgstr "L2 を押し続けると時間を巻き戻します。"
+
+msgid "Hold R2 to play faster."
+msgstr "R2 を押し続けるとゲームが速くなります。"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "Hotkey button"
+msgstr "ホットキーボタン"
+
+msgid "Hotkeys"
+msgstr "ホットキー"
+
+msgid "How far back it goes."
+msgstr "どこまで戻れるか。"
+
+msgid "How fast Turbo A and Turbo B press."
+msgstr "ターボ A とターボ B の連打の速さ。"
+
+msgid "How the game's picture fills its screen."
+msgstr "ゲーム画面を画面いっぱいに表示する方法。"
+
+msgid "In a game, hold the hotkey button and press another"
+msgstr "ゲーム中にホットキーボタンを押したまま別のボタンを押す"
+
+msgid "Jan"
+msgstr "1月"
+
+msgid "Jul"
+msgstr "7月"
+
+msgid "Jun"
+msgstr "6月"
+
+msgid "Keep device shapes"
+msgstr "端末の形を維持"
+
+msgid "Kept as it was in %d s if nothing is pressed"
+msgstr "何も押さなければ %d 秒後に元に戻ります"
+
+msgid "L button"
+msgstr "L ボタン"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Left stick as D-pad"
+msgstr "左スティックを十字キーに"
+
+msgid "Left stick: left"
+msgstr "左スティック: 左"
+
+msgid "Left stick: up"
+msgstr "左スティック: 上"
+
+msgid "Up to the system"
+msgstr "システムに任せる"
+
+msgid "Loading games..."
+msgstr "ゲームを読み込み中..."
+
+msgid "Loading the achievements..."
+msgstr "実績を読み込み中..."
+
+msgid "machine translated"
+msgstr "機械翻訳"
+
+msgid "Map buttons"
+msgstr "ボタン割り当て"
+
+msgid "Map refresh"
+msgstr "マップの更新"
+
+msgid "Mar"
+msgstr "3月"
+
+msgid "Match aspect ratios"
+msgstr "縦横比を合わせる"
+
+msgid "Match display rate"
+msgstr "表示レートに合わせる"
+
+msgid "Match sizes and shapes"
+msgstr "サイズと形を合わせる"
+
+msgid "Max: full speed, a warmer device and a shorter battery."
+msgstr "最大: フルスピード。端末は熱くなり、バッテリーの持ちは短くなります。"
+
+msgid "May"
+msgstr "5月"
+
+msgid "Medium, 15 a second"
+msgstr "普通 (毎秒 15 回)"
+
+msgid "Move"
+msgstr "移動"
+
+msgid "No achievements for this ROM (MD5 %s)"
+msgstr "この ROM には実績がありません (MD5 %s)"
+
+msgid "No game has settings of its own."
+msgstr "独自の設定を持つゲームはありません。"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Nothing"
+msgstr "なし"
+
+msgid "Nothing mapped"
+msgstr "未割り当て"
+
+msgid "Nothing saved in slot %d yet"
+msgstr "スロット %d にはまだ何もセーブされていません"
+
+msgid "Nov"
+msgstr "11月"
+
+msgid "Oct"
+msgstr "10月"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "off"
+msgstr "オフ"
+
+msgid "Off while a patch is on"
+msgstr "パッチがオンの間はオフ"
+
+msgid "Off. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "オフ。BananaOS のメニューに反映するには再起動してください (設定 > システム)。"
+
+msgid "Off: the left stick does nothing in games."
+msgstr "オフ: ゲーム中、左スティックは何もしません。"
+
+msgid "Offline"
+msgstr "オフライン"
+
+msgid "On"
+msgstr "オン"
+
+msgid "On. Restart BananaOS (Settings > System) for its menu to use it."
+msgstr "オン。BananaOS のメニューに反映するには再起動してください (設定 > システム)。"
+
+msgid "Only when your two screens differ in shape. Experimental."
+msgstr "2 つの画面の形が異なる場合のみ。実験的機能。"
+
+msgid "Open quick menu"
+msgstr "クイックメニューを開く"
+
+msgid "Pattern strength"
+msgstr "パターンの強さ"
+
+msgid "Paused"
+msgstr "一時停止中"
+
+msgid "Performance"
+msgstr "パフォーマンス"
+
+msgid "Pictures in the middle of their screens, or close together."
+msgstr "画面の中央に、または寄せて表示します。"
+
+msgid "Pinned: the bar stays up."
+msgstr "固定: バーを表示したままにします。"
+
+msgid "Plain"
+msgstr "シンプル"
+
+msgid "Play"
+msgstr "プレイ"
+
+msgid "Playing without achievements this time"
+msgstr "今回は実績なしでプレイします"
+
+msgid "PM"
+msgstr "午後"
+
+msgid "point"
+msgstr "ポイント"
+
+msgid "points"
+msgstr "ポイント"
+
+msgid "Press %s"
+msgstr "%s を押してください"
+
+msgid "Press a button"
+msgstr "ボタンを押してください"
+
+msgid "press the left stick in"
+msgstr "左スティックを押し込む"
+
+msgid "press the right stick in"
+msgstr "右スティックを押し込む"
+
+msgid "Purple"
+msgstr "パープル"
+
+msgid "push the left stick left"
+msgstr "左スティックを左に倒す"
+
+msgid "push the left stick up"
+msgstr "左スティックを上に倒す"
+
+msgid "Push the stick: buttons don't count for this one."
+msgstr "スティックを倒してください: この項目ではボタンは使えません。"
+
+msgid "Quick bar hint"
+msgstr "クイックバーのヒント"
+
+msgid "Quick load state"
+msgstr "クイックロード"
+
+msgid "Quick save state"
+msgstr "クイックセーブ"
+
+msgid "Quit"
+msgstr "終了"
+
+msgid "R button"
+msgstr "R ボタン"
+
+msgid "Raise it if the sound crackles."
+msgstr "音が途切れる場合は上げてください。"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Restart"
+msgstr "再起動"
+
+msgid "Resume"
+msgstr "再開"
+
+msgid "Resumed. Tap or HOME for the menu"
+msgstr "再開しました。メニューはタップまたは HOME"
+
+msgid "RetroAchievements couldn't start"
+msgstr "RetroAchievements を開始できませんでした"
+
+msgid "RetroAchievements doesn't allow patched games"
+msgstr "RetroAchievements はパッチ適用済みのゲームを許可していません"
+
+msgid "RetroAchievements is off"
+msgstr "RetroAchievements はオフです"
+
+msgid "RETROACHIEVEMENTS · CASUAL"
+msgstr "RETROACHIEVEMENTS · カジュアル"
+
+msgid "Rewind"
+msgstr "巻き戻し"
+
+msgid "Rewind length"
+msgstr "巻き戻しの長さ"
+
+msgid "Rewinding..."
+msgstr "巻き戻し中..."
+
+msgid "Right"
+msgstr "右"
+
+msgid "Run at the display's rate: no small regular stutter."
+msgstr "表示レートで動作します。定期的な小さなカクつきがなくなります。"
+
+msgid "Save failed"
+msgstr "セーブ失敗"
+
+msgid "Save failed."
+msgstr "セーブに失敗しました。"
+
+msgid "Save on quit"
+msgstr "終了時にセーブ"
+
+msgid "Screen placement"
+msgstr "画面の配置"
+
+msgid "Screen shapes"
+msgstr "画面の形"
+
+msgid "Screens"
+msgstr "画面"
+
+msgid "Screenshot failed"
+msgstr "スクリーンショットに失敗しました"
+
+msgid "Screenshot saved"
+msgstr "スクリーンショットを保存しました"
+
+msgid "Second screen"
+msgstr "2 画面目"
+
+msgid "Map size"
+msgstr "2 画面目の拡大率"
+
+msgid "Select"
+msgstr "Select"
+
+msgid "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu"
+msgstr "Select や Start は単独でタップするとゲームに届き、L3 はクイックメニューを開きます"
+
+msgid "Sep"
+msgstr "9月"
+
+msgid "Set for now, but %s couldn't be written."
+msgstr "一時的に設定しましたが、%s に書き込めませんでした。"
+
+msgid "Maximum"
+msgstr "最大にする"
+
+msgid "Sets the shortcuts: the hotkey button held with another."
+msgstr "ショートカットを設定します: ホットキーボタンを押しながら別のボタン。"
+
+msgid "Sets which of this device's buttons does what."
+msgstr "この端末のどのボタンが何をするかを設定します。"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Settings are back to their defaults."
+msgstr "設定を初期値に戻しました。"
+
+msgid "Shader"
+msgstr "シェーダー"
+
+msgid "Shorter can make the sound crackle on a slow device."
+msgstr "短くすると、低速な端末で音が途切れることがあります。"
+
+msgid "Show FPS"
+msgstr "FPS を表示"
+
+msgid "Sign-in failed"
+msgstr "サインインに失敗しました"
+
+msgid "Skipped in %d s if nothing is pressed"
+msgstr "何も押さなければ %d 秒後にスキップします"
+
+msgid "Slot %d loaded"
+msgstr "スロット %d をロードしました"
+
+msgid "Slot %d: Empty"
+msgstr "スロット %d: 空"
+
+msgid "Slow, 10 a second"
+msgstr "遅い (毎秒 10 回)"
+
+msgid "Smoother, one frame more input delay."
+msgstr "よりなめらかになりますが、入力遅延が 1 フレーム増えます。"
+
+msgid "Some files couldn't be moved, they're still in %s"
+msgstr "一部のファイルを移動できませんでした。%s に残っています"
+
+msgid "Sound delay"
+msgstr "サウンド遅延"
+
+msgid "Speed"
+msgstr "速度"
+
+msgid "Speed and sound"
+msgstr "速度とサウンド"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Starting a game picks up where you closed it."
+msgstr "ゲームを起動すると、前回閉じた場所から再開します。"
+
+msgid "State loaded."
+msgstr "ステートをロードしました。"
+
+msgid "State saved to slot %d"
+msgstr "ステートをスロット %d にセーブしました"
+
+msgid "State saved."
+msgstr "ステートをセーブしました。"
+
+msgid "Stretch"
+msgstr "引き伸ばし"
+
+msgid "With a second screen"
+msgstr "対応ゲームのみ"
+
+msgid "Swap screens"
+msgstr "画面を入れ替え"
+
+msgid "Swipe up for quick menu"
+msgstr "上にスワイプでクイックメニュー"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Tags in a ROM's file name, like (USA) or (En,Fr,De)."
+msgstr "ROM のファイル名にあるタグ。(USA) や (En,Fr,De) など。"
+
+msgid "Take screenshot"
+msgstr "スクリーンショットを撮る"
+
+msgid "Tap again to close SNES DS."
+msgstr "もう一度タップすると SNES DS を終了します。"
+
+msgid "Tap the screen or press HOME for the menu"
+msgstr "画面をタップするか HOME でメニュー"
+
+msgid "Tap to set none"
+msgstr "タップして割り当てなし"
+
+msgid "Tap to skip a button this device doesn't have"
+msgstr "タップして、この端末にないボタンをスキップ"
+
+msgid "That one is already %s. Press another, or tap to skip."
+msgstr "それはすでに %s です。別のボタンを押すか、タップでスキップ。"
+
+msgid "That's the hotkey button: press another"
+msgstr "それはホットキーボタンです。別のボタンを押してください"
+
+msgid "the bottom face button"
+msgstr "下のフェイスボタン"
+
+msgid "the button that opens SNES DS's menu (Home, Menu or Function)"
+msgstr "SNES DS のメニューを開くボタン (Home、Menu、Function)"
+
+msgid "The hotkey button can be %s, Select, Start, L3 or R3"
+msgstr "ホットキーボタンは %s、Select、Start、L3、R3 にできます"
+
+msgid "the left face button"
+msgstr "左のフェイスボタン"
+
+msgid "the left shoulder button"
+msgstr "左のショルダーボタン"
+
+msgid "the right face button"
+msgstr "右のフェイスボタン"
+
+msgid "the right shoulder button"
+msgstr "右のショルダーボタン"
+
+msgid "the second left shoulder button"
+msgstr "2 つ目の左ショルダーボタン"
+
+msgid "the second right shoulder button"
+msgstr "2 つ目の右ショルダーボタン"
+
+msgid "the top face button"
+msgstr "上のフェイスボタン"
+
+msgid "This game"
+msgstr "このゲーム"
+
+msgid "This game has no achievements yet"
+msgstr "このゲームにはまだ実績がありません"
+
+msgid "Toggle selected shader"
+msgstr "選択中のシェーダーを切り替え"
+
+msgid "Top brightness"
+msgstr "上画面の明るさ"
+
+msgid "Turbo A"
+msgstr "Turbo A"
+
+msgid "Turbo B"
+msgstr "Turbo B"
+
+msgid "Turbo speed"
+msgstr "ターボ速度"
+
+msgid "Unknown version of this game"
+msgstr "このゲームの不明なバージョン"
+
+msgid "Unlocked"
+msgstr "解除済み"
+
+msgid "Unlocks sent"
+msgstr "解除を送信しました"
+
+msgid "Unlocks will be sent when the connection is back"
+msgstr "接続が戻ったら解除を送信します"
+
+msgid "Unpinned: the bar hides after 5 seconds."
+msgstr "固定解除: バーは 5 秒後に隠れます。"
+
+msgid "Up"
+msgstr "上"
+
+msgid "Volume %d%%"
+msgstr "音量 %d%%"
+
+msgid "What D-pad down gives the game."
+msgstr "十字キー下がゲームに渡す内容。"
+
+msgid "What D-pad left gives the game."
+msgstr "十字キー左がゲームに渡す内容。"
+
+msgid "What D-pad right gives the game."
+msgstr "十字キー右がゲームに渡す内容。"
+
+msgid "What D-pad up gives the game."
+msgstr "十字キー上がゲームに渡す内容。"
+
+msgid "What the bottom face button gives the game."
+msgstr "下のフェイスボタンがゲームに渡す内容。"
+
+msgid "What the L shoulder button gives the game."
+msgstr "L ショルダーボタンがゲームに渡す内容。"
+
+msgid "What the left face button gives the game."
+msgstr "左のフェイスボタンがゲームに渡す内容。"
+
+msgid "What the R shoulder button gives the game."
+msgstr "R ショルダーボタンがゲームに渡す内容。"
+
+msgid "What the right face button gives the game."
+msgstr "右のフェイスボタンがゲームに渡す内容。"
+
+msgid "What the top face button gives the game."
+msgstr "上のフェイスボタンがゲームに渡す内容。"
+
+msgid "Which screen the game is on."
+msgstr "ゲームを表示する画面。"
+
+msgid "With tags, like (USA)"
+msgstr "タグあり (例: (USA))"
+
+msgid "X button (top)"
+msgstr "X ボタン (上)"
+
+msgid "Y button (left)"
+msgstr "Y ボタン (左)"
+
+# issue 92: the first-run language screen
+msgid "Choose the language for SNES DS's menus."
+msgstr "SNES DS のメニューの言語を選んでください。"
+
+# issue 92: the first-run language screen
+msgid "You can change it later in Settings > System."
+msgstr "あとで 設定 > システム で変更できます。"
+
+# issue 92: the first-run language screen
+msgid "Choose"
+msgstr "選ぶ"
+
+# issue 92: the first-run language screen
+#, c-format
+msgid "System: %s"
+msgstr "システム: %s"
+
+msgid "Sharp"
+msgstr "シャープ"
+
+# issue 109: mute while fast forwarding
+msgid "Mute fast forward"
+msgstr "早送り中はミュート"
+
+msgid "No sound while the game is fast-forwarded."
+msgstr "早送り中は音を出しません。"
+
+msgid "GAME COMPLETED"
+msgstr "ゲームクリア"
+
+msgid "%u of %u unlocked · %u of %u points · casual"
+msgstr "%u / %u 解除済み · %u / %u ポイント · カジュアル"
+
+msgid "%u of %u unlocked · %u of %u points · hardcore"
+msgstr "%u / %u 解除済み · %u / %u ポイント · ハードコア"
+
+msgid "Dark grey"
+msgstr "ダークグレー"
+
+msgid "Black"
+msgstr "黒"
+
+msgid "Menu opens with"
+msgstr "ゲーム中のポーズメニュー"
+
+msgid "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game."
+msgstr "ゲーム中にこのメニューを開く方法。HOME キーのみ: 画面に触れてもゲームは一時停止しません。"
+
+msgid "Touch or HOME"
+msgstr "画面タップまたは HOME キー"
+
+msgid "HOME only"
+msgstr "HOME キーのみ"
+
+msgid "A few seconds"
+msgstr "数秒かかります"
+
+#, c-format
+msgid "%s as the hotkey button, with Start, B, R1, L1, X, Up, Down and A; L2 and R2 held"
+msgstr "%s をホットキーボタンとして、Start、B、R1、L1、X、上、下、A と組み合わせ。L2 と R2 は押したまま"
+
+msgid "A controller that folds over the bottom of a phone held upright, such as the 8BitDo FlipPad: the screens move up above it. Automatic: while one is plugged in."
+msgstr "縦に持ったスマートフォンの下側にかぶさるコントローラー (8BitDo FlipPad など): 画面がその上に移動します。自動: 接続されている間。"
+
+msgid "A to Z"
+msgstr "A〜Z"
+
+msgid "Both, automatic"
+msgstr "両方、自動"
+
+msgid "Close emulator"
+msgstr "エミュレータを閉じる"
+
+msgid "Close game"
+msgstr "ゲームを閉じる"
+
+msgid "Controller over screen"
+msgstr "画面の上にコントローラー"
+
+msgid "Equal"
+msgstr "均等"
+
+msgid "Fast forward (hold)"
+msgstr "早送り (押している間)"
+
+msgid "Fast forward is off in the settings."
+msgstr "早送りは設定でオフになっています。"
+
+msgid "Fast forward on/off"
+msgstr "早送りのオン/オフ"
+
+msgid "Game only"
+msgstr "ゲームのみ"
+
+msgid "Held on its own or with the hotkey button. The game doesn't get this button"
+msgstr "単独で、またはホットキーボタンと一緒に押したまま。このボタンはゲームに送られません"
+
+msgid "LEADERBOARD ATTEMPT FAILED"
+msgstr "リーダーボード挑戦失敗"
+
+msgid "LEADERBOARD ATTEMPT STARTED"
+msgstr "リーダーボード挑戦開始"
+
+msgid "LEADERBOARD RANK"
+msgstr "リーダーボード順位"
+
+msgid "LEADERBOARD SUBMITTED"
+msgstr "リーダーボードに送信しました"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "One display"
+msgstr "1 画面"
+
+msgid "Press once to start, again to stop"
+msgstr "1 回押すと開始、もう一度押すと停止"
+
+#, c-format
+msgid "Rank %u of %u · your score %s · best %s"
+msgstr "%2$u 人中 %1$u 位 · あなたのスコア %3$s · ベスト %4$s"
+
+msgid "Recently played"
+msgstr "最近遊んだ順"
+
+msgid "RETROACHIEVEMENTS · HARDCORE"
+msgstr "RETROACHIEVEMENTS · ハードコア"
+
+msgid "Rewind (hold)"
+msgstr "巻き戻し (押している間)"
+
+msgid "Rewind is off in the settings."
+msgstr "巻き戻しは設定でオフになっています。"
+
+msgid "Rewind on/off"
+msgstr "巻き戻しのオン/オフ"
+
+#, c-format
+msgid "Score: %s"
+msgstr "スコア: %s"
+
+msgid "Second screen size"
+msgstr "2 画面目のサイズ"
+
+msgid "Side by side"
+msgstr "横並び"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Stacked"
+msgstr "縦並び"
+
+msgid "Turn second screen"
+msgstr "2 画面目を切り替え"
+
+msgid "With both screens on one display: how much of it the second screen gets."
+msgstr "1 つの画面に両画面を表示するとき: 2 画面目に割り当てる大きさ。"
+
+msgid "With one display: the game alone (flip to the second screen), or both screens on it."
+msgstr "画面が 1 つのとき: ゲームだけ (2 画面目に切り替え可能)、または両画面を表示。"
+
+msgid "Loading achievements..."
+msgstr "実績を読み込み中..."
+
+# ff_rewind_signs: the rewind / fast-forward sign (one screen: a corner)
+msgid "Rewind and speed signs"
+msgstr "巻き戻し・早送りの画面表示"
+
+msgid "About SNES DS"
+msgstr "SNES DSについて"
+
+msgid "Applies to"
+msgstr "適用先"
+
+msgid "Are you sure?"
+msgstr "よろしいですか？"
+
+msgid "Back to game"
+msgstr "ゲームに戻る"
+
+msgid "Change"
+msgstr "変更"
+
+msgid "Changes are for this game only. All the others stay as they are."
+msgstr "変更はこのゲームだけに適用されます。ほかのゲームはそのままです。"
+
+msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
+msgstr "変更はこのゲームを含むすべてのゲームに保存されます。個別に設定したゲームの値はそのままです。"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Close?"
+msgstr "閉じますか？"
+
+msgid "Continues your game"
+msgstr "続きから始まります"
+
+msgid "Delete games' own settings"
+msgstr "ゲーム別の設定を削除"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Exit"
+msgstr "終了"
+
+msgid "Favorite"
+msgstr "お気に入り"
+
+msgid "For all games"
+msgstr "すべてのゲーム用"
+
+msgid "Four colors"
+msgstr "4色"
+
+msgid "Game list"
+msgstr "ゲームリスト"
+
+msgid "Load"
+msgstr "ロード"
+
+msgid "Look"
+msgstr "デザイン"
+
+msgid "Made from"
+msgstr "ベース"
+
+msgid "Menu"
+msgstr "メニュー"
+
+msgid "Move and change"
+msgstr "選択と変更"
+
+msgid "Names"
+msgstr "名前"
+
+msgid "None yet"
+msgstr "まだなし"
+
+msgid "Not for this game"
+msgstr "このゲームは非対応"
+
+msgid "Not played yet: its picture comes here after the first time."
+msgstr "まだ遊んでいません。遊ぶとここに画面が表示されます。"
+
+msgid "One screen"
+msgstr "1画面"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Page"
+msgstr "ページ"
+
+msgid "Pin"
+msgstr "固定"
+
+msgid "Pinned"
+msgstr "固定中"
+
+msgid "Quit game"
+msgstr "ゲームをやめる"
+
+msgid "Quit?"
+msgstr "やめますか？"
+
+msgid "Reset hotkeys"
+msgstr "ホットキーをリセット"
+
+msgid "Reset settings"
+msgstr "設定をリセット"
+
+msgid "Restart?"
+msgstr "再起動しますか？"
+
+msgid "Same as all games"
+msgstr "全ゲームと同じ"
+
+msgid "Save"
+msgstr "セーブ"
+
+msgid "Scroll"
+msgstr "スクロール"
+
+msgid "Set"
+msgstr "設定"
+
+msgid "Show ROM path"
+msgstr "ROMの場所を表示"
+
+#, c-format
+msgid "Size %d"
+msgstr "サイズ%d"
+
+#, c-format
+msgid "Slot %d"
+msgstr "スロット%d"
+
+msgid "Sort"
+msgstr "並べ替え"
+
+msgid "Square pixels"
+msgstr "正方形ピクセル"
+
+msgid "Fill, 4:3"
+msgstr "全画面 4:3"
+
+msgid "Start from BananaOS's list"
+msgstr "BananaOSのリストから起動"
+
+msgid "Tabs"
+msgstr "タブ"
+
+msgid "Take"
+msgstr "撮影"
+
+msgid "Tap again"
+msgstr "もう一度"
+
+msgid "The game's own save"
+msgstr "ゲーム内セーブ"
+
+msgid "This game differs"
+msgstr "このゲームは別の値"
+
+msgid "Unsaved progress is lost"
+msgstr "未保存の進行は失われます"
+
+msgid "Version"
+msgstr "バージョン"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "Your place is saved"
+msgstr "続きは保存されます"

@@ -1,0 +1,18 @@
+# Illusion of Gaia: a dungeon, by a poke ($0642 is the room to go to), and
+# its radar (exits 1 if something is off).
+load play
+poke 0x642 0x0D         # the Underground Tunnel
+wait 700
+expect 0x644 0D
+expect 0xAEE 15         # enemies left, as the radar has it
+map radar ok
+both 150 dungeon full
+both 4 press START
+both 90 radar_up full
+expect 0x7F03D4 E1 2E   # the radar's frame
+both 4 press START
+# a town by the sea: no radar, the stone again
+poke 0x642 0x01
+both 700 town full
+expect 0x644 01
+map stone ok

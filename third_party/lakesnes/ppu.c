@@ -366,6 +366,7 @@ static void* ppu_threadMain(void* arg) {
     }
     pthread_mutex_lock(&a->lock);
     atomic_store(&a->sleeping, true);
+    atomic_thread_fence(memory_order_seq_cst); // snes-dual: see ppu_queueLine
     while(atomic_load(&a->tail) == atomic_load(&a->head) && !atomic_load(&a->quit)) {
       pthread_cond_wait(&a->wake, &a->lock);
     }
@@ -383,6 +384,9 @@ static void ppu_queueLine(Ppu* ppu, int line) {
   memcpy(a->snaps[head % PPU_QUEUE], ppu, PPU_SNAP_SIZE);
   a->lines[head % PPU_QUEUE] = line;
   atomic_store(&a->head, head + 1);
+  // snes-dual: C orders the two already, but qemu's aarch64 doesn't keep it
+  // without a fence, and the wake-up is lost: the game hangs in ppu_sync
+  atomic_thread_fence(memory_order_seq_cst);
   if(atomic_load(&a->sleeping)) {
     pthread_mutex_lock(&a->lock);
     pthread_cond_signal(&a->wake);

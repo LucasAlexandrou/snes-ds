@@ -87,6 +87,8 @@ Only a cartridge of the new type 4 has one, so for every other game nothing runs
   the CPU could see an acknowledge early and send the next byte before the sound CPU had read the last one: Illusion
   of Gaia's sound data came out wrong and the game hung at "Start Journey". This changes what the core does, so its
   hashes are not snes-ds's any more. Nothing is added to save states.
+- `ppu.c`: a fence on both sides of the render thread's sleep and wake-up. C orders those accesses without it, but qemu's
+  aarch64 doesn't, and a test run there could hang waiting for a line. Nothing drawn changes.
 
 ## Save states
 

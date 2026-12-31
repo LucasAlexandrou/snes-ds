@@ -20,7 +20,7 @@
 
 | Address | What it is | Values seen |
 |---|---|---|
-| `$7E00BB` | In a stage | `03` from its title card on, paused and dying too; `00` title, opening, game over |
+| `$7E00BB` | How deep the parts of a frame are nested | `03` in a stage from its title card on, `02` on busy frames, rarely `00`, `01` or `FF` for one; `00` title, opening, game over |
 | `$7E08C0` | Where the stage starts again | `01` further on in the Dune Sea |
 
 ## Findings
@@ -29,10 +29,14 @@
   is on BG3 as well, from line 32.
 - Between lives the HUD fades to black by its palette, so only a HUD with enough bright pixels is taken (`hudBright`).
 
+- `$7E00BB` drops on busy frames, so the rule tests only its second bit, and the HUD is kept off the game screen for 6
+  frames after it stops matching (`hudHold`). Testing for `03` alone let the HUD jump back about 12 times a minute.
+
 ## Tests
 
 `python tools/check.py ROMDIR super_star_wars` (`new_game.txt`: from power-on through the opening to the Dune Sea;
-`second_screen.txt`: walking, paused, dying, starting again, game over).
+`second_screen.txt`: walking, paused, dying, starting again, game over; `steady.txt`: busy play, the HUD must
+never be back on the game screen).
 
 ## To do
 

@@ -1235,6 +1235,14 @@ static void health_report(bool last) {
 	fprintf(stderr, ", %.0f-%.0f ms waiting; a frame: emulating %.1f ms (at most %.1f), drawing %.1f (%.1f), showing %.1f (%.1f)", s.loMs, s.hiMs,
 	        hl.emu / hl.shown, hl.emuMax, hl.draw / hl.shown, hl.drawMax, hl.present / hl.shown, hl.presentMax);
 	if (map) fprintf(stderr, "; map: %d capture(s), %.0f ms each (%.0f)", caps, avg, max);
+	Screen2Counts c;
+	screen2_counts(s2, &c);
+	if (map) {
+		for (int i = 0; i < MAPCAP_RESULTS; i++) {
+			if (c.captures[i]) fprintf(stderr, ", %d %s", c.captures[i], mapcap_result_name(i));
+		}
+	}
+	if (c.changes || c.hudGaps) fprintf(stderr, "; second screen: %d change(s), %d to the title, HUD left on the game %d time(s)", c.changes, c.toTitle, c.hudGaps);
 	char shader[60];
 	config_setting_text(cfg, config_setting("shader"), shader, sizeof(shader));
 	fprintf(stderr, "; shader: %s", shader);
@@ -1469,6 +1477,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	screen2_set_backdrop(s2, cfg->logoBlack ? 0 : 0x101418);
 	screen2_set_see_through(s2, false);
 	screen2_set_refresh(s2, cfg->mapInterval);
+	screen2_log(s2, false);
 	fprintf(stderr, "game %s (%s), %s; second screen: %s; save %s\n", gp.base, emu.code, emu.pal ? "50 Hz" : "60 Hz", prof ? prof->id : "none for this game", gp.sav);
 
 	ra_start_mode(false, true); /* (casual only) */

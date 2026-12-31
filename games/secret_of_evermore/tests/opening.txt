@@ -1,0 +1,24 @@
+# Secret of Evermore: the opening's scenes, no button pressed: none of their pictures may reach the
+# second screen
+wait 600
+wait 100
+tap START
+wait 100
+tap START
+wait 200
+wait 100
+tap UP
+wait 10
+tap B
+wait 20
+tap START
+wait 200
+tap UP
+wait 10
+tap B
+wait 20
+tap START
+wait 300
+long 13000 50
+counts 0
+both 1 scenes empty

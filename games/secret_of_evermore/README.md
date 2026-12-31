@@ -15,6 +15,7 @@
 - **SOE-2** Switching to the dog (Select) switches the page.
 - **SOE-3** The ring of icons in the game stays as the player left it: only the silent copy's cursor is moved.
 - **SOE-4** While someone talks, in scenes and in the game's own menus: the last page stays.
+- **SOE-6** No picture of a scene, and once a page has been shown it stays up while playing.
 - **SOE-5** Title and name entry: the game's title.
 - The health bars stay on the game screen: an attack's charge is read there while fighting.
 
@@ -22,9 +23,9 @@
 
 | Address | What it is | Values seen |
 |---|---|---|
-| `$7E0377` | Screen | `00` play, `02` the ring, `01` between, `03` a whole-screen page (the name entry too) |
+| `$7E0377` | Screen | `00` play, `02` the ring, `01` between, `03` a whole-screen page (the name entry and some scenes too) |
 | `$7E0812` / `$7E0836` | The boy's / the dog's place on the ring, kept | `00` Player Status |
-| `$7E08FA`, `$7E092E`, `$7E0934`, `$7E0936` | Set up once a game starts | `00` on the title and name entry |
+| `$7E0343`, `$7E0347`, `$7E0349`, `$7E0435` | The menu's tables, filled once from the name entry on | `00` on the title |
 | `$7E4EB3` | The boy's health | |
 
 ## Findings
@@ -32,10 +33,16 @@
 - Y opens the ring 25 frames later; B before that is lost.
 - Each of the two has a ring cursor of their own, so both are set in the silent copy (`poke`).
 
+- `$7E0377` is `03` in the opening's scenes too, and their pictures hold still while someone talks: a capture counts
+  only if its labels "HP:", "Level:", "Exp:", "Needed:" are where they belong (`sign` in the profile).
+- `$7E08FA`, `$7E092E`, `$7E0934`, `$7E0936`, once taken for the title, are part of a table that changes as characters
+  move: all four are 0 now and then while playing, which made the page go away and come back.
+
 ## Tests
 
 `python tools/check.py ROMDIR secret_of_evermore` (`new_game.txt`: from power-on through the opening to the first room;
-`second_screen.txt`: the first fight, the forest, the boy, the dog, the ring left on another icon).
+`second_screen.txt`: the first fight, the forest, the boy, the dog, the ring left on another icon; `steady.txt`:
+running about, the page must stay; `opening.txt`: the opening with no button pressed, no scene may be shown).
 
 ## To do
 

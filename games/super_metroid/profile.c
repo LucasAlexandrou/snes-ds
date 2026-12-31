@@ -37,6 +37,9 @@ const Profile game_super_metroid = {
 		{ .when = { PROBE_EITHER(STATE, 0x0C, 0x0F) }, HUD },
 		{ .when = { PROBE_EITHER(STATE, 0x10, 0x12) }, HUD },
 	},
+	/* pausing: 0D and 0E bring the pause screen up, with the HUD already on
+	 * it for their last 28 frames */
+	.hudHold = 50,
 	/* the whole HUD: energy, missiles, super missiles, power bombs, grapple,
 	 * x-ray and the minimap */
 	.hudShowY0 = 0, .hudShowY1 = 32,

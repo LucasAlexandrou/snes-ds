@@ -88,6 +88,27 @@ static bool settle(Core* c, const MapSpec* m, uint32_t* prev, uint32_t* now) {
 	return false;
 }
 
+uint32_t mapcap_sign(const MapSpec* m, const uint32_t* f) {
+	uint32_t h = 2166136261u;
+	for (int y = m->sign.y; y < m->sign.y + m->sign.h; y++) {
+		for (int x = m->sign.x; x < m->sign.x + m->sign.w; x++) {
+			uint32_t c = f[y * CORE_W + x];
+			bool lit = (c >> 16 & 255) >= m->sign.bright || (c >> 8 & 255) >= m->sign.bright || (c & 255) >= m->sign.bright;
+			h = (h ^ (lit ? 1 : 2)) * 16777619u;
+		}
+	}
+	return h;
+}
+
+static bool sign_ok(const MapSpec* m, const uint32_t* f) {
+	if (!m->sign.w) return true;
+	uint32_t h = mapcap_sign(m, f);
+	for (int i = 0; i < 3 && m->sign.is[i]; i++) {
+		if (h == m->sign.is[i]) return true;
+	}
+	return false;
+}
+
 static MapResult capture_one(Core* hidden, const MapSpec* m, const uint8_t* state, size_t size, MapImage* out) {
 	out->frames = 0;
 	out->refresh = m->refresh;
@@ -129,6 +150,11 @@ static MapResult capture_one(Core* hidden, const MapSpec* m, const uint8_t* stat
 	grab(hidden, m, now);
 	if (foreground(m, now) < m->minForeground) {
 		r = MAPCAP_EMPTY;
+		goto done;
+	}
+	if (!sign_ok(m, now)) {
+		r = MAPCAP_WRONG; /* (left in out for the harness) */
+		memcpy(out->pixels[0], now, sizeof(out->pixels[0]));
 		goto done;
 	}
 	if (m->brightestOf > 0) {
@@ -177,6 +203,8 @@ const char* mapcap_result_name(MapResult r) {
 	case MAPCAP_NO_MAP: return "no map here";
 	case MAPCAP_UNSETTLED: return "never settled";
 	case MAPCAP_EMPTY: return "empty";
+	case MAPCAP_WRONG: return "another screen";
+	default: break;
 	}
 	return "?";
 }
@@ -306,6 +334,13 @@ bool mapworker_busy(MapWorker* w) {
 	bool b = w->busy || w->pending;
 	pthread_mutex_unlock(&w->lock);
 	return b;
+}
+
+void mapworker_wait(MapWorker* w) {
+	while (mapworker_busy(w)) {
+		struct timespec t = { 0, 200000 };
+		nanosleep(&t, NULL);
+	}
 }
 
 bool mapworker_poll(MapWorker* w, MapResult* result, MapImage* img) {

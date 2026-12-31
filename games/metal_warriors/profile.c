@@ -33,6 +33,7 @@ const Profile game_metal_warriors = {
 		.stableFrames = 3,
 		.maxDiff = 700, /* the marker and the arrows blink */
 		.minForeground = 1200,
+		.sign = { 66, 32, 34, 6, 150, { 0x34A68745 } }, /* the label "MAP" */
 		/* a window on BG3 over the darkened game, with its marker and arrows,
 		 * the only sprites of palette 6 in front of everything */
 		.onlyLayers = LAYER_BG3 | LAYER_OBJ,

@@ -1,0 +1,440 @@
+# Secret of Evermore: running about in the forest, the status page must stay up. The bytes once taken
+# for the title ($08FA, $092E, $0934, $0936) are all 0 now and then while playing
+load forest
+long 2 50
+long 10 50 LEFT
+long 4 50
+long 10 50 B
+long 4 50
+long 40 50 UP+RIGHT
+long 4 50
+long 40 50 UP+LEFT
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 4 50 UP
+long 4 50
+long 70 50 LEFT
+long 4 50
+long 10 50 UP+LEFT
+long 4 50
+long 10 50 DOWN+RIGHT
+long 4 50
+long 120 50 UP
+long 4 50
+long 120 50 UP+LEFT
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 4 50 SELECT
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 4 50 B
+long 4 50
+long 25 50 UP
+long 4 50
+long 120 50 UP+RIGHT
+long 4 50
+long 4 50 UP+LEFT
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 10 50 B
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 10 50 B
+long 4 50
+long 40 50 UP+RIGHT
+long 4 50
+long 10 50 UP
+long 4 50
+long 10 50 DOWN
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 A
+long 4 50
+long 4 50 UP
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 10 50 UP+RIGHT
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 10 50 START
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 4 50 UP
+long 4 50
+long 10 50 START
+long 4 50
+long 40 50 UP
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 10 50 A
+long 4 50
+long 4 50 UP
+long 4 50
+long 10 50 RIGHT
+long 4 50
+long 25 50 LEFT
+long 4 50
+long 70 50 DOWN+RIGHT
+long 4 50
+long 10 50 UP
+long 4 50
+long 4 50 DOWN+RIGHT
+long 4 50
+long 10 50 UP+LEFT
+long 4 50
+long 25 50 UP
+long 4 50
+long 4 50 B
+long 4 50
+long 10 50 SELECT
+long 4 50
+long 40 50 DOWN+RIGHT
+long 4 50
+long 10 50 SELECT
+long 4 50
+long 70 50 UP
+long 4 50
+long 25 50 RIGHT
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 UP
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 40 50 UP+LEFT
+long 4 50
+long 40 50 UP
+long 4 50
+long 25 50 UP
+long 4 50
+long 10 50 B
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 10 50 LEFT
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 A
+long 4 50
+long 10 50 B
+long 4 50
+long 4 50 DOWN
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 10 50 UP+RIGHT
+long 4 50
+long 25 50 UP+LEFT
+long 4 50
+long 25 50 RIGHT
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 10 50 B
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 10 50 SELECT
+long 4 50
+long 4 50 DOWN
+long 4 50
+long 10 50 B
+long 4 50
+long 70 50 LEFT
+long 4 50
+long 120 50 LEFT
+long 4 50
+long 10 50 UP
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 10 50 UP
+long 4 50
+long 40 50 UP+LEFT
+long 4 50
+long 4 50 UP+RIGHT
+long 4 50
+long 120 50 DOWN
+long 4 50
+long 25 50 RIGHT
+long 4 50
+long 25 50 LEFT
+long 4 50
+long 10 50 RIGHT
+long 4 50
+long 10 50 DOWN
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 70 50 UP+RIGHT
+long 4 50
+long 4 50 UP+LEFT
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 70 50 UP
+long 4 50
+long 120 50 DOWN
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 120 50 UP
+long 4 50
+long 40 50 UP
+long 4 50
+long 120 50 UP+RIGHT
+long 4 50
+long 25 50 UP+RIGHT
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 70 50 UP
+long 4 50
+long 70 50 UP
+long 4 50
+long 10 50 B
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 70 50 UP+RIGHT
+long 4 50
+long 10 50 LEFT
+long 4 50
+long 10 50 B
+long 4 50
+long 40 50 UP
+long 4 50
+long 4 50 B
+long 4 50
+long 120 50 UP+LEFT
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 4 50 B
+long 4 50
+long 120 50 LEFT
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 40 50 UP
+long 4 50
+long 4 50 UP
+long 4 50
+long 40 50 UP
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 B
+long 4 50
+long 40 50 UP+LEFT
+long 4 50
+long 40 50 LEFT
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 120 50 UP
+long 4 50
+long 40 50 UP
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 UP+LEFT
+long 4 50
+long 120 50 RIGHT
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 B
+long 4 50
+long 120 50 DOWN
+long 4 50
+long 40 50 DOWN+RIGHT
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 40 50 UP+RIGHT
+long 4 50
+long 10 50 A
+long 4 50
+long 4 50 UP
+long 4 50
+long 10 50 DOWN
+long 4 50
+long 10 50 B
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 70 50 DOWN+RIGHT
+long 4 50
+long 10 50 B
+long 4 50
+long 4 50 A
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 B
+long 4 50
+long 120 50 DOWN
+long 4 50
+long 4 50 SELECT
+long 4 50
+long 25 50 RIGHT
+long 4 50
+long 10 50 UP+RIGHT
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 10 50 B
+long 4 50
+long 120 50 LEFT
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 120 50 DOWN
+long 4 50
+long 10 50 B
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 10 50 Y
+long 4 50
+long 10 50 UP
+long 4 50
+long 120 50 DOWN+RIGHT
+long 4 50
+long 120 50 LEFT
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 4 50 LEFT
+long 4 50
+long 10 50 B
+long 4 50
+long 10 50 A
+long 4 50
+long 70 50 UP
+long 4 50
+long 25 50 DOWN
+long 4 50
+long 25 50 UP+RIGHT
+long 4 50
+long 25 50 UP
+long 4 50
+long 70 50 UP+LEFT
+long 4 50
+long 40 50 RIGHT
+long 4 50
+long 4 50 DOWN
+long 4 50
+long 40 50 LEFT
+long 4 50
+long 70 50 DOWN
+long 4 50
+long 70 50 UP+LEFT
+long 4 50
+long 70 50 DOWN+RIGHT
+long 4 50
+long 4 50 B
+long 4 50
+long 4 50 UP
+long 4 50
+long 10 50 A
+long 4 50
+long 120 50 DOWN
+long 4 50
+long 4 50 RIGHT
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 120 50 UP+LEFT
+long 4 50
+long 25 50 UP
+long 4 50
+long 10 50 LEFT
+long 4 50
+long 10 50 B
+long 4 50
+long 4 50 UP+RIGHT
+long 4 50
+long 4 50 B
+long 4 50
+long 10 50 RIGHT
+long 4 50
+long 120 50 UP+RIGHT
+long 4 50
+long 25 50 DOWN
+long 4 50
+long 4 50 UP
+long 4 50
+long 70 50 RIGHT
+long 4 50
+long 120 50 UP+LEFT
+long 4 50
+long 40 50 UP
+long 4 50
+long 4 50 DOWN
+long 4 50
+long 25 50 RIGHT
+long 4 50
+long 40 50 DOWN
+long 4 50
+long 10 50 B
+long 4 50
+long 70 50 LEFT
+long 4 50
+long 25 50 UP+RIGHT
+long 4 50
+long 10 50 RIGHT
+long 4 50
+poke 0x8FA 0
+poke 0x92E 0
+poke 0x934 0
+poke 0x936 0
+long 1 50
+counts 0 0

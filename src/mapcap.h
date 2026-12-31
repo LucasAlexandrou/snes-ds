@@ -28,11 +28,15 @@ typedef enum {
 	MAPCAP_NO_MAP,     /* the map didn't open (none here) */
 	MAPCAP_UNSETTLED,  /* it opened but never held still */
 	MAPCAP_EMPTY,      /* it held still but showed (nearly) nothing */
+	MAPCAP_WRONG,      /* it held still, but it isn't the screen meant (MapSpec.sign) */
+	MAPCAP_RESULTS
 } MapResult;
 
 /* run a capture on `hidden` (same game loaded) from a save state */
 MapResult mapcap_capture(Core* hidden, const MapSpec* m, const uint8_t* state, size_t size, MapImage* out);
 const char* mapcap_result_name(MapResult r);
+/* MapSpec.sign of this picture */
+uint32_t mapcap_sign(const MapSpec* m, const uint32_t* picture);
 
 /* the same in a background thread */
 typedef struct MapWorker MapWorker;
@@ -41,6 +45,7 @@ void mapworker_free(MapWorker* w);
 /* hand it the game's state; false while it's busy with the last one */
 bool mapworker_request(MapWorker* w, Core* game);
 bool mapworker_busy(MapWorker* w);
+void mapworker_wait(MapWorker* w); /* (tests) until it isn't */
 /* a capture finished since the last call: its result (and *img when OK) */
 bool mapworker_poll(MapWorker* w, MapResult* result, MapImage* img);
 /* captures run so far, and how long they took (wall clock, ms) */

@@ -1,0 +1,299 @@
+# Super Star Wars: a minute and a half of busy play: the HUD must never be back on the game screen
+load play
+long 2 0
+long 10 0 RIGHT+Y
+long 4 0
+long 4 0 LEFT
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 RIGHT
+long 4 0
+long 4 0 UP+Y
+long 4 0
+long 40 0 RIGHT+B
+long 4 0
+long 4 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 RIGHT+Y
+long 4 0
+long 4 0 UP+Y
+long 4 0
+long 4 0 RIGHT
+long 4 0
+long 120 0 RIGHT+Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 70 0 RIGHT
+long 4 0
+long 10 0 START
+long 4 0
+long 70 0 LEFT
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 SELECT
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 70 0 UP+Y
+long 4 0
+long 4 0 RIGHT
+long 4 0
+long 10 0 B
+long 4 0
+long 4 0 Y
+long 4 0
+long 10 0 X
+long 4 0
+long 10 0 START
+long 4 0
+long 40 0 RIGHT+Y
+long 4 0
+long 120 0 RIGHT
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 10 0 B
+long 4 0
+long 70 0 RIGHT+B
+long 4 0
+long 4 0 RIGHT+Y
+long 4 0
+long 10 0 B
+long 4 0
+long 10 0 Y
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 120 0 RIGHT+B
+long 4 0
+long 10 0 Y
+long 4 0
+long 4 0 B
+long 4 0
+long 10 0 B
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 4 0 RIGHT+Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 70 0 RIGHT+Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 RIGHT+Y
+long 4 0
+long 4 0 Y
+long 4 0
+long 70 0 UP+Y
+long 4 0
+long 70 0 LEFT
+long 4 0
+long 70 0 RIGHT+B
+long 4 0
+long 70 0 RIGHT+B
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 X
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 120 0 RIGHT+Y
+long 4 0
+long 10 0 RIGHT+Y
+long 4 0
+long 70 0 RIGHT
+long 4 0
+long 4 0 RIGHT+Y
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 10 0 SELECT
+long 4 0
+long 40 0 RIGHT+Y
+long 4 0
+long 25 0 RIGHT+B
+long 4 0
+long 4 0 RIGHT+Y
+long 4 0
+long 10 0 B
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 4 0 B
+long 4 0
+long 120 0 RIGHT
+long 4 0
+long 70 0 RIGHT
+long 4 0
+long 4 0 B
+long 4 0
+long 25 0 RIGHT
+long 4 0
+long 120 0 RIGHT
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 25 0 LEFT
+long 4 0
+long 4 0 B
+long 4 0
+long 10 0 RIGHT+B
+long 4 0
+long 4 0 RIGHT
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 40 0 RIGHT+Y
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 25 0 RIGHT+B
+long 4 0
+long 10 0 LEFT
+long 4 0
+long 25 0 UP+Y
+long 4 0
+long 10 0 X
+long 4 0
+long 70 0 RIGHT+B
+long 4 0
+long 4 0 RIGHT
+long 4 0
+long 40 0 RIGHT
+long 4 0
+long 10 0 X
+long 4 0
+long 10 0 Y
+long 4 0
+long 120 0 RIGHT+B
+long 4 0
+long 10 0 X
+long 4 0
+long 10 0 B
+long 4 0
+long 70 0 RIGHT+B
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 10 0 Y
+long 4 0
+long 40 0 RIGHT
+long 4 0
+long 25 0 RIGHT
+long 4 0
+long 10 0 DOWN
+long 4 0
+long 25 0 RIGHT
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 10 0 Y
+long 4 0
+long 40 0 RIGHT+Y
+long 4 0
+long 10 0 RIGHT
+long 4 0
+long 4 0 RIGHT+Y
+long 4 0
+long 10 0 X
+long 4 0
+long 70 0 RIGHT+Y
+long 4 0
+long 120 0 RIGHT+Y
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 25 0 RIGHT
+long 4 0
+long 10 0 Y
+long 4 0
+long 40 0 RIGHT+Y
+long 4 0
+long 40 0 RIGHT
+long 4 0
+long 120 0 RIGHT+B
+long 4 0
+long 70 0 RIGHT+Y
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 40 0 UP+Y
+long 4 0
+long 4 0 RIGHT
+long 4 0
+long 10 0 B
+long 4 0
+long 10 0 B
+long 4 0
+long 25 0 RIGHT+B
+long 4 0
+long 10 0 Y
+long 4 0
+long 40 0 UP+Y
+long 4 0
+long 25 0 UP+Y
+long 4 0
+long 120 0 RIGHT+Y
+long 4 0
+long 70 0 LEFT
+long 4 0
+long 120 0 RIGHT
+long 4 0
+long 10 0 RIGHT
+long 4 0
+long 70 0 RIGHT
+long 4 0
+long 25 0 RIGHT+Y
+long 4 0
+long 25 0 RIGHT+B
+long 4 0
+long 25 0 RIGHT
+long 4 0
+long 10 0 B
+long 4 0
+long 10 0 B
+long 4 0
+long 120 0 DOWN
+long 4 0
+long 10 0 RIGHT+Y
+long 4 0
+long 4 0 RIGHT+B
+long 4 0
+long 40 0 RIGHT
+long 4 0
+long 10 0 B
+long 4 0
+long 25 0 RIGHT
+long 4 0
+long 10 0 B
+long 4 0
+long 40 0 RIGHT
+long 4 0
+long 70 0 RIGHT
+long 4 0
+long 4 0 SELECT
+long 4 0
+long 25 0 UP+Y
+counts 0 0

@@ -47,6 +47,22 @@ void screen2_game_lines(Screen2* s, int* y0, int* y1);
 /* map captures so far and their times (ms); false without a map core */
 bool screen2_map_stats(Screen2* s, int* count, double* avgMs, double* maxMs);
 
+/* what the second screen has done so far, for the log and the tests */
+typedef struct {
+	int changes;  /* the title, the map, the dimmed map, the menu: one to another */
+	int toTitle;  /* of those, back to the title */
+	int hudGaps;  /* no HUD rule for under 2 seconds, with a picture on the HUD's
+	               * lines of the game screen (not one that's off, loading) */
+	int hudGapFrames;
+	int captures[MAPCAP_RESULTS]; /* by MapResult */
+} Screen2Counts;
+void screen2_counts(Screen2* s, Screen2Counts* out);
+/* each change in the log, with why: at most a few at once (0), all (1) */
+void screen2_log(Screen2* s, bool all);
+/* for tests: a capture is handed over this many frames after it was asked
+ * for, no matter how fast this computer is (0: when it's done) */
+void screen2_set_delay(Screen2* s, int frames);
+
 /* the state was swapped under it (a save state was loaded) */
 void screen2_reset(Screen2* s);
 void screen2_forget_map(Screen2* s); /* the game starts over */

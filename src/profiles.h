@@ -79,6 +79,11 @@ typedef struct MapSpec {
 	/* one steady picture of a map with a blinking marker: the brightest of
 	 * this many frames (0: record animFrames instead) */
 	int brightestOf;
+	/* a part of the capture that's always the same on this screen, such as
+	 * its labels: which of its pixels are lit (red, green or blue at
+	 * least `bright`), as a checksum (the harness's `map` prints it). Any
+	 * other and it's another screen, not to be shown (w 0: not checked) */
+	struct { int x, y, w, h; uint8_t bright; uint32_t is[3]; } sign;
 	int refresh;               /* frames between captures in normal play */
 	/* layers the capture leaves out on lines [hideY0, hideY1): for a map
 	 * screen that has something of its own where the HUD strip is drawn
@@ -123,6 +128,10 @@ typedef struct {
 	/* hudMin counts only pixels at least this bright (their brightest colour,
 	 * 0-255): while the HUD fades out or in, the last whole one stays */
 	uint8_t hudBright;
+	/* a SPLIT_HUD stays off the game screen this many frames after its rule
+	 * stops matching (the second screen keeps the last whole one): for a
+	 * flag that drops for a frame now and then */
+	uint8_t hudHold;
 	/* no HUD for this many frames: the game is somewhere else (a title, a
 	 * briefing), so the second screen goes back to the title (0: never) */
 	int idleAfter;

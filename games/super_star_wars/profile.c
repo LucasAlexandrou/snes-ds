@@ -16,8 +16,12 @@ const Profile game_super_star_wars = {
 	.crc32 = { 0xACBCAE7C }, /* USA */
 	/* BG3 lines 7-30, and the character's face, always the first sprite; the
 	 * stage's title card is on BG3 too, from line 32, and stays */
+	/* $7E00BB counts up and down as parts of a frame nest: 3 in a stage, 2
+	 * for a few frames whenever it gets busy, rarely less for one; 0 on the
+	 * title, in the opening and at the game over (hudHold bridges those) */
+	.hudHold = 6,
 	.split = {
-		{ .when = { PROBE(0x7E00BB, 3) }, .kind = SPLIT_HUD, .layers = LAYER_BG3 | LAYER_OBJ, .y0 = 0, .y1 = 31,
+		{ .when = { { 0x7E00BB, 0x02, 0x02, false, 0 } }, .kind = SPLIT_HUD, .layers = LAYER_BG3 | LAYER_OBJ, .y0 = 0, .y1 = 31,
 		  .sprites = 1, .spriteMask = 0x3E, .spriteAttr = 0x3E },
 	},
 	.hudShowY0 = 0, .hudShowY1 = 31,

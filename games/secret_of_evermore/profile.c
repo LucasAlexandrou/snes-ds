@@ -23,8 +23,9 @@ const Profile game_secret_of_evermore = {
 	.crc32 = { 0xA5C0045E }, /* USA */
 	/* the health bars stay on the game screen: the charge of an attack is
 	 * read there while fighting */
-	/* the title and the name entry: none of the game's tables are set yet */
-	.home = { PROBE(0x7E08FA, 0), PROBE(0x7E092E, 0), PROBE(0x7E0934, 0), PROBE(0x7E0936, 0) },
+	/* the title: the menu's tables, filled once from the name entry on and
+	 * never emptied while playing, aren't there yet */
+	.home = { PROBE(0x7E0343, 0), PROBE(0x7E0347, 0), PROBE(0x7E0349, 0), PROBE(0x7E0435, 0) },
 	.map = {
 		.enabled = true,
 		/* Y opens the ring (25 frames later), B its first icon, "Player Status" */
@@ -35,6 +36,9 @@ const Profile game_secret_of_evermore = {
 		/* the ring doesn't open while someone talks or a scene plays */
 		.openWithin = 60, .settleMax = 60, .stableFrames = 4, .maxDiff = 20,
 		.minForeground = 20000, .bgColor = 0x000000,
+		/* its labels "HP:", "Level:", "Exp:", "Needed:". SCREEN is 3 in scenes
+		 * too, and their picture holds still while someone talks */
+		.sign = { 14, 36, 48, 44, 150, { 0x183DA60D } },
 		.refresh = 60,
 		.keep = true,
 	},

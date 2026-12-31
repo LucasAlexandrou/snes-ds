@@ -42,6 +42,13 @@
  *                              screen as the app does, and save both screens,
  *                              one over the other; `full` / `empty`: fail
  *                              unless the second screen has a map / has none
+ *   long N DELAY [BUTTONS]     run N frames with the second screen, a capture
+ *                              being handed over DELAY frames after it was asked
+ *                              for (as on a slower device); prints each change,
+ *                              and pictures of both screens at it (chg_*.png)
+ *   counts [MAXTITLE MAXGAPS]  what changed since the last counts; fail if it
+ *                              went back to the title, or the HUD to the game
+ *                              screen, more often
  *   hash                       CRC32s of the picture, the split picture, WRAM
  *   audio N [NAME]             run N frames recording the sound to NAME.wav,
  *                              printing each frame's loudness and the APU
@@ -178,6 +185,17 @@ static void write_png(const char* name) {
 	if (!stbi_write_png(p, w, h, 3, rgb, w * 3)) fail("can't write", p);
 	free(rgb);
 	printf("shot %s\n", p);
+}
+
+/* both screens, one over the other */
+static void write_both(const char* p) {
+	static uint8_t rgb[CORE_W * CORE_H * 2 * 3];
+	const uint32_t* pics[2] = { core_frame(core), screen2_picture(second) };
+	for (int i = 0; i < CORE_W * CORE_H * 2; i++) {
+		uint32_t v = pics[i / (CORE_W * CORE_H)][i % (CORE_W * CORE_H)];
+		rgb[i * 3] = v >> 16, rgb[i * 3 + 1] = v >> 8, rgb[i * 3 + 2] = v;
+	}
+	stbi_write_png(p, CORE_W, CORE_H * 2, 3, rgb, CORE_W * 3);
 }
 
 static void write_split(const char* name) {
@@ -452,7 +470,8 @@ static void command(char* line) {
 		free(st);
 		printf("map: %s, %d frames, %u game frames, %.0f ms\n", mapcap_result_name(r), img.frames,
 		       core_frame_count(hidden) - f0, ms);
-		static const char* codes[] = { "ok", "not_live", "no_map", "unsettled", "empty" };
+		static const char* codes[] = { "ok", "not_live", "no_map", "unsettled", "empty", "wrong" };
+		if (profile->map.sign.w && r >= MAPCAP_WRONG) printf("sign: 0x%08X\n", mapcap_sign(&profile->map, img.pixels[0]));
 		if (argv[2] && strcmp(argv[2], codes[r])) fail("map: expected", argv[2]);
 		for (int k = 0; k < img.frames; k++) {
 			char full[256], p[1024];
@@ -471,6 +490,52 @@ static void command(char* line) {
 				memcpy(sheetFrames[sheetCount++], img.pixels[k], sizeof(img.pixels[k]));
 			}
 		}
+	} else if (!strcmp(cmd, "long")) {
+		int n = (int)parse_num(argv[1]);
+		if (!second) second = screen2_new(profile, romData, romSize, true);
+		screen2_log(second, true);
+		screen2_set_delay(second, (int)parse_num(argv[2]));
+		core_set_pad(core, 0, parse_buttons(argv[3]));
+		static int pics;
+		for (int i = 0; i < n; i++) {
+			Screen2Counts a, b;
+			screen2_counts(second, &a);
+			screen2_before_frame(second, core);
+			core_run_frame(core);
+			check_watches();
+			screen2_after_frame(second, core);
+			screen2_counts(second, &b);
+			if (getenv("LIT")) { /* LIT=x0,x1,y0,y1: lit split pixels there, when they change by a third */
+				int x0, x1, y0, y1, n = 0;
+				static int last = -1;
+				sscanf(getenv("LIT"), "%d,%d,%d,%d", &x0, &x1, &y0, &y1);
+				const uint32_t* f = core_split_frame(core);
+				for (int y = y0; y < y1; y++) for (int x = x0; x < x1; x++) n += f[y * CORE_W + x] >> 24 != 0;
+				if (abs(n - last) * 3 > last) printf("lit %u: %d, was %d\n", core_frame_count(core), n, last), last = n;
+			}
+			if ((a.changes != b.changes || a.hudGaps != b.hudGaps || (getenv("CAPS") && a.captures[MAPCAP_OK] != b.captures[MAPCAP_OK])) && pics < 200) {
+				char p[1024], full[64];
+				snprintf(full, sizeof(full), "chg_%03d_%u", pics++, core_frame_count(core));
+				path(p, sizeof(p), full, ".png");
+				write_both(p);
+				fprintf(stderr, "  game frame %u -> %s\n", core_frame_count(core), full);
+			}
+		}
+		core_set_pad(core, 0, 0);
+		core_split_layers(core, 0, 0, 240);
+	} else if (!strcmp(cmd, "counts")) {
+		static Screen2Counts was;
+		Screen2Counts c;
+		if (!second) fail("counts without long", NULL);
+		screen2_counts(second, &c);
+		int title = c.toTitle - was.toTitle, gaps = c.hudGaps - was.hudGaps;
+		printf("counts: %d changes, %d to the title, HUD on the game screen %d times (%d frames); captures", c.changes - was.changes, title, gaps,
+		       c.hudGapFrames - was.hudGapFrames);
+		for (int i = 0; i < MAPCAP_RESULTS; i++) printf(" %s %d", mapcap_result_name(i), c.captures[i] - was.captures[i]);
+		printf("\n");
+		was = c;
+		if (argv[1] && title > parse_num(argv[1])) fail("back to the title too often", NULL);
+		if (argv[1] && argv[2] && gaps > parse_num(argv[2])) fail("HUD on the game screen too often", NULL);
 	} else if (!strcmp(cmd, "both")) {
 		int n = (int)parse_num(argv[1]);
 		const char* want = argv[3];
@@ -489,13 +554,7 @@ static void command(char* line) {
 		core_split_layers(core, 0, 0, 240);
 		char p[1024];
 		path(p, sizeof(p), argv[2], ".png");
-		static uint8_t rgb[CORE_W * CORE_H * 2 * 3];
-		const uint32_t* pics[2] = { core_frame(core), screen2_picture(second) };
-		for (int i = 0; i < CORE_W * CORE_H * 2; i++) {
-			uint32_t v = pics[i / (CORE_W * CORE_H)][i % (CORE_W * CORE_H)];
-			rgb[i * 3] = v >> 16, rgb[i * 3 + 1] = v >> 8, rgb[i * 3 + 2] = v;
-		}
-		stbi_write_png(p, CORE_W, CORE_H * 2, 3, rgb, CORE_W * 3);
+		write_both(p);
 		int caps = 0;
 		double avg = 0, max = 0;
 		screen2_map_stats(second, &caps, &avg, &max);

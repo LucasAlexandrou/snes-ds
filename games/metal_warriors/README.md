@@ -28,6 +28,7 @@
 
 ## Findings
 
+- A capture counts only if the label "MAP" is where it belongs (`sign` in the profile).
 - The window is on BG3 and scrolls with the mission: its left edge is at 101 minus `$0D58`, its top at 32 minus
   `$0D5A`. The cut follows it (`cutLessX`, `cutLessY`).
 - The marker's tile number changes with what is loaded, but it and the arrows are always the sprites of palette 6 at

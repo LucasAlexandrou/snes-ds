@@ -2,6 +2,7 @@
  * Changed in December 2026 from SNES-DS (github.com/lunasvalle02-design/SNES-DS). */
 #include "screen2.h"
 
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -12,6 +13,8 @@
 
 static void compose(Screen2* s);
 
+enum { SHOW_TITLE, SHOW_MAP, SHOW_DIM, SHOW_MENU };
+
 struct Screen2 {
 	const Profile* p;
 	bool splitOn;
@@ -21,9 +24,13 @@ struct Screen2 {
 	/* the map: the last good capture, dimmed when the game has none here */
 	MapImage* map;
 	bool haveMap, mapDim;
+	int noMaps; /* captures in a row that found none */
 	bool mapLate; /* the map being taken is of before a restart */
 	/* what the game screen gave up this frame */
 	const SplitRule* rule; /* in force for the frame that just ran */
+	const SplitRule* held; /* the last SPLIT_HUD, for hudHold more frames */
+	int holdLeft;
+	bool holding;          /* this frame ran with `held` */
 	uint32_t hud[CORE_W * CORE_H];
 	bool haveHud;
 	int hudY0, hudY1;
@@ -38,6 +45,15 @@ struct Screen2 {
 	uint32_t ticks;
 	int interval; /* the player's Map refresh, in 60ths of the profile's */
 	uint32_t picture[CORE_W * CORE_H];
+	/* the log */
+	Screen2Counts n;
+	int showing;      /* SHOW_* */
+	const char* why;  /* the last reason for a change */
+	int noRuleLit;    /* of them, those with a picture where the HUD was */
+	int noRule;       /* frames without a HUD rule, after one (-1: none yet) */
+	bool logOn, logAll;
+	int logRoom, logSkipped; /* lines that may still be written, those that weren't */
+	int delay;
 };
 
 Screen2* screen2_new(const Profile* p, const uint8_t* rom, size_t romSize, bool mapCapture) {
@@ -50,6 +66,9 @@ Screen2* screen2_new(const Profile* p, const uint8_t* rom, size_t romSize, bool 
 	s->map = calloc(1, sizeof(MapImage));
 	if (p && p->map.enabled && mapCapture) s->worker = mapworker_new(rom, romSize, &p->map);
 	s->sinceCapture = 1000000;
+	s->noRule = -1;
+	s->logRoom = 12;
+	s->why = "start";
 	return s;
 }
 
@@ -61,6 +80,8 @@ void screen2_free(Screen2* s) {
 }
 
 void screen2_reset(Screen2* s) {
+	s->noRule = -1;
+	s->held = NULL;
 	s->haveHud = false;
 	s->cropHold = 0;
 	s->menuUp = false;
@@ -72,6 +93,7 @@ void screen2_reset(Screen2* s) {
  * still being taken. */
 void screen2_forget_map(Screen2* s) {
 	s->haveMap = s->mapDim = false;
+	s->why = "the game starts over";
 	MapResult r;
 	s->mapLate = s->worker && mapworker_busy(s->worker);
 	if (s->worker && mapworker_poll(s->worker, &r, NULL)) s->mapLate = false;
@@ -97,6 +119,15 @@ void screen2_set_map(Screen2* s, bool on, const uint8_t* rom, size_t romSize) {
 
 void screen2_before_frame(Screen2* s, Core* game) {
 	s->rule = s->splitOn ? profile_split(s->p, game) : NULL;
+	s->holding = false;
+	if (s->rule) {
+		s->held = s->rule->kind == SPLIT_HUD ? s->rule : NULL;
+		s->holdLeft = s->p->hudHold;
+	} else if (s->splitOn && s->held && s->holdLeft > 0) {
+		s->holdLeft--;
+		s->rule = s->held;
+		s->holding = true;
+	}
 	core_split_layers(game, 0, 0, 240);
 	core_split_sprites(game, 0, 0, 0);
 	if (s->rule) {
@@ -156,6 +187,57 @@ static void compose(Screen2* s) {
 	}
 }
 
+/* a line in the log: a dozen at once, then one every 5 seconds */
+static void say(Screen2* s, const char* text) {
+	if (!s->logOn) return;
+	if (!s->logAll) {
+		if (s->logRoom <= 0) {
+			s->logSkipped++;
+			return;
+		}
+		s->logRoom--;
+	}
+	fprintf(stderr, "second screen: frame %u: %s", s->ticks, text);
+	if (s->logSkipped) fprintf(stderr, " (%d change(s) before it not listed)", s->logSkipped);
+	fputc('\n', stderr);
+	s->logSkipped = 0;
+}
+
+/* a picture on the lines [y0, y1): more than one pixel in 50 lit */
+static bool lit_lines(const uint32_t* f, int y0, int y1) {
+	int n = 0;
+	for (int i = y0 * CORE_W; i < y1 * CORE_W; i++) n += (f[i] & 0xF0F0F0) != 0;
+	return n * 50 > (y1 - y0) * CORE_W;
+}
+
+static void keep_count(Screen2* s, Core* game) {
+	static const char* const names[] = { "title", "map", "dimmed map", "menu" };
+	if (s->ticks % 300 == 0 && s->logRoom < 12) s->logRoom++;
+	int now = s->menuUp ? SHOW_MENU : !(s->haveMap && s->map->frames) ? SHOW_TITLE : s->mapDim ? SHOW_DIM : SHOW_MAP;
+	char line[160];
+	if (now != s->showing) {
+		snprintf(line, sizeof(line), "%s, was %s: %s", names[now], names[s->showing],
+		         now == SHOW_MENU ? "opened" : s->showing == SHOW_MENU ? "menu closed" : s->why);
+		say(s, line);
+		s->n.changes++;
+		s->n.toTitle += now == SHOW_TITLE;
+		s->showing = now;
+	}
+	if (!s->splitOn) s->noRule = -1;
+	else if (s->rule) {
+		if (s->noRule > 0 && s->noRule < 120 && s->noRuleLit) {
+			s->n.hudGaps++;
+			s->n.hudGapFrames += s->noRuleLit;
+			snprintf(line, sizeof(line), "HUD left on the game screen for %d frame(s)", s->noRuleLit);
+			say(s, line);
+		}
+		s->noRule = s->noRuleLit = 0;
+	} else if (s->noRule >= 0 && s->noRule < 120) {
+		s->noRule++;
+		s->noRuleLit += s->haveHud && lit_lines(core_frame(game), s->hudY0, s->hudY1);
+	}
+}
+
 void screen2_after_frame(Screen2* s, Core* game) {
 	s->ticks++;
 	const SplitRule* r = s->rule;
@@ -165,7 +247,7 @@ void screen2_after_frame(Screen2* s, Core* game) {
 	if (r && r->kind == SPLIT_HUD) s->cropHold = 30;
 	else if (r || !s->splitOn) s->cropHold = 0;
 	else if (s->cropHold > 0) s->cropHold--;
-	if (r) {
+	if (r && !s->holding) {
 		const uint32_t* f = core_split_frame(game);
 		if (r->kind == SPLIT_FULL) {
 			memcpy(s->menu, f, sizeof(s->menu));
@@ -193,9 +275,11 @@ no_hud:
 	else if (++s->noHud == (s->p ? s->p->idleAfter : 0) && s->noHud > 0) {
 		s->haveHud = s->haveMap = false;
 		s->roomChanged = true;
+		s->why = "no HUD for a while";
 	}
 	bool home = s->p && s->p->home[0].addr && probes_match(game, s->p->home);
 	if (home) {
+		if (s->haveMap) s->why = "not in play (home)";
 		s->haveMap = false;
 		s->roomChanged = true;
 	}
@@ -208,20 +292,36 @@ no_hud:
 	} else if (s->worker) {
 		schedule_capture(s, game);
 		MapResult res;
-		if (mapworker_poll(s->worker, &res, s->mapLate ? NULL : s->map)) {
+		bool due = !s->delay || s->sinceCapture >= (uint32_t) s->delay;
+		if (s->delay && due) mapworker_wait(s->worker);
+		if (due && mapworker_poll(s->worker, &res, s->mapLate ? NULL : s->map)) {
 			if (s->mapLate) res = MAPCAP_NO_MAP;
 			s->mapLate = false;
 			s->sinceCapture = 0; /* the next one counts from now */
+			s->n.captures[res]++;
+			s->why = mapcap_result_name(res);
 			if (res == MAPCAP_OK) {
 				s->haveMap = true;
 				s->mapDim = false;
+				s->noMaps = 0;
 			} else if (res == MAPCAP_NO_MAP && !s->p->map.keep) {
-				s->mapDim = true;
+				/* (once can be a door, a scene or a hit just then) */
+				if (++s->noMaps > 1) s->mapDim = true;
 			}
 		}
 	}
+	keep_count(s, game);
 	compose(s);
 }
+
+void screen2_counts(Screen2* s, Screen2Counts* out) { *out = s->n; }
+
+void screen2_log(Screen2* s, bool all) {
+	s->logOn = true;
+	s->logAll = all;
+}
+
+void screen2_set_delay(Screen2* s, int frames) { s->delay = frames; }
 
 const uint32_t* screen2_picture(Screen2* s) { return s->picture; }
 

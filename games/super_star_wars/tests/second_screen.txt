@@ -1,0 +1,19 @@
+# Super Star Wars: the HUD while playing, paused, dying, starting again, and at the game over
+load play
+hold RIGHT 100
+both 30 walking
+tap START
+wait 40
+both 30 paused
+tap START
+wait 30
+hold RIGHT 200
+hold RIGHT+B 60
+wait 400
+both 5 fading
+wait 200
+both 5 card
+wait 6000
+both 400 over
+expect 0xBB 00
+sheet s

@@ -98,7 +98,11 @@ void screen2_set_map(Screen2* s, bool on, const uint8_t* rom, size_t romSize) {
 void screen2_before_frame(Screen2* s, Core* game) {
 	s->rule = s->splitOn ? profile_split(s->p, game) : NULL;
 	core_split_layers(game, 0, 0, 240);
-	if (s->rule) core_split_layers(game, s->rule->layers, s->rule->y0, s->rule->y1);
+	core_split_sprites(game, 0, 0, 0);
+	if (s->rule) {
+		core_split_layers(game, s->rule->layers, s->rule->y0, s->rule->y1);
+		core_split_sprites(game, s->rule->sprites, s->rule->spriteMask, s->rule->spriteAttr);
+	}
 }
 
 static void schedule_capture(Screen2* s, Core* game) {
@@ -168,7 +172,10 @@ void screen2_after_frame(Screen2* s, Core* game) {
 			s->menuUp = true;
 		} else {
 			int lit = 0;
-			for (int i = 0; s->p->hudMin && i < CORE_W * CORE_H; i++) lit += f[i] >> 24 != 0;
+			for (int i = 0; s->p->hudMin && i < CORE_W * CORE_H; i++) {
+				uint8_t b = s->p->hudBright;
+				lit += f[i] >> 24 && (!b || (f[i] >> 16 & 255) >= b || (f[i] >> 8 & 255) >= b || (f[i] & 255) >= b);
+			}
 			if (lit < s->p->hudMin) {
 				s->cropHold = 0;
 				goto no_hud;

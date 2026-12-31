@@ -285,6 +285,7 @@ void ppu_runLine(Ppu* ppu, int line) {
   // called for lines 1-224/239
   // evaluate sprites
   memset(ppu->objPixelBuffer, 0, sizeof(ppu->objPixelBuffer));
+  ppu->objSplitHas = false; // snes-dual
   if(!ppu->forcedBlank) ppu_evaluateSprites(ppu, line - 1);
   // actual line
   if(ppu->mode == 7) ppu_calculateMode7Starts(ppu, line);
@@ -505,20 +506,33 @@ static void ppu_composeScreen(Ppu* ppu, bool sub, uint8_t hide, uint8_t* lay, ui
   }
 }
 
+// snes-dual: a sprite pixel of the split picture
+static uint32_t ppu_splitObjColor(Ppu* ppu, int x) {
+  uint16_t c = ppu->cgram[ppu->objSplitPixel[x]];
+  return 0xff000000 | (ppu->brightLine[c & 0x1f] << 16) | (ppu->brightLine[(c >> 5) & 0x1f] << 8) | ppu->brightLine[(c >> 10) & 0x1f];
+}
+
 // snes-ds: ppu_handlePixel for a whole (non hi-res, not blanked) line
 static void ppu_composeLineFast(Ppu* ppu, int y) {
   uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
+  bool objs = ppu->objSplitCount && (split & 0x10); // snes-dual: some of the sprites only
+  uint8_t rest = objs ? split & 0x0f : split;
   uint8_t mLay[256], mR[256], mG[256], mB[256];
   uint8_t sLay[256], sR[256], sG[256], sB[256];
   const uint8_t* bright = ppu->brightLine;
   if(split && y >= 1) {
-    ppu_composeScreen(ppu, false, ~split & 0x1f, mLay, mR, mG, mB);
+    ppu_composeScreen(ppu, false, ~rest & 0x1f, mLay, mR, mG, mB);
     uint32_t* out = &ppu->splitBuffer[(y - 1) * 256];
     for(int x = 0; x < 256; x++) {
       out[x] = mLay[x] == 5 ? 0 : 0xff000000 | (bright[mR[x]] << 16) | (bright[mG[x]] << 8) | bright[mB[x]];
     }
+    if(objs && ppu->objSplitHas && ppu->layer[4].mainScreenEnabled) {
+      for(int x = 0; x < 256; x++) {
+        if(ppu->objSplitPixel[x]) out[x] = ppu_splitObjColor(ppu, x);
+      }
+    }
   }
-  uint8_t hide = (y < 240 ? ppu->hideMask[y] : 0) | split;
+  uint8_t hide = (y < 240 ? ppu->hideMask[y] : 0) | rest;
   ppu_composeScreen(ppu, false, hide, mLay, mR, mG, mB);
   bool anyMath = false;
   for(int l = 0; l < 6; l++) anyMath |= ppu->mathEnabled[l];
@@ -792,18 +806,21 @@ static void ppu_handlePixel(Ppu* ppu, int x, int y) {
   int b = 0, b2 = 0;
   // snes-ds: the split picture first, then the main one without its layers
   uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
+  bool objs = ppu->objSplitCount && (split & 0x10); // snes-dual: some of the sprites only
+  uint8_t rest = objs ? split & 0x0f : split;
   if(split && y >= 1) {
     uint32_t px = 0;
     if(!ppu->forcedBlank) {
       int sr = 0, sg = 0, sb = 0;
-      ppu->curHide = ~split & 0x1f;
+      ppu->curHide = ~rest & 0x1f;
       if(ppu_getPixel(ppu, x, y, false, &sr, &sg, &sb) != 5) {
         px = 0xff000000 | (ppu->brightLine[sr] << 16) | (ppu->brightLine[sg] << 8) | ppu->brightLine[sb];
       }
+      if(objs && ppu->objSplitHas && ppu->objSplitPixel[x] && ppu->layer[4].mainScreenEnabled) px = ppu_splitObjColor(ppu, x);
     }
     ppu->splitBuffer[(y - 1) * 256 + x] = px;
   }
-  ppu->curHide = (y < 240 ? ppu->hideMask[y] : 0) | split;
+  ppu->curHide = (y < 240 ? ppu->hideMask[y] : 0) | rest;
   if(!ppu->forcedBlank) {
     int mainLayer = ppu_getPixel(ppu, x, y, false, &r, &g, &b);
     bool colorWindowState = ppu_win(ppu, 5, x);
@@ -1156,6 +1173,13 @@ static void ppu_evaluateSprites(Ppu* ppu, int line) {
       int tile9 = ppu->oam[index + 1] & 0x1ff; // snes-dual
       bool skip = ppu->objKeep && (tile9 < ppu->objKeepLo || tile9 > ppu->objKeepHi);
       if(((ppu->oam[index + 1] >> 8) & ppu->objKeepMask) != ppu->objKeepAttr) skip = true; // snes-dual
+      // snes-dual: one for the split picture?
+      bool toSplit = ppu->objSplitCount && line + 1 < 240 && (ppu->splitMask[line + 1] & 0x10) && (index >> 1) < ppu->objSplitCount &&
+        ((ppu->oam[index + 1] >> 8) & ppu->objSplitMask) == ppu->objSplitAttr;
+      if(toSplit && !ppu->objSplitHas) {
+        memset(ppu->objSplitPixel, 0, sizeof(ppu->objSplitPixel));
+        ppu->objSplitHas = true;
+      }
       if(ppu->oam[index + 1] & 0x8000) row = spriteSize - 1 - row;
       // fetch all tiles in x-range
       for(int col = 0; col < spriteSize; col += 8) {
@@ -1181,7 +1205,9 @@ static void ppu_evaluateSprites(Ppu* ppu, int line) {
             pixel |= ((plane2 >> (8 + shift)) & 1) << 3;
             // draw it in the buffer if there is a pixel here
             int screenCol = col + x + px;
-            if(pixel > 0 && screenCol >= 0 && screenCol < 256 && !skip) {
+            if(toSplit) {
+              if(pixel > 0 && screenCol >= 0 && screenCol < 256) ppu->objSplitPixel[screenCol] = 0x80 + 16 * palette + pixel;
+            } else if(pixel > 0 && screenCol >= 0 && screenCol < 256 && !skip) {
               ppu->objPixelBuffer[screenCol] = 0x80 + 16 * palette + pixel;
               ppu->objPriorityBuffer[screenCol] = (ppu->oam[index + 1] & 0x3000) >> 12;
             }

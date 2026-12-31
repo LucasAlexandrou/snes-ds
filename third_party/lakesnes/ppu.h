@@ -142,6 +142,14 @@ struct Ppu {
   uint16_t objKeepLo, objKeepHi;
   // and only sprites whose attributes (oam's 4th byte) & objKeepMask are objKeepAttr
   uint8_t objKeepMask, objKeepAttr;
+  // snes-dual: on the lines whose splitMask has sprites, only the first
+  // objSplitCount ones (0: all) whose attributes & objSplitMask are
+  // objSplitAttr go to splitBuffer, over its other layers; the rest stay in
+  // the picture. Those have a line buffer of their own, so nothing behind
+  // them is missing
+  uint8_t objSplitCount, objSplitMask, objSplitAttr;
+  bool objSplitHas; // the line has some
+  uint8_t objSplitPixel[256];
   // snes-ds: everything above is what drawing a line needs (copied for the
   // render thread); everything below is that drawing's own work
   uint8_t snapEnd;

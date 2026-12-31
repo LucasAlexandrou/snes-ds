@@ -1,0 +1,20 @@
+# Super Star Wars: from power-on through the opening to the Dune Sea, in control. Leaves in
+# OUTDIR:
+#   play     the start of the Dune Sea
+wait 900
+both 60 title empty
+expect 0xBB 00
+tap START
+wait 200
+tap START
+wait 200
+both 60 opening empty
+tap START
+wait 300
+tap START
+wait 300
+tap START
+wait 900
+both 60 play empty    # (no map: the HUD over the title)
+expect 0xBB 03
+save play

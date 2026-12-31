@@ -15,6 +15,8 @@ extern const Profile game_illusion_of_gaia;
 extern const Profile game_incantation;
 extern const Profile game_metal_warriors;
 extern const Profile game_secret_of_evermore;
+extern const Profile game_super_star_wars;
+extern const Profile game_super_turrican;
 
 const Profile* const games[] = {
 	&game_zelda_alttp,
@@ -27,5 +29,7 @@ const Profile* const games[] = {
 	&game_incantation,
 	&game_metal_warriors,
 	&game_secret_of_evermore,
+	&game_super_star_wars,
+	&game_super_turrican,
 	NULL,
 };

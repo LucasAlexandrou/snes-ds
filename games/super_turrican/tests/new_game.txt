@@ -1,0 +1,14 @@
+# Super Turrican: from power-on to stage 1-1, in control. Leaves in OUTDIR:
+#   play     the start of stage 1-1
+wait 900
+tap START
+wait 200
+both 60 title empty
+tap START
+wait 200
+tap START
+wait 400
+both 60 play empty    # (no map: the HUD over the title)
+expect 0x431C 04
+expect 0x431F 32
+save play

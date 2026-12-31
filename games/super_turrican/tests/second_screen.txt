@@ -1,0 +1,74 @@
+# Super Turrican: the HUD while playing, shooting, paused, dying and on the continue screen
+load play
+tap START
+wait 40
+both 30 paused
+tap START
+wait 40
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+both 5 run1
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+both 5 run4
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+both 5 run7
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+both 5 run10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+hold RIGHT+Y 60
+hold RIGHT+B 40
+hold RIGHT+Y 40
+hold LEFT+Y 10
+wait 900
+both 200 continue
+sheet s

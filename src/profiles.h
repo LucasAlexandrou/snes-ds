@@ -49,6 +49,10 @@ typedef struct {
 	SplitKind kind;
 	uint8_t layers; /* LAYER_* */
 	int y0, y1;     /* picture lines */
+	/* of the sprites (LAYER_OBJ), only the first this many (0: all) whose
+	 * attributes (vhoopppN) & spriteMask are spriteAttr: a HUD made of
+	 * sprites, among the game's own */
+	uint8_t sprites, spriteMask, spriteAttr;
 } SplitRule;
 
 #define SPLITS 4
@@ -116,6 +120,9 @@ typedef struct {
 	int hudShowY0, hudShowY1;
 	/* a SPLIT_HUD with fewer pixels than this isn't up (0: always is) */
 	int hudMin;
+	/* hudMin counts only pixels at least this bright (their brightest colour,
+	 * 0-255): while the HUD fades out or in, the last whole one stays */
+	uint8_t hudBright;
 	/* no HUD for this many frames: the game is somewhere else (a title, a
 	 * briefing), so the second screen goes back to the title (0: never) */
 	int idleAfter;

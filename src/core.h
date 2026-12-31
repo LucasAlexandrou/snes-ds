@@ -86,6 +86,9 @@ void core_keep_sprites(Core* c, int lo, int hi);
 /* and of those only the ones whose attribute byte (vhoopppN) & mask is attr;
  * mask 0: all */
 void core_keep_sprite_attr(Core* c, uint8_t mask, uint8_t attr);
+/* of a split's sprites (LAYER_OBJ) only the first `count` (0: all) whose
+ * attribute byte & mask is attr; the others stay in the picture */
+void core_split_sprites(Core* c, uint8_t count, uint8_t mask, uint8_t attr);
 
 /* save states in memory; size from core_state_size */
 size_t core_state_size(Core* c);

@@ -172,227 +172,229 @@ static const char* const lang_de_f167[] = { "Spiele werden geladen..." };
 static const char* const lang_de_f168[] = { "Erfolge werden geladen..." };
 static const char* const lang_de_f169[] = { "Aussehen" };
 static const char* const lang_de_f170[] = { "Basiert auf" };
-static const char* const lang_de_f171[] = { "Tasten zuweisen" };
-static const char* const lang_de_f172[] = { "Aktualisierung der Karte" };
-static const char* const lang_de_f173[] = { "Skalierung des zweiten Bildschirms" };
-static const char* const lang_de_f174[] = { "M\303\244r" };
-static const char* const lang_de_f175[] = { "Seitenverh\303\244ltnisse angleichen" };
-static const char* const lang_de_f176[] = { "Bildwiederholrate angleichen" };
-static const char* const lang_de_f177[] = { "Gr\303\266\303\237en und Formen angleichen" };
-static const char* const lang_de_f178[] = { "Max.: volle Geschwindigkeit, ein w\303\244rmeres Ger\303\244t und k\303\274rzere Akkulaufzeit." };
-static const char* const lang_de_f179[] = { "Auf Maximum setzen" };
-static const char* const lang_de_f180[] = { "Mai" };
-static const char* const lang_de_f181[] = { "Mittel" };
-static const char* const lang_de_f182[] = { "Mittel (15 pro Sekunde)" };
-static const char* const lang_de_f183[] = { "Men\303\274" };
-static const char* const lang_de_f184[] = { "Pausenmen\303\274 im Spiel" };
-static const char* const lang_de_f185[] = { "W\303\244hlen" };
-static const char* const lang_de_f186[] = { "W\303\244hlen, \303\244ndern" };
-static const char* const lang_de_f187[] = { "Beim Vorspulen stumm" };
-static const char* const lang_de_f188[] = { "Namen" };
-static const char* const lang_de_f189[] = { "Keine Erfolge f\303\274r diese ROM (MD5 %s)" };
-static const char* const lang_de_f190[] = { "Kein Spiel hat eigene Einstellungen." };
-static const char* const lang_de_f191[] = { "Kein Ton, w\303\244hrend das Spiel vorgespult wird." };
-static const char* const lang_de_f192[] = { "Keine" };
-static const char* const lang_de_f193[] = { "Noch keiner" };
-static const char* const lang_de_f194[] = { "Nicht f\303\274r dieses Spiel" };
-static const char* const lang_de_f195[] = { "Noch nicht gespielt: Danach erscheint hier ein Bild." };
-static const char* const lang_de_f196[] = { "Nichts" };
-static const char* const lang_de_f197[] = { "Nichts zugewiesen" };
-static const char* const lang_de_f198[] = { "In Platz %d ist noch nichts gespeichert" };
-static const char* const lang_de_f199[] = { "Nov" };
-static const char* const lang_de_f200[] = { "Okt" };
-static const char* const lang_de_f201[] = { "Aus" };
-static const char* const lang_de_f202[] = { "Aus, solange ein Patch aktiv ist" };
-static const char* const lang_de_f203[] = { "Aus. Starte BananaOS neu (Einstellungen > System), damit sein Men\303\274 es verwendet." };
-static const char* const lang_de_f204[] = { "Aus: Der linke Stick tut in Spielen nichts." };
-static const char* const lang_de_f205[] = { "Offline" };
-static const char* const lang_de_f206[] = { "An" };
-static const char* const lang_de_f207[] = { "An. Starte BananaOS neu (Einstellungen > System), damit sein Men\303\274 es verwendet." };
-static const char* const lang_de_f208[] = { "Ein Display" };
-static const char* const lang_de_f209[] = { "Ein Bildschirm" };
-static const char* const lang_de_f210[] = { "Nur wenn sich deine beiden Bildschirme in der Form unterscheiden. Experimentell." };
-static const char* const lang_de_f211[] = { "\303\226ffnen" };
-static const char* const lang_de_f212[] = { "Schnellmen\303\274 \303\266ffnen" };
-static const char* const lang_de_f213[] = { "PM" };
-static const char* const lang_de_f214[] = { "Seite" };
-static const char* const lang_de_f215[] = { "Musterst\303\244rke" };
-static const char* const lang_de_f216[] = { "Pausiert" };
-static const char* const lang_de_f217[] = { "Leistung" };
-static const char* const lang_de_f218[] = { "Skalierung des Spielbildschirms" };
-static const char* const lang_de_f219[] = { "Bilder in der Mitte ihrer Bildschirme oder dicht beieinander." };
-static const char* const lang_de_f220[] = { "Anheften" };
-static const char* const lang_de_f221[] = { "Fest" };
-static const char* const lang_de_f222[] = { "Angeheftet: Die Leiste bleibt oben." };
-static const char* const lang_de_f223[] = { "Schlicht" };
-static const char* const lang_de_f224[] = { "Spielen" };
-static const char* const lang_de_f225[] = { "Dieses Mal ohne Erfolge spielen" };
-static const char* const lang_de_f226[] = { "Dr\303\274cke %s" };
-static const char* const lang_de_f227[] = { "Dr\303\274cke Zur\303\274ck, um abzuschlie\303\237en; die bisher belegten Tasten bleiben erhalten" };
-static const char* const lang_de_f228[] = { "Dr\303\274cke eine Taste" };
-static const char* const lang_de_f229[] = { "Einmal dr\303\274cken zum Starten, noch einmal zum Stoppen" };
-static const char* const lang_de_f230[] = { "Lila" };
-static const char* const lang_de_f231[] = { "Bewege den Stick: Tasten z\303\244hlen hier nicht." };
+static const char* const lang_de_f171[] = { "Karte" };
+static const char* const lang_de_f172[] = { "Tasten zuweisen" };
+static const char* const lang_de_f173[] = { "Aktualisierung der Karte" };
+static const char* const lang_de_f174[] = { "Skalierung des zweiten Bildschirms" };
+static const char* const lang_de_f175[] = { "M\303\244r" };
+static const char* const lang_de_f176[] = { "Seitenverh\303\244ltnisse angleichen" };
+static const char* const lang_de_f177[] = { "Bildwiederholrate angleichen" };
+static const char* const lang_de_f178[] = { "Gr\303\266\303\237en und Formen angleichen" };
+static const char* const lang_de_f179[] = { "Max.: volle Geschwindigkeit, ein w\303\244rmeres Ger\303\244t und k\303\274rzere Akkulaufzeit." };
+static const char* const lang_de_f180[] = { "Auf Maximum setzen" };
+static const char* const lang_de_f181[] = { "Mai" };
+static const char* const lang_de_f182[] = { "Mittel" };
+static const char* const lang_de_f183[] = { "Mittel (15 pro Sekunde)" };
+static const char* const lang_de_f184[] = { "Men\303\274" };
+static const char* const lang_de_f185[] = { "Pausenmen\303\274 im Spiel" };
+static const char* const lang_de_f186[] = { "W\303\244hlen" };
+static const char* const lang_de_f187[] = { "W\303\244hlen, \303\244ndern" };
+static const char* const lang_de_f188[] = { "Beim Vorspulen stumm" };
+static const char* const lang_de_f189[] = { "Namen" };
+static const char* const lang_de_f190[] = { "Keine Erfolge f\303\274r diese ROM (MD5 %s)" };
+static const char* const lang_de_f191[] = { "Kein Spiel hat eigene Einstellungen." };
+static const char* const lang_de_f192[] = { "Kein Ton, w\303\244hrend das Spiel vorgespult wird." };
+static const char* const lang_de_f193[] = { "Keine" };
+static const char* const lang_de_f194[] = { "Noch keiner" };
+static const char* const lang_de_f195[] = { "Nicht f\303\274r dieses Spiel" };
+static const char* const lang_de_f196[] = { "Noch nicht gespielt: Danach erscheint hier ein Bild." };
+static const char* const lang_de_f197[] = { "Nichts" };
+static const char* const lang_de_f198[] = { "Nichts zugewiesen" };
+static const char* const lang_de_f199[] = { "In Platz %d ist noch nichts gespeichert" };
+static const char* const lang_de_f200[] = { "Nov" };
+static const char* const lang_de_f201[] = { "Okt" };
+static const char* const lang_de_f202[] = { "Aus" };
+static const char* const lang_de_f203[] = { "Aus, solange ein Patch aktiv ist" };
+static const char* const lang_de_f204[] = { "Aus. Starte BananaOS neu (Einstellungen > System), damit sein Men\303\274 es verwendet." };
+static const char* const lang_de_f205[] = { "Aus: Der linke Stick tut in Spielen nichts." };
+static const char* const lang_de_f206[] = { "Offline" };
+static const char* const lang_de_f207[] = { "An" };
+static const char* const lang_de_f208[] = { "An. Starte BananaOS neu (Einstellungen > System), damit sein Men\303\274 es verwendet." };
+static const char* const lang_de_f209[] = { "Ein Display" };
+static const char* const lang_de_f210[] = { "Ein Bildschirm" };
+static const char* const lang_de_f211[] = { "Nur wenn sich deine beiden Bildschirme in der Form unterscheiden. Experimentell." };
+static const char* const lang_de_f212[] = { "\303\226ffnen" };
+static const char* const lang_de_f213[] = { "Schnellmen\303\274 \303\266ffnen" };
+static const char* const lang_de_f214[] = { "PM" };
+static const char* const lang_de_f215[] = { "Seite" };
+static const char* const lang_de_f216[] = { "Musterst\303\244rke" };
+static const char* const lang_de_f217[] = { "Pausiert" };
+static const char* const lang_de_f218[] = { "Leistung" };
+static const char* const lang_de_f219[] = { "Skalierung des Spielbildschirms" };
+static const char* const lang_de_f220[] = { "Bilder in der Mitte ihrer Bildschirme oder dicht beieinander." };
+static const char* const lang_de_f221[] = { "Anheften" };
+static const char* const lang_de_f222[] = { "Fest" };
+static const char* const lang_de_f223[] = { "Angeheftet: Die Leiste bleibt oben." };
+static const char* const lang_de_f224[] = { "Schlicht" };
+static const char* const lang_de_f225[] = { "Spielen" };
+static const char* const lang_de_f226[] = { "Dieses Mal ohne Erfolge spielen" };
+static const char* const lang_de_f227[] = { "Dr\303\274cke %s" };
+static const char* const lang_de_f228[] = { "Dr\303\274cke Zur\303\274ck, um abzuschlie\303\237en; die bisher belegten Tasten bleiben erhalten" };
+static const char* const lang_de_f229[] = { "Dr\303\274cke eine Taste" };
+static const char* const lang_de_f230[] = { "Einmal dr\303\274cken zum Starten, noch einmal zum Stoppen" };
+static const char* const lang_de_f231[] = { "Lila" };
 static const char* const lang_de_f232[] = { "Bewege den Stick: Tasten z\303\244hlen hier nicht." };
-static const char* const lang_de_f233[] = { "Hinweis zur Schnellleiste" };
-static const char* const lang_de_f234[] = { "Schnell laden" };
-static const char* const lang_de_f235[] = { "Schnell speichern" };
-static const char* const lang_de_f236[] = { "Beenden" };
-static const char* const lang_de_f237[] = { "Spiel beenden" };
-static const char* const lang_de_f238[] = { "Beenden?" };
-static const char* const lang_de_f239[] = { "R-Taste" };
-static const char* const lang_de_f240[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
-static const char* const lang_de_f241[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
-static const char* const lang_de_f242[] = { "Erh\303\266he es, wenn der Ton knackt." };
-static const char* const lang_de_f243[] = { "Platz %u von %u \302\267 deine Punkte %s \302\267 Bestwert %s" };
-static const char* const lang_de_f244[] = { "Zuletzt gespielt" };
-static const char* const lang_de_f245[] = { "Zur\303\274cksetzen" };
-static const char* const lang_de_f246[] = { "K\303\274rzel zur\303\274cksetzen" };
-static const char* const lang_de_f247[] = { "Einstellungen zur\303\274cksetzen" };
-static const char* const lang_de_f248[] = { "Neustart" };
-static const char* const lang_de_f249[] = { "Neu starten?" };
-static const char* const lang_de_f250[] = { "Fortsetzen" };
-static const char* const lang_de_f251[] = { "Fortgesetzt. Tippe oder dr\303\274cke HOME f\303\274r das Men\303\274" };
-static const char* const lang_de_f252[] = { "RetroAchievements konnte nicht gestartet werden" };
-static const char* const lang_de_f253[] = { "RetroAchievements erlaubt keine gepatchten Spiele" };
-static const char* const lang_de_f254[] = { "RetroAchievements ist aus" };
-static const char* const lang_de_f255[] = { "Zur\303\274ckspulen" };
-static const char* const lang_de_f256[] = { "Zur\303\274ckspulen (halten)" };
-static const char* const lang_de_f257[] = { "Zur\303\274ck-/Vorspul-Anzeigen auf dem Bildschirm" };
-static const char* const lang_de_f258[] = { "Zur\303\274ckspulen ist in den Einstellungen aus." };
-static const char* const lang_de_f259[] = { "L\303\244nge des Zur\303\274ckspulens" };
-static const char* const lang_de_f260[] = { "Zur\303\274ckspulen an/aus" };
-static const char* const lang_de_f261[] = { "Zur\303\274ckspulen..." };
-static const char* const lang_de_f262[] = { "Rechts" };
-static const char* const lang_de_f263[] = { "L\303\244uft mit der Rate des Displays: kein kleines regelm\303\244\303\237iges Ruckeln." };
-static const char* const lang_de_f264[] = { "Wie alle Spiele" };
-static const char* const lang_de_f265[] = { "Speichern" };
-static const char* const lang_de_f266[] = { "Speichern fehlgeschlagen" };
-static const char* const lang_de_f267[] = { "Speichern fehlgeschlagen." };
-static const char* const lang_de_f268[] = { "Beim Beenden speichern" };
-static const char* const lang_de_f269[] = { "Punkte: %s" };
-static const char* const lang_de_f270[] = { "Bildschirmplatzierung" };
-static const char* const lang_de_f271[] = { "Bildschirmformen" };
-static const char* const lang_de_f272[] = { "Bildschirme" };
-static const char* const lang_de_f273[] = { "Screenshot fehlgeschlagen" };
-static const char* const lang_de_f274[] = { "Screenshot gespeichert" };
-static const char* const lang_de_f275[] = { "Bl\303\244ttern" };
-static const char* const lang_de_f276[] = { "Zweiter Bildschirm" };
-static const char* const lang_de_f277[] = { "Gr\303\266\303\237e des zweiten Bildschirms" };
-static const char* const lang_de_f278[] = { "Select" };
-static const char* const lang_de_f279[] = { "Select oder Start erreichen das Spiel weiterhin, wenn sie einzeln getippt werden, und L3 \303\266ffnet weiterhin das Schnellmen\303\274" };
-static const char* const lang_de_f280[] = { "Sep" };
-static const char* const lang_de_f281[] = { "Setzen" };
-static const char* const lang_de_f282[] = { "Vorerst gesetzt, aber %s konnte nicht geschrieben werden." };
-static const char* const lang_de_f283[] = { "Legt die Kurzbefehle fest: die Hotkey-Taste zusammen mit einer anderen gehalten." };
-static const char* const lang_de_f284[] = { "Legt fest, was jede Taste dieses Ger\303\244ts tut." };
-static const char* const lang_de_f285[] = { "Einstellungen" };
-static const char* const lang_de_f286[] = { "Die Einstellungen sind wieder auf Standard." };
-static const char* const lang_de_f287[] = { "Shader" };
-static const char* const lang_de_f288[] = { "Scharf" };
-static const char* const lang_de_f289[] = { "K\303\274rzer kann den Ton auf einem langsamen Ger\303\244t knacken lassen." };
-static const char* const lang_de_f290[] = { "FPS anzeigen" };
-static const char* const lang_de_f291[] = { "ROM-Pfad anzeigen" };
-static const char* const lang_de_f292[] = { "Nebeneinander" };
-static const char* const lang_de_f293[] = { "Anmeldung fehlgeschlagen" };
-static const char* const lang_de_f294[] = { "Gr\303\266\303\237e %d" };
-static const char* const lang_de_f295[] = { "Wird in %d s \303\274bersprungen, wenn nichts gedr\303\274ckt wird" };
-static const char* const lang_de_f296[] = { "Platz %d" };
-static const char* const lang_de_f297[] = { "Platz %d geladen" };
-static const char* const lang_de_f298[] = { "Platz %d: Leer" };
-static const char* const lang_de_f299[] = { "Langsam (10 pro Sekunde)" };
-static const char* const lang_de_f300[] = { "Klein" };
-static const char* const lang_de_f301[] = { "Weicher, ein Bild mehr Eingabeverz\303\266gerung." };
-static const char* const lang_de_f302[] = { "Einige Dateien konnten nicht verschoben werden, sie liegen noch in %s" };
-static const char* const lang_de_f303[] = { "Sortieren" };
-static const char* const lang_de_f304[] = { "Tonverz\303\266gerung" };
-static const char* const lang_de_f305[] = { "Geschwindigkeit" };
-static const char* const lang_de_f306[] = { "Geschwindigkeit und Ton" };
-static const char* const lang_de_f307[] = { "Quadratische Pixel" };
-static const char* const lang_de_f308[] = { "\303\234bereinander" };
-static const char* const lang_de_f309[] = { "Start" };
-static const char* const lang_de_f310[] = { "Aus BananaOS-Liste starten" };
-static const char* const lang_de_f311[] = { "Beim Start eines Spiels geht es dort weiter, wo du es beendet hast." };
-static const char* const lang_de_f312[] = { "Spielstand geladen." };
-static const char* const lang_de_f313[] = { "Spielstand in Platz %d gespeichert" };
-static const char* const lang_de_f314[] = { "Spielstand gespeichert." };
-static const char* const lang_de_f315[] = { "Strecken" };
-static const char* const lang_de_f316[] = { "Bildschirme tauschen" };
-static const char* const lang_de_f317[] = { "Nach oben wischen f\303\274r das Schnellmen\303\274" };
-static const char* const lang_de_f318[] = { "System" };
-static const char* const lang_de_f319[] = { "System: %s" };
-static const char* const lang_de_f320[] = { "Reiter" };
-static const char* const lang_de_f321[] = { "Tags im Dateinamen einer ROM, wie (USA) oder (En,Fr,De)." };
-static const char* const lang_de_f322[] = { "Aufnehmen" };
-static const char* const lang_de_f323[] = { "Screenshot aufnehmen" };
-static const char* const lang_de_f324[] = { "Nochmal tippen" };
-static const char* const lang_de_f325[] = { "Tippe erneut, um SNES DS zu beenden." };
-static const char* const lang_de_f326[] = { "Tippe auf den Bildschirm oder dr\303\274cke HOME f\303\274r das Men\303\274" };
-static const char* const lang_de_f327[] = { "Tippen, um keine zuzuweisen" };
-static const char* const lang_de_f328[] = { "Tippen, um eine Taste zu \303\274berspringen, die dieses Ger\303\244t nicht hat" };
-static const char* const lang_de_f329[] = { "Diese ist bereits %s. Dr\303\274cke eine andere oder tippe zum \303\234berspringen." };
-static const char* const lang_de_f330[] = { "Das ist eine Tastaturtaste, hier werden aber die Tasten eines Controllers belegt. Tippe zum \303\234berspringen." };
-static const char* const lang_de_f331[] = { "Das ist die Hotkey-Taste: Dr\303\274cke eine andere" };
-static const char* const lang_de_f332[] = { "Spielstand des Spiels" };
-static const char* const lang_de_f333[] = { "Die Hotkey-Taste kann %s, Select, Start, L3 oder R3 sein" };
-static const char* const lang_de_f334[] = { "Dieses Spiel" };
-static const char* const lang_de_f335[] = { "Dieses Spiel weicht ab" };
-static const char* const lang_de_f336[] = { "Dieses Spiel hat noch keine Erfolge" };
-static const char* const lang_de_f337[] = { "Ausgew\303\244hlten Shader umschalten" };
-static const char* const lang_de_f338[] = { "Helligkeit des oberen Bildschirms" };
-static const char* const lang_de_f339[] = { "Bildschirm tippen oder HOME-Taste" };
-static const char* const lang_de_f340[] = { "Turbo A" };
-static const char* const lang_de_f341[] = { "Turbo B" };
-static const char* const lang_de_f342[] = { "Turbo-Geschwindigkeit" };
-static const char* const lang_de_f343[] = { "Zweiten Bildschirm umschalten" };
-static const char* const lang_de_f344[] = { "Unbekannte Version dieses Spiels" };
-static const char* const lang_de_f345[] = { "Freigeschaltet" };
-static const char* const lang_de_f346[] = { "Freischaltungen gesendet" };
-static const char* const lang_de_f347[] = { "Freischaltungen werden gesendet, sobald die Verbindung wieder da ist" };
-static const char* const lang_de_f348[] = { "Gel\303\266st: Die Leiste verschwindet nach 5 Sekunden." };
-static const char* const lang_de_f349[] = { "Ungespeichertes geht verloren" };
-static const char* const lang_de_f350[] = { "Oben" };
-static const char* const lang_de_f351[] = { "Das System entscheiden lassen" };
-static const char* const lang_de_f352[] = { "Version" };
-static const char* const lang_de_f353[] = { "Lautst\303\244rke %d%%" };
-static const char* const lang_de_f354[] = { "Was Steuerkreuz unten dem Spiel gibt." };
-static const char* const lang_de_f355[] = { "Was Steuerkreuz links dem Spiel gibt." };
-static const char* const lang_de_f356[] = { "Was Steuerkreuz rechts dem Spiel gibt." };
-static const char* const lang_de_f357[] = { "Was Steuerkreuz oben dem Spiel gibt." };
-static const char* const lang_de_f358[] = { "Was dieses Men\303\274 w\303\244hrend eines Spiels \303\266ffnet. Nur HOME-Taste: Eine Ber\303\274hrung des Bildschirms pausiert das Spiel nicht." };
-static const char* const lang_de_f359[] = { "Was die L-Schultertaste dem Spiel gibt." };
-static const char* const lang_de_f360[] = { "Was die R-Schultertaste dem Spiel gibt." };
-static const char* const lang_de_f361[] = { "Was die untere Taste dem Spiel gibt." };
-static const char* const lang_de_f362[] = { "Was die linke Taste dem Spiel gibt." };
-static const char* const lang_de_f363[] = { "Was die rechte Taste dem Spiel gibt." };
-static const char* const lang_de_f364[] = { "Was die obere Taste dem Spiel gibt." };
-static const char* const lang_de_f365[] = { "Auf welchem Bildschirm das Spiel l\303\244uft." };
-static const char* const lang_de_f366[] = { "Nur unterst\303\274tzte Spiele" };
-static const char* const lang_de_f367[] = { "Mit beiden Bildschirmen auf einem Display: wie viel davon der zweite Bildschirm bekommt." };
-static const char* const lang_de_f368[] = { "Mit einem Display: das Spiel allein (zum zweiten Bildschirm wechseln) oder beide Bildschirme darauf." };
-static const char* const lang_de_f369[] = { "Mit Tags, wie (USA)" };
-static const char* const lang_de_f370[] = { "X-Taste (oben)" };
-static const char* const lang_de_f371[] = { "Y-Taste (links)" };
-static const char* const lang_de_f372[] = { "Ja" };
-static const char* const lang_de_f373[] = { "Du kannst sie sp\303\244ter unter Einstellungen > System \303\244ndern." };
-static const char* const lang_de_f374[] = { "Dein Stand wird gesichert" };
-static const char* const lang_de_f375[] = { "maschinell \303\274bersetzt" };
-static const char* const lang_de_f376[] = { "aus" };
-static const char* const lang_de_f377[] = { "Punkt" };
-static const char* const lang_de_f378[] = { "Punkte" };
-static const char* const lang_de_f379[] = { "dr\303\274cke den linken Stick" };
-static const char* const lang_de_f380[] = { "dr\303\274cke den rechten Stick" };
-static const char* const lang_de_f381[] = { "schiebe den linken Stick nach links" };
-static const char* const lang_de_f382[] = { "schiebe den linken Stick nach oben" };
-static const char* const lang_de_f383[] = { "die untere Taste" };
-static const char* const lang_de_f384[] = { "die Taste, die das Men\303\274 von SNES DS \303\266ffnet (Home, Menu oder Function)" };
-static const char* const lang_de_f385[] = { "die linke Taste" };
-static const char* const lang_de_f386[] = { "die linke Schultertaste" };
-static const char* const lang_de_f387[] = { "die rechte Taste" };
-static const char* const lang_de_f388[] = { "die rechte Schultertaste" };
-static const char* const lang_de_f389[] = { "die zweite linke Schultertaste" };
-static const char* const lang_de_f390[] = { "die zweite rechte Schultertaste" };
-static const char* const lang_de_f391[] = { "die obere Taste" };
+static const char* const lang_de_f233[] = { "Bewege den Stick: Tasten z\303\244hlen hier nicht." };
+static const char* const lang_de_f234[] = { "Hinweis zur Schnellleiste" };
+static const char* const lang_de_f235[] = { "Schnell laden" };
+static const char* const lang_de_f236[] = { "Schnell speichern" };
+static const char* const lang_de_f237[] = { "Beenden" };
+static const char* const lang_de_f238[] = { "Spiel beenden" };
+static const char* const lang_de_f239[] = { "Beenden?" };
+static const char* const lang_de_f240[] = { "R-Taste" };
+static const char* const lang_de_f241[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
+static const char* const lang_de_f242[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
+static const char* const lang_de_f243[] = { "Erh\303\266he es, wenn der Ton knackt." };
+static const char* const lang_de_f244[] = { "Platz %u von %u \302\267 deine Punkte %s \302\267 Bestwert %s" };
+static const char* const lang_de_f245[] = { "Zuletzt gespielt" };
+static const char* const lang_de_f246[] = { "Zur\303\274cksetzen" };
+static const char* const lang_de_f247[] = { "K\303\274rzel zur\303\274cksetzen" };
+static const char* const lang_de_f248[] = { "Einstellungen zur\303\274cksetzen" };
+static const char* const lang_de_f249[] = { "Neustart" };
+static const char* const lang_de_f250[] = { "Neu starten?" };
+static const char* const lang_de_f251[] = { "Fortsetzen" };
+static const char* const lang_de_f252[] = { "Fortgesetzt. Tippe oder dr\303\274cke HOME f\303\274r das Men\303\274" };
+static const char* const lang_de_f253[] = { "RetroAchievements konnte nicht gestartet werden" };
+static const char* const lang_de_f254[] = { "RetroAchievements erlaubt keine gepatchten Spiele" };
+static const char* const lang_de_f255[] = { "RetroAchievements ist aus" };
+static const char* const lang_de_f256[] = { "Zur\303\274ckspulen" };
+static const char* const lang_de_f257[] = { "Zur\303\274ckspulen (halten)" };
+static const char* const lang_de_f258[] = { "Zur\303\274ck-/Vorspul-Anzeigen auf dem Bildschirm" };
+static const char* const lang_de_f259[] = { "Zur\303\274ckspulen ist in den Einstellungen aus." };
+static const char* const lang_de_f260[] = { "L\303\244nge des Zur\303\274ckspulens" };
+static const char* const lang_de_f261[] = { "Zur\303\274ckspulen an/aus" };
+static const char* const lang_de_f262[] = { "Zur\303\274ckspulen..." };
+static const char* const lang_de_f263[] = { "Rechts" };
+static const char* const lang_de_f264[] = { "L\303\244uft mit der Rate des Displays: kein kleines regelm\303\244\303\237iges Ruckeln." };
+static const char* const lang_de_f265[] = { "Wie alle Spiele" };
+static const char* const lang_de_f266[] = { "Speichern" };
+static const char* const lang_de_f267[] = { "Speichern fehlgeschlagen" };
+static const char* const lang_de_f268[] = { "Speichern fehlgeschlagen." };
+static const char* const lang_de_f269[] = { "Beim Beenden speichern" };
+static const char* const lang_de_f270[] = { "Punkte: %s" };
+static const char* const lang_de_f271[] = { "Bildschirmplatzierung" };
+static const char* const lang_de_f272[] = { "Bildschirmformen" };
+static const char* const lang_de_f273[] = { "Bildschirme" };
+static const char* const lang_de_f274[] = { "Screenshot fehlgeschlagen" };
+static const char* const lang_de_f275[] = { "Screenshot gespeichert" };
+static const char* const lang_de_f276[] = { "Bl\303\244ttern" };
+static const char* const lang_de_f277[] = { "Zweiter Bildschirm" };
+static const char* const lang_de_f278[] = { "Gr\303\266\303\237e des zweiten Bildschirms" };
+static const char* const lang_de_f279[] = { "Select" };
+static const char* const lang_de_f280[] = { "Select oder Start erreichen das Spiel weiterhin, wenn sie einzeln getippt werden, und L3 \303\266ffnet weiterhin das Schnellmen\303\274" };
+static const char* const lang_de_f281[] = { "Sep" };
+static const char* const lang_de_f282[] = { "Setzen" };
+static const char* const lang_de_f283[] = { "Vorerst gesetzt, aber %s konnte nicht geschrieben werden." };
+static const char* const lang_de_f284[] = { "Legt die Kurzbefehle fest: die Hotkey-Taste zusammen mit einer anderen gehalten." };
+static const char* const lang_de_f285[] = { "Legt fest, was jede Taste dieses Ger\303\244ts tut." };
+static const char* const lang_de_f286[] = { "Einstellungen" };
+static const char* const lang_de_f287[] = { "Die Einstellungen sind wieder auf Standard." };
+static const char* const lang_de_f288[] = { "Shader" };
+static const char* const lang_de_f289[] = { "Scharf" };
+static const char* const lang_de_f290[] = { "K\303\274rzer kann den Ton auf einem langsamen Ger\303\244t knacken lassen." };
+static const char* const lang_de_f291[] = { "FPS anzeigen" };
+static const char* const lang_de_f292[] = { "ROM-Pfad anzeigen" };
+static const char* const lang_de_f293[] = { "Nebeneinander" };
+static const char* const lang_de_f294[] = { "Anmeldung fehlgeschlagen" };
+static const char* const lang_de_f295[] = { "Gr\303\266\303\237e %d" };
+static const char* const lang_de_f296[] = { "Wird in %d s \303\274bersprungen, wenn nichts gedr\303\274ckt wird" };
+static const char* const lang_de_f297[] = { "Platz %d" };
+static const char* const lang_de_f298[] = { "Platz %d geladen" };
+static const char* const lang_de_f299[] = { "Platz %d: Leer" };
+static const char* const lang_de_f300[] = { "Langsam (10 pro Sekunde)" };
+static const char* const lang_de_f301[] = { "Klein" };
+static const char* const lang_de_f302[] = { "Weicher, ein Bild mehr Eingabeverz\303\266gerung." };
+static const char* const lang_de_f303[] = { "Einige Dateien konnten nicht verschoben werden, sie liegen noch in %s" };
+static const char* const lang_de_f304[] = { "Sortieren" };
+static const char* const lang_de_f305[] = { "Tonverz\303\266gerung" };
+static const char* const lang_de_f306[] = { "Geschwindigkeit" };
+static const char* const lang_de_f307[] = { "Geschwindigkeit und Ton" };
+static const char* const lang_de_f308[] = { "Quadratische Pixel" };
+static const char* const lang_de_f309[] = { "\303\234bereinander" };
+static const char* const lang_de_f310[] = { "Start" };
+static const char* const lang_de_f311[] = { "Aus BananaOS-Liste starten" };
+static const char* const lang_de_f312[] = { "Beim Start eines Spiels geht es dort weiter, wo du es beendet hast." };
+static const char* const lang_de_f313[] = { "Spielstand geladen." };
+static const char* const lang_de_f314[] = { "Spielstand in Platz %d gespeichert" };
+static const char* const lang_de_f315[] = { "Spielstand gespeichert." };
+static const char* const lang_de_f316[] = { "Status" };
+static const char* const lang_de_f317[] = { "Strecken" };
+static const char* const lang_de_f318[] = { "Bildschirme tauschen" };
+static const char* const lang_de_f319[] = { "Nach oben wischen f\303\274r das Schnellmen\303\274" };
+static const char* const lang_de_f320[] = { "System" };
+static const char* const lang_de_f321[] = { "System: %s" };
+static const char* const lang_de_f322[] = { "Reiter" };
+static const char* const lang_de_f323[] = { "Tags im Dateinamen einer ROM, wie (USA) oder (En,Fr,De)." };
+static const char* const lang_de_f324[] = { "Aufnehmen" };
+static const char* const lang_de_f325[] = { "Screenshot aufnehmen" };
+static const char* const lang_de_f326[] = { "Nochmal tippen" };
+static const char* const lang_de_f327[] = { "Tippe erneut, um SNES DS zu beenden." };
+static const char* const lang_de_f328[] = { "Tippe auf den Bildschirm oder dr\303\274cke HOME f\303\274r das Men\303\274" };
+static const char* const lang_de_f329[] = { "Tippen, um keine zuzuweisen" };
+static const char* const lang_de_f330[] = { "Tippen, um eine Taste zu \303\274berspringen, die dieses Ger\303\244t nicht hat" };
+static const char* const lang_de_f331[] = { "Diese ist bereits %s. Dr\303\274cke eine andere oder tippe zum \303\234berspringen." };
+static const char* const lang_de_f332[] = { "Das ist eine Tastaturtaste, hier werden aber die Tasten eines Controllers belegt. Tippe zum \303\234berspringen." };
+static const char* const lang_de_f333[] = { "Das ist die Hotkey-Taste: Dr\303\274cke eine andere" };
+static const char* const lang_de_f334[] = { "Spielstand des Spiels" };
+static const char* const lang_de_f335[] = { "Die Hotkey-Taste kann %s, Select, Start, L3 oder R3 sein" };
+static const char* const lang_de_f336[] = { "Dieses Spiel" };
+static const char* const lang_de_f337[] = { "Dieses Spiel weicht ab" };
+static const char* const lang_de_f338[] = { "Dieses Spiel hat noch keine Erfolge" };
+static const char* const lang_de_f339[] = { "Ausgew\303\244hlten Shader umschalten" };
+static const char* const lang_de_f340[] = { "Helligkeit des oberen Bildschirms" };
+static const char* const lang_de_f341[] = { "Bildschirm tippen oder HOME-Taste" };
+static const char* const lang_de_f342[] = { "Turbo A" };
+static const char* const lang_de_f343[] = { "Turbo B" };
+static const char* const lang_de_f344[] = { "Turbo-Geschwindigkeit" };
+static const char* const lang_de_f345[] = { "Zweiten Bildschirm umschalten" };
+static const char* const lang_de_f346[] = { "Unbekannte Version dieses Spiels" };
+static const char* const lang_de_f347[] = { "Freigeschaltet" };
+static const char* const lang_de_f348[] = { "Freischaltungen gesendet" };
+static const char* const lang_de_f349[] = { "Freischaltungen werden gesendet, sobald die Verbindung wieder da ist" };
+static const char* const lang_de_f350[] = { "Gel\303\266st: Die Leiste verschwindet nach 5 Sekunden." };
+static const char* const lang_de_f351[] = { "Ungespeichertes geht verloren" };
+static const char* const lang_de_f352[] = { "Oben" };
+static const char* const lang_de_f353[] = { "Das System entscheiden lassen" };
+static const char* const lang_de_f354[] = { "Version" };
+static const char* const lang_de_f355[] = { "Lautst\303\244rke %d%%" };
+static const char* const lang_de_f356[] = { "Was Steuerkreuz unten dem Spiel gibt." };
+static const char* const lang_de_f357[] = { "Was Steuerkreuz links dem Spiel gibt." };
+static const char* const lang_de_f358[] = { "Was Steuerkreuz rechts dem Spiel gibt." };
+static const char* const lang_de_f359[] = { "Was Steuerkreuz oben dem Spiel gibt." };
+static const char* const lang_de_f360[] = { "Was dieses Men\303\274 w\303\244hrend eines Spiels \303\266ffnet. Nur HOME-Taste: Eine Ber\303\274hrung des Bildschirms pausiert das Spiel nicht." };
+static const char* const lang_de_f361[] = { "Was die L-Schultertaste dem Spiel gibt." };
+static const char* const lang_de_f362[] = { "Was die R-Schultertaste dem Spiel gibt." };
+static const char* const lang_de_f363[] = { "Was die untere Taste dem Spiel gibt." };
+static const char* const lang_de_f364[] = { "Was die linke Taste dem Spiel gibt." };
+static const char* const lang_de_f365[] = { "Was die rechte Taste dem Spiel gibt." };
+static const char* const lang_de_f366[] = { "Was die obere Taste dem Spiel gibt." };
+static const char* const lang_de_f367[] = { "Auf welchem Bildschirm das Spiel l\303\244uft." };
+static const char* const lang_de_f368[] = { "Nur unterst\303\274tzte Spiele" };
+static const char* const lang_de_f369[] = { "Mit beiden Bildschirmen auf einem Display: wie viel davon der zweite Bildschirm bekommt." };
+static const char* const lang_de_f370[] = { "Mit einem Display: das Spiel allein (zum zweiten Bildschirm wechseln) oder beide Bildschirme darauf." };
+static const char* const lang_de_f371[] = { "Mit Tags, wie (USA)" };
+static const char* const lang_de_f372[] = { "X-Taste (oben)" };
+static const char* const lang_de_f373[] = { "Y-Taste (links)" };
+static const char* const lang_de_f374[] = { "Ja" };
+static const char* const lang_de_f375[] = { "Du kannst sie sp\303\244ter unter Einstellungen > System \303\244ndern." };
+static const char* const lang_de_f376[] = { "Dein Stand wird gesichert" };
+static const char* const lang_de_f377[] = { "maschinell \303\274bersetzt" };
+static const char* const lang_de_f378[] = { "aus" };
+static const char* const lang_de_f379[] = { "Punkt" };
+static const char* const lang_de_f380[] = { "Punkte" };
+static const char* const lang_de_f381[] = { "dr\303\274cke den linken Stick" };
+static const char* const lang_de_f382[] = { "dr\303\274cke den rechten Stick" };
+static const char* const lang_de_f383[] = { "schiebe den linken Stick nach links" };
+static const char* const lang_de_f384[] = { "schiebe den linken Stick nach oben" };
+static const char* const lang_de_f385[] = { "die untere Taste" };
+static const char* const lang_de_f386[] = { "die Taste, die das Men\303\274 von SNES DS \303\266ffnet (Home, Menu oder Function)" };
+static const char* const lang_de_f387[] = { "die linke Taste" };
+static const char* const lang_de_f388[] = { "die linke Schultertaste" };
+static const char* const lang_de_f389[] = { "die rechte Taste" };
+static const char* const lang_de_f390[] = { "die rechte Schultertaste" };
+static const char* const lang_de_f391[] = { "die zweite linke Schultertaste" };
+static const char* const lang_de_f392[] = { "die zweite rechte Schultertaste" };
+static const char* const lang_de_f393[] = { "die obere Taste" };
 static const I18nEntry lang_de_entries[] = {
 	{ " ms", lang_de_f0, 1 },
 	{ " s", lang_de_f1, 1 },
@@ -565,227 +567,229 @@ static const I18nEntry lang_de_entries[] = {
 	{ "Loading the achievements...", lang_de_f168, 1 },
 	{ "Look", lang_de_f169, 1 },
 	{ "Made from", lang_de_f170, 1 },
-	{ "Map buttons", lang_de_f171, 1 },
-	{ "Map refresh", lang_de_f172, 1 },
-	{ "Map size", lang_de_f173, 1 },
-	{ "Mar", lang_de_f174, 1 },
-	{ "Match aspect ratios", lang_de_f175, 1 },
-	{ "Match display rate", lang_de_f176, 1 },
-	{ "Match sizes and shapes", lang_de_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_de_f178, 1 },
-	{ "Maximum", lang_de_f179, 1 },
-	{ "May", lang_de_f180, 1 },
-	{ "Medium", lang_de_f181, 1 },
-	{ "Medium, 15 a second", lang_de_f182, 1 },
-	{ "Menu", lang_de_f183, 1 },
-	{ "Menu opens with", lang_de_f184, 1 },
-	{ "Move", lang_de_f185, 1 },
-	{ "Move and change", lang_de_f186, 1 },
-	{ "Mute fast forward", lang_de_f187, 1 },
-	{ "Names", lang_de_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_de_f189, 1 },
-	{ "No game has settings of its own.", lang_de_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_de_f191, 1 },
-	{ "None", lang_de_f192, 1 },
-	{ "None yet", lang_de_f193, 1 },
-	{ "Not for this game", lang_de_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_de_f195, 1 },
-	{ "Nothing", lang_de_f196, 1 },
-	{ "Nothing mapped", lang_de_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_de_f198, 1 },
-	{ "Nov", lang_de_f199, 1 },
-	{ "Oct", lang_de_f200, 1 },
-	{ "Off", lang_de_f201, 1 },
-	{ "Off while a patch is on", lang_de_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_de_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_de_f204, 1 },
-	{ "Offline", lang_de_f205, 1 },
-	{ "On", lang_de_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_de_f207, 1 },
-	{ "One display", lang_de_f208, 1 },
-	{ "One screen", lang_de_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_de_f210, 1 },
-	{ "Open", lang_de_f211, 1 },
-	{ "Open quick menu", lang_de_f212, 1 },
-	{ "PM", lang_de_f213, 1 },
-	{ "Page", lang_de_f214, 1 },
-	{ "Pattern strength", lang_de_f215, 1 },
-	{ "Paused", lang_de_f216, 1 },
-	{ "Performance", lang_de_f217, 1 },
-	{ "Picture size", lang_de_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_de_f219, 1 },
-	{ "Pin", lang_de_f220, 1 },
-	{ "Pinned", lang_de_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_de_f222, 1 },
-	{ "Plain", lang_de_f223, 1 },
-	{ "Play", lang_de_f224, 1 },
-	{ "Playing without achievements this time", lang_de_f225, 1 },
-	{ "Press %s", lang_de_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_de_f227, 1 },
-	{ "Press a button", lang_de_f228, 1 },
-	{ "Press once to start, again to stop", lang_de_f229, 1 },
-	{ "Purple", lang_de_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_de_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_de_f232, 1 },
-	{ "Quick bar hint", lang_de_f233, 1 },
-	{ "Quick load state", lang_de_f234, 1 },
-	{ "Quick save state", lang_de_f235, 1 },
-	{ "Quit", lang_de_f236, 1 },
-	{ "Quit game", lang_de_f237, 1 },
-	{ "Quit?", lang_de_f238, 1 },
-	{ "R button", lang_de_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_de_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_de_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_de_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_de_f243, 1 },
-	{ "Recently played", lang_de_f244, 1 },
-	{ "Reset", lang_de_f245, 1 },
-	{ "Reset hotkeys", lang_de_f246, 1 },
-	{ "Reset settings", lang_de_f247, 1 },
-	{ "Restart", lang_de_f248, 1 },
-	{ "Restart?", lang_de_f249, 1 },
-	{ "Resume", lang_de_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_de_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_de_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_de_f253, 1 },
-	{ "RetroAchievements is off", lang_de_f254, 1 },
-	{ "Rewind", lang_de_f255, 1 },
-	{ "Rewind (hold)", lang_de_f256, 1 },
-	{ "Rewind and speed signs", lang_de_f257, 1 },
-	{ "Rewind is off in the settings.", lang_de_f258, 1 },
-	{ "Rewind length", lang_de_f259, 1 },
-	{ "Rewind on/off", lang_de_f260, 1 },
-	{ "Rewinding...", lang_de_f261, 1 },
-	{ "Right", lang_de_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_de_f263, 1 },
-	{ "Same as all games", lang_de_f264, 1 },
-	{ "Save", lang_de_f265, 1 },
-	{ "Save failed", lang_de_f266, 1 },
-	{ "Save failed.", lang_de_f267, 1 },
-	{ "Save on quit", lang_de_f268, 1 },
-	{ "Score: %s", lang_de_f269, 1 },
-	{ "Screen placement", lang_de_f270, 1 },
-	{ "Screen shapes", lang_de_f271, 1 },
-	{ "Screens", lang_de_f272, 1 },
-	{ "Screenshot failed", lang_de_f273, 1 },
-	{ "Screenshot saved", lang_de_f274, 1 },
-	{ "Scroll", lang_de_f275, 1 },
-	{ "Second screen", lang_de_f276, 1 },
-	{ "Second screen size", lang_de_f277, 1 },
-	{ "Select", lang_de_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_de_f279, 1 },
-	{ "Sep", lang_de_f280, 1 },
-	{ "Set", lang_de_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_de_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_de_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_de_f284, 1 },
-	{ "Settings", lang_de_f285, 1 },
-	{ "Settings are back to their defaults.", lang_de_f286, 1 },
-	{ "Shader", lang_de_f287, 1 },
-	{ "Sharp", lang_de_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_de_f289, 1 },
-	{ "Show FPS", lang_de_f290, 1 },
-	{ "Show ROM path", lang_de_f291, 1 },
-	{ "Side by side", lang_de_f292, 1 },
-	{ "Sign-in failed", lang_de_f293, 1 },
-	{ "Size %d", lang_de_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_de_f295, 1 },
-	{ "Slot %d", lang_de_f296, 1 },
-	{ "Slot %d loaded", lang_de_f297, 1 },
-	{ "Slot %d: Empty", lang_de_f298, 1 },
-	{ "Slow, 10 a second", lang_de_f299, 1 },
-	{ "Small", lang_de_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_de_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_de_f302, 1 },
-	{ "Sort", lang_de_f303, 1 },
-	{ "Sound delay", lang_de_f304, 1 },
-	{ "Speed", lang_de_f305, 1 },
-	{ "Speed and sound", lang_de_f306, 1 },
-	{ "Square pixels", lang_de_f307, 1 },
-	{ "Stacked", lang_de_f308, 1 },
-	{ "Start", lang_de_f309, 1 },
-	{ "Start from BananaOS's list", lang_de_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_de_f311, 1 },
-	{ "State loaded.", lang_de_f312, 1 },
-	{ "State saved to slot %d", lang_de_f313, 1 },
-	{ "State saved.", lang_de_f314, 1 },
-	{ "Stretch", lang_de_f315, 1 },
-	{ "Swap screens", lang_de_f316, 1 },
-	{ "Swipe up for quick menu", lang_de_f317, 1 },
-	{ "System", lang_de_f318, 1 },
-	{ "System: %s", lang_de_f319, 1 },
-	{ "Tabs", lang_de_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_de_f321, 1 },
-	{ "Take", lang_de_f322, 1 },
-	{ "Take screenshot", lang_de_f323, 1 },
-	{ "Tap again", lang_de_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_de_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_de_f326, 1 },
-	{ "Tap to set none", lang_de_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_de_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_de_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_de_f330, 1 },
-	{ "That's the hotkey button: press another", lang_de_f331, 1 },
-	{ "The game's own save", lang_de_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_de_f333, 1 },
-	{ "This game", lang_de_f334, 1 },
-	{ "This game differs", lang_de_f335, 1 },
-	{ "This game has no achievements yet", lang_de_f336, 1 },
-	{ "Toggle selected shader", lang_de_f337, 1 },
-	{ "Top brightness", lang_de_f338, 1 },
-	{ "Touch or HOME", lang_de_f339, 1 },
-	{ "Turbo A", lang_de_f340, 1 },
-	{ "Turbo B", lang_de_f341, 1 },
-	{ "Turbo speed", lang_de_f342, 1 },
-	{ "Turn second screen", lang_de_f343, 1 },
-	{ "Unknown version of this game", lang_de_f344, 1 },
-	{ "Unlocked", lang_de_f345, 1 },
-	{ "Unlocks sent", lang_de_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_de_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_de_f348, 1 },
-	{ "Unsaved progress is lost", lang_de_f349, 1 },
-	{ "Up", lang_de_f350, 1 },
-	{ "Up to the system", lang_de_f351, 1 },
-	{ "Version", lang_de_f352, 1 },
-	{ "Volume %d%%", lang_de_f353, 1 },
-	{ "What D-pad down gives the game.", lang_de_f354, 1 },
-	{ "What D-pad left gives the game.", lang_de_f355, 1 },
-	{ "What D-pad right gives the game.", lang_de_f356, 1 },
-	{ "What D-pad up gives the game.", lang_de_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_de_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_de_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_de_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_de_f361, 1 },
-	{ "What the left face button gives the game.", lang_de_f362, 1 },
-	{ "What the right face button gives the game.", lang_de_f363, 1 },
-	{ "What the top face button gives the game.", lang_de_f364, 1 },
-	{ "Which screen the game is on.", lang_de_f365, 1 },
-	{ "With a second screen", lang_de_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_de_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_de_f368, 1 },
-	{ "With tags, like (USA)", lang_de_f369, 1 },
-	{ "X button (top)", lang_de_f370, 1 },
-	{ "Y button (left)", lang_de_f371, 1 },
-	{ "Yes", lang_de_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_de_f373, 1 },
-	{ "Your place is saved", lang_de_f374, 1 },
-	{ "machine translated", lang_de_f375, 1 },
-	{ "off", lang_de_f376, 1 },
-	{ "point", lang_de_f377, 1 },
-	{ "points", lang_de_f378, 1 },
-	{ "press the left stick in", lang_de_f379, 1 },
-	{ "press the right stick in", lang_de_f380, 1 },
-	{ "push the left stick left", lang_de_f381, 1 },
-	{ "push the left stick up", lang_de_f382, 1 },
-	{ "the bottom face button", lang_de_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_de_f384, 1 },
-	{ "the left face button", lang_de_f385, 1 },
-	{ "the left shoulder button", lang_de_f386, 1 },
-	{ "the right face button", lang_de_f387, 1 },
-	{ "the right shoulder button", lang_de_f388, 1 },
-	{ "the second left shoulder button", lang_de_f389, 1 },
-	{ "the second right shoulder button", lang_de_f390, 1 },
-	{ "the top face button", lang_de_f391, 1 },
+	{ "Map", lang_de_f171, 1 },
+	{ "Map buttons", lang_de_f172, 1 },
+	{ "Map refresh", lang_de_f173, 1 },
+	{ "Map size", lang_de_f174, 1 },
+	{ "Mar", lang_de_f175, 1 },
+	{ "Match aspect ratios", lang_de_f176, 1 },
+	{ "Match display rate", lang_de_f177, 1 },
+	{ "Match sizes and shapes", lang_de_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_de_f179, 1 },
+	{ "Maximum", lang_de_f180, 1 },
+	{ "May", lang_de_f181, 1 },
+	{ "Medium", lang_de_f182, 1 },
+	{ "Medium, 15 a second", lang_de_f183, 1 },
+	{ "Menu", lang_de_f184, 1 },
+	{ "Menu opens with", lang_de_f185, 1 },
+	{ "Move", lang_de_f186, 1 },
+	{ "Move and change", lang_de_f187, 1 },
+	{ "Mute fast forward", lang_de_f188, 1 },
+	{ "Names", lang_de_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_de_f190, 1 },
+	{ "No game has settings of its own.", lang_de_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_de_f192, 1 },
+	{ "None", lang_de_f193, 1 },
+	{ "None yet", lang_de_f194, 1 },
+	{ "Not for this game", lang_de_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_de_f196, 1 },
+	{ "Nothing", lang_de_f197, 1 },
+	{ "Nothing mapped", lang_de_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_de_f199, 1 },
+	{ "Nov", lang_de_f200, 1 },
+	{ "Oct", lang_de_f201, 1 },
+	{ "Off", lang_de_f202, 1 },
+	{ "Off while a patch is on", lang_de_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_de_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_de_f205, 1 },
+	{ "Offline", lang_de_f206, 1 },
+	{ "On", lang_de_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_de_f208, 1 },
+	{ "One display", lang_de_f209, 1 },
+	{ "One screen", lang_de_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_de_f211, 1 },
+	{ "Open", lang_de_f212, 1 },
+	{ "Open quick menu", lang_de_f213, 1 },
+	{ "PM", lang_de_f214, 1 },
+	{ "Page", lang_de_f215, 1 },
+	{ "Pattern strength", lang_de_f216, 1 },
+	{ "Paused", lang_de_f217, 1 },
+	{ "Performance", lang_de_f218, 1 },
+	{ "Picture size", lang_de_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_de_f220, 1 },
+	{ "Pin", lang_de_f221, 1 },
+	{ "Pinned", lang_de_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_de_f223, 1 },
+	{ "Plain", lang_de_f224, 1 },
+	{ "Play", lang_de_f225, 1 },
+	{ "Playing without achievements this time", lang_de_f226, 1 },
+	{ "Press %s", lang_de_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_de_f228, 1 },
+	{ "Press a button", lang_de_f229, 1 },
+	{ "Press once to start, again to stop", lang_de_f230, 1 },
+	{ "Purple", lang_de_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_de_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_de_f233, 1 },
+	{ "Quick bar hint", lang_de_f234, 1 },
+	{ "Quick load state", lang_de_f235, 1 },
+	{ "Quick save state", lang_de_f236, 1 },
+	{ "Quit", lang_de_f237, 1 },
+	{ "Quit game", lang_de_f238, 1 },
+	{ "Quit?", lang_de_f239, 1 },
+	{ "R button", lang_de_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_de_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_de_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_de_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_de_f244, 1 },
+	{ "Recently played", lang_de_f245, 1 },
+	{ "Reset", lang_de_f246, 1 },
+	{ "Reset hotkeys", lang_de_f247, 1 },
+	{ "Reset settings", lang_de_f248, 1 },
+	{ "Restart", lang_de_f249, 1 },
+	{ "Restart?", lang_de_f250, 1 },
+	{ "Resume", lang_de_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_de_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_de_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_de_f254, 1 },
+	{ "RetroAchievements is off", lang_de_f255, 1 },
+	{ "Rewind", lang_de_f256, 1 },
+	{ "Rewind (hold)", lang_de_f257, 1 },
+	{ "Rewind and speed signs", lang_de_f258, 1 },
+	{ "Rewind is off in the settings.", lang_de_f259, 1 },
+	{ "Rewind length", lang_de_f260, 1 },
+	{ "Rewind on/off", lang_de_f261, 1 },
+	{ "Rewinding...", lang_de_f262, 1 },
+	{ "Right", lang_de_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_de_f264, 1 },
+	{ "Same as all games", lang_de_f265, 1 },
+	{ "Save", lang_de_f266, 1 },
+	{ "Save failed", lang_de_f267, 1 },
+	{ "Save failed.", lang_de_f268, 1 },
+	{ "Save on quit", lang_de_f269, 1 },
+	{ "Score: %s", lang_de_f270, 1 },
+	{ "Screen placement", lang_de_f271, 1 },
+	{ "Screen shapes", lang_de_f272, 1 },
+	{ "Screens", lang_de_f273, 1 },
+	{ "Screenshot failed", lang_de_f274, 1 },
+	{ "Screenshot saved", lang_de_f275, 1 },
+	{ "Scroll", lang_de_f276, 1 },
+	{ "Second screen", lang_de_f277, 1 },
+	{ "Second screen size", lang_de_f278, 1 },
+	{ "Select", lang_de_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_de_f280, 1 },
+	{ "Sep", lang_de_f281, 1 },
+	{ "Set", lang_de_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_de_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_de_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_de_f285, 1 },
+	{ "Settings", lang_de_f286, 1 },
+	{ "Settings are back to their defaults.", lang_de_f287, 1 },
+	{ "Shader", lang_de_f288, 1 },
+	{ "Sharp", lang_de_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_de_f290, 1 },
+	{ "Show FPS", lang_de_f291, 1 },
+	{ "Show ROM path", lang_de_f292, 1 },
+	{ "Side by side", lang_de_f293, 1 },
+	{ "Sign-in failed", lang_de_f294, 1 },
+	{ "Size %d", lang_de_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_de_f296, 1 },
+	{ "Slot %d", lang_de_f297, 1 },
+	{ "Slot %d loaded", lang_de_f298, 1 },
+	{ "Slot %d: Empty", lang_de_f299, 1 },
+	{ "Slow, 10 a second", lang_de_f300, 1 },
+	{ "Small", lang_de_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_de_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_de_f303, 1 },
+	{ "Sort", lang_de_f304, 1 },
+	{ "Sound delay", lang_de_f305, 1 },
+	{ "Speed", lang_de_f306, 1 },
+	{ "Speed and sound", lang_de_f307, 1 },
+	{ "Square pixels", lang_de_f308, 1 },
+	{ "Stacked", lang_de_f309, 1 },
+	{ "Start", lang_de_f310, 1 },
+	{ "Start from BananaOS's list", lang_de_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_de_f312, 1 },
+	{ "State loaded.", lang_de_f313, 1 },
+	{ "State saved to slot %d", lang_de_f314, 1 },
+	{ "State saved.", lang_de_f315, 1 },
+	{ "Status", lang_de_f316, 1 },
+	{ "Stretch", lang_de_f317, 1 },
+	{ "Swap screens", lang_de_f318, 1 },
+	{ "Swipe up for quick menu", lang_de_f319, 1 },
+	{ "System", lang_de_f320, 1 },
+	{ "System: %s", lang_de_f321, 1 },
+	{ "Tabs", lang_de_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_de_f323, 1 },
+	{ "Take", lang_de_f324, 1 },
+	{ "Take screenshot", lang_de_f325, 1 },
+	{ "Tap again", lang_de_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_de_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_de_f328, 1 },
+	{ "Tap to set none", lang_de_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_de_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_de_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_de_f332, 1 },
+	{ "That's the hotkey button: press another", lang_de_f333, 1 },
+	{ "The game's own save", lang_de_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_de_f335, 1 },
+	{ "This game", lang_de_f336, 1 },
+	{ "This game differs", lang_de_f337, 1 },
+	{ "This game has no achievements yet", lang_de_f338, 1 },
+	{ "Toggle selected shader", lang_de_f339, 1 },
+	{ "Top brightness", lang_de_f340, 1 },
+	{ "Touch or HOME", lang_de_f341, 1 },
+	{ "Turbo A", lang_de_f342, 1 },
+	{ "Turbo B", lang_de_f343, 1 },
+	{ "Turbo speed", lang_de_f344, 1 },
+	{ "Turn second screen", lang_de_f345, 1 },
+	{ "Unknown version of this game", lang_de_f346, 1 },
+	{ "Unlocked", lang_de_f347, 1 },
+	{ "Unlocks sent", lang_de_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_de_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_de_f350, 1 },
+	{ "Unsaved progress is lost", lang_de_f351, 1 },
+	{ "Up", lang_de_f352, 1 },
+	{ "Up to the system", lang_de_f353, 1 },
+	{ "Version", lang_de_f354, 1 },
+	{ "Volume %d%%", lang_de_f355, 1 },
+	{ "What D-pad down gives the game.", lang_de_f356, 1 },
+	{ "What D-pad left gives the game.", lang_de_f357, 1 },
+	{ "What D-pad right gives the game.", lang_de_f358, 1 },
+	{ "What D-pad up gives the game.", lang_de_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_de_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_de_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_de_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_de_f363, 1 },
+	{ "What the left face button gives the game.", lang_de_f364, 1 },
+	{ "What the right face button gives the game.", lang_de_f365, 1 },
+	{ "What the top face button gives the game.", lang_de_f366, 1 },
+	{ "Which screen the game is on.", lang_de_f367, 1 },
+	{ "With a second screen", lang_de_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_de_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_de_f370, 1 },
+	{ "With tags, like (USA)", lang_de_f371, 1 },
+	{ "X button (top)", lang_de_f372, 1 },
+	{ "Y button (left)", lang_de_f373, 1 },
+	{ "Yes", lang_de_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_de_f375, 1 },
+	{ "Your place is saved", lang_de_f376, 1 },
+	{ "machine translated", lang_de_f377, 1 },
+	{ "off", lang_de_f378, 1 },
+	{ "point", lang_de_f379, 1 },
+	{ "points", lang_de_f380, 1 },
+	{ "press the left stick in", lang_de_f381, 1 },
+	{ "press the right stick in", lang_de_f382, 1 },
+	{ "push the left stick left", lang_de_f383, 1 },
+	{ "push the left stick up", lang_de_f384, 1 },
+	{ "the bottom face button", lang_de_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_de_f386, 1 },
+	{ "the left face button", lang_de_f387, 1 },
+	{ "the left shoulder button", lang_de_f388, 1 },
+	{ "the right face button", lang_de_f389, 1 },
+	{ "the right shoulder button", lang_de_f390, 1 },
+	{ "the second left shoulder button", lang_de_f391, 1 },
+	{ "the second right shoulder button", lang_de_f392, 1 },
+	{ "the top face button", lang_de_f393, 1 },
 };
 
 static const char* const lang_es_f0[] = { " ms" };
@@ -959,227 +963,229 @@ static const char* const lang_es_f167[] = { "Cargando juegos..." };
 static const char* const lang_es_f168[] = { "Cargando los logros..." };
 static const char* const lang_es_f169[] = { "Aspecto" };
 static const char* const lang_es_f170[] = { "Hecho a partir de" };
-static const char* const lang_es_f171[] = { "Asignar botones" };
-static const char* const lang_es_f172[] = { "Actualizaci\303\263n del mapa" };
-static const char* const lang_es_f173[] = { "Escala de la segunda pantalla" };
-static const char* const lang_es_f174[] = { "Mar" };
-static const char* const lang_es_f175[] = { "Igualar proporciones" };
-static const char* const lang_es_f176[] = { "Igualar frecuencia de pantalla" };
-static const char* const lang_es_f177[] = { "Igualar tama\303\261os y formas" };
-static const char* const lang_es_f178[] = { "M\303\241x.: velocidad total, un dispositivo m\303\241s caliente y menos bater\303\255a." };
-static const char* const lang_es_f179[] = { "Poner al m\303\241ximo" };
-static const char* const lang_es_f180[] = { "May" };
-static const char* const lang_es_f181[] = { "Mediano" };
-static const char* const lang_es_f182[] = { "Media (15 por segundo)" };
-static const char* const lang_es_f183[] = { "Men\303\272" };
-static const char* const lang_es_f184[] = { "Men\303\272 de pausa en el juego" };
-static const char* const lang_es_f185[] = { "Mover" };
-static const char* const lang_es_f186[] = { "Mover y cambiar" };
-static const char* const lang_es_f187[] = { "Silenciar al avanzar r\303\241pido" };
-static const char* const lang_es_f188[] = { "Nombres" };
-static const char* const lang_es_f189[] = { "No hay logros para esta ROM (MD5 %s)" };
-static const char* const lang_es_f190[] = { "Ning\303\272n juego tiene ajustes propios." };
-static const char* const lang_es_f191[] = { "Sin sonido mientras el juego avanza r\303\241pido." };
-static const char* const lang_es_f192[] = { "Ninguno" };
-static const char* const lang_es_f193[] = { "A\303\272n no" };
-static const char* const lang_es_f194[] = { "No en este juego" };
-static const char* const lang_es_f195[] = { "A\303\272n sin jugar: despu\303\251s ver\303\241s aqu\303\255 su imagen." };
-static const char* const lang_es_f196[] = { "Nada" };
-static const char* const lang_es_f197[] = { "Nada asignado" };
-static const char* const lang_es_f198[] = { "A\303\272n no hay nada guardado en la ranura %d" };
-static const char* const lang_es_f199[] = { "Nov" };
-static const char* const lang_es_f200[] = { "Oct" };
-static const char* const lang_es_f201[] = { "No" };
-static const char* const lang_es_f202[] = { "Desactivado mientras hay un parche activado" };
-static const char* const lang_es_f203[] = { "No. Reinicia BananaOS (Ajustes > Sistema) para que su men\303\272 lo use." };
-static const char* const lang_es_f204[] = { "No: el stick izquierdo no hace nada en los juegos." };
-static const char* const lang_es_f205[] = { "Sin conexi\303\263n" };
-static const char* const lang_es_f206[] = { "S\303\255" };
-static const char* const lang_es_f207[] = { "S\303\255. Reinicia BananaOS (Ajustes > Sistema) para que su men\303\272 lo use." };
-static const char* const lang_es_f208[] = { "Una pantalla" };
+static const char* const lang_es_f171[] = { "Mapa" };
+static const char* const lang_es_f172[] = { "Asignar botones" };
+static const char* const lang_es_f173[] = { "Actualizaci\303\263n del mapa" };
+static const char* const lang_es_f174[] = { "Escala de la segunda pantalla" };
+static const char* const lang_es_f175[] = { "Mar" };
+static const char* const lang_es_f176[] = { "Igualar proporciones" };
+static const char* const lang_es_f177[] = { "Igualar frecuencia de pantalla" };
+static const char* const lang_es_f178[] = { "Igualar tama\303\261os y formas" };
+static const char* const lang_es_f179[] = { "M\303\241x.: velocidad total, un dispositivo m\303\241s caliente y menos bater\303\255a." };
+static const char* const lang_es_f180[] = { "Poner al m\303\241ximo" };
+static const char* const lang_es_f181[] = { "May" };
+static const char* const lang_es_f182[] = { "Mediano" };
+static const char* const lang_es_f183[] = { "Media (15 por segundo)" };
+static const char* const lang_es_f184[] = { "Men\303\272" };
+static const char* const lang_es_f185[] = { "Men\303\272 de pausa en el juego" };
+static const char* const lang_es_f186[] = { "Mover" };
+static const char* const lang_es_f187[] = { "Mover y cambiar" };
+static const char* const lang_es_f188[] = { "Silenciar al avanzar r\303\241pido" };
+static const char* const lang_es_f189[] = { "Nombres" };
+static const char* const lang_es_f190[] = { "No hay logros para esta ROM (MD5 %s)" };
+static const char* const lang_es_f191[] = { "Ning\303\272n juego tiene ajustes propios." };
+static const char* const lang_es_f192[] = { "Sin sonido mientras el juego avanza r\303\241pido." };
+static const char* const lang_es_f193[] = { "Ninguno" };
+static const char* const lang_es_f194[] = { "A\303\272n no" };
+static const char* const lang_es_f195[] = { "No en este juego" };
+static const char* const lang_es_f196[] = { "A\303\272n sin jugar: despu\303\251s ver\303\241s aqu\303\255 su imagen." };
+static const char* const lang_es_f197[] = { "Nada" };
+static const char* const lang_es_f198[] = { "Nada asignado" };
+static const char* const lang_es_f199[] = { "A\303\272n no hay nada guardado en la ranura %d" };
+static const char* const lang_es_f200[] = { "Nov" };
+static const char* const lang_es_f201[] = { "Oct" };
+static const char* const lang_es_f202[] = { "No" };
+static const char* const lang_es_f203[] = { "Desactivado mientras hay un parche activado" };
+static const char* const lang_es_f204[] = { "No. Reinicia BananaOS (Ajustes > Sistema) para que su men\303\272 lo use." };
+static const char* const lang_es_f205[] = { "No: el stick izquierdo no hace nada en los juegos." };
+static const char* const lang_es_f206[] = { "Sin conexi\303\263n" };
+static const char* const lang_es_f207[] = { "S\303\255" };
+static const char* const lang_es_f208[] = { "S\303\255. Reinicia BananaOS (Ajustes > Sistema) para que su men\303\272 lo use." };
 static const char* const lang_es_f209[] = { "Una pantalla" };
-static const char* const lang_es_f210[] = { "Solo cuando tus dos pantallas difieren en forma. Experimental." };
-static const char* const lang_es_f211[] = { "Abrir" };
-static const char* const lang_es_f212[] = { "Abrir men\303\272 r\303\241pido" };
-static const char* const lang_es_f213[] = { "PM" };
-static const char* const lang_es_f214[] = { "P\303\241gina" };
-static const char* const lang_es_f215[] = { "Intensidad del patr\303\263n" };
-static const char* const lang_es_f216[] = { "En pausa" };
-static const char* const lang_es_f217[] = { "Rendimiento" };
-static const char* const lang_es_f218[] = { "Escala de la pantalla del juego" };
-static const char* const lang_es_f219[] = { "Im\303\241genes en el centro de sus pantallas, o juntas." };
-static const char* const lang_es_f220[] = { "Fijar" };
-static const char* const lang_es_f221[] = { "Fijo" };
-static const char* const lang_es_f222[] = { "Fijada: la barra se queda arriba." };
-static const char* const lang_es_f223[] = { "Liso" };
-static const char* const lang_es_f224[] = { "Jugar" };
-static const char* const lang_es_f225[] = { "Se juega sin logros esta vez" };
-static const char* const lang_es_f226[] = { "Pulsa %s" };
-static const char* const lang_es_f227[] = { "Pulsa Atr\303\241s para terminar y conservar las teclas asignadas hasta ahora" };
-static const char* const lang_es_f228[] = { "Pulsa un bot\303\263n" };
-static const char* const lang_es_f229[] = { "Pulsa una vez para empezar y otra para parar" };
-static const char* const lang_es_f230[] = { "Morado" };
-static const char* const lang_es_f231[] = { "Mueve el stick: los botones no cuentan para este." };
-static const char* const lang_es_f232[] = { "Mueve el stick: las teclas no sirven para este." };
-static const char* const lang_es_f233[] = { "Aviso de la barra r\303\241pida" };
-static const char* const lang_es_f234[] = { "Carga r\303\241pida de estado" };
-static const char* const lang_es_f235[] = { "Guardado r\303\241pido de estado" };
-static const char* const lang_es_f236[] = { "Salir" };
-static const char* const lang_es_f237[] = { "Salir del juego" };
-static const char* const lang_es_f238[] = { "\302\277Salir?" };
-static const char* const lang_es_f239[] = { "Bot\303\263n R" };
-static const char* const lang_es_f240[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
-static const char* const lang_es_f241[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
-static const char* const lang_es_f242[] = { "S\303\272belo si el sonido cruje." };
-static const char* const lang_es_f243[] = { "Puesto %u de %u \302\267 tu puntuaci\303\263n %s \302\267 mejor %s" };
-static const char* const lang_es_f244[] = { "Jugados recientemente" };
-static const char* const lang_es_f245[] = { "Restablecer" };
-static const char* const lang_es_f246[] = { "Restablecer atajos" };
-static const char* const lang_es_f247[] = { "Restablecer ajustes" };
-static const char* const lang_es_f248[] = { "Reiniciar" };
-static const char* const lang_es_f249[] = { "\302\277Reiniciar?" };
-static const char* const lang_es_f250[] = { "Continuar" };
-static const char* const lang_es_f251[] = { "Reanudado. Toca o pulsa HOME para el men\303\272" };
-static const char* const lang_es_f252[] = { "RetroAchievements no pudo iniciarse" };
-static const char* const lang_es_f253[] = { "RetroAchievements no admite juegos parcheados" };
-static const char* const lang_es_f254[] = { "RetroAchievements est\303\241 desactivado" };
-static const char* const lang_es_f255[] = { "Rebobinar" };
-static const char* const lang_es_f256[] = { "Rebobinar (mantener)" };
-static const char* const lang_es_f257[] = { "Indicadores en pantalla de rebobinado/avance r\303\241pido" };
-static const char* const lang_es_f258[] = { "Rebobinar est\303\241 desactivado en los ajustes." };
-static const char* const lang_es_f259[] = { "Duraci\303\263n del rebobinado" };
-static const char* const lang_es_f260[] = { "Rebobinar s\303\255/no" };
-static const char* const lang_es_f261[] = { "Rebobinando..." };
-static const char* const lang_es_f262[] = { "Derecha" };
-static const char* const lang_es_f263[] = { "Se ejecuta a la frecuencia de la pantalla: sin peque\303\261os tirones regulares." };
-static const char* const lang_es_f264[] = { "Como todos" };
-static const char* const lang_es_f265[] = { "Guardar" };
-static const char* const lang_es_f266[] = { "Error al guardar" };
-static const char* const lang_es_f267[] = { "Error al guardar." };
-static const char* const lang_es_f268[] = { "Guardar al salir" };
-static const char* const lang_es_f269[] = { "Puntuaci\303\263n: %s" };
-static const char* const lang_es_f270[] = { "Colocaci\303\263n de pantallas" };
-static const char* const lang_es_f271[] = { "Formas de las pantallas" };
-static const char* const lang_es_f272[] = { "Pantallas" };
-static const char* const lang_es_f273[] = { "Error al hacer la captura" };
-static const char* const lang_es_f274[] = { "Captura guardada" };
-static const char* const lang_es_f275[] = { "Desplazar" };
-static const char* const lang_es_f276[] = { "Segunda pantalla" };
-static const char* const lang_es_f277[] = { "Tama\303\261o de la segunda pantalla" };
-static const char* const lang_es_f278[] = { "Select" };
-static const char* const lang_es_f279[] = { "Select o Start siguen llegando al juego cuando se tocan solos, y L3 sigue abriendo el men\303\272 r\303\241pido" };
-static const char* const lang_es_f280[] = { "Sep" };
-static const char* const lang_es_f281[] = { "Asignar" };
-static const char* const lang_es_f282[] = { "Aplicado por ahora, pero no se pudo escribir %s." };
-static const char* const lang_es_f283[] = { "Define los atajos: el bot\303\263n de atajos mantenido junto con otro." };
-static const char* const lang_es_f284[] = { "Define qu\303\251 hace cada bot\303\263n de este dispositivo." };
-static const char* const lang_es_f285[] = { "Ajustes" };
-static const char* const lang_es_f286[] = { "Los ajustes han vuelto a sus valores por defecto." };
-static const char* const lang_es_f287[] = { "Shader" };
-static const char* const lang_es_f288[] = { "N\303\255tido" };
-static const char* const lang_es_f289[] = { "Menos puede hacer que el sonido cruja en un dispositivo lento." };
-static const char* const lang_es_f290[] = { "Mostrar FPS" };
-static const char* const lang_es_f291[] = { "Mostrar ruta de la ROM" };
-static const char* const lang_es_f292[] = { "Lado a lado" };
-static const char* const lang_es_f293[] = { "Error al iniciar sesi\303\263n" };
-static const char* const lang_es_f294[] = { "Tama\303\261o %d" };
-static const char* const lang_es_f295[] = { "Se omite en %d s si no se pulsa nada" };
-static const char* const lang_es_f296[] = { "Ranura %d" };
-static const char* const lang_es_f297[] = { "Ranura %d cargada" };
-static const char* const lang_es_f298[] = { "Ranura %d: vac\303\255a" };
-static const char* const lang_es_f299[] = { "Lenta (10 por segundo)" };
-static const char* const lang_es_f300[] = { "Peque\303\261o" };
-static const char* const lang_es_f301[] = { "M\303\241s suave, un fotograma m\303\241s de retardo de entrada." };
-static const char* const lang_es_f302[] = { "No se pudieron mover algunos archivos, siguen en %s" };
-static const char* const lang_es_f303[] = { "Ordenar" };
-static const char* const lang_es_f304[] = { "Retardo de sonido" };
-static const char* const lang_es_f305[] = { "Velocidad" };
-static const char* const lang_es_f306[] = { "Velocidad y sonido" };
-static const char* const lang_es_f307[] = { "P\303\255xeles cuadrados" };
-static const char* const lang_es_f308[] = { "Una sobre otra" };
-static const char* const lang_es_f309[] = { "Start" };
-static const char* const lang_es_f310[] = { "Abrir desde BananaOS" };
-static const char* const lang_es_f311[] = { "Al iniciar un juego se contin\303\272a donde lo cerraste." };
-static const char* const lang_es_f312[] = { "Estado cargado." };
-static const char* const lang_es_f313[] = { "Estado guardado en la ranura %d" };
-static const char* const lang_es_f314[] = { "Estado guardado." };
-static const char* const lang_es_f315[] = { "Estirar" };
-static const char* const lang_es_f316[] = { "Intercambiar pantallas" };
-static const char* const lang_es_f317[] = { "Desliza hacia arriba para el men\303\272 r\303\241pido" };
-static const char* const lang_es_f318[] = { "Sistema" };
-static const char* const lang_es_f319[] = { "Sistema: %s" };
-static const char* const lang_es_f320[] = { "Pesta\303\261as" };
-static const char* const lang_es_f321[] = { "Etiquetas en el nombre del archivo de una ROM, como (USA) o (En,Fr,De)." };
-static const char* const lang_es_f322[] = { "Capturar" };
-static const char* const lang_es_f323[] = { "Hacer captura" };
-static const char* const lang_es_f324[] = { "Toca otra vez" };
-static const char* const lang_es_f325[] = { "Toca de nuevo para cerrar SNES DS." };
-static const char* const lang_es_f326[] = { "Toca la pantalla o pulsa HOME para el men\303\272" };
-static const char* const lang_es_f327[] = { "Toca para no asignar ninguno" };
-static const char* const lang_es_f328[] = { "Toca para omitir un bot\303\263n que este dispositivo no tiene" };
-static const char* const lang_es_f329[] = { "Ese ya es %s. Pulsa otro, o toca para omitir." };
-static const char* const lang_es_f330[] = { "Esa es una tecla del teclado, y aqu\303\255 se asignan los botones de un mando. Toca para omitir." };
-static const char* const lang_es_f331[] = { "Ese es el bot\303\263n de atajos: pulsa otro" };
-static const char* const lang_es_f332[] = { "Guardado del juego" };
-static const char* const lang_es_f333[] = { "El bot\303\263n de atajos puede ser %s, Select, Start, L3 o R3" };
-static const char* const lang_es_f334[] = { "Este juego" };
-static const char* const lang_es_f335[] = { "Este juego es distinto" };
-static const char* const lang_es_f336[] = { "Este juego a\303\272n no tiene logros" };
-static const char* const lang_es_f337[] = { "Activar/desactivar el shader seleccionado" };
-static const char* const lang_es_f338[] = { "Brillo de la pantalla superior" };
-static const char* const lang_es_f339[] = { "Tocar la pantalla o tecla HOME" };
-static const char* const lang_es_f340[] = { "Turbo A" };
-static const char* const lang_es_f341[] = { "Turbo B" };
-static const char* const lang_es_f342[] = { "Velocidad del turbo" };
-static const char* const lang_es_f343[] = { "Cambiar la segunda pantalla" };
-static const char* const lang_es_f344[] = { "Versi\303\263n desconocida de este juego" };
-static const char* const lang_es_f345[] = { "Desbloqueado" };
-static const char* const lang_es_f346[] = { "Logros enviados" };
-static const char* const lang_es_f347[] = { "Los logros se enviar\303\241n cuando vuelva la conexi\303\263n" };
-static const char* const lang_es_f348[] = { "Suelta: la barra se oculta tras 5 segundos." };
-static const char* const lang_es_f349[] = { "Se pierde lo no guardado" };
-static const char* const lang_es_f350[] = { "Arriba" };
-static const char* const lang_es_f351[] = { "Que decida el sistema" };
-static const char* const lang_es_f352[] = { "Versi\303\263n" };
-static const char* const lang_es_f353[] = { "Volumen %d%%" };
-static const char* const lang_es_f354[] = { "Lo que da la cruceta abajo al juego." };
-static const char* const lang_es_f355[] = { "Lo que da la cruceta izquierda al juego." };
-static const char* const lang_es_f356[] = { "Lo que da la cruceta derecha al juego." };
-static const char* const lang_es_f357[] = { "Lo que da la cruceta arriba al juego." };
-static const char* const lang_es_f358[] = { "Qu\303\251 abre este men\303\272 durante una partida. Solo tecla HOME: tocar la pantalla no pausa el juego." };
-static const char* const lang_es_f359[] = { "Lo que da el bot\303\263n de hombro L al juego." };
-static const char* const lang_es_f360[] = { "Lo que da el bot\303\263n de hombro R al juego." };
-static const char* const lang_es_f361[] = { "Lo que da el bot\303\263n inferior al juego." };
-static const char* const lang_es_f362[] = { "Lo que da el bot\303\263n izquierdo al juego." };
-static const char* const lang_es_f363[] = { "Lo que da el bot\303\263n derecho al juego." };
-static const char* const lang_es_f364[] = { "Lo que da el bot\303\263n superior al juego." };
-static const char* const lang_es_f365[] = { "En qu\303\251 pantalla est\303\241 el juego." };
-static const char* const lang_es_f366[] = { "Solo juegos compatibles" };
-static const char* const lang_es_f367[] = { "Con las dos pantallas en una sola: cu\303\241nto ocupa la segunda pantalla." };
-static const char* const lang_es_f368[] = { "Con una pantalla: el juego solo (cambia a la segunda pantalla), o las dos pantallas en ella." };
-static const char* const lang_es_f369[] = { "Con etiquetas, como (USA)" };
-static const char* const lang_es_f370[] = { "Bot\303\263n X (arriba)" };
-static const char* const lang_es_f371[] = { "Bot\303\263n Y (izquierda)" };
-static const char* const lang_es_f372[] = { "S\303\255" };
-static const char* const lang_es_f373[] = { "Puedes cambiarlo m\303\241s tarde en Ajustes > Sistema." };
-static const char* const lang_es_f374[] = { "Se guarda d\303\263nde est\303\241s" };
-static const char* const lang_es_f375[] = { "traducci\303\263n autom\303\241tica" };
-static const char* const lang_es_f376[] = { "desactivado" };
-static const char* const lang_es_f377[] = { "punto" };
-static const char* const lang_es_f378[] = { "puntos" };
-static const char* const lang_es_f379[] = { "pulsa el stick izquierdo" };
-static const char* const lang_es_f380[] = { "pulsa el stick derecho" };
-static const char* const lang_es_f381[] = { "empuja el stick izquierdo a la izquierda" };
-static const char* const lang_es_f382[] = { "empuja el stick izquierdo hacia arriba" };
-static const char* const lang_es_f383[] = { "el bot\303\263n inferior" };
-static const char* const lang_es_f384[] = { "el bot\303\263n que abre el men\303\272 de SNES DS (Home, Menu o Function)" };
-static const char* const lang_es_f385[] = { "el bot\303\263n izquierdo" };
-static const char* const lang_es_f386[] = { "el bot\303\263n de hombro izquierdo" };
-static const char* const lang_es_f387[] = { "el bot\303\263n derecho" };
-static const char* const lang_es_f388[] = { "el bot\303\263n de hombro derecho" };
-static const char* const lang_es_f389[] = { "el segundo bot\303\263n de hombro izquierdo" };
-static const char* const lang_es_f390[] = { "el segundo bot\303\263n de hombro derecho" };
-static const char* const lang_es_f391[] = { "el bot\303\263n superior" };
+static const char* const lang_es_f210[] = { "Una pantalla" };
+static const char* const lang_es_f211[] = { "Solo cuando tus dos pantallas difieren en forma. Experimental." };
+static const char* const lang_es_f212[] = { "Abrir" };
+static const char* const lang_es_f213[] = { "Abrir men\303\272 r\303\241pido" };
+static const char* const lang_es_f214[] = { "PM" };
+static const char* const lang_es_f215[] = { "P\303\241gina" };
+static const char* const lang_es_f216[] = { "Intensidad del patr\303\263n" };
+static const char* const lang_es_f217[] = { "En pausa" };
+static const char* const lang_es_f218[] = { "Rendimiento" };
+static const char* const lang_es_f219[] = { "Escala de la pantalla del juego" };
+static const char* const lang_es_f220[] = { "Im\303\241genes en el centro de sus pantallas, o juntas." };
+static const char* const lang_es_f221[] = { "Fijar" };
+static const char* const lang_es_f222[] = { "Fijo" };
+static const char* const lang_es_f223[] = { "Fijada: la barra se queda arriba." };
+static const char* const lang_es_f224[] = { "Liso" };
+static const char* const lang_es_f225[] = { "Jugar" };
+static const char* const lang_es_f226[] = { "Se juega sin logros esta vez" };
+static const char* const lang_es_f227[] = { "Pulsa %s" };
+static const char* const lang_es_f228[] = { "Pulsa Atr\303\241s para terminar y conservar las teclas asignadas hasta ahora" };
+static const char* const lang_es_f229[] = { "Pulsa un bot\303\263n" };
+static const char* const lang_es_f230[] = { "Pulsa una vez para empezar y otra para parar" };
+static const char* const lang_es_f231[] = { "Morado" };
+static const char* const lang_es_f232[] = { "Mueve el stick: los botones no cuentan para este." };
+static const char* const lang_es_f233[] = { "Mueve el stick: las teclas no sirven para este." };
+static const char* const lang_es_f234[] = { "Aviso de la barra r\303\241pida" };
+static const char* const lang_es_f235[] = { "Carga r\303\241pida de estado" };
+static const char* const lang_es_f236[] = { "Guardado r\303\241pido de estado" };
+static const char* const lang_es_f237[] = { "Salir" };
+static const char* const lang_es_f238[] = { "Salir del juego" };
+static const char* const lang_es_f239[] = { "\302\277Salir?" };
+static const char* const lang_es_f240[] = { "Bot\303\263n R" };
+static const char* const lang_es_f241[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
+static const char* const lang_es_f242[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
+static const char* const lang_es_f243[] = { "S\303\272belo si el sonido cruje." };
+static const char* const lang_es_f244[] = { "Puesto %u de %u \302\267 tu puntuaci\303\263n %s \302\267 mejor %s" };
+static const char* const lang_es_f245[] = { "Jugados recientemente" };
+static const char* const lang_es_f246[] = { "Restablecer" };
+static const char* const lang_es_f247[] = { "Restablecer atajos" };
+static const char* const lang_es_f248[] = { "Restablecer ajustes" };
+static const char* const lang_es_f249[] = { "Reiniciar" };
+static const char* const lang_es_f250[] = { "\302\277Reiniciar?" };
+static const char* const lang_es_f251[] = { "Continuar" };
+static const char* const lang_es_f252[] = { "Reanudado. Toca o pulsa HOME para el men\303\272" };
+static const char* const lang_es_f253[] = { "RetroAchievements no pudo iniciarse" };
+static const char* const lang_es_f254[] = { "RetroAchievements no admite juegos parcheados" };
+static const char* const lang_es_f255[] = { "RetroAchievements est\303\241 desactivado" };
+static const char* const lang_es_f256[] = { "Rebobinar" };
+static const char* const lang_es_f257[] = { "Rebobinar (mantener)" };
+static const char* const lang_es_f258[] = { "Indicadores en pantalla de rebobinado/avance r\303\241pido" };
+static const char* const lang_es_f259[] = { "Rebobinar est\303\241 desactivado en los ajustes." };
+static const char* const lang_es_f260[] = { "Duraci\303\263n del rebobinado" };
+static const char* const lang_es_f261[] = { "Rebobinar s\303\255/no" };
+static const char* const lang_es_f262[] = { "Rebobinando..." };
+static const char* const lang_es_f263[] = { "Derecha" };
+static const char* const lang_es_f264[] = { "Se ejecuta a la frecuencia de la pantalla: sin peque\303\261os tirones regulares." };
+static const char* const lang_es_f265[] = { "Como todos" };
+static const char* const lang_es_f266[] = { "Guardar" };
+static const char* const lang_es_f267[] = { "Error al guardar" };
+static const char* const lang_es_f268[] = { "Error al guardar." };
+static const char* const lang_es_f269[] = { "Guardar al salir" };
+static const char* const lang_es_f270[] = { "Puntuaci\303\263n: %s" };
+static const char* const lang_es_f271[] = { "Colocaci\303\263n de pantallas" };
+static const char* const lang_es_f272[] = { "Formas de las pantallas" };
+static const char* const lang_es_f273[] = { "Pantallas" };
+static const char* const lang_es_f274[] = { "Error al hacer la captura" };
+static const char* const lang_es_f275[] = { "Captura guardada" };
+static const char* const lang_es_f276[] = { "Desplazar" };
+static const char* const lang_es_f277[] = { "Segunda pantalla" };
+static const char* const lang_es_f278[] = { "Tama\303\261o de la segunda pantalla" };
+static const char* const lang_es_f279[] = { "Select" };
+static const char* const lang_es_f280[] = { "Select o Start siguen llegando al juego cuando se tocan solos, y L3 sigue abriendo el men\303\272 r\303\241pido" };
+static const char* const lang_es_f281[] = { "Sep" };
+static const char* const lang_es_f282[] = { "Asignar" };
+static const char* const lang_es_f283[] = { "Aplicado por ahora, pero no se pudo escribir %s." };
+static const char* const lang_es_f284[] = { "Define los atajos: el bot\303\263n de atajos mantenido junto con otro." };
+static const char* const lang_es_f285[] = { "Define qu\303\251 hace cada bot\303\263n de este dispositivo." };
+static const char* const lang_es_f286[] = { "Ajustes" };
+static const char* const lang_es_f287[] = { "Los ajustes han vuelto a sus valores por defecto." };
+static const char* const lang_es_f288[] = { "Shader" };
+static const char* const lang_es_f289[] = { "N\303\255tido" };
+static const char* const lang_es_f290[] = { "Menos puede hacer que el sonido cruja en un dispositivo lento." };
+static const char* const lang_es_f291[] = { "Mostrar FPS" };
+static const char* const lang_es_f292[] = { "Mostrar ruta de la ROM" };
+static const char* const lang_es_f293[] = { "Lado a lado" };
+static const char* const lang_es_f294[] = { "Error al iniciar sesi\303\263n" };
+static const char* const lang_es_f295[] = { "Tama\303\261o %d" };
+static const char* const lang_es_f296[] = { "Se omite en %d s si no se pulsa nada" };
+static const char* const lang_es_f297[] = { "Ranura %d" };
+static const char* const lang_es_f298[] = { "Ranura %d cargada" };
+static const char* const lang_es_f299[] = { "Ranura %d: vac\303\255a" };
+static const char* const lang_es_f300[] = { "Lenta (10 por segundo)" };
+static const char* const lang_es_f301[] = { "Peque\303\261o" };
+static const char* const lang_es_f302[] = { "M\303\241s suave, un fotograma m\303\241s de retardo de entrada." };
+static const char* const lang_es_f303[] = { "No se pudieron mover algunos archivos, siguen en %s" };
+static const char* const lang_es_f304[] = { "Ordenar" };
+static const char* const lang_es_f305[] = { "Retardo de sonido" };
+static const char* const lang_es_f306[] = { "Velocidad" };
+static const char* const lang_es_f307[] = { "Velocidad y sonido" };
+static const char* const lang_es_f308[] = { "P\303\255xeles cuadrados" };
+static const char* const lang_es_f309[] = { "Una sobre otra" };
+static const char* const lang_es_f310[] = { "Start" };
+static const char* const lang_es_f311[] = { "Abrir desde BananaOS" };
+static const char* const lang_es_f312[] = { "Al iniciar un juego se contin\303\272a donde lo cerraste." };
+static const char* const lang_es_f313[] = { "Estado cargado." };
+static const char* const lang_es_f314[] = { "Estado guardado en la ranura %d" };
+static const char* const lang_es_f315[] = { "Estado guardado." };
+static const char* const lang_es_f316[] = { "Estado" };
+static const char* const lang_es_f317[] = { "Estirar" };
+static const char* const lang_es_f318[] = { "Intercambiar pantallas" };
+static const char* const lang_es_f319[] = { "Desliza hacia arriba para el men\303\272 r\303\241pido" };
+static const char* const lang_es_f320[] = { "Sistema" };
+static const char* const lang_es_f321[] = { "Sistema: %s" };
+static const char* const lang_es_f322[] = { "Pesta\303\261as" };
+static const char* const lang_es_f323[] = { "Etiquetas en el nombre del archivo de una ROM, como (USA) o (En,Fr,De)." };
+static const char* const lang_es_f324[] = { "Capturar" };
+static const char* const lang_es_f325[] = { "Hacer captura" };
+static const char* const lang_es_f326[] = { "Toca otra vez" };
+static const char* const lang_es_f327[] = { "Toca de nuevo para cerrar SNES DS." };
+static const char* const lang_es_f328[] = { "Toca la pantalla o pulsa HOME para el men\303\272" };
+static const char* const lang_es_f329[] = { "Toca para no asignar ninguno" };
+static const char* const lang_es_f330[] = { "Toca para omitir un bot\303\263n que este dispositivo no tiene" };
+static const char* const lang_es_f331[] = { "Ese ya es %s. Pulsa otro, o toca para omitir." };
+static const char* const lang_es_f332[] = { "Esa es una tecla del teclado, y aqu\303\255 se asignan los botones de un mando. Toca para omitir." };
+static const char* const lang_es_f333[] = { "Ese es el bot\303\263n de atajos: pulsa otro" };
+static const char* const lang_es_f334[] = { "Guardado del juego" };
+static const char* const lang_es_f335[] = { "El bot\303\263n de atajos puede ser %s, Select, Start, L3 o R3" };
+static const char* const lang_es_f336[] = { "Este juego" };
+static const char* const lang_es_f337[] = { "Este juego es distinto" };
+static const char* const lang_es_f338[] = { "Este juego a\303\272n no tiene logros" };
+static const char* const lang_es_f339[] = { "Activar/desactivar el shader seleccionado" };
+static const char* const lang_es_f340[] = { "Brillo de la pantalla superior" };
+static const char* const lang_es_f341[] = { "Tocar la pantalla o tecla HOME" };
+static const char* const lang_es_f342[] = { "Turbo A" };
+static const char* const lang_es_f343[] = { "Turbo B" };
+static const char* const lang_es_f344[] = { "Velocidad del turbo" };
+static const char* const lang_es_f345[] = { "Cambiar la segunda pantalla" };
+static const char* const lang_es_f346[] = { "Versi\303\263n desconocida de este juego" };
+static const char* const lang_es_f347[] = { "Desbloqueado" };
+static const char* const lang_es_f348[] = { "Logros enviados" };
+static const char* const lang_es_f349[] = { "Los logros se enviar\303\241n cuando vuelva la conexi\303\263n" };
+static const char* const lang_es_f350[] = { "Suelta: la barra se oculta tras 5 segundos." };
+static const char* const lang_es_f351[] = { "Se pierde lo no guardado" };
+static const char* const lang_es_f352[] = { "Arriba" };
+static const char* const lang_es_f353[] = { "Que decida el sistema" };
+static const char* const lang_es_f354[] = { "Versi\303\263n" };
+static const char* const lang_es_f355[] = { "Volumen %d%%" };
+static const char* const lang_es_f356[] = { "Lo que da la cruceta abajo al juego." };
+static const char* const lang_es_f357[] = { "Lo que da la cruceta izquierda al juego." };
+static const char* const lang_es_f358[] = { "Lo que da la cruceta derecha al juego." };
+static const char* const lang_es_f359[] = { "Lo que da la cruceta arriba al juego." };
+static const char* const lang_es_f360[] = { "Qu\303\251 abre este men\303\272 durante una partida. Solo tecla HOME: tocar la pantalla no pausa el juego." };
+static const char* const lang_es_f361[] = { "Lo que da el bot\303\263n de hombro L al juego." };
+static const char* const lang_es_f362[] = { "Lo que da el bot\303\263n de hombro R al juego." };
+static const char* const lang_es_f363[] = { "Lo que da el bot\303\263n inferior al juego." };
+static const char* const lang_es_f364[] = { "Lo que da el bot\303\263n izquierdo al juego." };
+static const char* const lang_es_f365[] = { "Lo que da el bot\303\263n derecho al juego." };
+static const char* const lang_es_f366[] = { "Lo que da el bot\303\263n superior al juego." };
+static const char* const lang_es_f367[] = { "En qu\303\251 pantalla est\303\241 el juego." };
+static const char* const lang_es_f368[] = { "Solo juegos compatibles" };
+static const char* const lang_es_f369[] = { "Con las dos pantallas en una sola: cu\303\241nto ocupa la segunda pantalla." };
+static const char* const lang_es_f370[] = { "Con una pantalla: el juego solo (cambia a la segunda pantalla), o las dos pantallas en ella." };
+static const char* const lang_es_f371[] = { "Con etiquetas, como (USA)" };
+static const char* const lang_es_f372[] = { "Bot\303\263n X (arriba)" };
+static const char* const lang_es_f373[] = { "Bot\303\263n Y (izquierda)" };
+static const char* const lang_es_f374[] = { "S\303\255" };
+static const char* const lang_es_f375[] = { "Puedes cambiarlo m\303\241s tarde en Ajustes > Sistema." };
+static const char* const lang_es_f376[] = { "Se guarda d\303\263nde est\303\241s" };
+static const char* const lang_es_f377[] = { "traducci\303\263n autom\303\241tica" };
+static const char* const lang_es_f378[] = { "desactivado" };
+static const char* const lang_es_f379[] = { "punto" };
+static const char* const lang_es_f380[] = { "puntos" };
+static const char* const lang_es_f381[] = { "pulsa el stick izquierdo" };
+static const char* const lang_es_f382[] = { "pulsa el stick derecho" };
+static const char* const lang_es_f383[] = { "empuja el stick izquierdo a la izquierda" };
+static const char* const lang_es_f384[] = { "empuja el stick izquierdo hacia arriba" };
+static const char* const lang_es_f385[] = { "el bot\303\263n inferior" };
+static const char* const lang_es_f386[] = { "el bot\303\263n que abre el men\303\272 de SNES DS (Home, Menu o Function)" };
+static const char* const lang_es_f387[] = { "el bot\303\263n izquierdo" };
+static const char* const lang_es_f388[] = { "el bot\303\263n de hombro izquierdo" };
+static const char* const lang_es_f389[] = { "el bot\303\263n derecho" };
+static const char* const lang_es_f390[] = { "el bot\303\263n de hombro derecho" };
+static const char* const lang_es_f391[] = { "el segundo bot\303\263n de hombro izquierdo" };
+static const char* const lang_es_f392[] = { "el segundo bot\303\263n de hombro derecho" };
+static const char* const lang_es_f393[] = { "el bot\303\263n superior" };
 static const I18nEntry lang_es_entries[] = {
 	{ " ms", lang_es_f0, 1 },
 	{ " s", lang_es_f1, 1 },
@@ -1352,227 +1358,229 @@ static const I18nEntry lang_es_entries[] = {
 	{ "Loading the achievements...", lang_es_f168, 1 },
 	{ "Look", lang_es_f169, 1 },
 	{ "Made from", lang_es_f170, 1 },
-	{ "Map buttons", lang_es_f171, 1 },
-	{ "Map refresh", lang_es_f172, 1 },
-	{ "Map size", lang_es_f173, 1 },
-	{ "Mar", lang_es_f174, 1 },
-	{ "Match aspect ratios", lang_es_f175, 1 },
-	{ "Match display rate", lang_es_f176, 1 },
-	{ "Match sizes and shapes", lang_es_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_es_f178, 1 },
-	{ "Maximum", lang_es_f179, 1 },
-	{ "May", lang_es_f180, 1 },
-	{ "Medium", lang_es_f181, 1 },
-	{ "Medium, 15 a second", lang_es_f182, 1 },
-	{ "Menu", lang_es_f183, 1 },
-	{ "Menu opens with", lang_es_f184, 1 },
-	{ "Move", lang_es_f185, 1 },
-	{ "Move and change", lang_es_f186, 1 },
-	{ "Mute fast forward", lang_es_f187, 1 },
-	{ "Names", lang_es_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_es_f189, 1 },
-	{ "No game has settings of its own.", lang_es_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_es_f191, 1 },
-	{ "None", lang_es_f192, 1 },
-	{ "None yet", lang_es_f193, 1 },
-	{ "Not for this game", lang_es_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_es_f195, 1 },
-	{ "Nothing", lang_es_f196, 1 },
-	{ "Nothing mapped", lang_es_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_es_f198, 1 },
-	{ "Nov", lang_es_f199, 1 },
-	{ "Oct", lang_es_f200, 1 },
-	{ "Off", lang_es_f201, 1 },
-	{ "Off while a patch is on", lang_es_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_es_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_es_f204, 1 },
-	{ "Offline", lang_es_f205, 1 },
-	{ "On", lang_es_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_es_f207, 1 },
-	{ "One display", lang_es_f208, 1 },
-	{ "One screen", lang_es_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_es_f210, 1 },
-	{ "Open", lang_es_f211, 1 },
-	{ "Open quick menu", lang_es_f212, 1 },
-	{ "PM", lang_es_f213, 1 },
-	{ "Page", lang_es_f214, 1 },
-	{ "Pattern strength", lang_es_f215, 1 },
-	{ "Paused", lang_es_f216, 1 },
-	{ "Performance", lang_es_f217, 1 },
-	{ "Picture size", lang_es_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_es_f219, 1 },
-	{ "Pin", lang_es_f220, 1 },
-	{ "Pinned", lang_es_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_es_f222, 1 },
-	{ "Plain", lang_es_f223, 1 },
-	{ "Play", lang_es_f224, 1 },
-	{ "Playing without achievements this time", lang_es_f225, 1 },
-	{ "Press %s", lang_es_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_es_f227, 1 },
-	{ "Press a button", lang_es_f228, 1 },
-	{ "Press once to start, again to stop", lang_es_f229, 1 },
-	{ "Purple", lang_es_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_es_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_es_f232, 1 },
-	{ "Quick bar hint", lang_es_f233, 1 },
-	{ "Quick load state", lang_es_f234, 1 },
-	{ "Quick save state", lang_es_f235, 1 },
-	{ "Quit", lang_es_f236, 1 },
-	{ "Quit game", lang_es_f237, 1 },
-	{ "Quit?", lang_es_f238, 1 },
-	{ "R button", lang_es_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_es_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_es_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_es_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_es_f243, 1 },
-	{ "Recently played", lang_es_f244, 1 },
-	{ "Reset", lang_es_f245, 1 },
-	{ "Reset hotkeys", lang_es_f246, 1 },
-	{ "Reset settings", lang_es_f247, 1 },
-	{ "Restart", lang_es_f248, 1 },
-	{ "Restart?", lang_es_f249, 1 },
-	{ "Resume", lang_es_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_es_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_es_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_es_f253, 1 },
-	{ "RetroAchievements is off", lang_es_f254, 1 },
-	{ "Rewind", lang_es_f255, 1 },
-	{ "Rewind (hold)", lang_es_f256, 1 },
-	{ "Rewind and speed signs", lang_es_f257, 1 },
-	{ "Rewind is off in the settings.", lang_es_f258, 1 },
-	{ "Rewind length", lang_es_f259, 1 },
-	{ "Rewind on/off", lang_es_f260, 1 },
-	{ "Rewinding...", lang_es_f261, 1 },
-	{ "Right", lang_es_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_es_f263, 1 },
-	{ "Same as all games", lang_es_f264, 1 },
-	{ "Save", lang_es_f265, 1 },
-	{ "Save failed", lang_es_f266, 1 },
-	{ "Save failed.", lang_es_f267, 1 },
-	{ "Save on quit", lang_es_f268, 1 },
-	{ "Score: %s", lang_es_f269, 1 },
-	{ "Screen placement", lang_es_f270, 1 },
-	{ "Screen shapes", lang_es_f271, 1 },
-	{ "Screens", lang_es_f272, 1 },
-	{ "Screenshot failed", lang_es_f273, 1 },
-	{ "Screenshot saved", lang_es_f274, 1 },
-	{ "Scroll", lang_es_f275, 1 },
-	{ "Second screen", lang_es_f276, 1 },
-	{ "Second screen size", lang_es_f277, 1 },
-	{ "Select", lang_es_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_es_f279, 1 },
-	{ "Sep", lang_es_f280, 1 },
-	{ "Set", lang_es_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_es_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_es_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_es_f284, 1 },
-	{ "Settings", lang_es_f285, 1 },
-	{ "Settings are back to their defaults.", lang_es_f286, 1 },
-	{ "Shader", lang_es_f287, 1 },
-	{ "Sharp", lang_es_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_es_f289, 1 },
-	{ "Show FPS", lang_es_f290, 1 },
-	{ "Show ROM path", lang_es_f291, 1 },
-	{ "Side by side", lang_es_f292, 1 },
-	{ "Sign-in failed", lang_es_f293, 1 },
-	{ "Size %d", lang_es_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_es_f295, 1 },
-	{ "Slot %d", lang_es_f296, 1 },
-	{ "Slot %d loaded", lang_es_f297, 1 },
-	{ "Slot %d: Empty", lang_es_f298, 1 },
-	{ "Slow, 10 a second", lang_es_f299, 1 },
-	{ "Small", lang_es_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_es_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_es_f302, 1 },
-	{ "Sort", lang_es_f303, 1 },
-	{ "Sound delay", lang_es_f304, 1 },
-	{ "Speed", lang_es_f305, 1 },
-	{ "Speed and sound", lang_es_f306, 1 },
-	{ "Square pixels", lang_es_f307, 1 },
-	{ "Stacked", lang_es_f308, 1 },
-	{ "Start", lang_es_f309, 1 },
-	{ "Start from BananaOS's list", lang_es_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_es_f311, 1 },
-	{ "State loaded.", lang_es_f312, 1 },
-	{ "State saved to slot %d", lang_es_f313, 1 },
-	{ "State saved.", lang_es_f314, 1 },
-	{ "Stretch", lang_es_f315, 1 },
-	{ "Swap screens", lang_es_f316, 1 },
-	{ "Swipe up for quick menu", lang_es_f317, 1 },
-	{ "System", lang_es_f318, 1 },
-	{ "System: %s", lang_es_f319, 1 },
-	{ "Tabs", lang_es_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_es_f321, 1 },
-	{ "Take", lang_es_f322, 1 },
-	{ "Take screenshot", lang_es_f323, 1 },
-	{ "Tap again", lang_es_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_es_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_es_f326, 1 },
-	{ "Tap to set none", lang_es_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_es_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_es_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_es_f330, 1 },
-	{ "That's the hotkey button: press another", lang_es_f331, 1 },
-	{ "The game's own save", lang_es_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_es_f333, 1 },
-	{ "This game", lang_es_f334, 1 },
-	{ "This game differs", lang_es_f335, 1 },
-	{ "This game has no achievements yet", lang_es_f336, 1 },
-	{ "Toggle selected shader", lang_es_f337, 1 },
-	{ "Top brightness", lang_es_f338, 1 },
-	{ "Touch or HOME", lang_es_f339, 1 },
-	{ "Turbo A", lang_es_f340, 1 },
-	{ "Turbo B", lang_es_f341, 1 },
-	{ "Turbo speed", lang_es_f342, 1 },
-	{ "Turn second screen", lang_es_f343, 1 },
-	{ "Unknown version of this game", lang_es_f344, 1 },
-	{ "Unlocked", lang_es_f345, 1 },
-	{ "Unlocks sent", lang_es_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_es_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_es_f348, 1 },
-	{ "Unsaved progress is lost", lang_es_f349, 1 },
-	{ "Up", lang_es_f350, 1 },
-	{ "Up to the system", lang_es_f351, 1 },
-	{ "Version", lang_es_f352, 1 },
-	{ "Volume %d%%", lang_es_f353, 1 },
-	{ "What D-pad down gives the game.", lang_es_f354, 1 },
-	{ "What D-pad left gives the game.", lang_es_f355, 1 },
-	{ "What D-pad right gives the game.", lang_es_f356, 1 },
-	{ "What D-pad up gives the game.", lang_es_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_es_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_es_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_es_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_es_f361, 1 },
-	{ "What the left face button gives the game.", lang_es_f362, 1 },
-	{ "What the right face button gives the game.", lang_es_f363, 1 },
-	{ "What the top face button gives the game.", lang_es_f364, 1 },
-	{ "Which screen the game is on.", lang_es_f365, 1 },
-	{ "With a second screen", lang_es_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_es_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_es_f368, 1 },
-	{ "With tags, like (USA)", lang_es_f369, 1 },
-	{ "X button (top)", lang_es_f370, 1 },
-	{ "Y button (left)", lang_es_f371, 1 },
-	{ "Yes", lang_es_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_es_f373, 1 },
-	{ "Your place is saved", lang_es_f374, 1 },
-	{ "machine translated", lang_es_f375, 1 },
-	{ "off", lang_es_f376, 1 },
-	{ "point", lang_es_f377, 1 },
-	{ "points", lang_es_f378, 1 },
-	{ "press the left stick in", lang_es_f379, 1 },
-	{ "press the right stick in", lang_es_f380, 1 },
-	{ "push the left stick left", lang_es_f381, 1 },
-	{ "push the left stick up", lang_es_f382, 1 },
-	{ "the bottom face button", lang_es_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_es_f384, 1 },
-	{ "the left face button", lang_es_f385, 1 },
-	{ "the left shoulder button", lang_es_f386, 1 },
-	{ "the right face button", lang_es_f387, 1 },
-	{ "the right shoulder button", lang_es_f388, 1 },
-	{ "the second left shoulder button", lang_es_f389, 1 },
-	{ "the second right shoulder button", lang_es_f390, 1 },
-	{ "the top face button", lang_es_f391, 1 },
+	{ "Map", lang_es_f171, 1 },
+	{ "Map buttons", lang_es_f172, 1 },
+	{ "Map refresh", lang_es_f173, 1 },
+	{ "Map size", lang_es_f174, 1 },
+	{ "Mar", lang_es_f175, 1 },
+	{ "Match aspect ratios", lang_es_f176, 1 },
+	{ "Match display rate", lang_es_f177, 1 },
+	{ "Match sizes and shapes", lang_es_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_es_f179, 1 },
+	{ "Maximum", lang_es_f180, 1 },
+	{ "May", lang_es_f181, 1 },
+	{ "Medium", lang_es_f182, 1 },
+	{ "Medium, 15 a second", lang_es_f183, 1 },
+	{ "Menu", lang_es_f184, 1 },
+	{ "Menu opens with", lang_es_f185, 1 },
+	{ "Move", lang_es_f186, 1 },
+	{ "Move and change", lang_es_f187, 1 },
+	{ "Mute fast forward", lang_es_f188, 1 },
+	{ "Names", lang_es_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_es_f190, 1 },
+	{ "No game has settings of its own.", lang_es_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_es_f192, 1 },
+	{ "None", lang_es_f193, 1 },
+	{ "None yet", lang_es_f194, 1 },
+	{ "Not for this game", lang_es_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_es_f196, 1 },
+	{ "Nothing", lang_es_f197, 1 },
+	{ "Nothing mapped", lang_es_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_es_f199, 1 },
+	{ "Nov", lang_es_f200, 1 },
+	{ "Oct", lang_es_f201, 1 },
+	{ "Off", lang_es_f202, 1 },
+	{ "Off while a patch is on", lang_es_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_es_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_es_f205, 1 },
+	{ "Offline", lang_es_f206, 1 },
+	{ "On", lang_es_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_es_f208, 1 },
+	{ "One display", lang_es_f209, 1 },
+	{ "One screen", lang_es_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_es_f211, 1 },
+	{ "Open", lang_es_f212, 1 },
+	{ "Open quick menu", lang_es_f213, 1 },
+	{ "PM", lang_es_f214, 1 },
+	{ "Page", lang_es_f215, 1 },
+	{ "Pattern strength", lang_es_f216, 1 },
+	{ "Paused", lang_es_f217, 1 },
+	{ "Performance", lang_es_f218, 1 },
+	{ "Picture size", lang_es_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_es_f220, 1 },
+	{ "Pin", lang_es_f221, 1 },
+	{ "Pinned", lang_es_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_es_f223, 1 },
+	{ "Plain", lang_es_f224, 1 },
+	{ "Play", lang_es_f225, 1 },
+	{ "Playing without achievements this time", lang_es_f226, 1 },
+	{ "Press %s", lang_es_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_es_f228, 1 },
+	{ "Press a button", lang_es_f229, 1 },
+	{ "Press once to start, again to stop", lang_es_f230, 1 },
+	{ "Purple", lang_es_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_es_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_es_f233, 1 },
+	{ "Quick bar hint", lang_es_f234, 1 },
+	{ "Quick load state", lang_es_f235, 1 },
+	{ "Quick save state", lang_es_f236, 1 },
+	{ "Quit", lang_es_f237, 1 },
+	{ "Quit game", lang_es_f238, 1 },
+	{ "Quit?", lang_es_f239, 1 },
+	{ "R button", lang_es_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_es_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_es_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_es_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_es_f244, 1 },
+	{ "Recently played", lang_es_f245, 1 },
+	{ "Reset", lang_es_f246, 1 },
+	{ "Reset hotkeys", lang_es_f247, 1 },
+	{ "Reset settings", lang_es_f248, 1 },
+	{ "Restart", lang_es_f249, 1 },
+	{ "Restart?", lang_es_f250, 1 },
+	{ "Resume", lang_es_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_es_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_es_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_es_f254, 1 },
+	{ "RetroAchievements is off", lang_es_f255, 1 },
+	{ "Rewind", lang_es_f256, 1 },
+	{ "Rewind (hold)", lang_es_f257, 1 },
+	{ "Rewind and speed signs", lang_es_f258, 1 },
+	{ "Rewind is off in the settings.", lang_es_f259, 1 },
+	{ "Rewind length", lang_es_f260, 1 },
+	{ "Rewind on/off", lang_es_f261, 1 },
+	{ "Rewinding...", lang_es_f262, 1 },
+	{ "Right", lang_es_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_es_f264, 1 },
+	{ "Same as all games", lang_es_f265, 1 },
+	{ "Save", lang_es_f266, 1 },
+	{ "Save failed", lang_es_f267, 1 },
+	{ "Save failed.", lang_es_f268, 1 },
+	{ "Save on quit", lang_es_f269, 1 },
+	{ "Score: %s", lang_es_f270, 1 },
+	{ "Screen placement", lang_es_f271, 1 },
+	{ "Screen shapes", lang_es_f272, 1 },
+	{ "Screens", lang_es_f273, 1 },
+	{ "Screenshot failed", lang_es_f274, 1 },
+	{ "Screenshot saved", lang_es_f275, 1 },
+	{ "Scroll", lang_es_f276, 1 },
+	{ "Second screen", lang_es_f277, 1 },
+	{ "Second screen size", lang_es_f278, 1 },
+	{ "Select", lang_es_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_es_f280, 1 },
+	{ "Sep", lang_es_f281, 1 },
+	{ "Set", lang_es_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_es_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_es_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_es_f285, 1 },
+	{ "Settings", lang_es_f286, 1 },
+	{ "Settings are back to their defaults.", lang_es_f287, 1 },
+	{ "Shader", lang_es_f288, 1 },
+	{ "Sharp", lang_es_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_es_f290, 1 },
+	{ "Show FPS", lang_es_f291, 1 },
+	{ "Show ROM path", lang_es_f292, 1 },
+	{ "Side by side", lang_es_f293, 1 },
+	{ "Sign-in failed", lang_es_f294, 1 },
+	{ "Size %d", lang_es_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_es_f296, 1 },
+	{ "Slot %d", lang_es_f297, 1 },
+	{ "Slot %d loaded", lang_es_f298, 1 },
+	{ "Slot %d: Empty", lang_es_f299, 1 },
+	{ "Slow, 10 a second", lang_es_f300, 1 },
+	{ "Small", lang_es_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_es_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_es_f303, 1 },
+	{ "Sort", lang_es_f304, 1 },
+	{ "Sound delay", lang_es_f305, 1 },
+	{ "Speed", lang_es_f306, 1 },
+	{ "Speed and sound", lang_es_f307, 1 },
+	{ "Square pixels", lang_es_f308, 1 },
+	{ "Stacked", lang_es_f309, 1 },
+	{ "Start", lang_es_f310, 1 },
+	{ "Start from BananaOS's list", lang_es_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_es_f312, 1 },
+	{ "State loaded.", lang_es_f313, 1 },
+	{ "State saved to slot %d", lang_es_f314, 1 },
+	{ "State saved.", lang_es_f315, 1 },
+	{ "Status", lang_es_f316, 1 },
+	{ "Stretch", lang_es_f317, 1 },
+	{ "Swap screens", lang_es_f318, 1 },
+	{ "Swipe up for quick menu", lang_es_f319, 1 },
+	{ "System", lang_es_f320, 1 },
+	{ "System: %s", lang_es_f321, 1 },
+	{ "Tabs", lang_es_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_es_f323, 1 },
+	{ "Take", lang_es_f324, 1 },
+	{ "Take screenshot", lang_es_f325, 1 },
+	{ "Tap again", lang_es_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_es_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_es_f328, 1 },
+	{ "Tap to set none", lang_es_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_es_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_es_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_es_f332, 1 },
+	{ "That's the hotkey button: press another", lang_es_f333, 1 },
+	{ "The game's own save", lang_es_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_es_f335, 1 },
+	{ "This game", lang_es_f336, 1 },
+	{ "This game differs", lang_es_f337, 1 },
+	{ "This game has no achievements yet", lang_es_f338, 1 },
+	{ "Toggle selected shader", lang_es_f339, 1 },
+	{ "Top brightness", lang_es_f340, 1 },
+	{ "Touch or HOME", lang_es_f341, 1 },
+	{ "Turbo A", lang_es_f342, 1 },
+	{ "Turbo B", lang_es_f343, 1 },
+	{ "Turbo speed", lang_es_f344, 1 },
+	{ "Turn second screen", lang_es_f345, 1 },
+	{ "Unknown version of this game", lang_es_f346, 1 },
+	{ "Unlocked", lang_es_f347, 1 },
+	{ "Unlocks sent", lang_es_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_es_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_es_f350, 1 },
+	{ "Unsaved progress is lost", lang_es_f351, 1 },
+	{ "Up", lang_es_f352, 1 },
+	{ "Up to the system", lang_es_f353, 1 },
+	{ "Version", lang_es_f354, 1 },
+	{ "Volume %d%%", lang_es_f355, 1 },
+	{ "What D-pad down gives the game.", lang_es_f356, 1 },
+	{ "What D-pad left gives the game.", lang_es_f357, 1 },
+	{ "What D-pad right gives the game.", lang_es_f358, 1 },
+	{ "What D-pad up gives the game.", lang_es_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_es_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_es_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_es_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_es_f363, 1 },
+	{ "What the left face button gives the game.", lang_es_f364, 1 },
+	{ "What the right face button gives the game.", lang_es_f365, 1 },
+	{ "What the top face button gives the game.", lang_es_f366, 1 },
+	{ "Which screen the game is on.", lang_es_f367, 1 },
+	{ "With a second screen", lang_es_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_es_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_es_f370, 1 },
+	{ "With tags, like (USA)", lang_es_f371, 1 },
+	{ "X button (top)", lang_es_f372, 1 },
+	{ "Y button (left)", lang_es_f373, 1 },
+	{ "Yes", lang_es_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_es_f375, 1 },
+	{ "Your place is saved", lang_es_f376, 1 },
+	{ "machine translated", lang_es_f377, 1 },
+	{ "off", lang_es_f378, 1 },
+	{ "point", lang_es_f379, 1 },
+	{ "points", lang_es_f380, 1 },
+	{ "press the left stick in", lang_es_f381, 1 },
+	{ "press the right stick in", lang_es_f382, 1 },
+	{ "push the left stick left", lang_es_f383, 1 },
+	{ "push the left stick up", lang_es_f384, 1 },
+	{ "the bottom face button", lang_es_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_es_f386, 1 },
+	{ "the left face button", lang_es_f387, 1 },
+	{ "the left shoulder button", lang_es_f388, 1 },
+	{ "the right face button", lang_es_f389, 1 },
+	{ "the right shoulder button", lang_es_f390, 1 },
+	{ "the second left shoulder button", lang_es_f391, 1 },
+	{ "the second right shoulder button", lang_es_f392, 1 },
+	{ "the top face button", lang_es_f393, 1 },
 };
 
 static const char* const lang_fr_f0[] = { " ms" };
@@ -1746,227 +1754,229 @@ static const char* const lang_fr_f167[] = { "Chargement des jeux..." };
 static const char* const lang_fr_f168[] = { "Chargement des succ\303\250s..." };
 static const char* const lang_fr_f169[] = { "Apparence" };
 static const char* const lang_fr_f170[] = { "Issu de" };
-static const char* const lang_fr_f171[] = { "Assigner les boutons" };
-static const char* const lang_fr_f172[] = { "Actualisation de la carte" };
-static const char* const lang_fr_f173[] = { "\303\211chelle du deuxi\303\250me \303\251cran" };
-static const char* const lang_fr_f174[] = { "mars" };
-static const char* const lang_fr_f175[] = { "Faire correspondre les proportions" };
-static const char* const lang_fr_f176[] = { "Suivre la fr\303\251quence d'affichage" };
-static const char* const lang_fr_f177[] = { "Faire correspondre tailles et formes" };
-static const char* const lang_fr_f178[] = { "Max : pleine vitesse, un appareil plus chaud et une batterie plus courte." };
-static const char* const lang_fr_f179[] = { "Mettre au max" };
-static const char* const lang_fr_f180[] = { "mai" };
-static const char* const lang_fr_f181[] = { "Moyen" };
-static const char* const lang_fr_f182[] = { "Moyenne (15 par seconde)" };
-static const char* const lang_fr_f183[] = { "Menu" };
-static const char* const lang_fr_f184[] = { "Menu pause en jeu" };
-static const char* const lang_fr_f185[] = { "Choisir" };
-static const char* const lang_fr_f186[] = { "Choisir, changer" };
-static const char* const lang_fr_f187[] = { "Muet pendant l'avance rapide" };
-static const char* const lang_fr_f188[] = { "Noms" };
-static const char* const lang_fr_f189[] = { "Aucun succ\303\250s pour cette ROM (MD5 %s)" };
-static const char* const lang_fr_f190[] = { "Aucun jeu n'a de r\303\251glages propres." };
-static const char* const lang_fr_f191[] = { "Pas de son pendant que le jeu est en avance rapide." };
-static const char* const lang_fr_f192[] = { "Aucun" };
-static const char* const lang_fr_f193[] = { "Pas encore" };
-static const char* const lang_fr_f194[] = { "Pas pour ce jeu" };
-static const char* const lang_fr_f195[] = { "Pas encore jou\303\251 : son image viendra ici ensuite." };
-static const char* const lang_fr_f196[] = { "Rien" };
-static const char* const lang_fr_f197[] = { "Rien d'assign\303\251" };
-static const char* const lang_fr_f198[] = { "Rien de sauvegard\303\251 dans l'emplacement %d pour l'instant" };
-static const char* const lang_fr_f199[] = { "nov." };
-static const char* const lang_fr_f200[] = { "oct." };
-static const char* const lang_fr_f201[] = { "Non" };
-static const char* const lang_fr_f202[] = { "D\303\251sactiv\303\251 tant qu'un patch est activ\303\251" };
-static const char* const lang_fr_f203[] = { "Non. Red\303\251marrez BananaOS (R\303\251glages > Syst\303\250me) pour que son menu l'utilise." };
-static const char* const lang_fr_f204[] = { "Non : le stick gauche ne fait rien dans les jeux." };
-static const char* const lang_fr_f205[] = { "Hors ligne" };
-static const char* const lang_fr_f206[] = { "Oui" };
-static const char* const lang_fr_f207[] = { "Oui. Red\303\251marrez BananaOS (R\303\251glages > Syst\303\250me) pour que son menu l'utilise." };
-static const char* const lang_fr_f208[] = { "Un seul \303\251cran" };
+static const char* const lang_fr_f171[] = { "Carte" };
+static const char* const lang_fr_f172[] = { "Assigner les boutons" };
+static const char* const lang_fr_f173[] = { "Actualisation de la carte" };
+static const char* const lang_fr_f174[] = { "\303\211chelle du deuxi\303\250me \303\251cran" };
+static const char* const lang_fr_f175[] = { "mars" };
+static const char* const lang_fr_f176[] = { "Faire correspondre les proportions" };
+static const char* const lang_fr_f177[] = { "Suivre la fr\303\251quence d'affichage" };
+static const char* const lang_fr_f178[] = { "Faire correspondre tailles et formes" };
+static const char* const lang_fr_f179[] = { "Max : pleine vitesse, un appareil plus chaud et une batterie plus courte." };
+static const char* const lang_fr_f180[] = { "Mettre au max" };
+static const char* const lang_fr_f181[] = { "mai" };
+static const char* const lang_fr_f182[] = { "Moyen" };
+static const char* const lang_fr_f183[] = { "Moyenne (15 par seconde)" };
+static const char* const lang_fr_f184[] = { "Menu" };
+static const char* const lang_fr_f185[] = { "Menu pause en jeu" };
+static const char* const lang_fr_f186[] = { "Choisir" };
+static const char* const lang_fr_f187[] = { "Choisir, changer" };
+static const char* const lang_fr_f188[] = { "Muet pendant l'avance rapide" };
+static const char* const lang_fr_f189[] = { "Noms" };
+static const char* const lang_fr_f190[] = { "Aucun succ\303\250s pour cette ROM (MD5 %s)" };
+static const char* const lang_fr_f191[] = { "Aucun jeu n'a de r\303\251glages propres." };
+static const char* const lang_fr_f192[] = { "Pas de son pendant que le jeu est en avance rapide." };
+static const char* const lang_fr_f193[] = { "Aucun" };
+static const char* const lang_fr_f194[] = { "Pas encore" };
+static const char* const lang_fr_f195[] = { "Pas pour ce jeu" };
+static const char* const lang_fr_f196[] = { "Pas encore jou\303\251 : son image viendra ici ensuite." };
+static const char* const lang_fr_f197[] = { "Rien" };
+static const char* const lang_fr_f198[] = { "Rien d'assign\303\251" };
+static const char* const lang_fr_f199[] = { "Rien de sauvegard\303\251 dans l'emplacement %d pour l'instant" };
+static const char* const lang_fr_f200[] = { "nov." };
+static const char* const lang_fr_f201[] = { "oct." };
+static const char* const lang_fr_f202[] = { "Non" };
+static const char* const lang_fr_f203[] = { "D\303\251sactiv\303\251 tant qu'un patch est activ\303\251" };
+static const char* const lang_fr_f204[] = { "Non. Red\303\251marrez BananaOS (R\303\251glages > Syst\303\250me) pour que son menu l'utilise." };
+static const char* const lang_fr_f205[] = { "Non : le stick gauche ne fait rien dans les jeux." };
+static const char* const lang_fr_f206[] = { "Hors ligne" };
+static const char* const lang_fr_f207[] = { "Oui" };
+static const char* const lang_fr_f208[] = { "Oui. Red\303\251marrez BananaOS (R\303\251glages > Syst\303\250me) pour que son menu l'utilise." };
 static const char* const lang_fr_f209[] = { "Un seul \303\251cran" };
-static const char* const lang_fr_f210[] = { "Seulement quand vos deux \303\251crans diff\303\250rent de forme. Exp\303\251rimental." };
-static const char* const lang_fr_f211[] = { "Ouvrir" };
-static const char* const lang_fr_f212[] = { "Ouvrir le menu rapide" };
-static const char* const lang_fr_f213[] = { "PM" };
-static const char* const lang_fr_f214[] = { "Page" };
-static const char* const lang_fr_f215[] = { "Intensit\303\251 de la trame" };
-static const char* const lang_fr_f216[] = { "En pause" };
-static const char* const lang_fr_f217[] = { "Performances" };
-static const char* const lang_fr_f218[] = { "\303\211chelle de l'\303\251cran de jeu" };
-static const char* const lang_fr_f219[] = { "Images au milieu de leurs \303\251crans, ou rapproch\303\251es." };
-static const char* const lang_fr_f220[] = { "Fixer" };
-static const char* const lang_fr_f221[] = { "Fix\303\251" };
-static const char* const lang_fr_f222[] = { "\303\211pingl\303\251e : la barre reste affich\303\251e." };
-static const char* const lang_fr_f223[] = { "Simple" };
-static const char* const lang_fr_f224[] = { "Jouer" };
-static const char* const lang_fr_f225[] = { "Cette fois, on joue sans succ\303\250s" };
-static const char* const lang_fr_f226[] = { "Appuyez sur %s" };
-static const char* const lang_fr_f227[] = { "Appuyez sur Retour pour terminer en gardant les touches d\303\251j\303\240 d\303\251finies" };
-static const char* const lang_fr_f228[] = { "Appuyez sur un bouton" };
-static const char* const lang_fr_f229[] = { "Appuyez une fois pour lancer, encore pour arr\303\252ter" };
-static const char* const lang_fr_f230[] = { "Violet" };
-static const char* const lang_fr_f231[] = { "Poussez le stick : les boutons ne comptent pas pour celui-ci." };
-static const char* const lang_fr_f232[] = { "Poussez le stick : les touches ne comptent pas pour celui-ci." };
-static const char* const lang_fr_f233[] = { "Astuce de la barre rapide" };
-static const char* const lang_fr_f234[] = { "Chargement rapide d'\303\251tat" };
-static const char* const lang_fr_f235[] = { "Sauvegarde rapide d'\303\251tat" };
-static const char* const lang_fr_f236[] = { "Quitter" };
-static const char* const lang_fr_f237[] = { "Quitter le jeu" };
-static const char* const lang_fr_f238[] = { "Quitter ?" };
-static const char* const lang_fr_f239[] = { "Bouton R" };
-static const char* const lang_fr_f240[] = { "RETROACHIEVEMENTS \302\267 D\303\211CONTRACT\303\211" };
-static const char* const lang_fr_f241[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
-static const char* const lang_fr_f242[] = { "Augmentez-le si le son gr\303\251sille." };
-static const char* const lang_fr_f243[] = { "Rang %u sur %u \302\267 votre score %s \302\267 meilleur %s" };
-static const char* const lang_fr_f244[] = { "Jou\303\251s r\303\251cemment" };
-static const char* const lang_fr_f245[] = { "R\303\251initialiser" };
+static const char* const lang_fr_f210[] = { "Un seul \303\251cran" };
+static const char* const lang_fr_f211[] = { "Seulement quand vos deux \303\251crans diff\303\250rent de forme. Exp\303\251rimental." };
+static const char* const lang_fr_f212[] = { "Ouvrir" };
+static const char* const lang_fr_f213[] = { "Ouvrir le menu rapide" };
+static const char* const lang_fr_f214[] = { "PM" };
+static const char* const lang_fr_f215[] = { "Page" };
+static const char* const lang_fr_f216[] = { "Intensit\303\251 de la trame" };
+static const char* const lang_fr_f217[] = { "En pause" };
+static const char* const lang_fr_f218[] = { "Performances" };
+static const char* const lang_fr_f219[] = { "\303\211chelle de l'\303\251cran de jeu" };
+static const char* const lang_fr_f220[] = { "Images au milieu de leurs \303\251crans, ou rapproch\303\251es." };
+static const char* const lang_fr_f221[] = { "Fixer" };
+static const char* const lang_fr_f222[] = { "Fix\303\251" };
+static const char* const lang_fr_f223[] = { "\303\211pingl\303\251e : la barre reste affich\303\251e." };
+static const char* const lang_fr_f224[] = { "Simple" };
+static const char* const lang_fr_f225[] = { "Jouer" };
+static const char* const lang_fr_f226[] = { "Cette fois, on joue sans succ\303\250s" };
+static const char* const lang_fr_f227[] = { "Appuyez sur %s" };
+static const char* const lang_fr_f228[] = { "Appuyez sur Retour pour terminer en gardant les touches d\303\251j\303\240 d\303\251finies" };
+static const char* const lang_fr_f229[] = { "Appuyez sur un bouton" };
+static const char* const lang_fr_f230[] = { "Appuyez une fois pour lancer, encore pour arr\303\252ter" };
+static const char* const lang_fr_f231[] = { "Violet" };
+static const char* const lang_fr_f232[] = { "Poussez le stick : les boutons ne comptent pas pour celui-ci." };
+static const char* const lang_fr_f233[] = { "Poussez le stick : les touches ne comptent pas pour celui-ci." };
+static const char* const lang_fr_f234[] = { "Astuce de la barre rapide" };
+static const char* const lang_fr_f235[] = { "Chargement rapide d'\303\251tat" };
+static const char* const lang_fr_f236[] = { "Sauvegarde rapide d'\303\251tat" };
+static const char* const lang_fr_f237[] = { "Quitter" };
+static const char* const lang_fr_f238[] = { "Quitter le jeu" };
+static const char* const lang_fr_f239[] = { "Quitter ?" };
+static const char* const lang_fr_f240[] = { "Bouton R" };
+static const char* const lang_fr_f241[] = { "RETROACHIEVEMENTS \302\267 D\303\211CONTRACT\303\211" };
+static const char* const lang_fr_f242[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
+static const char* const lang_fr_f243[] = { "Augmentez-le si le son gr\303\251sille." };
+static const char* const lang_fr_f244[] = { "Rang %u sur %u \302\267 votre score %s \302\267 meilleur %s" };
+static const char* const lang_fr_f245[] = { "Jou\303\251s r\303\251cemment" };
 static const char* const lang_fr_f246[] = { "R\303\251initialiser" };
-static const char* const lang_fr_f247[] = { "R\303\251initialiser les r\303\251glages" };
-static const char* const lang_fr_f248[] = { "Red\303\251marrer" };
-static const char* const lang_fr_f249[] = { "Relancer ?" };
-static const char* const lang_fr_f250[] = { "Reprendre" };
-static const char* const lang_fr_f251[] = { "Repris. Touchez ou HOME pour le menu" };
-static const char* const lang_fr_f252[] = { "RetroAchievements n'a pas pu d\303\251marrer" };
-static const char* const lang_fr_f253[] = { "RetroAchievements n'autorise pas les jeux patch\303\251s" };
-static const char* const lang_fr_f254[] = { "RetroAchievements est d\303\251sactiv\303\251" };
-static const char* const lang_fr_f255[] = { "Retour arri\303\250re" };
-static const char* const lang_fr_f256[] = { "Retour arri\303\250re (maintenir)" };
-static const char* const lang_fr_f257[] = { "Indicateurs \303\240 l'\303\251cran de retour arri\303\250re/avance rapide" };
-static const char* const lang_fr_f258[] = { "Le retour arri\303\250re est d\303\251sactiv\303\251 dans les r\303\251glages." };
-static const char* const lang_fr_f259[] = { "Dur\303\251e du retour arri\303\250re" };
-static const char* const lang_fr_f260[] = { "Retour arri\303\250re oui/non" };
-static const char* const lang_fr_f261[] = { "Retour arri\303\250re..." };
-static const char* const lang_fr_f262[] = { "Droite" };
-static const char* const lang_fr_f263[] = { "Fonctionne \303\240 la fr\303\251quence de l'\303\251cran : pas de petite saccade r\303\251guli\303\250re." };
-static const char* const lang_fr_f264[] = { "Comme tous les jeux" };
-static const char* const lang_fr_f265[] = { "Sauver" };
-static const char* const lang_fr_f266[] = { "\303\211chec de la sauvegarde" };
-static const char* const lang_fr_f267[] = { "\303\211chec de la sauvegarde." };
-static const char* const lang_fr_f268[] = { "Sauvegarder en quittant" };
-static const char* const lang_fr_f269[] = { "Score : %s" };
-static const char* const lang_fr_f270[] = { "Placement des \303\251crans" };
-static const char* const lang_fr_f271[] = { "Formes des \303\251crans" };
-static const char* const lang_fr_f272[] = { "\303\211crans" };
-static const char* const lang_fr_f273[] = { "\303\211chec de la capture d'\303\251cran" };
-static const char* const lang_fr_f274[] = { "Capture d'\303\251cran enregistr\303\251e" };
-static const char* const lang_fr_f275[] = { "D\303\251filer" };
-static const char* const lang_fr_f276[] = { "Deuxi\303\250me \303\251cran" };
-static const char* const lang_fr_f277[] = { "Taille du deuxi\303\250me \303\251cran" };
-static const char* const lang_fr_f278[] = { "Select" };
-static const char* const lang_fr_f279[] = { "Select ou Start atteignent toujours le jeu quand on les touche seuls, et L3 ouvre toujours le menu rapide" };
-static const char* const lang_fr_f280[] = { "sept." };
-static const char* const lang_fr_f281[] = { "R\303\251gler" };
-static const char* const lang_fr_f282[] = { "D\303\251fini pour l'instant, mais %s n'a pas pu \303\252tre \303\251crit." };
-static const char* const lang_fr_f283[] = { "D\303\251finit les raccourcis : la touche de raccourci maintenue avec une autre." };
-static const char* const lang_fr_f284[] = { "D\303\251finit ce que fait chacun des boutons de cet appareil." };
-static const char* const lang_fr_f285[] = { "R\303\251glages" };
-static const char* const lang_fr_f286[] = { "Les r\303\251glages sont revenus par d\303\251faut." };
-static const char* const lang_fr_f287[] = { "Shader" };
-static const char* const lang_fr_f288[] = { "Net" };
-static const char* const lang_fr_f289[] = { "Plus court peut faire gr\303\251siller le son sur un appareil lent." };
-static const char* const lang_fr_f290[] = { "Afficher les FPS" };
-static const char* const lang_fr_f291[] = { "Afficher le chemin" };
-static const char* const lang_fr_f292[] = { "C\303\264te \303\240 c\303\264te" };
-static const char* const lang_fr_f293[] = { "\303\211chec de la connexion" };
-static const char* const lang_fr_f294[] = { "Taille %d" };
-static const char* const lang_fr_f295[] = { "Ignor\303\251 dans %d s si rien n'est press\303\251" };
-static const char* const lang_fr_f296[] = { "Emplacement %d" };
-static const char* const lang_fr_f297[] = { "Emplacement %d charg\303\251" };
-static const char* const lang_fr_f298[] = { "Emplacement %d : vide" };
-static const char* const lang_fr_f299[] = { "Lente (10 par seconde)" };
-static const char* const lang_fr_f300[] = { "Petit" };
-static const char* const lang_fr_f301[] = { "Plus doux, une image de plus de latence d'entr\303\251e." };
-static const char* const lang_fr_f302[] = { "Certains fichiers n'ont pas pu \303\252tre d\303\251plac\303\251s, ils sont toujours dans %s" };
-static const char* const lang_fr_f303[] = { "Trier" };
-static const char* const lang_fr_f304[] = { "Latence du son" };
-static const char* const lang_fr_f305[] = { "Vitesse" };
-static const char* const lang_fr_f306[] = { "Vitesse et son" };
-static const char* const lang_fr_f307[] = { "Pixels carr\303\251s" };
-static const char* const lang_fr_f308[] = { "Empil\303\251s" };
-static const char* const lang_fr_f309[] = { "Start" };
-static const char* const lang_fr_f310[] = { "Lancer depuis BananaOS" };
-static const char* const lang_fr_f311[] = { "Lancer un jeu reprend l\303\240 o\303\271 vous l'aviez ferm\303\251." };
-static const char* const lang_fr_f312[] = { "\303\211tat charg\303\251." };
-static const char* const lang_fr_f313[] = { "\303\211tat sauvegard\303\251 dans l'emplacement %d" };
-static const char* const lang_fr_f314[] = { "\303\211tat sauvegard\303\251." };
-static const char* const lang_fr_f315[] = { "\303\211tirer" };
-static const char* const lang_fr_f316[] = { "\303\211changer les \303\251crans" };
-static const char* const lang_fr_f317[] = { "Balayez vers le haut pour le menu rapide" };
-static const char* const lang_fr_f318[] = { "Syst\303\250me" };
-static const char* const lang_fr_f319[] = { "Syst\303\250me : %s" };
-static const char* const lang_fr_f320[] = { "Onglets" };
-static const char* const lang_fr_f321[] = { "Les \303\251tiquettes dans le nom de fichier d'une ROM, comme (USA) ou (En,Fr,De)." };
-static const char* const lang_fr_f322[] = { "Prendre" };
-static const char* const lang_fr_f323[] = { "Faire une capture d'\303\251cran" };
-static const char* const lang_fr_f324[] = { "Encore une fois" };
-static const char* const lang_fr_f325[] = { "Touchez \303\240 nouveau pour fermer SNES DS." };
-static const char* const lang_fr_f326[] = { "Touchez l'\303\251cran ou appuyez sur HOME pour le menu" };
-static const char* const lang_fr_f327[] = { "Touchez pour n'en assigner aucun" };
-static const char* const lang_fr_f328[] = { "Touchez pour ignorer un bouton que cet appareil n'a pas" };
-static const char* const lang_fr_f329[] = { "Celui-ci est d\303\251j\303\240 %s. Appuyez sur un autre, ou touchez pour ignorer." };
-static const char* const lang_fr_f330[] = { "C'est une touche de clavier, et ce sont les boutons d'une manette qui sont d\303\251finis ici. Touchez l'\303\251cran pour passer." };
-static const char* const lang_fr_f331[] = { "C'est la touche de raccourci : appuyez sur une autre" };
-static const char* const lang_fr_f332[] = { "Sauvegarde du jeu" };
-static const char* const lang_fr_f333[] = { "La touche de raccourci peut \303\252tre %s, Select, Start, L3 ou R3" };
-static const char* const lang_fr_f334[] = { "Ce jeu" };
-static const char* const lang_fr_f335[] = { "Ce jeu diff\303\250re" };
-static const char* const lang_fr_f336[] = { "Ce jeu n'a pas encore de succ\303\250s" };
-static const char* const lang_fr_f337[] = { "Activer/d\303\251sactiver le shader s\303\251lectionn\303\251" };
-static const char* const lang_fr_f338[] = { "Luminosit\303\251 de l'\303\251cran du haut" };
-static const char* const lang_fr_f339[] = { "Toucher l'\303\251cran ou touche HOME" };
-static const char* const lang_fr_f340[] = { "Turbo A" };
-static const char* const lang_fr_f341[] = { "Turbo B" };
-static const char* const lang_fr_f342[] = { "Vitesse du turbo" };
-static const char* const lang_fr_f343[] = { "Basculer le deuxi\303\250me \303\251cran" };
-static const char* const lang_fr_f344[] = { "Version inconnue de ce jeu" };
-static const char* const lang_fr_f345[] = { "D\303\251bloqu\303\251" };
-static const char* const lang_fr_f346[] = { "Succ\303\250s envoy\303\251s" };
-static const char* const lang_fr_f347[] = { "Les succ\303\250s seront envoy\303\251s quand la connexion reviendra" };
-static const char* const lang_fr_f348[] = { "D\303\251tach\303\251e : la barre se masque apr\303\250s 5 secondes." };
-static const char* const lang_fr_f349[] = { "Le non sauvegard\303\251 est perdu" };
-static const char* const lang_fr_f350[] = { "Haut" };
-static const char* const lang_fr_f351[] = { "Laisser le syst\303\250me d\303\251cider" };
-static const char* const lang_fr_f352[] = { "Version" };
-static const char* const lang_fr_f353[] = { "Volume %d%%" };
-static const char* const lang_fr_f354[] = { "Ce que la croix directionnelle bas donne au jeu." };
-static const char* const lang_fr_f355[] = { "Ce que la croix directionnelle gauche donne au jeu." };
-static const char* const lang_fr_f356[] = { "Ce que la croix directionnelle droite donne au jeu." };
-static const char* const lang_fr_f357[] = { "Ce que la croix directionnelle haut donne au jeu." };
-static const char* const lang_fr_f358[] = { "Ce qui ouvre ce menu pendant une partie. Touche HOME seule : toucher l'\303\251cran ne met pas le jeu en pause." };
-static const char* const lang_fr_f359[] = { "Ce que le bouton d'\303\251paule L donne au jeu." };
-static const char* const lang_fr_f360[] = { "Ce que le bouton d'\303\251paule R donne au jeu." };
-static const char* const lang_fr_f361[] = { "Ce que le bouton du bas donne au jeu." };
-static const char* const lang_fr_f362[] = { "Ce que le bouton de gauche donne au jeu." };
-static const char* const lang_fr_f363[] = { "Ce que le bouton de droite donne au jeu." };
-static const char* const lang_fr_f364[] = { "Ce que le bouton du haut donne au jeu." };
-static const char* const lang_fr_f365[] = { "Sur quel \303\251cran se trouve le jeu." };
-static const char* const lang_fr_f366[] = { "Jeux pris en charge seulement" };
-static const char* const lang_fr_f367[] = { "Avec les deux \303\251crans sur un seul : la part qu'en re\303\247oit le deuxi\303\250me \303\251cran." };
-static const char* const lang_fr_f368[] = { "Avec un seul \303\251cran : le jeu seul (basculez vers le deuxi\303\250me \303\251cran), ou les deux \303\251crans dessus." };
-static const char* const lang_fr_f369[] = { "Avec \303\251tiquettes, comme (USA)" };
-static const char* const lang_fr_f370[] = { "Bouton X (haut)" };
-static const char* const lang_fr_f371[] = { "Bouton Y (gauche)" };
-static const char* const lang_fr_f372[] = { "Oui" };
-static const char* const lang_fr_f373[] = { "Vous pourrez la changer plus tard dans R\303\251glages > Syst\303\250me." };
-static const char* const lang_fr_f374[] = { "Ta partie est gard\303\251e" };
-static const char* const lang_fr_f375[] = { "traduction automatique" };
-static const char* const lang_fr_f376[] = { "d\303\251sactiv\303\251" };
-static const char* const lang_fr_f377[] = { "point" };
-static const char* const lang_fr_f378[] = { "points" };
-static const char* const lang_fr_f379[] = { "appuyez sur le stick gauche" };
-static const char* const lang_fr_f380[] = { "appuyez sur le stick droit" };
-static const char* const lang_fr_f381[] = { "poussez le stick gauche vers la gauche" };
-static const char* const lang_fr_f382[] = { "poussez le stick gauche vers le haut" };
-static const char* const lang_fr_f383[] = { "le bouton du bas" };
-static const char* const lang_fr_f384[] = { "le bouton qui ouvre le menu de SNES DS (Home, Menu ou Function)" };
-static const char* const lang_fr_f385[] = { "le bouton de gauche" };
-static const char* const lang_fr_f386[] = { "le bouton d'\303\251paule gauche" };
-static const char* const lang_fr_f387[] = { "le bouton de droite" };
-static const char* const lang_fr_f388[] = { "le bouton d'\303\251paule droite" };
-static const char* const lang_fr_f389[] = { "le deuxi\303\250me bouton d'\303\251paule gauche" };
-static const char* const lang_fr_f390[] = { "le deuxi\303\250me bouton d'\303\251paule droite" };
-static const char* const lang_fr_f391[] = { "le bouton du haut" };
+static const char* const lang_fr_f247[] = { "R\303\251initialiser" };
+static const char* const lang_fr_f248[] = { "R\303\251initialiser les r\303\251glages" };
+static const char* const lang_fr_f249[] = { "Red\303\251marrer" };
+static const char* const lang_fr_f250[] = { "Relancer ?" };
+static const char* const lang_fr_f251[] = { "Reprendre" };
+static const char* const lang_fr_f252[] = { "Repris. Touchez ou HOME pour le menu" };
+static const char* const lang_fr_f253[] = { "RetroAchievements n'a pas pu d\303\251marrer" };
+static const char* const lang_fr_f254[] = { "RetroAchievements n'autorise pas les jeux patch\303\251s" };
+static const char* const lang_fr_f255[] = { "RetroAchievements est d\303\251sactiv\303\251" };
+static const char* const lang_fr_f256[] = { "Retour arri\303\250re" };
+static const char* const lang_fr_f257[] = { "Retour arri\303\250re (maintenir)" };
+static const char* const lang_fr_f258[] = { "Indicateurs \303\240 l'\303\251cran de retour arri\303\250re/avance rapide" };
+static const char* const lang_fr_f259[] = { "Le retour arri\303\250re est d\303\251sactiv\303\251 dans les r\303\251glages." };
+static const char* const lang_fr_f260[] = { "Dur\303\251e du retour arri\303\250re" };
+static const char* const lang_fr_f261[] = { "Retour arri\303\250re oui/non" };
+static const char* const lang_fr_f262[] = { "Retour arri\303\250re..." };
+static const char* const lang_fr_f263[] = { "Droite" };
+static const char* const lang_fr_f264[] = { "Fonctionne \303\240 la fr\303\251quence de l'\303\251cran : pas de petite saccade r\303\251guli\303\250re." };
+static const char* const lang_fr_f265[] = { "Comme tous les jeux" };
+static const char* const lang_fr_f266[] = { "Sauver" };
+static const char* const lang_fr_f267[] = { "\303\211chec de la sauvegarde" };
+static const char* const lang_fr_f268[] = { "\303\211chec de la sauvegarde." };
+static const char* const lang_fr_f269[] = { "Sauvegarder en quittant" };
+static const char* const lang_fr_f270[] = { "Score : %s" };
+static const char* const lang_fr_f271[] = { "Placement des \303\251crans" };
+static const char* const lang_fr_f272[] = { "Formes des \303\251crans" };
+static const char* const lang_fr_f273[] = { "\303\211crans" };
+static const char* const lang_fr_f274[] = { "\303\211chec de la capture d'\303\251cran" };
+static const char* const lang_fr_f275[] = { "Capture d'\303\251cran enregistr\303\251e" };
+static const char* const lang_fr_f276[] = { "D\303\251filer" };
+static const char* const lang_fr_f277[] = { "Deuxi\303\250me \303\251cran" };
+static const char* const lang_fr_f278[] = { "Taille du deuxi\303\250me \303\251cran" };
+static const char* const lang_fr_f279[] = { "Select" };
+static const char* const lang_fr_f280[] = { "Select ou Start atteignent toujours le jeu quand on les touche seuls, et L3 ouvre toujours le menu rapide" };
+static const char* const lang_fr_f281[] = { "sept." };
+static const char* const lang_fr_f282[] = { "R\303\251gler" };
+static const char* const lang_fr_f283[] = { "D\303\251fini pour l'instant, mais %s n'a pas pu \303\252tre \303\251crit." };
+static const char* const lang_fr_f284[] = { "D\303\251finit les raccourcis : la touche de raccourci maintenue avec une autre." };
+static const char* const lang_fr_f285[] = { "D\303\251finit ce que fait chacun des boutons de cet appareil." };
+static const char* const lang_fr_f286[] = { "R\303\251glages" };
+static const char* const lang_fr_f287[] = { "Les r\303\251glages sont revenus par d\303\251faut." };
+static const char* const lang_fr_f288[] = { "Shader" };
+static const char* const lang_fr_f289[] = { "Net" };
+static const char* const lang_fr_f290[] = { "Plus court peut faire gr\303\251siller le son sur un appareil lent." };
+static const char* const lang_fr_f291[] = { "Afficher les FPS" };
+static const char* const lang_fr_f292[] = { "Afficher le chemin" };
+static const char* const lang_fr_f293[] = { "C\303\264te \303\240 c\303\264te" };
+static const char* const lang_fr_f294[] = { "\303\211chec de la connexion" };
+static const char* const lang_fr_f295[] = { "Taille %d" };
+static const char* const lang_fr_f296[] = { "Ignor\303\251 dans %d s si rien n'est press\303\251" };
+static const char* const lang_fr_f297[] = { "Emplacement %d" };
+static const char* const lang_fr_f298[] = { "Emplacement %d charg\303\251" };
+static const char* const lang_fr_f299[] = { "Emplacement %d : vide" };
+static const char* const lang_fr_f300[] = { "Lente (10 par seconde)" };
+static const char* const lang_fr_f301[] = { "Petit" };
+static const char* const lang_fr_f302[] = { "Plus doux, une image de plus de latence d'entr\303\251e." };
+static const char* const lang_fr_f303[] = { "Certains fichiers n'ont pas pu \303\252tre d\303\251plac\303\251s, ils sont toujours dans %s" };
+static const char* const lang_fr_f304[] = { "Trier" };
+static const char* const lang_fr_f305[] = { "Latence du son" };
+static const char* const lang_fr_f306[] = { "Vitesse" };
+static const char* const lang_fr_f307[] = { "Vitesse et son" };
+static const char* const lang_fr_f308[] = { "Pixels carr\303\251s" };
+static const char* const lang_fr_f309[] = { "Empil\303\251s" };
+static const char* const lang_fr_f310[] = { "Start" };
+static const char* const lang_fr_f311[] = { "Lancer depuis BananaOS" };
+static const char* const lang_fr_f312[] = { "Lancer un jeu reprend l\303\240 o\303\271 vous l'aviez ferm\303\251." };
+static const char* const lang_fr_f313[] = { "\303\211tat charg\303\251." };
+static const char* const lang_fr_f314[] = { "\303\211tat sauvegard\303\251 dans l'emplacement %d" };
+static const char* const lang_fr_f315[] = { "\303\211tat sauvegard\303\251." };
+static const char* const lang_fr_f316[] = { "Statut" };
+static const char* const lang_fr_f317[] = { "\303\211tirer" };
+static const char* const lang_fr_f318[] = { "\303\211changer les \303\251crans" };
+static const char* const lang_fr_f319[] = { "Balayez vers le haut pour le menu rapide" };
+static const char* const lang_fr_f320[] = { "Syst\303\250me" };
+static const char* const lang_fr_f321[] = { "Syst\303\250me : %s" };
+static const char* const lang_fr_f322[] = { "Onglets" };
+static const char* const lang_fr_f323[] = { "Les \303\251tiquettes dans le nom de fichier d'une ROM, comme (USA) ou (En,Fr,De)." };
+static const char* const lang_fr_f324[] = { "Prendre" };
+static const char* const lang_fr_f325[] = { "Faire une capture d'\303\251cran" };
+static const char* const lang_fr_f326[] = { "Encore une fois" };
+static const char* const lang_fr_f327[] = { "Touchez \303\240 nouveau pour fermer SNES DS." };
+static const char* const lang_fr_f328[] = { "Touchez l'\303\251cran ou appuyez sur HOME pour le menu" };
+static const char* const lang_fr_f329[] = { "Touchez pour n'en assigner aucun" };
+static const char* const lang_fr_f330[] = { "Touchez pour ignorer un bouton que cet appareil n'a pas" };
+static const char* const lang_fr_f331[] = { "Celui-ci est d\303\251j\303\240 %s. Appuyez sur un autre, ou touchez pour ignorer." };
+static const char* const lang_fr_f332[] = { "C'est une touche de clavier, et ce sont les boutons d'une manette qui sont d\303\251finis ici. Touchez l'\303\251cran pour passer." };
+static const char* const lang_fr_f333[] = { "C'est la touche de raccourci : appuyez sur une autre" };
+static const char* const lang_fr_f334[] = { "Sauvegarde du jeu" };
+static const char* const lang_fr_f335[] = { "La touche de raccourci peut \303\252tre %s, Select, Start, L3 ou R3" };
+static const char* const lang_fr_f336[] = { "Ce jeu" };
+static const char* const lang_fr_f337[] = { "Ce jeu diff\303\250re" };
+static const char* const lang_fr_f338[] = { "Ce jeu n'a pas encore de succ\303\250s" };
+static const char* const lang_fr_f339[] = { "Activer/d\303\251sactiver le shader s\303\251lectionn\303\251" };
+static const char* const lang_fr_f340[] = { "Luminosit\303\251 de l'\303\251cran du haut" };
+static const char* const lang_fr_f341[] = { "Toucher l'\303\251cran ou touche HOME" };
+static const char* const lang_fr_f342[] = { "Turbo A" };
+static const char* const lang_fr_f343[] = { "Turbo B" };
+static const char* const lang_fr_f344[] = { "Vitesse du turbo" };
+static const char* const lang_fr_f345[] = { "Basculer le deuxi\303\250me \303\251cran" };
+static const char* const lang_fr_f346[] = { "Version inconnue de ce jeu" };
+static const char* const lang_fr_f347[] = { "D\303\251bloqu\303\251" };
+static const char* const lang_fr_f348[] = { "Succ\303\250s envoy\303\251s" };
+static const char* const lang_fr_f349[] = { "Les succ\303\250s seront envoy\303\251s quand la connexion reviendra" };
+static const char* const lang_fr_f350[] = { "D\303\251tach\303\251e : la barre se masque apr\303\250s 5 secondes." };
+static const char* const lang_fr_f351[] = { "Le non sauvegard\303\251 est perdu" };
+static const char* const lang_fr_f352[] = { "Haut" };
+static const char* const lang_fr_f353[] = { "Laisser le syst\303\250me d\303\251cider" };
+static const char* const lang_fr_f354[] = { "Version" };
+static const char* const lang_fr_f355[] = { "Volume %d%%" };
+static const char* const lang_fr_f356[] = { "Ce que la croix directionnelle bas donne au jeu." };
+static const char* const lang_fr_f357[] = { "Ce que la croix directionnelle gauche donne au jeu." };
+static const char* const lang_fr_f358[] = { "Ce que la croix directionnelle droite donne au jeu." };
+static const char* const lang_fr_f359[] = { "Ce que la croix directionnelle haut donne au jeu." };
+static const char* const lang_fr_f360[] = { "Ce qui ouvre ce menu pendant une partie. Touche HOME seule : toucher l'\303\251cran ne met pas le jeu en pause." };
+static const char* const lang_fr_f361[] = { "Ce que le bouton d'\303\251paule L donne au jeu." };
+static const char* const lang_fr_f362[] = { "Ce que le bouton d'\303\251paule R donne au jeu." };
+static const char* const lang_fr_f363[] = { "Ce que le bouton du bas donne au jeu." };
+static const char* const lang_fr_f364[] = { "Ce que le bouton de gauche donne au jeu." };
+static const char* const lang_fr_f365[] = { "Ce que le bouton de droite donne au jeu." };
+static const char* const lang_fr_f366[] = { "Ce que le bouton du haut donne au jeu." };
+static const char* const lang_fr_f367[] = { "Sur quel \303\251cran se trouve le jeu." };
+static const char* const lang_fr_f368[] = { "Jeux pris en charge seulement" };
+static const char* const lang_fr_f369[] = { "Avec les deux \303\251crans sur un seul : la part qu'en re\303\247oit le deuxi\303\250me \303\251cran." };
+static const char* const lang_fr_f370[] = { "Avec un seul \303\251cran : le jeu seul (basculez vers le deuxi\303\250me \303\251cran), ou les deux \303\251crans dessus." };
+static const char* const lang_fr_f371[] = { "Avec \303\251tiquettes, comme (USA)" };
+static const char* const lang_fr_f372[] = { "Bouton X (haut)" };
+static const char* const lang_fr_f373[] = { "Bouton Y (gauche)" };
+static const char* const lang_fr_f374[] = { "Oui" };
+static const char* const lang_fr_f375[] = { "Vous pourrez la changer plus tard dans R\303\251glages > Syst\303\250me." };
+static const char* const lang_fr_f376[] = { "Ta partie est gard\303\251e" };
+static const char* const lang_fr_f377[] = { "traduction automatique" };
+static const char* const lang_fr_f378[] = { "d\303\251sactiv\303\251" };
+static const char* const lang_fr_f379[] = { "point" };
+static const char* const lang_fr_f380[] = { "points" };
+static const char* const lang_fr_f381[] = { "appuyez sur le stick gauche" };
+static const char* const lang_fr_f382[] = { "appuyez sur le stick droit" };
+static const char* const lang_fr_f383[] = { "poussez le stick gauche vers la gauche" };
+static const char* const lang_fr_f384[] = { "poussez le stick gauche vers le haut" };
+static const char* const lang_fr_f385[] = { "le bouton du bas" };
+static const char* const lang_fr_f386[] = { "le bouton qui ouvre le menu de SNES DS (Home, Menu ou Function)" };
+static const char* const lang_fr_f387[] = { "le bouton de gauche" };
+static const char* const lang_fr_f388[] = { "le bouton d'\303\251paule gauche" };
+static const char* const lang_fr_f389[] = { "le bouton de droite" };
+static const char* const lang_fr_f390[] = { "le bouton d'\303\251paule droite" };
+static const char* const lang_fr_f391[] = { "le deuxi\303\250me bouton d'\303\251paule gauche" };
+static const char* const lang_fr_f392[] = { "le deuxi\303\250me bouton d'\303\251paule droite" };
+static const char* const lang_fr_f393[] = { "le bouton du haut" };
 static const I18nEntry lang_fr_entries[] = {
 	{ " ms", lang_fr_f0, 1 },
 	{ " s", lang_fr_f1, 1 },
@@ -2139,227 +2149,229 @@ static const I18nEntry lang_fr_entries[] = {
 	{ "Loading the achievements...", lang_fr_f168, 1 },
 	{ "Look", lang_fr_f169, 1 },
 	{ "Made from", lang_fr_f170, 1 },
-	{ "Map buttons", lang_fr_f171, 1 },
-	{ "Map refresh", lang_fr_f172, 1 },
-	{ "Map size", lang_fr_f173, 1 },
-	{ "Mar", lang_fr_f174, 1 },
-	{ "Match aspect ratios", lang_fr_f175, 1 },
-	{ "Match display rate", lang_fr_f176, 1 },
-	{ "Match sizes and shapes", lang_fr_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_fr_f178, 1 },
-	{ "Maximum", lang_fr_f179, 1 },
-	{ "May", lang_fr_f180, 1 },
-	{ "Medium", lang_fr_f181, 1 },
-	{ "Medium, 15 a second", lang_fr_f182, 1 },
-	{ "Menu", lang_fr_f183, 1 },
-	{ "Menu opens with", lang_fr_f184, 1 },
-	{ "Move", lang_fr_f185, 1 },
-	{ "Move and change", lang_fr_f186, 1 },
-	{ "Mute fast forward", lang_fr_f187, 1 },
-	{ "Names", lang_fr_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_fr_f189, 1 },
-	{ "No game has settings of its own.", lang_fr_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_fr_f191, 1 },
-	{ "None", lang_fr_f192, 1 },
-	{ "None yet", lang_fr_f193, 1 },
-	{ "Not for this game", lang_fr_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_fr_f195, 1 },
-	{ "Nothing", lang_fr_f196, 1 },
-	{ "Nothing mapped", lang_fr_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_fr_f198, 1 },
-	{ "Nov", lang_fr_f199, 1 },
-	{ "Oct", lang_fr_f200, 1 },
-	{ "Off", lang_fr_f201, 1 },
-	{ "Off while a patch is on", lang_fr_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_fr_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_fr_f204, 1 },
-	{ "Offline", lang_fr_f205, 1 },
-	{ "On", lang_fr_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_fr_f207, 1 },
-	{ "One display", lang_fr_f208, 1 },
-	{ "One screen", lang_fr_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_fr_f210, 1 },
-	{ "Open", lang_fr_f211, 1 },
-	{ "Open quick menu", lang_fr_f212, 1 },
-	{ "PM", lang_fr_f213, 1 },
-	{ "Page", lang_fr_f214, 1 },
-	{ "Pattern strength", lang_fr_f215, 1 },
-	{ "Paused", lang_fr_f216, 1 },
-	{ "Performance", lang_fr_f217, 1 },
-	{ "Picture size", lang_fr_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_fr_f219, 1 },
-	{ "Pin", lang_fr_f220, 1 },
-	{ "Pinned", lang_fr_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_fr_f222, 1 },
-	{ "Plain", lang_fr_f223, 1 },
-	{ "Play", lang_fr_f224, 1 },
-	{ "Playing without achievements this time", lang_fr_f225, 1 },
-	{ "Press %s", lang_fr_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_fr_f227, 1 },
-	{ "Press a button", lang_fr_f228, 1 },
-	{ "Press once to start, again to stop", lang_fr_f229, 1 },
-	{ "Purple", lang_fr_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_fr_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_fr_f232, 1 },
-	{ "Quick bar hint", lang_fr_f233, 1 },
-	{ "Quick load state", lang_fr_f234, 1 },
-	{ "Quick save state", lang_fr_f235, 1 },
-	{ "Quit", lang_fr_f236, 1 },
-	{ "Quit game", lang_fr_f237, 1 },
-	{ "Quit?", lang_fr_f238, 1 },
-	{ "R button", lang_fr_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_fr_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_fr_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_fr_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_fr_f243, 1 },
-	{ "Recently played", lang_fr_f244, 1 },
-	{ "Reset", lang_fr_f245, 1 },
-	{ "Reset hotkeys", lang_fr_f246, 1 },
-	{ "Reset settings", lang_fr_f247, 1 },
-	{ "Restart", lang_fr_f248, 1 },
-	{ "Restart?", lang_fr_f249, 1 },
-	{ "Resume", lang_fr_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_fr_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_fr_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_fr_f253, 1 },
-	{ "RetroAchievements is off", lang_fr_f254, 1 },
-	{ "Rewind", lang_fr_f255, 1 },
-	{ "Rewind (hold)", lang_fr_f256, 1 },
-	{ "Rewind and speed signs", lang_fr_f257, 1 },
-	{ "Rewind is off in the settings.", lang_fr_f258, 1 },
-	{ "Rewind length", lang_fr_f259, 1 },
-	{ "Rewind on/off", lang_fr_f260, 1 },
-	{ "Rewinding...", lang_fr_f261, 1 },
-	{ "Right", lang_fr_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_fr_f263, 1 },
-	{ "Same as all games", lang_fr_f264, 1 },
-	{ "Save", lang_fr_f265, 1 },
-	{ "Save failed", lang_fr_f266, 1 },
-	{ "Save failed.", lang_fr_f267, 1 },
-	{ "Save on quit", lang_fr_f268, 1 },
-	{ "Score: %s", lang_fr_f269, 1 },
-	{ "Screen placement", lang_fr_f270, 1 },
-	{ "Screen shapes", lang_fr_f271, 1 },
-	{ "Screens", lang_fr_f272, 1 },
-	{ "Screenshot failed", lang_fr_f273, 1 },
-	{ "Screenshot saved", lang_fr_f274, 1 },
-	{ "Scroll", lang_fr_f275, 1 },
-	{ "Second screen", lang_fr_f276, 1 },
-	{ "Second screen size", lang_fr_f277, 1 },
-	{ "Select", lang_fr_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_fr_f279, 1 },
-	{ "Sep", lang_fr_f280, 1 },
-	{ "Set", lang_fr_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_fr_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_fr_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_fr_f284, 1 },
-	{ "Settings", lang_fr_f285, 1 },
-	{ "Settings are back to their defaults.", lang_fr_f286, 1 },
-	{ "Shader", lang_fr_f287, 1 },
-	{ "Sharp", lang_fr_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_fr_f289, 1 },
-	{ "Show FPS", lang_fr_f290, 1 },
-	{ "Show ROM path", lang_fr_f291, 1 },
-	{ "Side by side", lang_fr_f292, 1 },
-	{ "Sign-in failed", lang_fr_f293, 1 },
-	{ "Size %d", lang_fr_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_fr_f295, 1 },
-	{ "Slot %d", lang_fr_f296, 1 },
-	{ "Slot %d loaded", lang_fr_f297, 1 },
-	{ "Slot %d: Empty", lang_fr_f298, 1 },
-	{ "Slow, 10 a second", lang_fr_f299, 1 },
-	{ "Small", lang_fr_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_fr_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_fr_f302, 1 },
-	{ "Sort", lang_fr_f303, 1 },
-	{ "Sound delay", lang_fr_f304, 1 },
-	{ "Speed", lang_fr_f305, 1 },
-	{ "Speed and sound", lang_fr_f306, 1 },
-	{ "Square pixels", lang_fr_f307, 1 },
-	{ "Stacked", lang_fr_f308, 1 },
-	{ "Start", lang_fr_f309, 1 },
-	{ "Start from BananaOS's list", lang_fr_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_fr_f311, 1 },
-	{ "State loaded.", lang_fr_f312, 1 },
-	{ "State saved to slot %d", lang_fr_f313, 1 },
-	{ "State saved.", lang_fr_f314, 1 },
-	{ "Stretch", lang_fr_f315, 1 },
-	{ "Swap screens", lang_fr_f316, 1 },
-	{ "Swipe up for quick menu", lang_fr_f317, 1 },
-	{ "System", lang_fr_f318, 1 },
-	{ "System: %s", lang_fr_f319, 1 },
-	{ "Tabs", lang_fr_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_fr_f321, 1 },
-	{ "Take", lang_fr_f322, 1 },
-	{ "Take screenshot", lang_fr_f323, 1 },
-	{ "Tap again", lang_fr_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_fr_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_fr_f326, 1 },
-	{ "Tap to set none", lang_fr_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_fr_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_fr_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_fr_f330, 1 },
-	{ "That's the hotkey button: press another", lang_fr_f331, 1 },
-	{ "The game's own save", lang_fr_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_fr_f333, 1 },
-	{ "This game", lang_fr_f334, 1 },
-	{ "This game differs", lang_fr_f335, 1 },
-	{ "This game has no achievements yet", lang_fr_f336, 1 },
-	{ "Toggle selected shader", lang_fr_f337, 1 },
-	{ "Top brightness", lang_fr_f338, 1 },
-	{ "Touch or HOME", lang_fr_f339, 1 },
-	{ "Turbo A", lang_fr_f340, 1 },
-	{ "Turbo B", lang_fr_f341, 1 },
-	{ "Turbo speed", lang_fr_f342, 1 },
-	{ "Turn second screen", lang_fr_f343, 1 },
-	{ "Unknown version of this game", lang_fr_f344, 1 },
-	{ "Unlocked", lang_fr_f345, 1 },
-	{ "Unlocks sent", lang_fr_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_fr_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_fr_f348, 1 },
-	{ "Unsaved progress is lost", lang_fr_f349, 1 },
-	{ "Up", lang_fr_f350, 1 },
-	{ "Up to the system", lang_fr_f351, 1 },
-	{ "Version", lang_fr_f352, 1 },
-	{ "Volume %d%%", lang_fr_f353, 1 },
-	{ "What D-pad down gives the game.", lang_fr_f354, 1 },
-	{ "What D-pad left gives the game.", lang_fr_f355, 1 },
-	{ "What D-pad right gives the game.", lang_fr_f356, 1 },
-	{ "What D-pad up gives the game.", lang_fr_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_fr_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_fr_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_fr_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_fr_f361, 1 },
-	{ "What the left face button gives the game.", lang_fr_f362, 1 },
-	{ "What the right face button gives the game.", lang_fr_f363, 1 },
-	{ "What the top face button gives the game.", lang_fr_f364, 1 },
-	{ "Which screen the game is on.", lang_fr_f365, 1 },
-	{ "With a second screen", lang_fr_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_fr_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_fr_f368, 1 },
-	{ "With tags, like (USA)", lang_fr_f369, 1 },
-	{ "X button (top)", lang_fr_f370, 1 },
-	{ "Y button (left)", lang_fr_f371, 1 },
-	{ "Yes", lang_fr_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_fr_f373, 1 },
-	{ "Your place is saved", lang_fr_f374, 1 },
-	{ "machine translated", lang_fr_f375, 1 },
-	{ "off", lang_fr_f376, 1 },
-	{ "point", lang_fr_f377, 1 },
-	{ "points", lang_fr_f378, 1 },
-	{ "press the left stick in", lang_fr_f379, 1 },
-	{ "press the right stick in", lang_fr_f380, 1 },
-	{ "push the left stick left", lang_fr_f381, 1 },
-	{ "push the left stick up", lang_fr_f382, 1 },
-	{ "the bottom face button", lang_fr_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_fr_f384, 1 },
-	{ "the left face button", lang_fr_f385, 1 },
-	{ "the left shoulder button", lang_fr_f386, 1 },
-	{ "the right face button", lang_fr_f387, 1 },
-	{ "the right shoulder button", lang_fr_f388, 1 },
-	{ "the second left shoulder button", lang_fr_f389, 1 },
-	{ "the second right shoulder button", lang_fr_f390, 1 },
-	{ "the top face button", lang_fr_f391, 1 },
+	{ "Map", lang_fr_f171, 1 },
+	{ "Map buttons", lang_fr_f172, 1 },
+	{ "Map refresh", lang_fr_f173, 1 },
+	{ "Map size", lang_fr_f174, 1 },
+	{ "Mar", lang_fr_f175, 1 },
+	{ "Match aspect ratios", lang_fr_f176, 1 },
+	{ "Match display rate", lang_fr_f177, 1 },
+	{ "Match sizes and shapes", lang_fr_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_fr_f179, 1 },
+	{ "Maximum", lang_fr_f180, 1 },
+	{ "May", lang_fr_f181, 1 },
+	{ "Medium", lang_fr_f182, 1 },
+	{ "Medium, 15 a second", lang_fr_f183, 1 },
+	{ "Menu", lang_fr_f184, 1 },
+	{ "Menu opens with", lang_fr_f185, 1 },
+	{ "Move", lang_fr_f186, 1 },
+	{ "Move and change", lang_fr_f187, 1 },
+	{ "Mute fast forward", lang_fr_f188, 1 },
+	{ "Names", lang_fr_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_fr_f190, 1 },
+	{ "No game has settings of its own.", lang_fr_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_fr_f192, 1 },
+	{ "None", lang_fr_f193, 1 },
+	{ "None yet", lang_fr_f194, 1 },
+	{ "Not for this game", lang_fr_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_fr_f196, 1 },
+	{ "Nothing", lang_fr_f197, 1 },
+	{ "Nothing mapped", lang_fr_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_fr_f199, 1 },
+	{ "Nov", lang_fr_f200, 1 },
+	{ "Oct", lang_fr_f201, 1 },
+	{ "Off", lang_fr_f202, 1 },
+	{ "Off while a patch is on", lang_fr_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_fr_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_fr_f205, 1 },
+	{ "Offline", lang_fr_f206, 1 },
+	{ "On", lang_fr_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_fr_f208, 1 },
+	{ "One display", lang_fr_f209, 1 },
+	{ "One screen", lang_fr_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_fr_f211, 1 },
+	{ "Open", lang_fr_f212, 1 },
+	{ "Open quick menu", lang_fr_f213, 1 },
+	{ "PM", lang_fr_f214, 1 },
+	{ "Page", lang_fr_f215, 1 },
+	{ "Pattern strength", lang_fr_f216, 1 },
+	{ "Paused", lang_fr_f217, 1 },
+	{ "Performance", lang_fr_f218, 1 },
+	{ "Picture size", lang_fr_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_fr_f220, 1 },
+	{ "Pin", lang_fr_f221, 1 },
+	{ "Pinned", lang_fr_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_fr_f223, 1 },
+	{ "Plain", lang_fr_f224, 1 },
+	{ "Play", lang_fr_f225, 1 },
+	{ "Playing without achievements this time", lang_fr_f226, 1 },
+	{ "Press %s", lang_fr_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_fr_f228, 1 },
+	{ "Press a button", lang_fr_f229, 1 },
+	{ "Press once to start, again to stop", lang_fr_f230, 1 },
+	{ "Purple", lang_fr_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_fr_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_fr_f233, 1 },
+	{ "Quick bar hint", lang_fr_f234, 1 },
+	{ "Quick load state", lang_fr_f235, 1 },
+	{ "Quick save state", lang_fr_f236, 1 },
+	{ "Quit", lang_fr_f237, 1 },
+	{ "Quit game", lang_fr_f238, 1 },
+	{ "Quit?", lang_fr_f239, 1 },
+	{ "R button", lang_fr_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_fr_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_fr_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_fr_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_fr_f244, 1 },
+	{ "Recently played", lang_fr_f245, 1 },
+	{ "Reset", lang_fr_f246, 1 },
+	{ "Reset hotkeys", lang_fr_f247, 1 },
+	{ "Reset settings", lang_fr_f248, 1 },
+	{ "Restart", lang_fr_f249, 1 },
+	{ "Restart?", lang_fr_f250, 1 },
+	{ "Resume", lang_fr_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_fr_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_fr_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_fr_f254, 1 },
+	{ "RetroAchievements is off", lang_fr_f255, 1 },
+	{ "Rewind", lang_fr_f256, 1 },
+	{ "Rewind (hold)", lang_fr_f257, 1 },
+	{ "Rewind and speed signs", lang_fr_f258, 1 },
+	{ "Rewind is off in the settings.", lang_fr_f259, 1 },
+	{ "Rewind length", lang_fr_f260, 1 },
+	{ "Rewind on/off", lang_fr_f261, 1 },
+	{ "Rewinding...", lang_fr_f262, 1 },
+	{ "Right", lang_fr_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_fr_f264, 1 },
+	{ "Same as all games", lang_fr_f265, 1 },
+	{ "Save", lang_fr_f266, 1 },
+	{ "Save failed", lang_fr_f267, 1 },
+	{ "Save failed.", lang_fr_f268, 1 },
+	{ "Save on quit", lang_fr_f269, 1 },
+	{ "Score: %s", lang_fr_f270, 1 },
+	{ "Screen placement", lang_fr_f271, 1 },
+	{ "Screen shapes", lang_fr_f272, 1 },
+	{ "Screens", lang_fr_f273, 1 },
+	{ "Screenshot failed", lang_fr_f274, 1 },
+	{ "Screenshot saved", lang_fr_f275, 1 },
+	{ "Scroll", lang_fr_f276, 1 },
+	{ "Second screen", lang_fr_f277, 1 },
+	{ "Second screen size", lang_fr_f278, 1 },
+	{ "Select", lang_fr_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_fr_f280, 1 },
+	{ "Sep", lang_fr_f281, 1 },
+	{ "Set", lang_fr_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_fr_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_fr_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_fr_f285, 1 },
+	{ "Settings", lang_fr_f286, 1 },
+	{ "Settings are back to their defaults.", lang_fr_f287, 1 },
+	{ "Shader", lang_fr_f288, 1 },
+	{ "Sharp", lang_fr_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_fr_f290, 1 },
+	{ "Show FPS", lang_fr_f291, 1 },
+	{ "Show ROM path", lang_fr_f292, 1 },
+	{ "Side by side", lang_fr_f293, 1 },
+	{ "Sign-in failed", lang_fr_f294, 1 },
+	{ "Size %d", lang_fr_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_fr_f296, 1 },
+	{ "Slot %d", lang_fr_f297, 1 },
+	{ "Slot %d loaded", lang_fr_f298, 1 },
+	{ "Slot %d: Empty", lang_fr_f299, 1 },
+	{ "Slow, 10 a second", lang_fr_f300, 1 },
+	{ "Small", lang_fr_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_fr_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_fr_f303, 1 },
+	{ "Sort", lang_fr_f304, 1 },
+	{ "Sound delay", lang_fr_f305, 1 },
+	{ "Speed", lang_fr_f306, 1 },
+	{ "Speed and sound", lang_fr_f307, 1 },
+	{ "Square pixels", lang_fr_f308, 1 },
+	{ "Stacked", lang_fr_f309, 1 },
+	{ "Start", lang_fr_f310, 1 },
+	{ "Start from BananaOS's list", lang_fr_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_fr_f312, 1 },
+	{ "State loaded.", lang_fr_f313, 1 },
+	{ "State saved to slot %d", lang_fr_f314, 1 },
+	{ "State saved.", lang_fr_f315, 1 },
+	{ "Status", lang_fr_f316, 1 },
+	{ "Stretch", lang_fr_f317, 1 },
+	{ "Swap screens", lang_fr_f318, 1 },
+	{ "Swipe up for quick menu", lang_fr_f319, 1 },
+	{ "System", lang_fr_f320, 1 },
+	{ "System: %s", lang_fr_f321, 1 },
+	{ "Tabs", lang_fr_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_fr_f323, 1 },
+	{ "Take", lang_fr_f324, 1 },
+	{ "Take screenshot", lang_fr_f325, 1 },
+	{ "Tap again", lang_fr_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_fr_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_fr_f328, 1 },
+	{ "Tap to set none", lang_fr_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_fr_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_fr_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_fr_f332, 1 },
+	{ "That's the hotkey button: press another", lang_fr_f333, 1 },
+	{ "The game's own save", lang_fr_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_fr_f335, 1 },
+	{ "This game", lang_fr_f336, 1 },
+	{ "This game differs", lang_fr_f337, 1 },
+	{ "This game has no achievements yet", lang_fr_f338, 1 },
+	{ "Toggle selected shader", lang_fr_f339, 1 },
+	{ "Top brightness", lang_fr_f340, 1 },
+	{ "Touch or HOME", lang_fr_f341, 1 },
+	{ "Turbo A", lang_fr_f342, 1 },
+	{ "Turbo B", lang_fr_f343, 1 },
+	{ "Turbo speed", lang_fr_f344, 1 },
+	{ "Turn second screen", lang_fr_f345, 1 },
+	{ "Unknown version of this game", lang_fr_f346, 1 },
+	{ "Unlocked", lang_fr_f347, 1 },
+	{ "Unlocks sent", lang_fr_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_fr_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_fr_f350, 1 },
+	{ "Unsaved progress is lost", lang_fr_f351, 1 },
+	{ "Up", lang_fr_f352, 1 },
+	{ "Up to the system", lang_fr_f353, 1 },
+	{ "Version", lang_fr_f354, 1 },
+	{ "Volume %d%%", lang_fr_f355, 1 },
+	{ "What D-pad down gives the game.", lang_fr_f356, 1 },
+	{ "What D-pad left gives the game.", lang_fr_f357, 1 },
+	{ "What D-pad right gives the game.", lang_fr_f358, 1 },
+	{ "What D-pad up gives the game.", lang_fr_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_fr_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_fr_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_fr_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_fr_f363, 1 },
+	{ "What the left face button gives the game.", lang_fr_f364, 1 },
+	{ "What the right face button gives the game.", lang_fr_f365, 1 },
+	{ "What the top face button gives the game.", lang_fr_f366, 1 },
+	{ "Which screen the game is on.", lang_fr_f367, 1 },
+	{ "With a second screen", lang_fr_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_fr_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_fr_f370, 1 },
+	{ "With tags, like (USA)", lang_fr_f371, 1 },
+	{ "X button (top)", lang_fr_f372, 1 },
+	{ "Y button (left)", lang_fr_f373, 1 },
+	{ "Yes", lang_fr_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_fr_f375, 1 },
+	{ "Your place is saved", lang_fr_f376, 1 },
+	{ "machine translated", lang_fr_f377, 1 },
+	{ "off", lang_fr_f378, 1 },
+	{ "point", lang_fr_f379, 1 },
+	{ "points", lang_fr_f380, 1 },
+	{ "press the left stick in", lang_fr_f381, 1 },
+	{ "press the right stick in", lang_fr_f382, 1 },
+	{ "push the left stick left", lang_fr_f383, 1 },
+	{ "push the left stick up", lang_fr_f384, 1 },
+	{ "the bottom face button", lang_fr_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_fr_f386, 1 },
+	{ "the left face button", lang_fr_f387, 1 },
+	{ "the left shoulder button", lang_fr_f388, 1 },
+	{ "the right face button", lang_fr_f389, 1 },
+	{ "the right shoulder button", lang_fr_f390, 1 },
+	{ "the second left shoulder button", lang_fr_f391, 1 },
+	{ "the second right shoulder button", lang_fr_f392, 1 },
+	{ "the top face button", lang_fr_f393, 1 },
 };
 
 static const char* const lang_it_f0[] = { " ms" };
@@ -2533,227 +2545,229 @@ static const char* const lang_it_f167[] = { "Caricamento dei giochi..." };
 static const char* const lang_it_f168[] = { "Caricamento degli obiettivi..." };
 static const char* const lang_it_f169[] = { "Aspetto" };
 static const char* const lang_it_f170[] = { "Basato su" };
-static const char* const lang_it_f171[] = { "Assegna pulsanti" };
-static const char* const lang_it_f172[] = { "Aggiornamento della mappa" };
-static const char* const lang_it_f173[] = { "Scala del secondo schermo" };
-static const char* const lang_it_f174[] = { "mar" };
-static const char* const lang_it_f175[] = { "Abbina le proporzioni" };
-static const char* const lang_it_f176[] = { "Abbina la frequenza dello schermo" };
-static const char* const lang_it_f177[] = { "Abbina dimensioni e forme" };
-static const char* const lang_it_f178[] = { "Max: piena velocit\303\240, un dispositivo pi\303\271 caldo e una batteria pi\303\271 corta." };
-static const char* const lang_it_f179[] = { "Imposta al massimo" };
-static const char* const lang_it_f180[] = { "mag" };
-static const char* const lang_it_f181[] = { "Medio" };
-static const char* const lang_it_f182[] = { "Media (15 al secondo)" };
-static const char* const lang_it_f183[] = { "Menu" };
-static const char* const lang_it_f184[] = { "Menu di pausa in gioco" };
-static const char* const lang_it_f185[] = { "Sposta" };
-static const char* const lang_it_f186[] = { "Scegli e cambia" };
-static const char* const lang_it_f187[] = { "Muto durante l'avanzamento rapido" };
-static const char* const lang_it_f188[] = { "Nomi" };
-static const char* const lang_it_f189[] = { "Nessun obiettivo per questa ROM (MD5 %s)" };
-static const char* const lang_it_f190[] = { "Nessun gioco ha impostazioni proprie." };
-static const char* const lang_it_f191[] = { "Nessun suono durante l'avanzamento rapido del gioco." };
-static const char* const lang_it_f192[] = { "Nessuna" };
-static const char* const lang_it_f193[] = { "Ancora nessuno" };
-static const char* const lang_it_f194[] = { "Non per questo gioco" };
-static const char* const lang_it_f195[] = { "Non ancora giocato: poi qui comparir\303\240 un'immagine." };
-static const char* const lang_it_f196[] = { "Niente" };
-static const char* const lang_it_f197[] = { "Niente assegnato" };
-static const char* const lang_it_f198[] = { "Ancora niente salvato nello slot %d" };
-static const char* const lang_it_f199[] = { "nov" };
-static const char* const lang_it_f200[] = { "ott" };
-static const char* const lang_it_f201[] = { "No" };
-static const char* const lang_it_f202[] = { "Disattivato finch\303\251 una patch \303\250 attiva" };
-static const char* const lang_it_f203[] = { "No. Riavvia BananaOS (Impostazioni > Sistema) perch\303\251 il suo menu lo usi." };
-static const char* const lang_it_f204[] = { "No: lo stick sinistro non fa nulla nei giochi." };
-static const char* const lang_it_f205[] = { "Offline" };
-static const char* const lang_it_f206[] = { "S\303\254" };
-static const char* const lang_it_f207[] = { "S\303\254. Riavvia BananaOS (Impostazioni > Sistema) perch\303\251 il suo menu lo usi." };
-static const char* const lang_it_f208[] = { "Un solo display" };
-static const char* const lang_it_f209[] = { "Uno schermo" };
-static const char* const lang_it_f210[] = { "Solo quando i tuoi due schermi hanno forme diverse. Sperimentale." };
-static const char* const lang_it_f211[] = { "Apri" };
-static const char* const lang_it_f212[] = { "Apri il menu rapido" };
-static const char* const lang_it_f213[] = { "PM" };
-static const char* const lang_it_f214[] = { "Pagina" };
-static const char* const lang_it_f215[] = { "Intensit\303\240 della trama" };
-static const char* const lang_it_f216[] = { "In pausa" };
-static const char* const lang_it_f217[] = { "Prestazioni" };
-static const char* const lang_it_f218[] = { "Scala dello schermo di gioco" };
-static const char* const lang_it_f219[] = { "Immagini al centro dei loro schermi, o vicine tra loro." };
-static const char* const lang_it_f220[] = { "Fissa" };
-static const char* const lang_it_f221[] = { "Fissato" };
-static const char* const lang_it_f222[] = { "Fissata: la barra resta in alto." };
-static const char* const lang_it_f223[] = { "Semplice" };
-static const char* const lang_it_f224[] = { "Gioca" };
-static const char* const lang_it_f225[] = { "Questa volta si gioca senza obiettivi" };
-static const char* const lang_it_f226[] = { "Premi %s" };
-static const char* const lang_it_f227[] = { "Premi Indietro per finire, mantenendo i tasti impostati finora" };
-static const char* const lang_it_f228[] = { "Premi un pulsante" };
-static const char* const lang_it_f229[] = { "Premi una volta per iniziare, di nuovo per fermare" };
-static const char* const lang_it_f230[] = { "Viola" };
-static const char* const lang_it_f231[] = { "Spingi lo stick: i pulsanti non contano per questo." };
-static const char* const lang_it_f232[] = { "Muovi lo stick: i tasti non valgono per questo." };
-static const char* const lang_it_f233[] = { "Suggerimento della barra rapida" };
-static const char* const lang_it_f234[] = { "Caricamento rapido dello stato" };
-static const char* const lang_it_f235[] = { "Salvataggio rapido dello stato" };
-static const char* const lang_it_f236[] = { "Esci" };
-static const char* const lang_it_f237[] = { "Esci dal gioco" };
-static const char* const lang_it_f238[] = { "Uscire?" };
-static const char* const lang_it_f239[] = { "Pulsante R" };
-static const char* const lang_it_f240[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
-static const char* const lang_it_f241[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
-static const char* const lang_it_f242[] = { "Aumentalo se l'audio gracchia." };
-static const char* const lang_it_f243[] = { "Posizione %u su %u \302\267 il tuo punteggio %s \302\267 migliore %s" };
-static const char* const lang_it_f244[] = { "Giocati di recente" };
-static const char* const lang_it_f245[] = { "Reimposta" };
-static const char* const lang_it_f246[] = { "Ripristina scorciatoie" };
-static const char* const lang_it_f247[] = { "Ripristina impostazioni" };
-static const char* const lang_it_f248[] = { "Riavvia" };
-static const char* const lang_it_f249[] = { "Riavviare?" };
-static const char* const lang_it_f250[] = { "Riprendi" };
-static const char* const lang_it_f251[] = { "Ripreso. Tocca o premi HOME per il menu" };
-static const char* const lang_it_f252[] = { "RetroAchievements non \303\250 partito" };
-static const char* const lang_it_f253[] = { "RetroAchievements non consente i giochi patchati" };
-static const char* const lang_it_f254[] = { "RetroAchievements \303\250 disattivato" };
-static const char* const lang_it_f255[] = { "Riavvolgimento" };
-static const char* const lang_it_f256[] = { "Riavvolgimento (tieni premuto)" };
-static const char* const lang_it_f257[] = { "Indicatori a schermo di riavvolgimento/avanzamento rapido" };
-static const char* const lang_it_f258[] = { "Il riavvolgimento \303\250 disattivato nelle impostazioni." };
-static const char* const lang_it_f259[] = { "Durata del riavvolgimento" };
-static const char* const lang_it_f260[] = { "Riavvolgimento s\303\254/no" };
-static const char* const lang_it_f261[] = { "Riavvolgimento..." };
-static const char* const lang_it_f262[] = { "Destra" };
-static const char* const lang_it_f263[] = { "Gira alla frequenza dello schermo: niente piccoli scatti regolari." };
-static const char* const lang_it_f264[] = { "Come tutti" };
-static const char* const lang_it_f265[] = { "Salva" };
-static const char* const lang_it_f266[] = { "Salvataggio non riuscito" };
-static const char* const lang_it_f267[] = { "Salvataggio non riuscito." };
-static const char* const lang_it_f268[] = { "Salva all'uscita" };
-static const char* const lang_it_f269[] = { "Punteggio: %s" };
-static const char* const lang_it_f270[] = { "Posizionamento degli schermi" };
-static const char* const lang_it_f271[] = { "Forme degli schermi" };
-static const char* const lang_it_f272[] = { "Schermi" };
-static const char* const lang_it_f273[] = { "Screenshot non riuscito" };
-static const char* const lang_it_f274[] = { "Screenshot salvato" };
-static const char* const lang_it_f275[] = { "Scorri" };
-static const char* const lang_it_f276[] = { "Secondo schermo" };
-static const char* const lang_it_f277[] = { "Dimensione del secondo schermo" };
-static const char* const lang_it_f278[] = { "Select" };
-static const char* const lang_it_f279[] = { "Select o Start raggiungono ancora il gioco se toccati da soli, e L3 apre ancora il menu rapido" };
-static const char* const lang_it_f280[] = { "set" };
-static const char* const lang_it_f281[] = { "Imposta" };
-static const char* const lang_it_f282[] = { "Impostato per ora, ma %s non \303\250 stato possibile scriverlo." };
-static const char* const lang_it_f283[] = { "Imposta le scorciatoie: il tasto scorciatoia tenuto premuto con un altro." };
-static const char* const lang_it_f284[] = { "Imposta quale dei pulsanti di questo dispositivo fa cosa." };
-static const char* const lang_it_f285[] = { "Impostazioni" };
-static const char* const lang_it_f286[] = { "Le impostazioni sono tornate ai valori predefiniti." };
-static const char* const lang_it_f287[] = { "Shader" };
-static const char* const lang_it_f288[] = { "Nitido" };
-static const char* const lang_it_f289[] = { "Pi\303\271 corto pu\303\262 far gracchiare l'audio su un dispositivo lento." };
-static const char* const lang_it_f290[] = { "Mostra FPS" };
-static const char* const lang_it_f291[] = { "Mostra percorso ROM" };
-static const char* const lang_it_f292[] = { "Affiancati" };
-static const char* const lang_it_f293[] = { "Accesso non riuscito" };
-static const char* const lang_it_f294[] = { "Dimensione %d" };
-static const char* const lang_it_f295[] = { "Saltato tra %d s se non si preme nulla" };
-static const char* const lang_it_f296[] = { "Slot %d" };
-static const char* const lang_it_f297[] = { "Slot %d caricato" };
-static const char* const lang_it_f298[] = { "Slot %d: vuoto" };
-static const char* const lang_it_f299[] = { "Lenta (10 al secondo)" };
-static const char* const lang_it_f300[] = { "Piccolo" };
-static const char* const lang_it_f301[] = { "Pi\303\271 morbido, un fotogramma in pi\303\271 di ritardo di input." };
-static const char* const lang_it_f302[] = { "Alcuni file non \303\250 stato possibile spostarli, sono ancora in %s" };
-static const char* const lang_it_f303[] = { "Ordina" };
-static const char* const lang_it_f304[] = { "Ritardo audio" };
-static const char* const lang_it_f305[] = { "Velocit\303\240" };
-static const char* const lang_it_f306[] = { "Velocit\303\240 e audio" };
-static const char* const lang_it_f307[] = { "Pixel quadrati" };
-static const char* const lang_it_f308[] = { "Impilati" };
-static const char* const lang_it_f309[] = { "Start" };
-static const char* const lang_it_f310[] = { "Avvia da BananaOS" };
-static const char* const lang_it_f311[] = { "Avviare un gioco riprende da dove l'avevi chiuso." };
-static const char* const lang_it_f312[] = { "Stato caricato." };
-static const char* const lang_it_f313[] = { "Stato salvato nello slot %d" };
-static const char* const lang_it_f314[] = { "Stato salvato." };
-static const char* const lang_it_f315[] = { "Allunga" };
-static const char* const lang_it_f316[] = { "Scambia gli schermi" };
-static const char* const lang_it_f317[] = { "Scorri verso l'alto per il menu rapido" };
-static const char* const lang_it_f318[] = { "Sistema" };
-static const char* const lang_it_f319[] = { "Sistema: %s" };
-static const char* const lang_it_f320[] = { "Schede" };
-static const char* const lang_it_f321[] = { "I tag nel nome file di una ROM, come (USA) o (En,Fr,De)." };
-static const char* const lang_it_f322[] = { "Scatta" };
-static const char* const lang_it_f323[] = { "Fai uno screenshot" };
-static const char* const lang_it_f324[] = { "Tocca ancora" };
-static const char* const lang_it_f325[] = { "Tocca di nuovo per chiudere SNES DS." };
-static const char* const lang_it_f326[] = { "Tocca lo schermo o premi HOME per il menu" };
-static const char* const lang_it_f327[] = { "Tocca per non assegnarne nessuno" };
-static const char* const lang_it_f328[] = { "Tocca per saltare un pulsante che questo dispositivo non ha" };
-static const char* const lang_it_f329[] = { "Questo \303\250 gi\303\240 %s. Premine un altro, oppure tocca per saltare." };
-static const char* const lang_it_f330[] = { "Questo \303\250 un tasto della tastiera, e qui si impostano i pulsanti di un controller. Tocca per saltare." };
-static const char* const lang_it_f331[] = { "\303\210 il tasto scorciatoia: premine un altro" };
-static const char* const lang_it_f332[] = { "Salvataggio del gioco" };
-static const char* const lang_it_f333[] = { "Il tasto scorciatoia pu\303\262 essere %s, Select, Start, L3 o R3" };
-static const char* const lang_it_f334[] = { "Questo gioco" };
-static const char* const lang_it_f335[] = { "Questo gioco \303\250 diverso" };
-static const char* const lang_it_f336[] = { "Questo gioco non ha ancora obiettivi" };
-static const char* const lang_it_f337[] = { "Attiva/disattiva lo shader selezionato" };
-static const char* const lang_it_f338[] = { "Luminosit\303\240 dello schermo in alto" };
-static const char* const lang_it_f339[] = { "Tocco sullo schermo o tasto HOME" };
-static const char* const lang_it_f340[] = { "Turbo A" };
-static const char* const lang_it_f341[] = { "Turbo B" };
-static const char* const lang_it_f342[] = { "Velocit\303\240 del turbo" };
-static const char* const lang_it_f343[] = { "Cambia secondo schermo" };
-static const char* const lang_it_f344[] = { "Versione sconosciuta di questo gioco" };
-static const char* const lang_it_f345[] = { "Sbloccato" };
-static const char* const lang_it_f346[] = { "Sblocchi inviati" };
-static const char* const lang_it_f347[] = { "Gli sblocchi verranno inviati quando torner\303\240 la connessione" };
-static const char* const lang_it_f348[] = { "Sganciata: la barra si nasconde dopo 5 secondi." };
-static const char* const lang_it_f349[] = { "Si perde ci\303\262 che non \303\250 salvato" };
-static const char* const lang_it_f350[] = { "Su" };
-static const char* const lang_it_f351[] = { "Decide il sistema" };
-static const char* const lang_it_f352[] = { "Versione" };
-static const char* const lang_it_f353[] = { "Volume %d%%" };
-static const char* const lang_it_f354[] = { "Cosa d\303\240 la croce direzionale gi\303\271 al gioco." };
-static const char* const lang_it_f355[] = { "Cosa d\303\240 la croce direzionale sinistra al gioco." };
-static const char* const lang_it_f356[] = { "Cosa d\303\240 la croce direzionale destra al gioco." };
-static const char* const lang_it_f357[] = { "Cosa d\303\240 la croce direzionale su al gioco." };
-static const char* const lang_it_f358[] = { "Cosa apre questo menu durante una partita. Solo tasto HOME: toccare lo schermo non mette in pausa il gioco." };
-static const char* const lang_it_f359[] = { "Cosa d\303\240 il pulsante dorsale L al gioco." };
-static const char* const lang_it_f360[] = { "Cosa d\303\240 il pulsante dorsale R al gioco." };
-static const char* const lang_it_f361[] = { "Cosa d\303\240 il pulsante in basso al gioco." };
-static const char* const lang_it_f362[] = { "Cosa d\303\240 il pulsante a sinistra al gioco." };
-static const char* const lang_it_f363[] = { "Cosa d\303\240 il pulsante a destra al gioco." };
-static const char* const lang_it_f364[] = { "Cosa d\303\240 il pulsante in alto al gioco." };
-static const char* const lang_it_f365[] = { "Su quale schermo sta il gioco." };
-static const char* const lang_it_f366[] = { "Solo giochi supportati" };
-static const char* const lang_it_f367[] = { "Con entrambi gli schermi su un display: quanto ne ottiene il secondo schermo." };
-static const char* const lang_it_f368[] = { "Con un display: solo il gioco (passa al secondo schermo), o entrambi gli schermi su di esso." };
-static const char* const lang_it_f369[] = { "Con i tag, come (USA)" };
-static const char* const lang_it_f370[] = { "Pulsante X (alto)" };
-static const char* const lang_it_f371[] = { "Pulsante Y (sinistra)" };
-static const char* const lang_it_f372[] = { "S\303\254" };
-static const char* const lang_it_f373[] = { "Puoi cambiarla in seguito in Impostazioni > Sistema." };
-static const char* const lang_it_f374[] = { "La posizione viene salvata" };
-static const char* const lang_it_f375[] = { "traduzione automatica" };
-static const char* const lang_it_f376[] = { "disattivato" };
-static const char* const lang_it_f377[] = { "punto" };
-static const char* const lang_it_f378[] = { "punti" };
-static const char* const lang_it_f379[] = { "premi lo stick sinistro" };
-static const char* const lang_it_f380[] = { "premi lo stick destro" };
-static const char* const lang_it_f381[] = { "spingi lo stick sinistro a sinistra" };
-static const char* const lang_it_f382[] = { "spingi lo stick sinistro in su" };
-static const char* const lang_it_f383[] = { "il pulsante in basso" };
-static const char* const lang_it_f384[] = { "il pulsante che apre il menu di SNES DS (Home, Menu o Function)" };
-static const char* const lang_it_f385[] = { "il pulsante a sinistra" };
-static const char* const lang_it_f386[] = { "il pulsante dorsale sinistro" };
-static const char* const lang_it_f387[] = { "il pulsante a destra" };
-static const char* const lang_it_f388[] = { "il pulsante dorsale destro" };
-static const char* const lang_it_f389[] = { "il secondo pulsante dorsale sinistro" };
-static const char* const lang_it_f390[] = { "il secondo pulsante dorsale destro" };
-static const char* const lang_it_f391[] = { "il pulsante in alto" };
+static const char* const lang_it_f171[] = { "Mappa" };
+static const char* const lang_it_f172[] = { "Assegna pulsanti" };
+static const char* const lang_it_f173[] = { "Aggiornamento della mappa" };
+static const char* const lang_it_f174[] = { "Scala del secondo schermo" };
+static const char* const lang_it_f175[] = { "mar" };
+static const char* const lang_it_f176[] = { "Abbina le proporzioni" };
+static const char* const lang_it_f177[] = { "Abbina la frequenza dello schermo" };
+static const char* const lang_it_f178[] = { "Abbina dimensioni e forme" };
+static const char* const lang_it_f179[] = { "Max: piena velocit\303\240, un dispositivo pi\303\271 caldo e una batteria pi\303\271 corta." };
+static const char* const lang_it_f180[] = { "Imposta al massimo" };
+static const char* const lang_it_f181[] = { "mag" };
+static const char* const lang_it_f182[] = { "Medio" };
+static const char* const lang_it_f183[] = { "Media (15 al secondo)" };
+static const char* const lang_it_f184[] = { "Menu" };
+static const char* const lang_it_f185[] = { "Menu di pausa in gioco" };
+static const char* const lang_it_f186[] = { "Sposta" };
+static const char* const lang_it_f187[] = { "Scegli e cambia" };
+static const char* const lang_it_f188[] = { "Muto durante l'avanzamento rapido" };
+static const char* const lang_it_f189[] = { "Nomi" };
+static const char* const lang_it_f190[] = { "Nessun obiettivo per questa ROM (MD5 %s)" };
+static const char* const lang_it_f191[] = { "Nessun gioco ha impostazioni proprie." };
+static const char* const lang_it_f192[] = { "Nessun suono durante l'avanzamento rapido del gioco." };
+static const char* const lang_it_f193[] = { "Nessuna" };
+static const char* const lang_it_f194[] = { "Ancora nessuno" };
+static const char* const lang_it_f195[] = { "Non per questo gioco" };
+static const char* const lang_it_f196[] = { "Non ancora giocato: poi qui comparir\303\240 un'immagine." };
+static const char* const lang_it_f197[] = { "Niente" };
+static const char* const lang_it_f198[] = { "Niente assegnato" };
+static const char* const lang_it_f199[] = { "Ancora niente salvato nello slot %d" };
+static const char* const lang_it_f200[] = { "nov" };
+static const char* const lang_it_f201[] = { "ott" };
+static const char* const lang_it_f202[] = { "No" };
+static const char* const lang_it_f203[] = { "Disattivato finch\303\251 una patch \303\250 attiva" };
+static const char* const lang_it_f204[] = { "No. Riavvia BananaOS (Impostazioni > Sistema) perch\303\251 il suo menu lo usi." };
+static const char* const lang_it_f205[] = { "No: lo stick sinistro non fa nulla nei giochi." };
+static const char* const lang_it_f206[] = { "Offline" };
+static const char* const lang_it_f207[] = { "S\303\254" };
+static const char* const lang_it_f208[] = { "S\303\254. Riavvia BananaOS (Impostazioni > Sistema) perch\303\251 il suo menu lo usi." };
+static const char* const lang_it_f209[] = { "Un solo display" };
+static const char* const lang_it_f210[] = { "Uno schermo" };
+static const char* const lang_it_f211[] = { "Solo quando i tuoi due schermi hanno forme diverse. Sperimentale." };
+static const char* const lang_it_f212[] = { "Apri" };
+static const char* const lang_it_f213[] = { "Apri il menu rapido" };
+static const char* const lang_it_f214[] = { "PM" };
+static const char* const lang_it_f215[] = { "Pagina" };
+static const char* const lang_it_f216[] = { "Intensit\303\240 della trama" };
+static const char* const lang_it_f217[] = { "In pausa" };
+static const char* const lang_it_f218[] = { "Prestazioni" };
+static const char* const lang_it_f219[] = { "Scala dello schermo di gioco" };
+static const char* const lang_it_f220[] = { "Immagini al centro dei loro schermi, o vicine tra loro." };
+static const char* const lang_it_f221[] = { "Fissa" };
+static const char* const lang_it_f222[] = { "Fissato" };
+static const char* const lang_it_f223[] = { "Fissata: la barra resta in alto." };
+static const char* const lang_it_f224[] = { "Semplice" };
+static const char* const lang_it_f225[] = { "Gioca" };
+static const char* const lang_it_f226[] = { "Questa volta si gioca senza obiettivi" };
+static const char* const lang_it_f227[] = { "Premi %s" };
+static const char* const lang_it_f228[] = { "Premi Indietro per finire, mantenendo i tasti impostati finora" };
+static const char* const lang_it_f229[] = { "Premi un pulsante" };
+static const char* const lang_it_f230[] = { "Premi una volta per iniziare, di nuovo per fermare" };
+static const char* const lang_it_f231[] = { "Viola" };
+static const char* const lang_it_f232[] = { "Spingi lo stick: i pulsanti non contano per questo." };
+static const char* const lang_it_f233[] = { "Muovi lo stick: i tasti non valgono per questo." };
+static const char* const lang_it_f234[] = { "Suggerimento della barra rapida" };
+static const char* const lang_it_f235[] = { "Caricamento rapido dello stato" };
+static const char* const lang_it_f236[] = { "Salvataggio rapido dello stato" };
+static const char* const lang_it_f237[] = { "Esci" };
+static const char* const lang_it_f238[] = { "Esci dal gioco" };
+static const char* const lang_it_f239[] = { "Uscire?" };
+static const char* const lang_it_f240[] = { "Pulsante R" };
+static const char* const lang_it_f241[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
+static const char* const lang_it_f242[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
+static const char* const lang_it_f243[] = { "Aumentalo se l'audio gracchia." };
+static const char* const lang_it_f244[] = { "Posizione %u su %u \302\267 il tuo punteggio %s \302\267 migliore %s" };
+static const char* const lang_it_f245[] = { "Giocati di recente" };
+static const char* const lang_it_f246[] = { "Reimposta" };
+static const char* const lang_it_f247[] = { "Ripristina scorciatoie" };
+static const char* const lang_it_f248[] = { "Ripristina impostazioni" };
+static const char* const lang_it_f249[] = { "Riavvia" };
+static const char* const lang_it_f250[] = { "Riavviare?" };
+static const char* const lang_it_f251[] = { "Riprendi" };
+static const char* const lang_it_f252[] = { "Ripreso. Tocca o premi HOME per il menu" };
+static const char* const lang_it_f253[] = { "RetroAchievements non \303\250 partito" };
+static const char* const lang_it_f254[] = { "RetroAchievements non consente i giochi patchati" };
+static const char* const lang_it_f255[] = { "RetroAchievements \303\250 disattivato" };
+static const char* const lang_it_f256[] = { "Riavvolgimento" };
+static const char* const lang_it_f257[] = { "Riavvolgimento (tieni premuto)" };
+static const char* const lang_it_f258[] = { "Indicatori a schermo di riavvolgimento/avanzamento rapido" };
+static const char* const lang_it_f259[] = { "Il riavvolgimento \303\250 disattivato nelle impostazioni." };
+static const char* const lang_it_f260[] = { "Durata del riavvolgimento" };
+static const char* const lang_it_f261[] = { "Riavvolgimento s\303\254/no" };
+static const char* const lang_it_f262[] = { "Riavvolgimento..." };
+static const char* const lang_it_f263[] = { "Destra" };
+static const char* const lang_it_f264[] = { "Gira alla frequenza dello schermo: niente piccoli scatti regolari." };
+static const char* const lang_it_f265[] = { "Come tutti" };
+static const char* const lang_it_f266[] = { "Salva" };
+static const char* const lang_it_f267[] = { "Salvataggio non riuscito" };
+static const char* const lang_it_f268[] = { "Salvataggio non riuscito." };
+static const char* const lang_it_f269[] = { "Salva all'uscita" };
+static const char* const lang_it_f270[] = { "Punteggio: %s" };
+static const char* const lang_it_f271[] = { "Posizionamento degli schermi" };
+static const char* const lang_it_f272[] = { "Forme degli schermi" };
+static const char* const lang_it_f273[] = { "Schermi" };
+static const char* const lang_it_f274[] = { "Screenshot non riuscito" };
+static const char* const lang_it_f275[] = { "Screenshot salvato" };
+static const char* const lang_it_f276[] = { "Scorri" };
+static const char* const lang_it_f277[] = { "Secondo schermo" };
+static const char* const lang_it_f278[] = { "Dimensione del secondo schermo" };
+static const char* const lang_it_f279[] = { "Select" };
+static const char* const lang_it_f280[] = { "Select o Start raggiungono ancora il gioco se toccati da soli, e L3 apre ancora il menu rapido" };
+static const char* const lang_it_f281[] = { "set" };
+static const char* const lang_it_f282[] = { "Imposta" };
+static const char* const lang_it_f283[] = { "Impostato per ora, ma %s non \303\250 stato possibile scriverlo." };
+static const char* const lang_it_f284[] = { "Imposta le scorciatoie: il tasto scorciatoia tenuto premuto con un altro." };
+static const char* const lang_it_f285[] = { "Imposta quale dei pulsanti di questo dispositivo fa cosa." };
+static const char* const lang_it_f286[] = { "Impostazioni" };
+static const char* const lang_it_f287[] = { "Le impostazioni sono tornate ai valori predefiniti." };
+static const char* const lang_it_f288[] = { "Shader" };
+static const char* const lang_it_f289[] = { "Nitido" };
+static const char* const lang_it_f290[] = { "Pi\303\271 corto pu\303\262 far gracchiare l'audio su un dispositivo lento." };
+static const char* const lang_it_f291[] = { "Mostra FPS" };
+static const char* const lang_it_f292[] = { "Mostra percorso ROM" };
+static const char* const lang_it_f293[] = { "Affiancati" };
+static const char* const lang_it_f294[] = { "Accesso non riuscito" };
+static const char* const lang_it_f295[] = { "Dimensione %d" };
+static const char* const lang_it_f296[] = { "Saltato tra %d s se non si preme nulla" };
+static const char* const lang_it_f297[] = { "Slot %d" };
+static const char* const lang_it_f298[] = { "Slot %d caricato" };
+static const char* const lang_it_f299[] = { "Slot %d: vuoto" };
+static const char* const lang_it_f300[] = { "Lenta (10 al secondo)" };
+static const char* const lang_it_f301[] = { "Piccolo" };
+static const char* const lang_it_f302[] = { "Pi\303\271 morbido, un fotogramma in pi\303\271 di ritardo di input." };
+static const char* const lang_it_f303[] = { "Alcuni file non \303\250 stato possibile spostarli, sono ancora in %s" };
+static const char* const lang_it_f304[] = { "Ordina" };
+static const char* const lang_it_f305[] = { "Ritardo audio" };
+static const char* const lang_it_f306[] = { "Velocit\303\240" };
+static const char* const lang_it_f307[] = { "Velocit\303\240 e audio" };
+static const char* const lang_it_f308[] = { "Pixel quadrati" };
+static const char* const lang_it_f309[] = { "Impilati" };
+static const char* const lang_it_f310[] = { "Start" };
+static const char* const lang_it_f311[] = { "Avvia da BananaOS" };
+static const char* const lang_it_f312[] = { "Avviare un gioco riprende da dove l'avevi chiuso." };
+static const char* const lang_it_f313[] = { "Stato caricato." };
+static const char* const lang_it_f314[] = { "Stato salvato nello slot %d" };
+static const char* const lang_it_f315[] = { "Stato salvato." };
+static const char* const lang_it_f316[] = { "Stato" };
+static const char* const lang_it_f317[] = { "Allunga" };
+static const char* const lang_it_f318[] = { "Scambia gli schermi" };
+static const char* const lang_it_f319[] = { "Scorri verso l'alto per il menu rapido" };
+static const char* const lang_it_f320[] = { "Sistema" };
+static const char* const lang_it_f321[] = { "Sistema: %s" };
+static const char* const lang_it_f322[] = { "Schede" };
+static const char* const lang_it_f323[] = { "I tag nel nome file di una ROM, come (USA) o (En,Fr,De)." };
+static const char* const lang_it_f324[] = { "Scatta" };
+static const char* const lang_it_f325[] = { "Fai uno screenshot" };
+static const char* const lang_it_f326[] = { "Tocca ancora" };
+static const char* const lang_it_f327[] = { "Tocca di nuovo per chiudere SNES DS." };
+static const char* const lang_it_f328[] = { "Tocca lo schermo o premi HOME per il menu" };
+static const char* const lang_it_f329[] = { "Tocca per non assegnarne nessuno" };
+static const char* const lang_it_f330[] = { "Tocca per saltare un pulsante che questo dispositivo non ha" };
+static const char* const lang_it_f331[] = { "Questo \303\250 gi\303\240 %s. Premine un altro, oppure tocca per saltare." };
+static const char* const lang_it_f332[] = { "Questo \303\250 un tasto della tastiera, e qui si impostano i pulsanti di un controller. Tocca per saltare." };
+static const char* const lang_it_f333[] = { "\303\210 il tasto scorciatoia: premine un altro" };
+static const char* const lang_it_f334[] = { "Salvataggio del gioco" };
+static const char* const lang_it_f335[] = { "Il tasto scorciatoia pu\303\262 essere %s, Select, Start, L3 o R3" };
+static const char* const lang_it_f336[] = { "Questo gioco" };
+static const char* const lang_it_f337[] = { "Questo gioco \303\250 diverso" };
+static const char* const lang_it_f338[] = { "Questo gioco non ha ancora obiettivi" };
+static const char* const lang_it_f339[] = { "Attiva/disattiva lo shader selezionato" };
+static const char* const lang_it_f340[] = { "Luminosit\303\240 dello schermo in alto" };
+static const char* const lang_it_f341[] = { "Tocco sullo schermo o tasto HOME" };
+static const char* const lang_it_f342[] = { "Turbo A" };
+static const char* const lang_it_f343[] = { "Turbo B" };
+static const char* const lang_it_f344[] = { "Velocit\303\240 del turbo" };
+static const char* const lang_it_f345[] = { "Cambia secondo schermo" };
+static const char* const lang_it_f346[] = { "Versione sconosciuta di questo gioco" };
+static const char* const lang_it_f347[] = { "Sbloccato" };
+static const char* const lang_it_f348[] = { "Sblocchi inviati" };
+static const char* const lang_it_f349[] = { "Gli sblocchi verranno inviati quando torner\303\240 la connessione" };
+static const char* const lang_it_f350[] = { "Sganciata: la barra si nasconde dopo 5 secondi." };
+static const char* const lang_it_f351[] = { "Si perde ci\303\262 che non \303\250 salvato" };
+static const char* const lang_it_f352[] = { "Su" };
+static const char* const lang_it_f353[] = { "Decide il sistema" };
+static const char* const lang_it_f354[] = { "Versione" };
+static const char* const lang_it_f355[] = { "Volume %d%%" };
+static const char* const lang_it_f356[] = { "Cosa d\303\240 la croce direzionale gi\303\271 al gioco." };
+static const char* const lang_it_f357[] = { "Cosa d\303\240 la croce direzionale sinistra al gioco." };
+static const char* const lang_it_f358[] = { "Cosa d\303\240 la croce direzionale destra al gioco." };
+static const char* const lang_it_f359[] = { "Cosa d\303\240 la croce direzionale su al gioco." };
+static const char* const lang_it_f360[] = { "Cosa apre questo menu durante una partita. Solo tasto HOME: toccare lo schermo non mette in pausa il gioco." };
+static const char* const lang_it_f361[] = { "Cosa d\303\240 il pulsante dorsale L al gioco." };
+static const char* const lang_it_f362[] = { "Cosa d\303\240 il pulsante dorsale R al gioco." };
+static const char* const lang_it_f363[] = { "Cosa d\303\240 il pulsante in basso al gioco." };
+static const char* const lang_it_f364[] = { "Cosa d\303\240 il pulsante a sinistra al gioco." };
+static const char* const lang_it_f365[] = { "Cosa d\303\240 il pulsante a destra al gioco." };
+static const char* const lang_it_f366[] = { "Cosa d\303\240 il pulsante in alto al gioco." };
+static const char* const lang_it_f367[] = { "Su quale schermo sta il gioco." };
+static const char* const lang_it_f368[] = { "Solo giochi supportati" };
+static const char* const lang_it_f369[] = { "Con entrambi gli schermi su un display: quanto ne ottiene il secondo schermo." };
+static const char* const lang_it_f370[] = { "Con un display: solo il gioco (passa al secondo schermo), o entrambi gli schermi su di esso." };
+static const char* const lang_it_f371[] = { "Con i tag, come (USA)" };
+static const char* const lang_it_f372[] = { "Pulsante X (alto)" };
+static const char* const lang_it_f373[] = { "Pulsante Y (sinistra)" };
+static const char* const lang_it_f374[] = { "S\303\254" };
+static const char* const lang_it_f375[] = { "Puoi cambiarla in seguito in Impostazioni > Sistema." };
+static const char* const lang_it_f376[] = { "La posizione viene salvata" };
+static const char* const lang_it_f377[] = { "traduzione automatica" };
+static const char* const lang_it_f378[] = { "disattivato" };
+static const char* const lang_it_f379[] = { "punto" };
+static const char* const lang_it_f380[] = { "punti" };
+static const char* const lang_it_f381[] = { "premi lo stick sinistro" };
+static const char* const lang_it_f382[] = { "premi lo stick destro" };
+static const char* const lang_it_f383[] = { "spingi lo stick sinistro a sinistra" };
+static const char* const lang_it_f384[] = { "spingi lo stick sinistro in su" };
+static const char* const lang_it_f385[] = { "il pulsante in basso" };
+static const char* const lang_it_f386[] = { "il pulsante che apre il menu di SNES DS (Home, Menu o Function)" };
+static const char* const lang_it_f387[] = { "il pulsante a sinistra" };
+static const char* const lang_it_f388[] = { "il pulsante dorsale sinistro" };
+static const char* const lang_it_f389[] = { "il pulsante a destra" };
+static const char* const lang_it_f390[] = { "il pulsante dorsale destro" };
+static const char* const lang_it_f391[] = { "il secondo pulsante dorsale sinistro" };
+static const char* const lang_it_f392[] = { "il secondo pulsante dorsale destro" };
+static const char* const lang_it_f393[] = { "il pulsante in alto" };
 static const I18nEntry lang_it_entries[] = {
 	{ " ms", lang_it_f0, 1 },
 	{ " s", lang_it_f1, 1 },
@@ -2926,227 +2940,229 @@ static const I18nEntry lang_it_entries[] = {
 	{ "Loading the achievements...", lang_it_f168, 1 },
 	{ "Look", lang_it_f169, 1 },
 	{ "Made from", lang_it_f170, 1 },
-	{ "Map buttons", lang_it_f171, 1 },
-	{ "Map refresh", lang_it_f172, 1 },
-	{ "Map size", lang_it_f173, 1 },
-	{ "Mar", lang_it_f174, 1 },
-	{ "Match aspect ratios", lang_it_f175, 1 },
-	{ "Match display rate", lang_it_f176, 1 },
-	{ "Match sizes and shapes", lang_it_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_it_f178, 1 },
-	{ "Maximum", lang_it_f179, 1 },
-	{ "May", lang_it_f180, 1 },
-	{ "Medium", lang_it_f181, 1 },
-	{ "Medium, 15 a second", lang_it_f182, 1 },
-	{ "Menu", lang_it_f183, 1 },
-	{ "Menu opens with", lang_it_f184, 1 },
-	{ "Move", lang_it_f185, 1 },
-	{ "Move and change", lang_it_f186, 1 },
-	{ "Mute fast forward", lang_it_f187, 1 },
-	{ "Names", lang_it_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_it_f189, 1 },
-	{ "No game has settings of its own.", lang_it_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_it_f191, 1 },
-	{ "None", lang_it_f192, 1 },
-	{ "None yet", lang_it_f193, 1 },
-	{ "Not for this game", lang_it_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_it_f195, 1 },
-	{ "Nothing", lang_it_f196, 1 },
-	{ "Nothing mapped", lang_it_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_it_f198, 1 },
-	{ "Nov", lang_it_f199, 1 },
-	{ "Oct", lang_it_f200, 1 },
-	{ "Off", lang_it_f201, 1 },
-	{ "Off while a patch is on", lang_it_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_it_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_it_f204, 1 },
-	{ "Offline", lang_it_f205, 1 },
-	{ "On", lang_it_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_it_f207, 1 },
-	{ "One display", lang_it_f208, 1 },
-	{ "One screen", lang_it_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_it_f210, 1 },
-	{ "Open", lang_it_f211, 1 },
-	{ "Open quick menu", lang_it_f212, 1 },
-	{ "PM", lang_it_f213, 1 },
-	{ "Page", lang_it_f214, 1 },
-	{ "Pattern strength", lang_it_f215, 1 },
-	{ "Paused", lang_it_f216, 1 },
-	{ "Performance", lang_it_f217, 1 },
-	{ "Picture size", lang_it_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_it_f219, 1 },
-	{ "Pin", lang_it_f220, 1 },
-	{ "Pinned", lang_it_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_it_f222, 1 },
-	{ "Plain", lang_it_f223, 1 },
-	{ "Play", lang_it_f224, 1 },
-	{ "Playing without achievements this time", lang_it_f225, 1 },
-	{ "Press %s", lang_it_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_it_f227, 1 },
-	{ "Press a button", lang_it_f228, 1 },
-	{ "Press once to start, again to stop", lang_it_f229, 1 },
-	{ "Purple", lang_it_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_it_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_it_f232, 1 },
-	{ "Quick bar hint", lang_it_f233, 1 },
-	{ "Quick load state", lang_it_f234, 1 },
-	{ "Quick save state", lang_it_f235, 1 },
-	{ "Quit", lang_it_f236, 1 },
-	{ "Quit game", lang_it_f237, 1 },
-	{ "Quit?", lang_it_f238, 1 },
-	{ "R button", lang_it_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_it_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_it_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_it_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_it_f243, 1 },
-	{ "Recently played", lang_it_f244, 1 },
-	{ "Reset", lang_it_f245, 1 },
-	{ "Reset hotkeys", lang_it_f246, 1 },
-	{ "Reset settings", lang_it_f247, 1 },
-	{ "Restart", lang_it_f248, 1 },
-	{ "Restart?", lang_it_f249, 1 },
-	{ "Resume", lang_it_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_it_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_it_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_it_f253, 1 },
-	{ "RetroAchievements is off", lang_it_f254, 1 },
-	{ "Rewind", lang_it_f255, 1 },
-	{ "Rewind (hold)", lang_it_f256, 1 },
-	{ "Rewind and speed signs", lang_it_f257, 1 },
-	{ "Rewind is off in the settings.", lang_it_f258, 1 },
-	{ "Rewind length", lang_it_f259, 1 },
-	{ "Rewind on/off", lang_it_f260, 1 },
-	{ "Rewinding...", lang_it_f261, 1 },
-	{ "Right", lang_it_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_it_f263, 1 },
-	{ "Same as all games", lang_it_f264, 1 },
-	{ "Save", lang_it_f265, 1 },
-	{ "Save failed", lang_it_f266, 1 },
-	{ "Save failed.", lang_it_f267, 1 },
-	{ "Save on quit", lang_it_f268, 1 },
-	{ "Score: %s", lang_it_f269, 1 },
-	{ "Screen placement", lang_it_f270, 1 },
-	{ "Screen shapes", lang_it_f271, 1 },
-	{ "Screens", lang_it_f272, 1 },
-	{ "Screenshot failed", lang_it_f273, 1 },
-	{ "Screenshot saved", lang_it_f274, 1 },
-	{ "Scroll", lang_it_f275, 1 },
-	{ "Second screen", lang_it_f276, 1 },
-	{ "Second screen size", lang_it_f277, 1 },
-	{ "Select", lang_it_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_it_f279, 1 },
-	{ "Sep", lang_it_f280, 1 },
-	{ "Set", lang_it_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_it_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_it_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_it_f284, 1 },
-	{ "Settings", lang_it_f285, 1 },
-	{ "Settings are back to their defaults.", lang_it_f286, 1 },
-	{ "Shader", lang_it_f287, 1 },
-	{ "Sharp", lang_it_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_it_f289, 1 },
-	{ "Show FPS", lang_it_f290, 1 },
-	{ "Show ROM path", lang_it_f291, 1 },
-	{ "Side by side", lang_it_f292, 1 },
-	{ "Sign-in failed", lang_it_f293, 1 },
-	{ "Size %d", lang_it_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_it_f295, 1 },
-	{ "Slot %d", lang_it_f296, 1 },
-	{ "Slot %d loaded", lang_it_f297, 1 },
-	{ "Slot %d: Empty", lang_it_f298, 1 },
-	{ "Slow, 10 a second", lang_it_f299, 1 },
-	{ "Small", lang_it_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_it_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_it_f302, 1 },
-	{ "Sort", lang_it_f303, 1 },
-	{ "Sound delay", lang_it_f304, 1 },
-	{ "Speed", lang_it_f305, 1 },
-	{ "Speed and sound", lang_it_f306, 1 },
-	{ "Square pixels", lang_it_f307, 1 },
-	{ "Stacked", lang_it_f308, 1 },
-	{ "Start", lang_it_f309, 1 },
-	{ "Start from BananaOS's list", lang_it_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_it_f311, 1 },
-	{ "State loaded.", lang_it_f312, 1 },
-	{ "State saved to slot %d", lang_it_f313, 1 },
-	{ "State saved.", lang_it_f314, 1 },
-	{ "Stretch", lang_it_f315, 1 },
-	{ "Swap screens", lang_it_f316, 1 },
-	{ "Swipe up for quick menu", lang_it_f317, 1 },
-	{ "System", lang_it_f318, 1 },
-	{ "System: %s", lang_it_f319, 1 },
-	{ "Tabs", lang_it_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_it_f321, 1 },
-	{ "Take", lang_it_f322, 1 },
-	{ "Take screenshot", lang_it_f323, 1 },
-	{ "Tap again", lang_it_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_it_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_it_f326, 1 },
-	{ "Tap to set none", lang_it_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_it_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_it_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_it_f330, 1 },
-	{ "That's the hotkey button: press another", lang_it_f331, 1 },
-	{ "The game's own save", lang_it_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_it_f333, 1 },
-	{ "This game", lang_it_f334, 1 },
-	{ "This game differs", lang_it_f335, 1 },
-	{ "This game has no achievements yet", lang_it_f336, 1 },
-	{ "Toggle selected shader", lang_it_f337, 1 },
-	{ "Top brightness", lang_it_f338, 1 },
-	{ "Touch or HOME", lang_it_f339, 1 },
-	{ "Turbo A", lang_it_f340, 1 },
-	{ "Turbo B", lang_it_f341, 1 },
-	{ "Turbo speed", lang_it_f342, 1 },
-	{ "Turn second screen", lang_it_f343, 1 },
-	{ "Unknown version of this game", lang_it_f344, 1 },
-	{ "Unlocked", lang_it_f345, 1 },
-	{ "Unlocks sent", lang_it_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_it_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_it_f348, 1 },
-	{ "Unsaved progress is lost", lang_it_f349, 1 },
-	{ "Up", lang_it_f350, 1 },
-	{ "Up to the system", lang_it_f351, 1 },
-	{ "Version", lang_it_f352, 1 },
-	{ "Volume %d%%", lang_it_f353, 1 },
-	{ "What D-pad down gives the game.", lang_it_f354, 1 },
-	{ "What D-pad left gives the game.", lang_it_f355, 1 },
-	{ "What D-pad right gives the game.", lang_it_f356, 1 },
-	{ "What D-pad up gives the game.", lang_it_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_it_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_it_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_it_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_it_f361, 1 },
-	{ "What the left face button gives the game.", lang_it_f362, 1 },
-	{ "What the right face button gives the game.", lang_it_f363, 1 },
-	{ "What the top face button gives the game.", lang_it_f364, 1 },
-	{ "Which screen the game is on.", lang_it_f365, 1 },
-	{ "With a second screen", lang_it_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_it_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_it_f368, 1 },
-	{ "With tags, like (USA)", lang_it_f369, 1 },
-	{ "X button (top)", lang_it_f370, 1 },
-	{ "Y button (left)", lang_it_f371, 1 },
-	{ "Yes", lang_it_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_it_f373, 1 },
-	{ "Your place is saved", lang_it_f374, 1 },
-	{ "machine translated", lang_it_f375, 1 },
-	{ "off", lang_it_f376, 1 },
-	{ "point", lang_it_f377, 1 },
-	{ "points", lang_it_f378, 1 },
-	{ "press the left stick in", lang_it_f379, 1 },
-	{ "press the right stick in", lang_it_f380, 1 },
-	{ "push the left stick left", lang_it_f381, 1 },
-	{ "push the left stick up", lang_it_f382, 1 },
-	{ "the bottom face button", lang_it_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_it_f384, 1 },
-	{ "the left face button", lang_it_f385, 1 },
-	{ "the left shoulder button", lang_it_f386, 1 },
-	{ "the right face button", lang_it_f387, 1 },
-	{ "the right shoulder button", lang_it_f388, 1 },
-	{ "the second left shoulder button", lang_it_f389, 1 },
-	{ "the second right shoulder button", lang_it_f390, 1 },
-	{ "the top face button", lang_it_f391, 1 },
+	{ "Map", lang_it_f171, 1 },
+	{ "Map buttons", lang_it_f172, 1 },
+	{ "Map refresh", lang_it_f173, 1 },
+	{ "Map size", lang_it_f174, 1 },
+	{ "Mar", lang_it_f175, 1 },
+	{ "Match aspect ratios", lang_it_f176, 1 },
+	{ "Match display rate", lang_it_f177, 1 },
+	{ "Match sizes and shapes", lang_it_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_it_f179, 1 },
+	{ "Maximum", lang_it_f180, 1 },
+	{ "May", lang_it_f181, 1 },
+	{ "Medium", lang_it_f182, 1 },
+	{ "Medium, 15 a second", lang_it_f183, 1 },
+	{ "Menu", lang_it_f184, 1 },
+	{ "Menu opens with", lang_it_f185, 1 },
+	{ "Move", lang_it_f186, 1 },
+	{ "Move and change", lang_it_f187, 1 },
+	{ "Mute fast forward", lang_it_f188, 1 },
+	{ "Names", lang_it_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_it_f190, 1 },
+	{ "No game has settings of its own.", lang_it_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_it_f192, 1 },
+	{ "None", lang_it_f193, 1 },
+	{ "None yet", lang_it_f194, 1 },
+	{ "Not for this game", lang_it_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_it_f196, 1 },
+	{ "Nothing", lang_it_f197, 1 },
+	{ "Nothing mapped", lang_it_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_it_f199, 1 },
+	{ "Nov", lang_it_f200, 1 },
+	{ "Oct", lang_it_f201, 1 },
+	{ "Off", lang_it_f202, 1 },
+	{ "Off while a patch is on", lang_it_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_it_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_it_f205, 1 },
+	{ "Offline", lang_it_f206, 1 },
+	{ "On", lang_it_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_it_f208, 1 },
+	{ "One display", lang_it_f209, 1 },
+	{ "One screen", lang_it_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_it_f211, 1 },
+	{ "Open", lang_it_f212, 1 },
+	{ "Open quick menu", lang_it_f213, 1 },
+	{ "PM", lang_it_f214, 1 },
+	{ "Page", lang_it_f215, 1 },
+	{ "Pattern strength", lang_it_f216, 1 },
+	{ "Paused", lang_it_f217, 1 },
+	{ "Performance", lang_it_f218, 1 },
+	{ "Picture size", lang_it_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_it_f220, 1 },
+	{ "Pin", lang_it_f221, 1 },
+	{ "Pinned", lang_it_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_it_f223, 1 },
+	{ "Plain", lang_it_f224, 1 },
+	{ "Play", lang_it_f225, 1 },
+	{ "Playing without achievements this time", lang_it_f226, 1 },
+	{ "Press %s", lang_it_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_it_f228, 1 },
+	{ "Press a button", lang_it_f229, 1 },
+	{ "Press once to start, again to stop", lang_it_f230, 1 },
+	{ "Purple", lang_it_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_it_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_it_f233, 1 },
+	{ "Quick bar hint", lang_it_f234, 1 },
+	{ "Quick load state", lang_it_f235, 1 },
+	{ "Quick save state", lang_it_f236, 1 },
+	{ "Quit", lang_it_f237, 1 },
+	{ "Quit game", lang_it_f238, 1 },
+	{ "Quit?", lang_it_f239, 1 },
+	{ "R button", lang_it_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_it_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_it_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_it_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_it_f244, 1 },
+	{ "Recently played", lang_it_f245, 1 },
+	{ "Reset", lang_it_f246, 1 },
+	{ "Reset hotkeys", lang_it_f247, 1 },
+	{ "Reset settings", lang_it_f248, 1 },
+	{ "Restart", lang_it_f249, 1 },
+	{ "Restart?", lang_it_f250, 1 },
+	{ "Resume", lang_it_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_it_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_it_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_it_f254, 1 },
+	{ "RetroAchievements is off", lang_it_f255, 1 },
+	{ "Rewind", lang_it_f256, 1 },
+	{ "Rewind (hold)", lang_it_f257, 1 },
+	{ "Rewind and speed signs", lang_it_f258, 1 },
+	{ "Rewind is off in the settings.", lang_it_f259, 1 },
+	{ "Rewind length", lang_it_f260, 1 },
+	{ "Rewind on/off", lang_it_f261, 1 },
+	{ "Rewinding...", lang_it_f262, 1 },
+	{ "Right", lang_it_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_it_f264, 1 },
+	{ "Same as all games", lang_it_f265, 1 },
+	{ "Save", lang_it_f266, 1 },
+	{ "Save failed", lang_it_f267, 1 },
+	{ "Save failed.", lang_it_f268, 1 },
+	{ "Save on quit", lang_it_f269, 1 },
+	{ "Score: %s", lang_it_f270, 1 },
+	{ "Screen placement", lang_it_f271, 1 },
+	{ "Screen shapes", lang_it_f272, 1 },
+	{ "Screens", lang_it_f273, 1 },
+	{ "Screenshot failed", lang_it_f274, 1 },
+	{ "Screenshot saved", lang_it_f275, 1 },
+	{ "Scroll", lang_it_f276, 1 },
+	{ "Second screen", lang_it_f277, 1 },
+	{ "Second screen size", lang_it_f278, 1 },
+	{ "Select", lang_it_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_it_f280, 1 },
+	{ "Sep", lang_it_f281, 1 },
+	{ "Set", lang_it_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_it_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_it_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_it_f285, 1 },
+	{ "Settings", lang_it_f286, 1 },
+	{ "Settings are back to their defaults.", lang_it_f287, 1 },
+	{ "Shader", lang_it_f288, 1 },
+	{ "Sharp", lang_it_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_it_f290, 1 },
+	{ "Show FPS", lang_it_f291, 1 },
+	{ "Show ROM path", lang_it_f292, 1 },
+	{ "Side by side", lang_it_f293, 1 },
+	{ "Sign-in failed", lang_it_f294, 1 },
+	{ "Size %d", lang_it_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_it_f296, 1 },
+	{ "Slot %d", lang_it_f297, 1 },
+	{ "Slot %d loaded", lang_it_f298, 1 },
+	{ "Slot %d: Empty", lang_it_f299, 1 },
+	{ "Slow, 10 a second", lang_it_f300, 1 },
+	{ "Small", lang_it_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_it_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_it_f303, 1 },
+	{ "Sort", lang_it_f304, 1 },
+	{ "Sound delay", lang_it_f305, 1 },
+	{ "Speed", lang_it_f306, 1 },
+	{ "Speed and sound", lang_it_f307, 1 },
+	{ "Square pixels", lang_it_f308, 1 },
+	{ "Stacked", lang_it_f309, 1 },
+	{ "Start", lang_it_f310, 1 },
+	{ "Start from BananaOS's list", lang_it_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_it_f312, 1 },
+	{ "State loaded.", lang_it_f313, 1 },
+	{ "State saved to slot %d", lang_it_f314, 1 },
+	{ "State saved.", lang_it_f315, 1 },
+	{ "Status", lang_it_f316, 1 },
+	{ "Stretch", lang_it_f317, 1 },
+	{ "Swap screens", lang_it_f318, 1 },
+	{ "Swipe up for quick menu", lang_it_f319, 1 },
+	{ "System", lang_it_f320, 1 },
+	{ "System: %s", lang_it_f321, 1 },
+	{ "Tabs", lang_it_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_it_f323, 1 },
+	{ "Take", lang_it_f324, 1 },
+	{ "Take screenshot", lang_it_f325, 1 },
+	{ "Tap again", lang_it_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_it_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_it_f328, 1 },
+	{ "Tap to set none", lang_it_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_it_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_it_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_it_f332, 1 },
+	{ "That's the hotkey button: press another", lang_it_f333, 1 },
+	{ "The game's own save", lang_it_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_it_f335, 1 },
+	{ "This game", lang_it_f336, 1 },
+	{ "This game differs", lang_it_f337, 1 },
+	{ "This game has no achievements yet", lang_it_f338, 1 },
+	{ "Toggle selected shader", lang_it_f339, 1 },
+	{ "Top brightness", lang_it_f340, 1 },
+	{ "Touch or HOME", lang_it_f341, 1 },
+	{ "Turbo A", lang_it_f342, 1 },
+	{ "Turbo B", lang_it_f343, 1 },
+	{ "Turbo speed", lang_it_f344, 1 },
+	{ "Turn second screen", lang_it_f345, 1 },
+	{ "Unknown version of this game", lang_it_f346, 1 },
+	{ "Unlocked", lang_it_f347, 1 },
+	{ "Unlocks sent", lang_it_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_it_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_it_f350, 1 },
+	{ "Unsaved progress is lost", lang_it_f351, 1 },
+	{ "Up", lang_it_f352, 1 },
+	{ "Up to the system", lang_it_f353, 1 },
+	{ "Version", lang_it_f354, 1 },
+	{ "Volume %d%%", lang_it_f355, 1 },
+	{ "What D-pad down gives the game.", lang_it_f356, 1 },
+	{ "What D-pad left gives the game.", lang_it_f357, 1 },
+	{ "What D-pad right gives the game.", lang_it_f358, 1 },
+	{ "What D-pad up gives the game.", lang_it_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_it_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_it_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_it_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_it_f363, 1 },
+	{ "What the left face button gives the game.", lang_it_f364, 1 },
+	{ "What the right face button gives the game.", lang_it_f365, 1 },
+	{ "What the top face button gives the game.", lang_it_f366, 1 },
+	{ "Which screen the game is on.", lang_it_f367, 1 },
+	{ "With a second screen", lang_it_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_it_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_it_f370, 1 },
+	{ "With tags, like (USA)", lang_it_f371, 1 },
+	{ "X button (top)", lang_it_f372, 1 },
+	{ "Y button (left)", lang_it_f373, 1 },
+	{ "Yes", lang_it_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_it_f375, 1 },
+	{ "Your place is saved", lang_it_f376, 1 },
+	{ "machine translated", lang_it_f377, 1 },
+	{ "off", lang_it_f378, 1 },
+	{ "point", lang_it_f379, 1 },
+	{ "points", lang_it_f380, 1 },
+	{ "press the left stick in", lang_it_f381, 1 },
+	{ "press the right stick in", lang_it_f382, 1 },
+	{ "push the left stick left", lang_it_f383, 1 },
+	{ "push the left stick up", lang_it_f384, 1 },
+	{ "the bottom face button", lang_it_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_it_f386, 1 },
+	{ "the left face button", lang_it_f387, 1 },
+	{ "the left shoulder button", lang_it_f388, 1 },
+	{ "the right face button", lang_it_f389, 1 },
+	{ "the right shoulder button", lang_it_f390, 1 },
+	{ "the second left shoulder button", lang_it_f391, 1 },
+	{ "the second right shoulder button", lang_it_f392, 1 },
+	{ "the top face button", lang_it_f393, 1 },
 };
 
 static const char* const lang_ja_f0[] = { " ms" };
@@ -3320,227 +3336,229 @@ static const char* const lang_ja_f167[] = { "\343\202\262\343\203\274\343\203\24
 static const char* const lang_ja_f168[] = { "\345\256\237\347\270\276\343\202\222\350\252\255\343\201\277\350\276\274\343\201\277\344\270\255..." };
 static const char* const lang_ja_f169[] = { "\343\203\207\343\202\266\343\202\244\343\203\263" };
 static const char* const lang_ja_f170[] = { "\343\203\231\343\203\274\343\202\271" };
-static const char* const lang_ja_f171[] = { "\343\203\234\343\202\277\343\203\263\345\211\262\343\202\212\345\275\223\343\201\246" };
-static const char* const lang_ja_f172[] = { "\343\203\236\343\203\203\343\203\227\343\201\256\346\233\264\346\226\260" };
-static const char* const lang_ja_f173[] = { "2 \347\224\273\351\235\242\347\233\256\343\201\256\346\213\241\345\244\247\347\216\207" };
-static const char* const lang_ja_f174[] = { "3\346\234\210" };
-static const char* const lang_ja_f175[] = { "\347\270\246\346\250\252\346\257\224\343\202\222\345\220\210\343\202\217\343\201\233\343\202\213" };
-static const char* const lang_ja_f176[] = { "\350\241\250\347\244\272\343\203\254\343\203\274\343\203\210\343\201\253\345\220\210\343\202\217\343\201\233\343\202\213" };
-static const char* const lang_ja_f177[] = { "\343\202\265\343\202\244\343\202\272\343\201\250\345\275\242\343\202\222\345\220\210\343\202\217\343\201\233\343\202\213" };
-static const char* const lang_ja_f178[] = { "\346\234\200\345\244\247: \343\203\225\343\203\253\343\202\271\343\203\224\343\203\274\343\203\211\343\200\202\347\253\257\346\234\253\343\201\257\347\206\261\343\201\217\343\201\252\343\202\212\343\200\201\343\203\220\343\203\203\343\203\206\343\203\252\343\203\274\343\201\256\346\214\201\343\201\241\343\201\257\347\237\255\343\201\217\343\201\252\343\202\212\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f179[] = { "\346\234\200\345\244\247\343\201\253\343\201\231\343\202\213" };
-static const char* const lang_ja_f180[] = { "5\346\234\210" };
-static const char* const lang_ja_f181[] = { "\344\270\255" };
-static const char* const lang_ja_f182[] = { "\346\231\256\351\200\232 (\346\257\216\347\247\222 15 \345\233\236)" };
-static const char* const lang_ja_f183[] = { "\343\203\241\343\203\213\343\203\245\343\203\274" };
-static const char* const lang_ja_f184[] = { "\343\202\262\343\203\274\343\203\240\344\270\255\343\201\256\343\203\235\343\203\274\343\202\272\343\203\241\343\203\213\343\203\245\343\203\274" };
-static const char* const lang_ja_f185[] = { "\347\247\273\345\213\225" };
-static const char* const lang_ja_f186[] = { "\351\201\270\346\212\236\343\201\250\345\244\211\346\233\264" };
-static const char* const lang_ja_f187[] = { "\346\227\251\351\200\201\343\202\212\344\270\255\343\201\257\343\203\237\343\203\245\343\203\274\343\203\210" };
-static const char* const lang_ja_f188[] = { "\345\220\215\345\211\215" };
-static const char* const lang_ja_f189[] = { "\343\201\223\343\201\256 ROM \343\201\253\343\201\257\345\256\237\347\270\276\343\201\214\343\201\202\343\202\212\343\201\276\343\201\233\343\202\223 (MD5 %s)" };
-static const char* const lang_ja_f190[] = { "\347\213\254\350\207\252\343\201\256\350\250\255\345\256\232\343\202\222\346\214\201\343\201\244\343\202\262\343\203\274\343\203\240\343\201\257\343\201\202\343\202\212\343\201\276\343\201\233\343\202\223\343\200\202" };
-static const char* const lang_ja_f191[] = { "\346\227\251\351\200\201\343\202\212\344\270\255\343\201\257\351\237\263\343\202\222\345\207\272\343\201\227\343\201\276\343\201\233\343\202\223\343\200\202" };
-static const char* const lang_ja_f192[] = { "\343\201\252\343\201\227" };
-static const char* const lang_ja_f193[] = { "\343\201\276\343\201\240\343\201\252\343\201\227" };
-static const char* const lang_ja_f194[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\257\351\235\236\345\257\276\345\277\234" };
-static const char* const lang_ja_f195[] = { "\343\201\276\343\201\240\351\201\212\343\202\223\343\201\247\343\201\204\343\201\276\343\201\233\343\202\223\343\200\202\351\201\212\343\201\266\343\201\250\343\201\223\343\201\223\343\201\253\347\224\273\351\235\242\343\201\214\350\241\250\347\244\272\343\201\225\343\202\214\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f196[] = { "\343\201\252\343\201\227" };
-static const char* const lang_ja_f197[] = { "\346\234\252\345\211\262\343\202\212\345\275\223\343\201\246" };
-static const char* const lang_ja_f198[] = { "\343\202\271\343\203\255\343\203\203\343\203\210 %d \343\201\253\343\201\257\343\201\276\343\201\240\344\275\225\343\202\202\343\202\273\343\203\274\343\203\226\343\201\225\343\202\214\343\201\246\343\201\204\343\201\276\343\201\233\343\202\223" };
-static const char* const lang_ja_f199[] = { "11\346\234\210" };
-static const char* const lang_ja_f200[] = { "10\346\234\210" };
-static const char* const lang_ja_f201[] = { "\343\202\252\343\203\225" };
-static const char* const lang_ja_f202[] = { "\343\203\221\343\203\203\343\203\201\343\201\214\343\202\252\343\203\263\343\201\256\351\226\223\343\201\257\343\202\252\343\203\225" };
-static const char* const lang_ja_f203[] = { "\343\202\252\343\203\225\343\200\202BananaOS \343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\201\253\345\217\215\346\230\240\343\201\231\343\202\213\343\201\253\343\201\257\345\206\215\350\265\267\345\213\225\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204 (\350\250\255\345\256\232 > \343\202\267\343\202\271\343\203\206\343\203\240)\343\200\202" };
-static const char* const lang_ja_f204[] = { "\343\202\252\343\203\225: \343\202\262\343\203\274\343\203\240\344\270\255\343\200\201\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\201\257\344\275\225\343\202\202\343\201\227\343\201\276\343\201\233\343\202\223\343\200\202" };
-static const char* const lang_ja_f205[] = { "\343\202\252\343\203\225\343\203\251\343\202\244\343\203\263" };
-static const char* const lang_ja_f206[] = { "\343\202\252\343\203\263" };
-static const char* const lang_ja_f207[] = { "\343\202\252\343\203\263\343\200\202BananaOS \343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\201\253\345\217\215\346\230\240\343\201\231\343\202\213\343\201\253\343\201\257\345\206\215\350\265\267\345\213\225\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204 (\350\250\255\345\256\232 > \343\202\267\343\202\271\343\203\206\343\203\240)\343\200\202" };
-static const char* const lang_ja_f208[] = { "1 \347\224\273\351\235\242" };
-static const char* const lang_ja_f209[] = { "1\347\224\273\351\235\242" };
-static const char* const lang_ja_f210[] = { "2 \343\201\244\343\201\256\347\224\273\351\235\242\343\201\256\345\275\242\343\201\214\347\225\260\343\201\252\343\202\213\345\240\264\345\220\210\343\201\256\343\201\277\343\200\202\345\256\237\351\250\223\347\232\204\346\251\237\350\203\275\343\200\202" };
-static const char* const lang_ja_f211[] = { "\351\226\213\343\201\217" };
-static const char* const lang_ja_f212[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\217" };
-static const char* const lang_ja_f213[] = { "\345\215\210\345\276\214" };
-static const char* const lang_ja_f214[] = { "\343\203\232\343\203\274\343\202\270" };
-static const char* const lang_ja_f215[] = { "\343\203\221\343\202\277\343\203\274\343\203\263\343\201\256\345\274\267\343\201\225" };
-static const char* const lang_ja_f216[] = { "\344\270\200\346\231\202\345\201\234\346\255\242\344\270\255" };
-static const char* const lang_ja_f217[] = { "\343\203\221\343\203\225\343\202\251\343\203\274\343\203\236\343\203\263\343\202\271" };
-static const char* const lang_ja_f218[] = { "\343\202\262\343\203\274\343\203\240\347\224\273\351\235\242\343\201\256\346\213\241\345\244\247\347\216\207" };
-static const char* const lang_ja_f219[] = { "\347\224\273\351\235\242\343\201\256\344\270\255\345\244\256\343\201\253\343\200\201\343\201\276\343\201\237\343\201\257\345\257\204\343\201\233\343\201\246\350\241\250\347\244\272\343\201\227\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f220[] = { "\345\233\272\345\256\232" };
-static const char* const lang_ja_f221[] = { "\345\233\272\345\256\232\344\270\255" };
-static const char* const lang_ja_f222[] = { "\345\233\272\345\256\232: \343\203\220\343\203\274\343\202\222\350\241\250\347\244\272\343\201\227\343\201\237\343\201\276\343\201\276\343\201\253\343\201\227\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f223[] = { "\343\202\267\343\203\263\343\203\227\343\203\253" };
-static const char* const lang_ja_f224[] = { "\343\203\227\343\203\254\343\202\244" };
-static const char* const lang_ja_f225[] = { "\344\273\212\345\233\236\343\201\257\345\256\237\347\270\276\343\201\252\343\201\227\343\201\247\343\203\227\343\203\254\343\202\244\343\201\227\343\201\276\343\201\231" };
-static const char* const lang_ja_f226[] = { "%s \343\202\222\346\212\274\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204" };
-static const char* const lang_ja_f227[] = { "\346\210\273\343\202\213\343\202\222\346\212\274\343\201\231\343\201\250\343\200\201\343\201\223\343\201\223\343\201\276\343\201\247\350\250\255\345\256\232\343\201\227\343\201\237\343\202\255\343\203\274\343\202\222\344\277\235\345\255\230\343\201\227\343\201\246\347\265\202\344\272\206\343\201\227\343\201\276\343\201\231" };
-static const char* const lang_ja_f228[] = { "\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204" };
-static const char* const lang_ja_f229[] = { "1 \345\233\236\346\212\274\343\201\231\343\201\250\351\226\213\345\247\213\343\200\201\343\202\202\343\201\206\344\270\200\345\272\246\346\212\274\343\201\231\343\201\250\345\201\234\346\255\242" };
-static const char* const lang_ja_f230[] = { "\343\203\221\343\203\274\343\203\227\343\203\253" };
-static const char* const lang_ja_f231[] = { "\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\345\200\222\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204: \343\201\223\343\201\256\351\240\205\347\233\256\343\201\247\343\201\257\343\203\234\343\202\277\343\203\263\343\201\257\344\275\277\343\201\210\343\201\276\343\201\233\343\202\223\343\200\202" };
-static const char* const lang_ja_f232[] = { "\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\345\200\222\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204\343\200\202\343\201\223\343\201\256\351\240\205\347\233\256\343\201\253\343\201\257\343\202\255\343\203\274\343\202\222\344\275\277\343\201\210\343\201\276\343\201\233\343\202\223\343\200\202" };
-static const char* const lang_ja_f233[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\203\220\343\203\274\343\201\256\343\203\222\343\203\263\343\203\210" };
-static const char* const lang_ja_f234[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\203\255\343\203\274\343\203\211" };
-static const char* const lang_ja_f235[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\202\273\343\203\274\343\203\226" };
-static const char* const lang_ja_f236[] = { "\347\265\202\344\272\206" };
-static const char* const lang_ja_f237[] = { "\343\202\262\343\203\274\343\203\240\343\202\222\343\202\204\343\202\201\343\202\213" };
-static const char* const lang_ja_f238[] = { "\343\202\204\343\202\201\343\201\276\343\201\231\343\201\213\357\274\237" };
-static const char* const lang_ja_f239[] = { "R \343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f240[] = { "RETROACHIEVEMENTS \302\267 \343\202\253\343\202\270\343\203\245\343\202\242\343\203\253" };
-static const char* const lang_ja_f241[] = { "RETROACHIEVEMENTS \302\267 \343\203\217\343\203\274\343\203\211\343\202\263\343\202\242" };
-static const char* const lang_ja_f242[] = { "\351\237\263\343\201\214\351\200\224\345\210\207\343\202\214\343\202\213\345\240\264\345\220\210\343\201\257\344\270\212\343\201\222\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204\343\200\202" };
-static const char* const lang_ja_f243[] = { "%2$u \344\272\272\344\270\255 %1$u \344\275\215 \302\267 \343\201\202\343\201\252\343\201\237\343\201\256\343\202\271\343\202\263\343\202\242 %3$s \302\267 \343\203\231\343\202\271\343\203\210 %4$s" };
-static const char* const lang_ja_f244[] = { "\346\234\200\350\277\221\351\201\212\343\202\223\343\201\240\351\240\206" };
-static const char* const lang_ja_f245[] = { "\343\203\252\343\202\273\343\203\203\343\203\210" };
-static const char* const lang_ja_f246[] = { "\343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\202\222\343\203\252\343\202\273\343\203\203\343\203\210" };
-static const char* const lang_ja_f247[] = { "\350\250\255\345\256\232\343\202\222\343\203\252\343\202\273\343\203\203\343\203\210" };
-static const char* const lang_ja_f248[] = { "\345\206\215\350\265\267\345\213\225" };
-static const char* const lang_ja_f249[] = { "\345\206\215\350\265\267\345\213\225\343\201\227\343\201\276\343\201\231\343\201\213\357\274\237" };
-static const char* const lang_ja_f250[] = { "\345\206\215\351\226\213" };
-static const char* const lang_ja_f251[] = { "\345\206\215\351\226\213\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202\343\203\241\343\203\213\343\203\245\343\203\274\343\201\257\343\202\277\343\203\203\343\203\227\343\201\276\343\201\237\343\201\257 HOME" };
-static const char* const lang_ja_f252[] = { "RetroAchievements \343\202\222\351\226\213\345\247\213\343\201\247\343\201\215\343\201\276\343\201\233\343\202\223\343\201\247\343\201\227\343\201\237" };
-static const char* const lang_ja_f253[] = { "RetroAchievements \343\201\257\343\203\221\343\203\203\343\203\201\351\201\251\347\224\250\346\270\210\343\201\277\343\201\256\343\202\262\343\203\274\343\203\240\343\202\222\350\250\261\345\217\257\343\201\227\343\201\246\343\201\204\343\201\276\343\201\233\343\202\223" };
-static const char* const lang_ja_f254[] = { "RetroAchievements \343\201\257\343\202\252\343\203\225\343\201\247\343\201\231" };
-static const char* const lang_ja_f255[] = { "\345\267\273\343\201\215\346\210\273\343\201\227" };
-static const char* const lang_ja_f256[] = { "\345\267\273\343\201\215\346\210\273\343\201\227 (\346\212\274\343\201\227\343\201\246\343\201\204\343\202\213\351\226\223)" };
-static const char* const lang_ja_f257[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\203\273\346\227\251\351\200\201\343\202\212\343\201\256\347\224\273\351\235\242\350\241\250\347\244\272" };
-static const char* const lang_ja_f258[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\201\257\350\250\255\345\256\232\343\201\247\343\202\252\343\203\225\343\201\253\343\201\252\343\201\243\343\201\246\343\201\204\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f259[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\201\256\351\225\267\343\201\225" };
-static const char* const lang_ja_f260[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\201\256\343\202\252\343\203\263/\343\202\252\343\203\225" };
-static const char* const lang_ja_f261[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\344\270\255..." };
-static const char* const lang_ja_f262[] = { "\345\217\263" };
-static const char* const lang_ja_f263[] = { "\350\241\250\347\244\272\343\203\254\343\203\274\343\203\210\343\201\247\345\213\225\344\275\234\343\201\227\343\201\276\343\201\231\343\200\202\345\256\232\346\234\237\347\232\204\343\201\252\345\260\217\343\201\225\343\201\252\343\202\253\343\202\257\343\201\244\343\201\215\343\201\214\343\201\252\343\201\217\343\201\252\343\202\212\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f264[] = { "\345\205\250\343\202\262\343\203\274\343\203\240\343\201\250\345\220\214\343\201\230" };
-static const char* const lang_ja_f265[] = { "\343\202\273\343\203\274\343\203\226" };
-static const char* const lang_ja_f266[] = { "\343\202\273\343\203\274\343\203\226\345\244\261\346\225\227" };
-static const char* const lang_ja_f267[] = { "\343\202\273\343\203\274\343\203\226\343\201\253\345\244\261\346\225\227\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
-static const char* const lang_ja_f268[] = { "\347\265\202\344\272\206\346\231\202\343\201\253\343\202\273\343\203\274\343\203\226" };
-static const char* const lang_ja_f269[] = { "\343\202\271\343\202\263\343\202\242: %s" };
-static const char* const lang_ja_f270[] = { "\347\224\273\351\235\242\343\201\256\351\205\215\347\275\256" };
-static const char* const lang_ja_f271[] = { "\347\224\273\351\235\242\343\201\256\345\275\242" };
-static const char* const lang_ja_f272[] = { "\347\224\273\351\235\242" };
-static const char* const lang_ja_f273[] = { "\343\202\271\343\202\257\343\203\252\343\203\274\343\203\263\343\202\267\343\203\247\343\203\203\343\203\210\343\201\253\345\244\261\346\225\227\343\201\227\343\201\276\343\201\227\343\201\237" };
-static const char* const lang_ja_f274[] = { "\343\202\271\343\202\257\343\203\252\343\203\274\343\203\263\343\202\267\343\203\247\343\203\203\343\203\210\343\202\222\344\277\235\345\255\230\343\201\227\343\201\276\343\201\227\343\201\237" };
-static const char* const lang_ja_f275[] = { "\343\202\271\343\202\257\343\203\255\343\203\274\343\203\253" };
-static const char* const lang_ja_f276[] = { "2 \347\224\273\351\235\242\347\233\256" };
-static const char* const lang_ja_f277[] = { "2 \347\224\273\351\235\242\347\233\256\343\201\256\343\202\265\343\202\244\343\202\272" };
-static const char* const lang_ja_f278[] = { "Select" };
-static const char* const lang_ja_f279[] = { "Select \343\202\204 Start \343\201\257\345\215\230\347\213\254\343\201\247\343\202\277\343\203\203\343\203\227\343\201\231\343\202\213\343\201\250\343\202\262\343\203\274\343\203\240\343\201\253\345\261\212\343\201\215\343\200\201L3 \343\201\257\343\202\257\343\202\244\343\203\203\343\202\257\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\215\343\201\276\343\201\231" };
-static const char* const lang_ja_f280[] = { "9\346\234\210" };
-static const char* const lang_ja_f281[] = { "\350\250\255\345\256\232" };
-static const char* const lang_ja_f282[] = { "\344\270\200\346\231\202\347\232\204\343\201\253\350\250\255\345\256\232\343\201\227\343\201\276\343\201\227\343\201\237\343\201\214\343\200\201%s \343\201\253\346\233\270\343\201\215\350\276\274\343\202\201\343\201\276\343\201\233\343\202\223\343\201\247\343\201\227\343\201\237\343\200\202" };
-static const char* const lang_ja_f283[] = { "\343\202\267\343\203\247\343\203\274\343\203\210\343\202\253\343\203\203\343\203\210\343\202\222\350\250\255\345\256\232\343\201\227\343\201\276\343\201\231: \343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\227\343\201\252\343\201\214\343\202\211\345\210\245\343\201\256\343\203\234\343\202\277\343\203\263\343\200\202" };
-static const char* const lang_ja_f284[] = { "\343\201\223\343\201\256\347\253\257\346\234\253\343\201\256\343\201\251\343\201\256\343\203\234\343\202\277\343\203\263\343\201\214\344\275\225\343\202\222\343\201\231\343\202\213\343\201\213\343\202\222\350\250\255\345\256\232\343\201\227\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f285[] = { "\350\250\255\345\256\232" };
-static const char* const lang_ja_f286[] = { "\350\250\255\345\256\232\343\202\222\345\210\235\346\234\237\345\200\244\343\201\253\346\210\273\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
-static const char* const lang_ja_f287[] = { "\343\202\267\343\202\247\343\203\274\343\203\200\343\203\274" };
-static const char* const lang_ja_f288[] = { "\343\202\267\343\203\243\343\203\274\343\203\227" };
-static const char* const lang_ja_f289[] = { "\347\237\255\343\201\217\343\201\231\343\202\213\343\201\250\343\200\201\344\275\216\351\200\237\343\201\252\347\253\257\346\234\253\343\201\247\351\237\263\343\201\214\351\200\224\345\210\207\343\202\214\343\202\213\343\201\223\343\201\250\343\201\214\343\201\202\343\202\212\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f290[] = { "FPS \343\202\222\350\241\250\347\244\272" };
-static const char* const lang_ja_f291[] = { "ROM\343\201\256\345\240\264\346\211\200\343\202\222\350\241\250\347\244\272" };
-static const char* const lang_ja_f292[] = { "\346\250\252\344\270\246\343\201\263" };
-static const char* const lang_ja_f293[] = { "\343\202\265\343\202\244\343\203\263\343\202\244\343\203\263\343\201\253\345\244\261\346\225\227\343\201\227\343\201\276\343\201\227\343\201\237" };
-static const char* const lang_ja_f294[] = { "\343\202\265\343\202\244\343\202\272%d" };
-static const char* const lang_ja_f295[] = { "\344\275\225\343\202\202\346\212\274\343\201\225\343\201\252\343\201\221\343\202\214\343\201\260 %d \347\247\222\345\276\214\343\201\253\343\202\271\343\202\255\343\203\203\343\203\227\343\201\227\343\201\276\343\201\231" };
-static const char* const lang_ja_f296[] = { "\343\202\271\343\203\255\343\203\203\343\203\210%d" };
-static const char* const lang_ja_f297[] = { "\343\202\271\343\203\255\343\203\203\343\203\210 %d \343\202\222\343\203\255\343\203\274\343\203\211\343\201\227\343\201\276\343\201\227\343\201\237" };
-static const char* const lang_ja_f298[] = { "\343\202\271\343\203\255\343\203\203\343\203\210 %d: \347\251\272" };
-static const char* const lang_ja_f299[] = { "\351\201\205\343\201\204 (\346\257\216\347\247\222 10 \345\233\236)" };
-static const char* const lang_ja_f300[] = { "\345\260\217" };
-static const char* const lang_ja_f301[] = { "\343\202\210\343\202\212\343\201\252\343\202\201\343\202\211\343\201\213\343\201\253\343\201\252\343\202\212\343\201\276\343\201\231\343\201\214\343\200\201\345\205\245\345\212\233\351\201\205\345\273\266\343\201\214 1 \343\203\225\343\203\254\343\203\274\343\203\240\345\242\227\343\201\210\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f302[] = { "\344\270\200\351\203\250\343\201\256\343\203\225\343\202\241\343\202\244\343\203\253\343\202\222\347\247\273\345\213\225\343\201\247\343\201\215\343\201\276\343\201\233\343\202\223\343\201\247\343\201\227\343\201\237\343\200\202%s \343\201\253\346\256\213\343\201\243\343\201\246\343\201\204\343\201\276\343\201\231" };
-static const char* const lang_ja_f303[] = { "\344\270\246\343\201\271\346\233\277\343\201\210" };
-static const char* const lang_ja_f304[] = { "\343\202\265\343\202\246\343\203\263\343\203\211\351\201\205\345\273\266" };
-static const char* const lang_ja_f305[] = { "\351\200\237\345\272\246" };
-static const char* const lang_ja_f306[] = { "\351\200\237\345\272\246\343\201\250\343\202\265\343\202\246\343\203\263\343\203\211" };
-static const char* const lang_ja_f307[] = { "\346\255\243\346\226\271\345\275\242\343\203\224\343\202\257\343\202\273\343\203\253" };
-static const char* const lang_ja_f308[] = { "\347\270\246\344\270\246\343\201\263" };
-static const char* const lang_ja_f309[] = { "Start" };
-static const char* const lang_ja_f310[] = { "BananaOS\343\201\256\343\203\252\343\202\271\343\203\210\343\201\213\343\202\211\350\265\267\345\213\225" };
-static const char* const lang_ja_f311[] = { "\343\202\262\343\203\274\343\203\240\343\202\222\350\265\267\345\213\225\343\201\231\343\202\213\343\201\250\343\200\201\345\211\215\345\233\236\351\226\211\343\201\230\343\201\237\345\240\264\346\211\200\343\201\213\343\202\211\345\206\215\351\226\213\343\201\227\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f312[] = { "\343\202\271\343\203\206\343\203\274\343\203\210\343\202\222\343\203\255\343\203\274\343\203\211\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
-static const char* const lang_ja_f313[] = { "\343\202\271\343\203\206\343\203\274\343\203\210\343\202\222\343\202\271\343\203\255\343\203\203\343\203\210 %d \343\201\253\343\202\273\343\203\274\343\203\226\343\201\227\343\201\276\343\201\227\343\201\237" };
-static const char* const lang_ja_f314[] = { "\343\202\271\343\203\206\343\203\274\343\203\210\343\202\222\343\202\273\343\203\274\343\203\226\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
-static const char* const lang_ja_f315[] = { "\345\274\225\343\201\215\344\274\270\343\201\260\343\201\227" };
-static const char* const lang_ja_f316[] = { "\347\224\273\351\235\242\343\202\222\345\205\245\343\202\214\346\233\277\343\201\210" };
-static const char* const lang_ja_f317[] = { "\344\270\212\343\201\253\343\202\271\343\203\257\343\202\244\343\203\227\343\201\247\343\202\257\343\202\244\343\203\203\343\202\257\343\203\241\343\203\213\343\203\245\343\203\274" };
-static const char* const lang_ja_f318[] = { "\343\202\267\343\202\271\343\203\206\343\203\240" };
-static const char* const lang_ja_f319[] = { "\343\202\267\343\202\271\343\203\206\343\203\240: %s" };
-static const char* const lang_ja_f320[] = { "\343\202\277\343\203\226" };
-static const char* const lang_ja_f321[] = { "ROM \343\201\256\343\203\225\343\202\241\343\202\244\343\203\253\345\220\215\343\201\253\343\201\202\343\202\213\343\202\277\343\202\260\343\200\202(USA) \343\202\204 (En,Fr,De) \343\201\252\343\201\251\343\200\202" };
-static const char* const lang_ja_f322[] = { "\346\222\256\345\275\261" };
-static const char* const lang_ja_f323[] = { "\343\202\271\343\202\257\343\203\252\343\203\274\343\203\263\343\202\267\343\203\247\343\203\203\343\203\210\343\202\222\346\222\256\343\202\213" };
-static const char* const lang_ja_f324[] = { "\343\202\202\343\201\206\344\270\200\345\272\246" };
-static const char* const lang_ja_f325[] = { "\343\202\202\343\201\206\344\270\200\345\272\246\343\202\277\343\203\203\343\203\227\343\201\231\343\202\213\343\201\250 SNES DS \343\202\222\347\265\202\344\272\206\343\201\227\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f326[] = { "\347\224\273\351\235\242\343\202\222\343\202\277\343\203\203\343\203\227\343\201\231\343\202\213\343\201\213 HOME \343\201\247\343\203\241\343\203\213\343\203\245\343\203\274" };
-static const char* const lang_ja_f327[] = { "\343\202\277\343\203\203\343\203\227\343\201\227\343\201\246\345\211\262\343\202\212\345\275\223\343\201\246\343\201\252\343\201\227" };
-static const char* const lang_ja_f328[] = { "\343\202\277\343\203\203\343\203\227\343\201\227\343\201\246\343\200\201\343\201\223\343\201\256\347\253\257\346\234\253\343\201\253\343\201\252\343\201\204\343\203\234\343\202\277\343\203\263\343\202\222\343\202\271\343\202\255\343\203\203\343\203\227" };
-static const char* const lang_ja_f329[] = { "\343\201\235\343\202\214\343\201\257\343\201\231\343\201\247\343\201\253 %s \343\201\247\343\201\231\343\200\202\345\210\245\343\201\256\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\231\343\201\213\343\200\201\343\202\277\343\203\203\343\203\227\343\201\247\343\202\271\343\202\255\343\203\203\343\203\227\343\200\202" };
-static const char* const lang_ja_f330[] = { "\343\201\223\343\202\214\343\201\257\343\202\255\343\203\274\343\203\234\343\203\274\343\203\211\343\201\256\343\202\255\343\203\274\343\201\247\343\201\231\343\200\202\343\201\223\343\201\223\343\201\247\343\201\257\343\202\263\343\203\263\343\203\210\343\203\255\343\203\274\343\203\251\343\203\274\343\201\256\343\203\234\343\202\277\343\203\263\343\202\222\350\250\255\345\256\232\343\201\227\343\201\246\343\201\204\343\201\276\343\201\231\343\200\202\343\202\277\343\203\203\343\203\227\343\201\247\343\202\271\343\202\255\343\203\203\343\203\227\343\200\202" };
-static const char* const lang_ja_f331[] = { "\343\201\235\343\202\214\343\201\257\343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\203\234\343\202\277\343\203\263\343\201\247\343\201\231\343\200\202\345\210\245\343\201\256\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204" };
-static const char* const lang_ja_f332[] = { "\343\202\262\343\203\274\343\203\240\345\206\205\343\202\273\343\203\274\343\203\226" };
-static const char* const lang_ja_f333[] = { "\343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\203\234\343\202\277\343\203\263\343\201\257 %s\343\200\201Select\343\200\201Start\343\200\201L3\343\200\201R3 \343\201\253\343\201\247\343\201\215\343\201\276\343\201\231" };
-static const char* const lang_ja_f334[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240" };
-static const char* const lang_ja_f335[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\257\345\210\245\343\201\256\345\200\244" };
-static const char* const lang_ja_f336[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\253\343\201\257\343\201\276\343\201\240\345\256\237\347\270\276\343\201\214\343\201\202\343\202\212\343\201\276\343\201\233\343\202\223" };
-static const char* const lang_ja_f337[] = { "\351\201\270\346\212\236\344\270\255\343\201\256\343\202\267\343\202\247\343\203\274\343\203\200\343\203\274\343\202\222\345\210\207\343\202\212\346\233\277\343\201\210" };
-static const char* const lang_ja_f338[] = { "\344\270\212\347\224\273\351\235\242\343\201\256\346\230\216\343\202\213\343\201\225" };
-static const char* const lang_ja_f339[] = { "\347\224\273\351\235\242\343\202\277\343\203\203\343\203\227\343\201\276\343\201\237\343\201\257 HOME \343\202\255\343\203\274" };
-static const char* const lang_ja_f340[] = { "Turbo A" };
-static const char* const lang_ja_f341[] = { "Turbo B" };
-static const char* const lang_ja_f342[] = { "\343\202\277\343\203\274\343\203\234\351\200\237\345\272\246" };
-static const char* const lang_ja_f343[] = { "2 \347\224\273\351\235\242\347\233\256\343\202\222\345\210\207\343\202\212\346\233\277\343\201\210" };
-static const char* const lang_ja_f344[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\256\344\270\215\346\230\216\343\201\252\343\203\220\343\203\274\343\202\270\343\203\247\343\203\263" };
-static const char* const lang_ja_f345[] = { "\350\247\243\351\231\244\346\270\210\343\201\277" };
-static const char* const lang_ja_f346[] = { "\350\247\243\351\231\244\343\202\222\351\200\201\344\277\241\343\201\227\343\201\276\343\201\227\343\201\237" };
-static const char* const lang_ja_f347[] = { "\346\216\245\347\266\232\343\201\214\346\210\273\343\201\243\343\201\237\343\202\211\350\247\243\351\231\244\343\202\222\351\200\201\344\277\241\343\201\227\343\201\276\343\201\231" };
-static const char* const lang_ja_f348[] = { "\345\233\272\345\256\232\350\247\243\351\231\244: \343\203\220\343\203\274\343\201\257 5 \347\247\222\345\276\214\343\201\253\351\232\240\343\202\214\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f349[] = { "\346\234\252\344\277\235\345\255\230\343\201\256\351\200\262\350\241\214\343\201\257\345\244\261\343\202\217\343\202\214\343\201\276\343\201\231" };
-static const char* const lang_ja_f350[] = { "\344\270\212" };
-static const char* const lang_ja_f351[] = { "\343\202\267\343\202\271\343\203\206\343\203\240\343\201\253\344\273\273\343\201\233\343\202\213" };
-static const char* const lang_ja_f352[] = { "\343\203\220\343\203\274\343\202\270\343\203\247\343\203\263" };
-static const char* const lang_ja_f353[] = { "\351\237\263\351\207\217 %d%%" };
-static const char* const lang_ja_f354[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\344\270\213\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f355[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\345\267\246\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f356[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\345\217\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f357[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\344\270\212\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f358[] = { "\343\202\262\343\203\274\343\203\240\344\270\255\343\201\253\343\201\223\343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\217\346\226\271\346\263\225\343\200\202HOME \343\202\255\343\203\274\343\201\256\343\201\277: \347\224\273\351\235\242\343\201\253\350\247\246\343\202\214\343\201\246\343\202\202\343\202\262\343\203\274\343\203\240\343\201\257\344\270\200\346\231\202\345\201\234\346\255\242\343\201\227\343\201\276\343\201\233\343\202\223\343\200\202" };
-static const char* const lang_ja_f359[] = { "L \343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f360[] = { "R \343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f361[] = { "\344\270\213\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f362[] = { "\345\267\246\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f363[] = { "\345\217\263\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f364[] = { "\344\270\212\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
-static const char* const lang_ja_f365[] = { "\343\202\262\343\203\274\343\203\240\343\202\222\350\241\250\347\244\272\343\201\231\343\202\213\347\224\273\351\235\242\343\200\202" };
-static const char* const lang_ja_f366[] = { "\345\257\276\345\277\234\343\202\262\343\203\274\343\203\240\343\201\256\343\201\277" };
-static const char* const lang_ja_f367[] = { "1 \343\201\244\343\201\256\347\224\273\351\235\242\343\201\253\344\270\241\347\224\273\351\235\242\343\202\222\350\241\250\347\244\272\343\201\231\343\202\213\343\201\250\343\201\215: 2 \347\224\273\351\235\242\347\233\256\343\201\253\345\211\262\343\202\212\345\275\223\343\201\246\343\202\213\345\244\247\343\201\215\343\201\225\343\200\202" };
-static const char* const lang_ja_f368[] = { "\347\224\273\351\235\242\343\201\214 1 \343\201\244\343\201\256\343\201\250\343\201\215: \343\202\262\343\203\274\343\203\240\343\201\240\343\201\221 (2 \347\224\273\351\235\242\347\233\256\343\201\253\345\210\207\343\202\212\346\233\277\343\201\210\345\217\257\350\203\275)\343\200\201\343\201\276\343\201\237\343\201\257\344\270\241\347\224\273\351\235\242\343\202\222\350\241\250\347\244\272\343\200\202" };
-static const char* const lang_ja_f369[] = { "\343\202\277\343\202\260\343\201\202\343\202\212 (\344\276\213: (USA))" };
-static const char* const lang_ja_f370[] = { "X \343\203\234\343\202\277\343\203\263 (\344\270\212)" };
-static const char* const lang_ja_f371[] = { "Y \343\203\234\343\202\277\343\203\263 (\345\267\246)" };
-static const char* const lang_ja_f372[] = { "\343\201\257\343\201\204" };
-static const char* const lang_ja_f373[] = { "\343\201\202\343\201\250\343\201\247 \350\250\255\345\256\232 > \343\202\267\343\202\271\343\203\206\343\203\240 \343\201\247\345\244\211\346\233\264\343\201\247\343\201\215\343\201\276\343\201\231\343\200\202" };
-static const char* const lang_ja_f374[] = { "\347\266\232\343\201\215\343\201\257\344\277\235\345\255\230\343\201\225\343\202\214\343\201\276\343\201\231" };
-static const char* const lang_ja_f375[] = { "\346\251\237\346\242\260\347\277\273\350\250\263" };
-static const char* const lang_ja_f376[] = { "\343\202\252\343\203\225" };
-static const char* const lang_ja_f377[] = { "\343\203\235\343\202\244\343\203\263\343\203\210" };
-static const char* const lang_ja_f378[] = { "\343\203\235\343\202\244\343\203\263\343\203\210" };
-static const char* const lang_ja_f379[] = { "\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\346\212\274\343\201\227\350\276\274\343\202\200" };
-static const char* const lang_ja_f380[] = { "\345\217\263\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\346\212\274\343\201\227\350\276\274\343\202\200" };
-static const char* const lang_ja_f381[] = { "\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\345\267\246\343\201\253\345\200\222\343\201\231" };
-static const char* const lang_ja_f382[] = { "\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\344\270\212\343\201\253\345\200\222\343\201\231" };
-static const char* const lang_ja_f383[] = { "\344\270\213\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f384[] = { "SNES DS \343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\217\343\203\234\343\202\277\343\203\263 (Home\343\200\201Menu\343\200\201Function)" };
-static const char* const lang_ja_f385[] = { "\345\267\246\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f386[] = { "\345\267\246\343\201\256\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f387[] = { "\345\217\263\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f388[] = { "\345\217\263\343\201\256\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f389[] = { "2 \343\201\244\347\233\256\343\201\256\345\267\246\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f390[] = { "2 \343\201\244\347\233\256\343\201\256\345\217\263\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
-static const char* const lang_ja_f391[] = { "\344\270\212\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f171[] = { "\343\203\236\343\203\203\343\203\227" };
+static const char* const lang_ja_f172[] = { "\343\203\234\343\202\277\343\203\263\345\211\262\343\202\212\345\275\223\343\201\246" };
+static const char* const lang_ja_f173[] = { "\343\203\236\343\203\203\343\203\227\343\201\256\346\233\264\346\226\260" };
+static const char* const lang_ja_f174[] = { "2 \347\224\273\351\235\242\347\233\256\343\201\256\346\213\241\345\244\247\347\216\207" };
+static const char* const lang_ja_f175[] = { "3\346\234\210" };
+static const char* const lang_ja_f176[] = { "\347\270\246\346\250\252\346\257\224\343\202\222\345\220\210\343\202\217\343\201\233\343\202\213" };
+static const char* const lang_ja_f177[] = { "\350\241\250\347\244\272\343\203\254\343\203\274\343\203\210\343\201\253\345\220\210\343\202\217\343\201\233\343\202\213" };
+static const char* const lang_ja_f178[] = { "\343\202\265\343\202\244\343\202\272\343\201\250\345\275\242\343\202\222\345\220\210\343\202\217\343\201\233\343\202\213" };
+static const char* const lang_ja_f179[] = { "\346\234\200\345\244\247: \343\203\225\343\203\253\343\202\271\343\203\224\343\203\274\343\203\211\343\200\202\347\253\257\346\234\253\343\201\257\347\206\261\343\201\217\343\201\252\343\202\212\343\200\201\343\203\220\343\203\203\343\203\206\343\203\252\343\203\274\343\201\256\346\214\201\343\201\241\343\201\257\347\237\255\343\201\217\343\201\252\343\202\212\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f180[] = { "\346\234\200\345\244\247\343\201\253\343\201\231\343\202\213" };
+static const char* const lang_ja_f181[] = { "5\346\234\210" };
+static const char* const lang_ja_f182[] = { "\344\270\255" };
+static const char* const lang_ja_f183[] = { "\346\231\256\351\200\232 (\346\257\216\347\247\222 15 \345\233\236)" };
+static const char* const lang_ja_f184[] = { "\343\203\241\343\203\213\343\203\245\343\203\274" };
+static const char* const lang_ja_f185[] = { "\343\202\262\343\203\274\343\203\240\344\270\255\343\201\256\343\203\235\343\203\274\343\202\272\343\203\241\343\203\213\343\203\245\343\203\274" };
+static const char* const lang_ja_f186[] = { "\347\247\273\345\213\225" };
+static const char* const lang_ja_f187[] = { "\351\201\270\346\212\236\343\201\250\345\244\211\346\233\264" };
+static const char* const lang_ja_f188[] = { "\346\227\251\351\200\201\343\202\212\344\270\255\343\201\257\343\203\237\343\203\245\343\203\274\343\203\210" };
+static const char* const lang_ja_f189[] = { "\345\220\215\345\211\215" };
+static const char* const lang_ja_f190[] = { "\343\201\223\343\201\256 ROM \343\201\253\343\201\257\345\256\237\347\270\276\343\201\214\343\201\202\343\202\212\343\201\276\343\201\233\343\202\223 (MD5 %s)" };
+static const char* const lang_ja_f191[] = { "\347\213\254\350\207\252\343\201\256\350\250\255\345\256\232\343\202\222\346\214\201\343\201\244\343\202\262\343\203\274\343\203\240\343\201\257\343\201\202\343\202\212\343\201\276\343\201\233\343\202\223\343\200\202" };
+static const char* const lang_ja_f192[] = { "\346\227\251\351\200\201\343\202\212\344\270\255\343\201\257\351\237\263\343\202\222\345\207\272\343\201\227\343\201\276\343\201\233\343\202\223\343\200\202" };
+static const char* const lang_ja_f193[] = { "\343\201\252\343\201\227" };
+static const char* const lang_ja_f194[] = { "\343\201\276\343\201\240\343\201\252\343\201\227" };
+static const char* const lang_ja_f195[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\257\351\235\236\345\257\276\345\277\234" };
+static const char* const lang_ja_f196[] = { "\343\201\276\343\201\240\351\201\212\343\202\223\343\201\247\343\201\204\343\201\276\343\201\233\343\202\223\343\200\202\351\201\212\343\201\266\343\201\250\343\201\223\343\201\223\343\201\253\347\224\273\351\235\242\343\201\214\350\241\250\347\244\272\343\201\225\343\202\214\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f197[] = { "\343\201\252\343\201\227" };
+static const char* const lang_ja_f198[] = { "\346\234\252\345\211\262\343\202\212\345\275\223\343\201\246" };
+static const char* const lang_ja_f199[] = { "\343\202\271\343\203\255\343\203\203\343\203\210 %d \343\201\253\343\201\257\343\201\276\343\201\240\344\275\225\343\202\202\343\202\273\343\203\274\343\203\226\343\201\225\343\202\214\343\201\246\343\201\204\343\201\276\343\201\233\343\202\223" };
+static const char* const lang_ja_f200[] = { "11\346\234\210" };
+static const char* const lang_ja_f201[] = { "10\346\234\210" };
+static const char* const lang_ja_f202[] = { "\343\202\252\343\203\225" };
+static const char* const lang_ja_f203[] = { "\343\203\221\343\203\203\343\203\201\343\201\214\343\202\252\343\203\263\343\201\256\351\226\223\343\201\257\343\202\252\343\203\225" };
+static const char* const lang_ja_f204[] = { "\343\202\252\343\203\225\343\200\202BananaOS \343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\201\253\345\217\215\346\230\240\343\201\231\343\202\213\343\201\253\343\201\257\345\206\215\350\265\267\345\213\225\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204 (\350\250\255\345\256\232 > \343\202\267\343\202\271\343\203\206\343\203\240)\343\200\202" };
+static const char* const lang_ja_f205[] = { "\343\202\252\343\203\225: \343\202\262\343\203\274\343\203\240\344\270\255\343\200\201\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\201\257\344\275\225\343\202\202\343\201\227\343\201\276\343\201\233\343\202\223\343\200\202" };
+static const char* const lang_ja_f206[] = { "\343\202\252\343\203\225\343\203\251\343\202\244\343\203\263" };
+static const char* const lang_ja_f207[] = { "\343\202\252\343\203\263" };
+static const char* const lang_ja_f208[] = { "\343\202\252\343\203\263\343\200\202BananaOS \343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\201\253\345\217\215\346\230\240\343\201\231\343\202\213\343\201\253\343\201\257\345\206\215\350\265\267\345\213\225\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204 (\350\250\255\345\256\232 > \343\202\267\343\202\271\343\203\206\343\203\240)\343\200\202" };
+static const char* const lang_ja_f209[] = { "1 \347\224\273\351\235\242" };
+static const char* const lang_ja_f210[] = { "1\347\224\273\351\235\242" };
+static const char* const lang_ja_f211[] = { "2 \343\201\244\343\201\256\347\224\273\351\235\242\343\201\256\345\275\242\343\201\214\347\225\260\343\201\252\343\202\213\345\240\264\345\220\210\343\201\256\343\201\277\343\200\202\345\256\237\351\250\223\347\232\204\346\251\237\350\203\275\343\200\202" };
+static const char* const lang_ja_f212[] = { "\351\226\213\343\201\217" };
+static const char* const lang_ja_f213[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\217" };
+static const char* const lang_ja_f214[] = { "\345\215\210\345\276\214" };
+static const char* const lang_ja_f215[] = { "\343\203\232\343\203\274\343\202\270" };
+static const char* const lang_ja_f216[] = { "\343\203\221\343\202\277\343\203\274\343\203\263\343\201\256\345\274\267\343\201\225" };
+static const char* const lang_ja_f217[] = { "\344\270\200\346\231\202\345\201\234\346\255\242\344\270\255" };
+static const char* const lang_ja_f218[] = { "\343\203\221\343\203\225\343\202\251\343\203\274\343\203\236\343\203\263\343\202\271" };
+static const char* const lang_ja_f219[] = { "\343\202\262\343\203\274\343\203\240\347\224\273\351\235\242\343\201\256\346\213\241\345\244\247\347\216\207" };
+static const char* const lang_ja_f220[] = { "\347\224\273\351\235\242\343\201\256\344\270\255\345\244\256\343\201\253\343\200\201\343\201\276\343\201\237\343\201\257\345\257\204\343\201\233\343\201\246\350\241\250\347\244\272\343\201\227\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f221[] = { "\345\233\272\345\256\232" };
+static const char* const lang_ja_f222[] = { "\345\233\272\345\256\232\344\270\255" };
+static const char* const lang_ja_f223[] = { "\345\233\272\345\256\232: \343\203\220\343\203\274\343\202\222\350\241\250\347\244\272\343\201\227\343\201\237\343\201\276\343\201\276\343\201\253\343\201\227\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f224[] = { "\343\202\267\343\203\263\343\203\227\343\203\253" };
+static const char* const lang_ja_f225[] = { "\343\203\227\343\203\254\343\202\244" };
+static const char* const lang_ja_f226[] = { "\344\273\212\345\233\236\343\201\257\345\256\237\347\270\276\343\201\252\343\201\227\343\201\247\343\203\227\343\203\254\343\202\244\343\201\227\343\201\276\343\201\231" };
+static const char* const lang_ja_f227[] = { "%s \343\202\222\346\212\274\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204" };
+static const char* const lang_ja_f228[] = { "\346\210\273\343\202\213\343\202\222\346\212\274\343\201\231\343\201\250\343\200\201\343\201\223\343\201\223\343\201\276\343\201\247\350\250\255\345\256\232\343\201\227\343\201\237\343\202\255\343\203\274\343\202\222\344\277\235\345\255\230\343\201\227\343\201\246\347\265\202\344\272\206\343\201\227\343\201\276\343\201\231" };
+static const char* const lang_ja_f229[] = { "\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204" };
+static const char* const lang_ja_f230[] = { "1 \345\233\236\346\212\274\343\201\231\343\201\250\351\226\213\345\247\213\343\200\201\343\202\202\343\201\206\344\270\200\345\272\246\346\212\274\343\201\231\343\201\250\345\201\234\346\255\242" };
+static const char* const lang_ja_f231[] = { "\343\203\221\343\203\274\343\203\227\343\203\253" };
+static const char* const lang_ja_f232[] = { "\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\345\200\222\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204: \343\201\223\343\201\256\351\240\205\347\233\256\343\201\247\343\201\257\343\203\234\343\202\277\343\203\263\343\201\257\344\275\277\343\201\210\343\201\276\343\201\233\343\202\223\343\200\202" };
+static const char* const lang_ja_f233[] = { "\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\345\200\222\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204\343\200\202\343\201\223\343\201\256\351\240\205\347\233\256\343\201\253\343\201\257\343\202\255\343\203\274\343\202\222\344\275\277\343\201\210\343\201\276\343\201\233\343\202\223\343\200\202" };
+static const char* const lang_ja_f234[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\203\220\343\203\274\343\201\256\343\203\222\343\203\263\343\203\210" };
+static const char* const lang_ja_f235[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\203\255\343\203\274\343\203\211" };
+static const char* const lang_ja_f236[] = { "\343\202\257\343\202\244\343\203\203\343\202\257\343\202\273\343\203\274\343\203\226" };
+static const char* const lang_ja_f237[] = { "\347\265\202\344\272\206" };
+static const char* const lang_ja_f238[] = { "\343\202\262\343\203\274\343\203\240\343\202\222\343\202\204\343\202\201\343\202\213" };
+static const char* const lang_ja_f239[] = { "\343\202\204\343\202\201\343\201\276\343\201\231\343\201\213\357\274\237" };
+static const char* const lang_ja_f240[] = { "R \343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f241[] = { "RETROACHIEVEMENTS \302\267 \343\202\253\343\202\270\343\203\245\343\202\242\343\203\253" };
+static const char* const lang_ja_f242[] = { "RETROACHIEVEMENTS \302\267 \343\203\217\343\203\274\343\203\211\343\202\263\343\202\242" };
+static const char* const lang_ja_f243[] = { "\351\237\263\343\201\214\351\200\224\345\210\207\343\202\214\343\202\213\345\240\264\345\220\210\343\201\257\344\270\212\343\201\222\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204\343\200\202" };
+static const char* const lang_ja_f244[] = { "%2$u \344\272\272\344\270\255 %1$u \344\275\215 \302\267 \343\201\202\343\201\252\343\201\237\343\201\256\343\202\271\343\202\263\343\202\242 %3$s \302\267 \343\203\231\343\202\271\343\203\210 %4$s" };
+static const char* const lang_ja_f245[] = { "\346\234\200\350\277\221\351\201\212\343\202\223\343\201\240\351\240\206" };
+static const char* const lang_ja_f246[] = { "\343\203\252\343\202\273\343\203\203\343\203\210" };
+static const char* const lang_ja_f247[] = { "\343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\202\222\343\203\252\343\202\273\343\203\203\343\203\210" };
+static const char* const lang_ja_f248[] = { "\350\250\255\345\256\232\343\202\222\343\203\252\343\202\273\343\203\203\343\203\210" };
+static const char* const lang_ja_f249[] = { "\345\206\215\350\265\267\345\213\225" };
+static const char* const lang_ja_f250[] = { "\345\206\215\350\265\267\345\213\225\343\201\227\343\201\276\343\201\231\343\201\213\357\274\237" };
+static const char* const lang_ja_f251[] = { "\345\206\215\351\226\213" };
+static const char* const lang_ja_f252[] = { "\345\206\215\351\226\213\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202\343\203\241\343\203\213\343\203\245\343\203\274\343\201\257\343\202\277\343\203\203\343\203\227\343\201\276\343\201\237\343\201\257 HOME" };
+static const char* const lang_ja_f253[] = { "RetroAchievements \343\202\222\351\226\213\345\247\213\343\201\247\343\201\215\343\201\276\343\201\233\343\202\223\343\201\247\343\201\227\343\201\237" };
+static const char* const lang_ja_f254[] = { "RetroAchievements \343\201\257\343\203\221\343\203\203\343\203\201\351\201\251\347\224\250\346\270\210\343\201\277\343\201\256\343\202\262\343\203\274\343\203\240\343\202\222\350\250\261\345\217\257\343\201\227\343\201\246\343\201\204\343\201\276\343\201\233\343\202\223" };
+static const char* const lang_ja_f255[] = { "RetroAchievements \343\201\257\343\202\252\343\203\225\343\201\247\343\201\231" };
+static const char* const lang_ja_f256[] = { "\345\267\273\343\201\215\346\210\273\343\201\227" };
+static const char* const lang_ja_f257[] = { "\345\267\273\343\201\215\346\210\273\343\201\227 (\346\212\274\343\201\227\343\201\246\343\201\204\343\202\213\351\226\223)" };
+static const char* const lang_ja_f258[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\203\273\346\227\251\351\200\201\343\202\212\343\201\256\347\224\273\351\235\242\350\241\250\347\244\272" };
+static const char* const lang_ja_f259[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\201\257\350\250\255\345\256\232\343\201\247\343\202\252\343\203\225\343\201\253\343\201\252\343\201\243\343\201\246\343\201\204\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f260[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\201\256\351\225\267\343\201\225" };
+static const char* const lang_ja_f261[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\343\201\256\343\202\252\343\203\263/\343\202\252\343\203\225" };
+static const char* const lang_ja_f262[] = { "\345\267\273\343\201\215\346\210\273\343\201\227\344\270\255..." };
+static const char* const lang_ja_f263[] = { "\345\217\263" };
+static const char* const lang_ja_f264[] = { "\350\241\250\347\244\272\343\203\254\343\203\274\343\203\210\343\201\247\345\213\225\344\275\234\343\201\227\343\201\276\343\201\231\343\200\202\345\256\232\346\234\237\347\232\204\343\201\252\345\260\217\343\201\225\343\201\252\343\202\253\343\202\257\343\201\244\343\201\215\343\201\214\343\201\252\343\201\217\343\201\252\343\202\212\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f265[] = { "\345\205\250\343\202\262\343\203\274\343\203\240\343\201\250\345\220\214\343\201\230" };
+static const char* const lang_ja_f266[] = { "\343\202\273\343\203\274\343\203\226" };
+static const char* const lang_ja_f267[] = { "\343\202\273\343\203\274\343\203\226\345\244\261\346\225\227" };
+static const char* const lang_ja_f268[] = { "\343\202\273\343\203\274\343\203\226\343\201\253\345\244\261\346\225\227\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
+static const char* const lang_ja_f269[] = { "\347\265\202\344\272\206\346\231\202\343\201\253\343\202\273\343\203\274\343\203\226" };
+static const char* const lang_ja_f270[] = { "\343\202\271\343\202\263\343\202\242: %s" };
+static const char* const lang_ja_f271[] = { "\347\224\273\351\235\242\343\201\256\351\205\215\347\275\256" };
+static const char* const lang_ja_f272[] = { "\347\224\273\351\235\242\343\201\256\345\275\242" };
+static const char* const lang_ja_f273[] = { "\347\224\273\351\235\242" };
+static const char* const lang_ja_f274[] = { "\343\202\271\343\202\257\343\203\252\343\203\274\343\203\263\343\202\267\343\203\247\343\203\203\343\203\210\343\201\253\345\244\261\346\225\227\343\201\227\343\201\276\343\201\227\343\201\237" };
+static const char* const lang_ja_f275[] = { "\343\202\271\343\202\257\343\203\252\343\203\274\343\203\263\343\202\267\343\203\247\343\203\203\343\203\210\343\202\222\344\277\235\345\255\230\343\201\227\343\201\276\343\201\227\343\201\237" };
+static const char* const lang_ja_f276[] = { "\343\202\271\343\202\257\343\203\255\343\203\274\343\203\253" };
+static const char* const lang_ja_f277[] = { "2 \347\224\273\351\235\242\347\233\256" };
+static const char* const lang_ja_f278[] = { "2 \347\224\273\351\235\242\347\233\256\343\201\256\343\202\265\343\202\244\343\202\272" };
+static const char* const lang_ja_f279[] = { "Select" };
+static const char* const lang_ja_f280[] = { "Select \343\202\204 Start \343\201\257\345\215\230\347\213\254\343\201\247\343\202\277\343\203\203\343\203\227\343\201\231\343\202\213\343\201\250\343\202\262\343\203\274\343\203\240\343\201\253\345\261\212\343\201\215\343\200\201L3 \343\201\257\343\202\257\343\202\244\343\203\203\343\202\257\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\215\343\201\276\343\201\231" };
+static const char* const lang_ja_f281[] = { "9\346\234\210" };
+static const char* const lang_ja_f282[] = { "\350\250\255\345\256\232" };
+static const char* const lang_ja_f283[] = { "\344\270\200\346\231\202\347\232\204\343\201\253\350\250\255\345\256\232\343\201\227\343\201\276\343\201\227\343\201\237\343\201\214\343\200\201%s \343\201\253\346\233\270\343\201\215\350\276\274\343\202\201\343\201\276\343\201\233\343\202\223\343\201\247\343\201\227\343\201\237\343\200\202" };
+static const char* const lang_ja_f284[] = { "\343\202\267\343\203\247\343\203\274\343\203\210\343\202\253\343\203\203\343\203\210\343\202\222\350\250\255\345\256\232\343\201\227\343\201\276\343\201\231: \343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\227\343\201\252\343\201\214\343\202\211\345\210\245\343\201\256\343\203\234\343\202\277\343\203\263\343\200\202" };
+static const char* const lang_ja_f285[] = { "\343\201\223\343\201\256\347\253\257\346\234\253\343\201\256\343\201\251\343\201\256\343\203\234\343\202\277\343\203\263\343\201\214\344\275\225\343\202\222\343\201\231\343\202\213\343\201\213\343\202\222\350\250\255\345\256\232\343\201\227\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f286[] = { "\350\250\255\345\256\232" };
+static const char* const lang_ja_f287[] = { "\350\250\255\345\256\232\343\202\222\345\210\235\346\234\237\345\200\244\343\201\253\346\210\273\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
+static const char* const lang_ja_f288[] = { "\343\202\267\343\202\247\343\203\274\343\203\200\343\203\274" };
+static const char* const lang_ja_f289[] = { "\343\202\267\343\203\243\343\203\274\343\203\227" };
+static const char* const lang_ja_f290[] = { "\347\237\255\343\201\217\343\201\231\343\202\213\343\201\250\343\200\201\344\275\216\351\200\237\343\201\252\347\253\257\346\234\253\343\201\247\351\237\263\343\201\214\351\200\224\345\210\207\343\202\214\343\202\213\343\201\223\343\201\250\343\201\214\343\201\202\343\202\212\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f291[] = { "FPS \343\202\222\350\241\250\347\244\272" };
+static const char* const lang_ja_f292[] = { "ROM\343\201\256\345\240\264\346\211\200\343\202\222\350\241\250\347\244\272" };
+static const char* const lang_ja_f293[] = { "\346\250\252\344\270\246\343\201\263" };
+static const char* const lang_ja_f294[] = { "\343\202\265\343\202\244\343\203\263\343\202\244\343\203\263\343\201\253\345\244\261\346\225\227\343\201\227\343\201\276\343\201\227\343\201\237" };
+static const char* const lang_ja_f295[] = { "\343\202\265\343\202\244\343\202\272%d" };
+static const char* const lang_ja_f296[] = { "\344\275\225\343\202\202\346\212\274\343\201\225\343\201\252\343\201\221\343\202\214\343\201\260 %d \347\247\222\345\276\214\343\201\253\343\202\271\343\202\255\343\203\203\343\203\227\343\201\227\343\201\276\343\201\231" };
+static const char* const lang_ja_f297[] = { "\343\202\271\343\203\255\343\203\203\343\203\210%d" };
+static const char* const lang_ja_f298[] = { "\343\202\271\343\203\255\343\203\203\343\203\210 %d \343\202\222\343\203\255\343\203\274\343\203\211\343\201\227\343\201\276\343\201\227\343\201\237" };
+static const char* const lang_ja_f299[] = { "\343\202\271\343\203\255\343\203\203\343\203\210 %d: \347\251\272" };
+static const char* const lang_ja_f300[] = { "\351\201\205\343\201\204 (\346\257\216\347\247\222 10 \345\233\236)" };
+static const char* const lang_ja_f301[] = { "\345\260\217" };
+static const char* const lang_ja_f302[] = { "\343\202\210\343\202\212\343\201\252\343\202\201\343\202\211\343\201\213\343\201\253\343\201\252\343\202\212\343\201\276\343\201\231\343\201\214\343\200\201\345\205\245\345\212\233\351\201\205\345\273\266\343\201\214 1 \343\203\225\343\203\254\343\203\274\343\203\240\345\242\227\343\201\210\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f303[] = { "\344\270\200\351\203\250\343\201\256\343\203\225\343\202\241\343\202\244\343\203\253\343\202\222\347\247\273\345\213\225\343\201\247\343\201\215\343\201\276\343\201\233\343\202\223\343\201\247\343\201\227\343\201\237\343\200\202%s \343\201\253\346\256\213\343\201\243\343\201\246\343\201\204\343\201\276\343\201\231" };
+static const char* const lang_ja_f304[] = { "\344\270\246\343\201\271\346\233\277\343\201\210" };
+static const char* const lang_ja_f305[] = { "\343\202\265\343\202\246\343\203\263\343\203\211\351\201\205\345\273\266" };
+static const char* const lang_ja_f306[] = { "\351\200\237\345\272\246" };
+static const char* const lang_ja_f307[] = { "\351\200\237\345\272\246\343\201\250\343\202\265\343\202\246\343\203\263\343\203\211" };
+static const char* const lang_ja_f308[] = { "\346\255\243\346\226\271\345\275\242\343\203\224\343\202\257\343\202\273\343\203\253" };
+static const char* const lang_ja_f309[] = { "\347\270\246\344\270\246\343\201\263" };
+static const char* const lang_ja_f310[] = { "Start" };
+static const char* const lang_ja_f311[] = { "BananaOS\343\201\256\343\203\252\343\202\271\343\203\210\343\201\213\343\202\211\350\265\267\345\213\225" };
+static const char* const lang_ja_f312[] = { "\343\202\262\343\203\274\343\203\240\343\202\222\350\265\267\345\213\225\343\201\231\343\202\213\343\201\250\343\200\201\345\211\215\345\233\236\351\226\211\343\201\230\343\201\237\345\240\264\346\211\200\343\201\213\343\202\211\345\206\215\351\226\213\343\201\227\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f313[] = { "\343\202\271\343\203\206\343\203\274\343\203\210\343\202\222\343\203\255\343\203\274\343\203\211\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
+static const char* const lang_ja_f314[] = { "\343\202\271\343\203\206\343\203\274\343\203\210\343\202\222\343\202\271\343\203\255\343\203\203\343\203\210 %d \343\201\253\343\202\273\343\203\274\343\203\226\343\201\227\343\201\276\343\201\227\343\201\237" };
+static const char* const lang_ja_f315[] = { "\343\202\271\343\203\206\343\203\274\343\203\210\343\202\222\343\202\273\343\203\274\343\203\226\343\201\227\343\201\276\343\201\227\343\201\237\343\200\202" };
+static const char* const lang_ja_f316[] = { "\343\202\271\343\203\206\343\203\274\343\202\277\343\202\271" };
+static const char* const lang_ja_f317[] = { "\345\274\225\343\201\215\344\274\270\343\201\260\343\201\227" };
+static const char* const lang_ja_f318[] = { "\347\224\273\351\235\242\343\202\222\345\205\245\343\202\214\346\233\277\343\201\210" };
+static const char* const lang_ja_f319[] = { "\344\270\212\343\201\253\343\202\271\343\203\257\343\202\244\343\203\227\343\201\247\343\202\257\343\202\244\343\203\203\343\202\257\343\203\241\343\203\213\343\203\245\343\203\274" };
+static const char* const lang_ja_f320[] = { "\343\202\267\343\202\271\343\203\206\343\203\240" };
+static const char* const lang_ja_f321[] = { "\343\202\267\343\202\271\343\203\206\343\203\240: %s" };
+static const char* const lang_ja_f322[] = { "\343\202\277\343\203\226" };
+static const char* const lang_ja_f323[] = { "ROM \343\201\256\343\203\225\343\202\241\343\202\244\343\203\253\345\220\215\343\201\253\343\201\202\343\202\213\343\202\277\343\202\260\343\200\202(USA) \343\202\204 (En,Fr,De) \343\201\252\343\201\251\343\200\202" };
+static const char* const lang_ja_f324[] = { "\346\222\256\345\275\261" };
+static const char* const lang_ja_f325[] = { "\343\202\271\343\202\257\343\203\252\343\203\274\343\203\263\343\202\267\343\203\247\343\203\203\343\203\210\343\202\222\346\222\256\343\202\213" };
+static const char* const lang_ja_f326[] = { "\343\202\202\343\201\206\344\270\200\345\272\246" };
+static const char* const lang_ja_f327[] = { "\343\202\202\343\201\206\344\270\200\345\272\246\343\202\277\343\203\203\343\203\227\343\201\231\343\202\213\343\201\250 SNES DS \343\202\222\347\265\202\344\272\206\343\201\227\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f328[] = { "\347\224\273\351\235\242\343\202\222\343\202\277\343\203\203\343\203\227\343\201\231\343\202\213\343\201\213 HOME \343\201\247\343\203\241\343\203\213\343\203\245\343\203\274" };
+static const char* const lang_ja_f329[] = { "\343\202\277\343\203\203\343\203\227\343\201\227\343\201\246\345\211\262\343\202\212\345\275\223\343\201\246\343\201\252\343\201\227" };
+static const char* const lang_ja_f330[] = { "\343\202\277\343\203\203\343\203\227\343\201\227\343\201\246\343\200\201\343\201\223\343\201\256\347\253\257\346\234\253\343\201\253\343\201\252\343\201\204\343\203\234\343\202\277\343\203\263\343\202\222\343\202\271\343\202\255\343\203\203\343\203\227" };
+static const char* const lang_ja_f331[] = { "\343\201\235\343\202\214\343\201\257\343\201\231\343\201\247\343\201\253 %s \343\201\247\343\201\231\343\200\202\345\210\245\343\201\256\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\231\343\201\213\343\200\201\343\202\277\343\203\203\343\203\227\343\201\247\343\202\271\343\202\255\343\203\203\343\203\227\343\200\202" };
+static const char* const lang_ja_f332[] = { "\343\201\223\343\202\214\343\201\257\343\202\255\343\203\274\343\203\234\343\203\274\343\203\211\343\201\256\343\202\255\343\203\274\343\201\247\343\201\231\343\200\202\343\201\223\343\201\223\343\201\247\343\201\257\343\202\263\343\203\263\343\203\210\343\203\255\343\203\274\343\203\251\343\203\274\343\201\256\343\203\234\343\202\277\343\203\263\343\202\222\350\250\255\345\256\232\343\201\227\343\201\246\343\201\204\343\201\276\343\201\231\343\200\202\343\202\277\343\203\203\343\203\227\343\201\247\343\202\271\343\202\255\343\203\203\343\203\227\343\200\202" };
+static const char* const lang_ja_f333[] = { "\343\201\235\343\202\214\343\201\257\343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\203\234\343\202\277\343\203\263\343\201\247\343\201\231\343\200\202\345\210\245\343\201\256\343\203\234\343\202\277\343\203\263\343\202\222\346\212\274\343\201\227\343\201\246\343\201\217\343\201\240\343\201\225\343\201\204" };
+static const char* const lang_ja_f334[] = { "\343\202\262\343\203\274\343\203\240\345\206\205\343\202\273\343\203\274\343\203\226" };
+static const char* const lang_ja_f335[] = { "\343\203\233\343\203\203\343\203\210\343\202\255\343\203\274\343\203\234\343\202\277\343\203\263\343\201\257 %s\343\200\201Select\343\200\201Start\343\200\201L3\343\200\201R3 \343\201\253\343\201\247\343\201\215\343\201\276\343\201\231" };
+static const char* const lang_ja_f336[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240" };
+static const char* const lang_ja_f337[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\257\345\210\245\343\201\256\345\200\244" };
+static const char* const lang_ja_f338[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\253\343\201\257\343\201\276\343\201\240\345\256\237\347\270\276\343\201\214\343\201\202\343\202\212\343\201\276\343\201\233\343\202\223" };
+static const char* const lang_ja_f339[] = { "\351\201\270\346\212\236\344\270\255\343\201\256\343\202\267\343\202\247\343\203\274\343\203\200\343\203\274\343\202\222\345\210\207\343\202\212\346\233\277\343\201\210" };
+static const char* const lang_ja_f340[] = { "\344\270\212\347\224\273\351\235\242\343\201\256\346\230\216\343\202\213\343\201\225" };
+static const char* const lang_ja_f341[] = { "\347\224\273\351\235\242\343\202\277\343\203\203\343\203\227\343\201\276\343\201\237\343\201\257 HOME \343\202\255\343\203\274" };
+static const char* const lang_ja_f342[] = { "Turbo A" };
+static const char* const lang_ja_f343[] = { "Turbo B" };
+static const char* const lang_ja_f344[] = { "\343\202\277\343\203\274\343\203\234\351\200\237\345\272\246" };
+static const char* const lang_ja_f345[] = { "2 \347\224\273\351\235\242\347\233\256\343\202\222\345\210\207\343\202\212\346\233\277\343\201\210" };
+static const char* const lang_ja_f346[] = { "\343\201\223\343\201\256\343\202\262\343\203\274\343\203\240\343\201\256\344\270\215\346\230\216\343\201\252\343\203\220\343\203\274\343\202\270\343\203\247\343\203\263" };
+static const char* const lang_ja_f347[] = { "\350\247\243\351\231\244\346\270\210\343\201\277" };
+static const char* const lang_ja_f348[] = { "\350\247\243\351\231\244\343\202\222\351\200\201\344\277\241\343\201\227\343\201\276\343\201\227\343\201\237" };
+static const char* const lang_ja_f349[] = { "\346\216\245\347\266\232\343\201\214\346\210\273\343\201\243\343\201\237\343\202\211\350\247\243\351\231\244\343\202\222\351\200\201\344\277\241\343\201\227\343\201\276\343\201\231" };
+static const char* const lang_ja_f350[] = { "\345\233\272\345\256\232\350\247\243\351\231\244: \343\203\220\343\203\274\343\201\257 5 \347\247\222\345\276\214\343\201\253\351\232\240\343\202\214\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f351[] = { "\346\234\252\344\277\235\345\255\230\343\201\256\351\200\262\350\241\214\343\201\257\345\244\261\343\202\217\343\202\214\343\201\276\343\201\231" };
+static const char* const lang_ja_f352[] = { "\344\270\212" };
+static const char* const lang_ja_f353[] = { "\343\202\267\343\202\271\343\203\206\343\203\240\343\201\253\344\273\273\343\201\233\343\202\213" };
+static const char* const lang_ja_f354[] = { "\343\203\220\343\203\274\343\202\270\343\203\247\343\203\263" };
+static const char* const lang_ja_f355[] = { "\351\237\263\351\207\217 %d%%" };
+static const char* const lang_ja_f356[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\344\270\213\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f357[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\345\267\246\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f358[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\345\217\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f359[] = { "\345\215\201\345\255\227\343\202\255\343\203\274\344\270\212\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f360[] = { "\343\202\262\343\203\274\343\203\240\344\270\255\343\201\253\343\201\223\343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\217\346\226\271\346\263\225\343\200\202HOME \343\202\255\343\203\274\343\201\256\343\201\277: \347\224\273\351\235\242\343\201\253\350\247\246\343\202\214\343\201\246\343\202\202\343\202\262\343\203\274\343\203\240\343\201\257\344\270\200\346\231\202\345\201\234\346\255\242\343\201\227\343\201\276\343\201\233\343\202\223\343\200\202" };
+static const char* const lang_ja_f361[] = { "L \343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f362[] = { "R \343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f363[] = { "\344\270\213\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f364[] = { "\345\267\246\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f365[] = { "\345\217\263\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f366[] = { "\344\270\212\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263\343\201\214\343\202\262\343\203\274\343\203\240\343\201\253\346\270\241\343\201\231\345\206\205\345\256\271\343\200\202" };
+static const char* const lang_ja_f367[] = { "\343\202\262\343\203\274\343\203\240\343\202\222\350\241\250\347\244\272\343\201\231\343\202\213\347\224\273\351\235\242\343\200\202" };
+static const char* const lang_ja_f368[] = { "\345\257\276\345\277\234\343\202\262\343\203\274\343\203\240\343\201\256\343\201\277" };
+static const char* const lang_ja_f369[] = { "1 \343\201\244\343\201\256\347\224\273\351\235\242\343\201\253\344\270\241\347\224\273\351\235\242\343\202\222\350\241\250\347\244\272\343\201\231\343\202\213\343\201\250\343\201\215: 2 \347\224\273\351\235\242\347\233\256\343\201\253\345\211\262\343\202\212\345\275\223\343\201\246\343\202\213\345\244\247\343\201\215\343\201\225\343\200\202" };
+static const char* const lang_ja_f370[] = { "\347\224\273\351\235\242\343\201\214 1 \343\201\244\343\201\256\343\201\250\343\201\215: \343\202\262\343\203\274\343\203\240\343\201\240\343\201\221 (2 \347\224\273\351\235\242\347\233\256\343\201\253\345\210\207\343\202\212\346\233\277\343\201\210\345\217\257\350\203\275)\343\200\201\343\201\276\343\201\237\343\201\257\344\270\241\347\224\273\351\235\242\343\202\222\350\241\250\347\244\272\343\200\202" };
+static const char* const lang_ja_f371[] = { "\343\202\277\343\202\260\343\201\202\343\202\212 (\344\276\213: (USA))" };
+static const char* const lang_ja_f372[] = { "X \343\203\234\343\202\277\343\203\263 (\344\270\212)" };
+static const char* const lang_ja_f373[] = { "Y \343\203\234\343\202\277\343\203\263 (\345\267\246)" };
+static const char* const lang_ja_f374[] = { "\343\201\257\343\201\204" };
+static const char* const lang_ja_f375[] = { "\343\201\202\343\201\250\343\201\247 \350\250\255\345\256\232 > \343\202\267\343\202\271\343\203\206\343\203\240 \343\201\247\345\244\211\346\233\264\343\201\247\343\201\215\343\201\276\343\201\231\343\200\202" };
+static const char* const lang_ja_f376[] = { "\347\266\232\343\201\215\343\201\257\344\277\235\345\255\230\343\201\225\343\202\214\343\201\276\343\201\231" };
+static const char* const lang_ja_f377[] = { "\346\251\237\346\242\260\347\277\273\350\250\263" };
+static const char* const lang_ja_f378[] = { "\343\202\252\343\203\225" };
+static const char* const lang_ja_f379[] = { "\343\203\235\343\202\244\343\203\263\343\203\210" };
+static const char* const lang_ja_f380[] = { "\343\203\235\343\202\244\343\203\263\343\203\210" };
+static const char* const lang_ja_f381[] = { "\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\346\212\274\343\201\227\350\276\274\343\202\200" };
+static const char* const lang_ja_f382[] = { "\345\217\263\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\346\212\274\343\201\227\350\276\274\343\202\200" };
+static const char* const lang_ja_f383[] = { "\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\345\267\246\343\201\253\345\200\222\343\201\231" };
+static const char* const lang_ja_f384[] = { "\345\267\246\343\202\271\343\203\206\343\202\243\343\203\203\343\202\257\343\202\222\344\270\212\343\201\253\345\200\222\343\201\231" };
+static const char* const lang_ja_f385[] = { "\344\270\213\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f386[] = { "SNES DS \343\201\256\343\203\241\343\203\213\343\203\245\343\203\274\343\202\222\351\226\213\343\201\217\343\203\234\343\202\277\343\203\263 (Home\343\200\201Menu\343\200\201Function)" };
+static const char* const lang_ja_f387[] = { "\345\267\246\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f388[] = { "\345\267\246\343\201\256\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f389[] = { "\345\217\263\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f390[] = { "\345\217\263\343\201\256\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f391[] = { "2 \343\201\244\347\233\256\343\201\256\345\267\246\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f392[] = { "2 \343\201\244\347\233\256\343\201\256\345\217\263\343\202\267\343\203\247\343\203\253\343\203\200\343\203\274\343\203\234\343\202\277\343\203\263" };
+static const char* const lang_ja_f393[] = { "\344\270\212\343\201\256\343\203\225\343\202\247\343\202\244\343\202\271\343\203\234\343\202\277\343\203\263" };
 static const I18nEntry lang_ja_entries[] = {
 	{ " ms", lang_ja_f0, 1 },
 	{ " s", lang_ja_f1, 1 },
@@ -3713,227 +3731,229 @@ static const I18nEntry lang_ja_entries[] = {
 	{ "Loading the achievements...", lang_ja_f168, 1 },
 	{ "Look", lang_ja_f169, 1 },
 	{ "Made from", lang_ja_f170, 1 },
-	{ "Map buttons", lang_ja_f171, 1 },
-	{ "Map refresh", lang_ja_f172, 1 },
-	{ "Map size", lang_ja_f173, 1 },
-	{ "Mar", lang_ja_f174, 1 },
-	{ "Match aspect ratios", lang_ja_f175, 1 },
-	{ "Match display rate", lang_ja_f176, 1 },
-	{ "Match sizes and shapes", lang_ja_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_ja_f178, 1 },
-	{ "Maximum", lang_ja_f179, 1 },
-	{ "May", lang_ja_f180, 1 },
-	{ "Medium", lang_ja_f181, 1 },
-	{ "Medium, 15 a second", lang_ja_f182, 1 },
-	{ "Menu", lang_ja_f183, 1 },
-	{ "Menu opens with", lang_ja_f184, 1 },
-	{ "Move", lang_ja_f185, 1 },
-	{ "Move and change", lang_ja_f186, 1 },
-	{ "Mute fast forward", lang_ja_f187, 1 },
-	{ "Names", lang_ja_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_ja_f189, 1 },
-	{ "No game has settings of its own.", lang_ja_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_ja_f191, 1 },
-	{ "None", lang_ja_f192, 1 },
-	{ "None yet", lang_ja_f193, 1 },
-	{ "Not for this game", lang_ja_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_ja_f195, 1 },
-	{ "Nothing", lang_ja_f196, 1 },
-	{ "Nothing mapped", lang_ja_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_ja_f198, 1 },
-	{ "Nov", lang_ja_f199, 1 },
-	{ "Oct", lang_ja_f200, 1 },
-	{ "Off", lang_ja_f201, 1 },
-	{ "Off while a patch is on", lang_ja_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_ja_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_ja_f204, 1 },
-	{ "Offline", lang_ja_f205, 1 },
-	{ "On", lang_ja_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_ja_f207, 1 },
-	{ "One display", lang_ja_f208, 1 },
-	{ "One screen", lang_ja_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_ja_f210, 1 },
-	{ "Open", lang_ja_f211, 1 },
-	{ "Open quick menu", lang_ja_f212, 1 },
-	{ "PM", lang_ja_f213, 1 },
-	{ "Page", lang_ja_f214, 1 },
-	{ "Pattern strength", lang_ja_f215, 1 },
-	{ "Paused", lang_ja_f216, 1 },
-	{ "Performance", lang_ja_f217, 1 },
-	{ "Picture size", lang_ja_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_ja_f219, 1 },
-	{ "Pin", lang_ja_f220, 1 },
-	{ "Pinned", lang_ja_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_ja_f222, 1 },
-	{ "Plain", lang_ja_f223, 1 },
-	{ "Play", lang_ja_f224, 1 },
-	{ "Playing without achievements this time", lang_ja_f225, 1 },
-	{ "Press %s", lang_ja_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_ja_f227, 1 },
-	{ "Press a button", lang_ja_f228, 1 },
-	{ "Press once to start, again to stop", lang_ja_f229, 1 },
-	{ "Purple", lang_ja_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_ja_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_ja_f232, 1 },
-	{ "Quick bar hint", lang_ja_f233, 1 },
-	{ "Quick load state", lang_ja_f234, 1 },
-	{ "Quick save state", lang_ja_f235, 1 },
-	{ "Quit", lang_ja_f236, 1 },
-	{ "Quit game", lang_ja_f237, 1 },
-	{ "Quit?", lang_ja_f238, 1 },
-	{ "R button", lang_ja_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_ja_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_ja_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_ja_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_ja_f243, 1 },
-	{ "Recently played", lang_ja_f244, 1 },
-	{ "Reset", lang_ja_f245, 1 },
-	{ "Reset hotkeys", lang_ja_f246, 1 },
-	{ "Reset settings", lang_ja_f247, 1 },
-	{ "Restart", lang_ja_f248, 1 },
-	{ "Restart?", lang_ja_f249, 1 },
-	{ "Resume", lang_ja_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_ja_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_ja_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_ja_f253, 1 },
-	{ "RetroAchievements is off", lang_ja_f254, 1 },
-	{ "Rewind", lang_ja_f255, 1 },
-	{ "Rewind (hold)", lang_ja_f256, 1 },
-	{ "Rewind and speed signs", lang_ja_f257, 1 },
-	{ "Rewind is off in the settings.", lang_ja_f258, 1 },
-	{ "Rewind length", lang_ja_f259, 1 },
-	{ "Rewind on/off", lang_ja_f260, 1 },
-	{ "Rewinding...", lang_ja_f261, 1 },
-	{ "Right", lang_ja_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_ja_f263, 1 },
-	{ "Same as all games", lang_ja_f264, 1 },
-	{ "Save", lang_ja_f265, 1 },
-	{ "Save failed", lang_ja_f266, 1 },
-	{ "Save failed.", lang_ja_f267, 1 },
-	{ "Save on quit", lang_ja_f268, 1 },
-	{ "Score: %s", lang_ja_f269, 1 },
-	{ "Screen placement", lang_ja_f270, 1 },
-	{ "Screen shapes", lang_ja_f271, 1 },
-	{ "Screens", lang_ja_f272, 1 },
-	{ "Screenshot failed", lang_ja_f273, 1 },
-	{ "Screenshot saved", lang_ja_f274, 1 },
-	{ "Scroll", lang_ja_f275, 1 },
-	{ "Second screen", lang_ja_f276, 1 },
-	{ "Second screen size", lang_ja_f277, 1 },
-	{ "Select", lang_ja_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_ja_f279, 1 },
-	{ "Sep", lang_ja_f280, 1 },
-	{ "Set", lang_ja_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_ja_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_ja_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_ja_f284, 1 },
-	{ "Settings", lang_ja_f285, 1 },
-	{ "Settings are back to their defaults.", lang_ja_f286, 1 },
-	{ "Shader", lang_ja_f287, 1 },
-	{ "Sharp", lang_ja_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_ja_f289, 1 },
-	{ "Show FPS", lang_ja_f290, 1 },
-	{ "Show ROM path", lang_ja_f291, 1 },
-	{ "Side by side", lang_ja_f292, 1 },
-	{ "Sign-in failed", lang_ja_f293, 1 },
-	{ "Size %d", lang_ja_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_ja_f295, 1 },
-	{ "Slot %d", lang_ja_f296, 1 },
-	{ "Slot %d loaded", lang_ja_f297, 1 },
-	{ "Slot %d: Empty", lang_ja_f298, 1 },
-	{ "Slow, 10 a second", lang_ja_f299, 1 },
-	{ "Small", lang_ja_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_ja_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_ja_f302, 1 },
-	{ "Sort", lang_ja_f303, 1 },
-	{ "Sound delay", lang_ja_f304, 1 },
-	{ "Speed", lang_ja_f305, 1 },
-	{ "Speed and sound", lang_ja_f306, 1 },
-	{ "Square pixels", lang_ja_f307, 1 },
-	{ "Stacked", lang_ja_f308, 1 },
-	{ "Start", lang_ja_f309, 1 },
-	{ "Start from BananaOS's list", lang_ja_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_ja_f311, 1 },
-	{ "State loaded.", lang_ja_f312, 1 },
-	{ "State saved to slot %d", lang_ja_f313, 1 },
-	{ "State saved.", lang_ja_f314, 1 },
-	{ "Stretch", lang_ja_f315, 1 },
-	{ "Swap screens", lang_ja_f316, 1 },
-	{ "Swipe up for quick menu", lang_ja_f317, 1 },
-	{ "System", lang_ja_f318, 1 },
-	{ "System: %s", lang_ja_f319, 1 },
-	{ "Tabs", lang_ja_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_ja_f321, 1 },
-	{ "Take", lang_ja_f322, 1 },
-	{ "Take screenshot", lang_ja_f323, 1 },
-	{ "Tap again", lang_ja_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_ja_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_ja_f326, 1 },
-	{ "Tap to set none", lang_ja_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_ja_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_ja_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_ja_f330, 1 },
-	{ "That's the hotkey button: press another", lang_ja_f331, 1 },
-	{ "The game's own save", lang_ja_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_ja_f333, 1 },
-	{ "This game", lang_ja_f334, 1 },
-	{ "This game differs", lang_ja_f335, 1 },
-	{ "This game has no achievements yet", lang_ja_f336, 1 },
-	{ "Toggle selected shader", lang_ja_f337, 1 },
-	{ "Top brightness", lang_ja_f338, 1 },
-	{ "Touch or HOME", lang_ja_f339, 1 },
-	{ "Turbo A", lang_ja_f340, 1 },
-	{ "Turbo B", lang_ja_f341, 1 },
-	{ "Turbo speed", lang_ja_f342, 1 },
-	{ "Turn second screen", lang_ja_f343, 1 },
-	{ "Unknown version of this game", lang_ja_f344, 1 },
-	{ "Unlocked", lang_ja_f345, 1 },
-	{ "Unlocks sent", lang_ja_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_ja_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_ja_f348, 1 },
-	{ "Unsaved progress is lost", lang_ja_f349, 1 },
-	{ "Up", lang_ja_f350, 1 },
-	{ "Up to the system", lang_ja_f351, 1 },
-	{ "Version", lang_ja_f352, 1 },
-	{ "Volume %d%%", lang_ja_f353, 1 },
-	{ "What D-pad down gives the game.", lang_ja_f354, 1 },
-	{ "What D-pad left gives the game.", lang_ja_f355, 1 },
-	{ "What D-pad right gives the game.", lang_ja_f356, 1 },
-	{ "What D-pad up gives the game.", lang_ja_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_ja_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_ja_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_ja_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_ja_f361, 1 },
-	{ "What the left face button gives the game.", lang_ja_f362, 1 },
-	{ "What the right face button gives the game.", lang_ja_f363, 1 },
-	{ "What the top face button gives the game.", lang_ja_f364, 1 },
-	{ "Which screen the game is on.", lang_ja_f365, 1 },
-	{ "With a second screen", lang_ja_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_ja_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_ja_f368, 1 },
-	{ "With tags, like (USA)", lang_ja_f369, 1 },
-	{ "X button (top)", lang_ja_f370, 1 },
-	{ "Y button (left)", lang_ja_f371, 1 },
-	{ "Yes", lang_ja_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_ja_f373, 1 },
-	{ "Your place is saved", lang_ja_f374, 1 },
-	{ "machine translated", lang_ja_f375, 1 },
-	{ "off", lang_ja_f376, 1 },
-	{ "point", lang_ja_f377, 1 },
-	{ "points", lang_ja_f378, 1 },
-	{ "press the left stick in", lang_ja_f379, 1 },
-	{ "press the right stick in", lang_ja_f380, 1 },
-	{ "push the left stick left", lang_ja_f381, 1 },
-	{ "push the left stick up", lang_ja_f382, 1 },
-	{ "the bottom face button", lang_ja_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_ja_f384, 1 },
-	{ "the left face button", lang_ja_f385, 1 },
-	{ "the left shoulder button", lang_ja_f386, 1 },
-	{ "the right face button", lang_ja_f387, 1 },
-	{ "the right shoulder button", lang_ja_f388, 1 },
-	{ "the second left shoulder button", lang_ja_f389, 1 },
-	{ "the second right shoulder button", lang_ja_f390, 1 },
-	{ "the top face button", lang_ja_f391, 1 },
+	{ "Map", lang_ja_f171, 1 },
+	{ "Map buttons", lang_ja_f172, 1 },
+	{ "Map refresh", lang_ja_f173, 1 },
+	{ "Map size", lang_ja_f174, 1 },
+	{ "Mar", lang_ja_f175, 1 },
+	{ "Match aspect ratios", lang_ja_f176, 1 },
+	{ "Match display rate", lang_ja_f177, 1 },
+	{ "Match sizes and shapes", lang_ja_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_ja_f179, 1 },
+	{ "Maximum", lang_ja_f180, 1 },
+	{ "May", lang_ja_f181, 1 },
+	{ "Medium", lang_ja_f182, 1 },
+	{ "Medium, 15 a second", lang_ja_f183, 1 },
+	{ "Menu", lang_ja_f184, 1 },
+	{ "Menu opens with", lang_ja_f185, 1 },
+	{ "Move", lang_ja_f186, 1 },
+	{ "Move and change", lang_ja_f187, 1 },
+	{ "Mute fast forward", lang_ja_f188, 1 },
+	{ "Names", lang_ja_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_ja_f190, 1 },
+	{ "No game has settings of its own.", lang_ja_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_ja_f192, 1 },
+	{ "None", lang_ja_f193, 1 },
+	{ "None yet", lang_ja_f194, 1 },
+	{ "Not for this game", lang_ja_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_ja_f196, 1 },
+	{ "Nothing", lang_ja_f197, 1 },
+	{ "Nothing mapped", lang_ja_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_ja_f199, 1 },
+	{ "Nov", lang_ja_f200, 1 },
+	{ "Oct", lang_ja_f201, 1 },
+	{ "Off", lang_ja_f202, 1 },
+	{ "Off while a patch is on", lang_ja_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_ja_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_ja_f205, 1 },
+	{ "Offline", lang_ja_f206, 1 },
+	{ "On", lang_ja_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_ja_f208, 1 },
+	{ "One display", lang_ja_f209, 1 },
+	{ "One screen", lang_ja_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_ja_f211, 1 },
+	{ "Open", lang_ja_f212, 1 },
+	{ "Open quick menu", lang_ja_f213, 1 },
+	{ "PM", lang_ja_f214, 1 },
+	{ "Page", lang_ja_f215, 1 },
+	{ "Pattern strength", lang_ja_f216, 1 },
+	{ "Paused", lang_ja_f217, 1 },
+	{ "Performance", lang_ja_f218, 1 },
+	{ "Picture size", lang_ja_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_ja_f220, 1 },
+	{ "Pin", lang_ja_f221, 1 },
+	{ "Pinned", lang_ja_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_ja_f223, 1 },
+	{ "Plain", lang_ja_f224, 1 },
+	{ "Play", lang_ja_f225, 1 },
+	{ "Playing without achievements this time", lang_ja_f226, 1 },
+	{ "Press %s", lang_ja_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_ja_f228, 1 },
+	{ "Press a button", lang_ja_f229, 1 },
+	{ "Press once to start, again to stop", lang_ja_f230, 1 },
+	{ "Purple", lang_ja_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_ja_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_ja_f233, 1 },
+	{ "Quick bar hint", lang_ja_f234, 1 },
+	{ "Quick load state", lang_ja_f235, 1 },
+	{ "Quick save state", lang_ja_f236, 1 },
+	{ "Quit", lang_ja_f237, 1 },
+	{ "Quit game", lang_ja_f238, 1 },
+	{ "Quit?", lang_ja_f239, 1 },
+	{ "R button", lang_ja_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_ja_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_ja_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_ja_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_ja_f244, 1 },
+	{ "Recently played", lang_ja_f245, 1 },
+	{ "Reset", lang_ja_f246, 1 },
+	{ "Reset hotkeys", lang_ja_f247, 1 },
+	{ "Reset settings", lang_ja_f248, 1 },
+	{ "Restart", lang_ja_f249, 1 },
+	{ "Restart?", lang_ja_f250, 1 },
+	{ "Resume", lang_ja_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_ja_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_ja_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_ja_f254, 1 },
+	{ "RetroAchievements is off", lang_ja_f255, 1 },
+	{ "Rewind", lang_ja_f256, 1 },
+	{ "Rewind (hold)", lang_ja_f257, 1 },
+	{ "Rewind and speed signs", lang_ja_f258, 1 },
+	{ "Rewind is off in the settings.", lang_ja_f259, 1 },
+	{ "Rewind length", lang_ja_f260, 1 },
+	{ "Rewind on/off", lang_ja_f261, 1 },
+	{ "Rewinding...", lang_ja_f262, 1 },
+	{ "Right", lang_ja_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_ja_f264, 1 },
+	{ "Same as all games", lang_ja_f265, 1 },
+	{ "Save", lang_ja_f266, 1 },
+	{ "Save failed", lang_ja_f267, 1 },
+	{ "Save failed.", lang_ja_f268, 1 },
+	{ "Save on quit", lang_ja_f269, 1 },
+	{ "Score: %s", lang_ja_f270, 1 },
+	{ "Screen placement", lang_ja_f271, 1 },
+	{ "Screen shapes", lang_ja_f272, 1 },
+	{ "Screens", lang_ja_f273, 1 },
+	{ "Screenshot failed", lang_ja_f274, 1 },
+	{ "Screenshot saved", lang_ja_f275, 1 },
+	{ "Scroll", lang_ja_f276, 1 },
+	{ "Second screen", lang_ja_f277, 1 },
+	{ "Second screen size", lang_ja_f278, 1 },
+	{ "Select", lang_ja_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_ja_f280, 1 },
+	{ "Sep", lang_ja_f281, 1 },
+	{ "Set", lang_ja_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_ja_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_ja_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_ja_f285, 1 },
+	{ "Settings", lang_ja_f286, 1 },
+	{ "Settings are back to their defaults.", lang_ja_f287, 1 },
+	{ "Shader", lang_ja_f288, 1 },
+	{ "Sharp", lang_ja_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_ja_f290, 1 },
+	{ "Show FPS", lang_ja_f291, 1 },
+	{ "Show ROM path", lang_ja_f292, 1 },
+	{ "Side by side", lang_ja_f293, 1 },
+	{ "Sign-in failed", lang_ja_f294, 1 },
+	{ "Size %d", lang_ja_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_ja_f296, 1 },
+	{ "Slot %d", lang_ja_f297, 1 },
+	{ "Slot %d loaded", lang_ja_f298, 1 },
+	{ "Slot %d: Empty", lang_ja_f299, 1 },
+	{ "Slow, 10 a second", lang_ja_f300, 1 },
+	{ "Small", lang_ja_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_ja_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_ja_f303, 1 },
+	{ "Sort", lang_ja_f304, 1 },
+	{ "Sound delay", lang_ja_f305, 1 },
+	{ "Speed", lang_ja_f306, 1 },
+	{ "Speed and sound", lang_ja_f307, 1 },
+	{ "Square pixels", lang_ja_f308, 1 },
+	{ "Stacked", lang_ja_f309, 1 },
+	{ "Start", lang_ja_f310, 1 },
+	{ "Start from BananaOS's list", lang_ja_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_ja_f312, 1 },
+	{ "State loaded.", lang_ja_f313, 1 },
+	{ "State saved to slot %d", lang_ja_f314, 1 },
+	{ "State saved.", lang_ja_f315, 1 },
+	{ "Status", lang_ja_f316, 1 },
+	{ "Stretch", lang_ja_f317, 1 },
+	{ "Swap screens", lang_ja_f318, 1 },
+	{ "Swipe up for quick menu", lang_ja_f319, 1 },
+	{ "System", lang_ja_f320, 1 },
+	{ "System: %s", lang_ja_f321, 1 },
+	{ "Tabs", lang_ja_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_ja_f323, 1 },
+	{ "Take", lang_ja_f324, 1 },
+	{ "Take screenshot", lang_ja_f325, 1 },
+	{ "Tap again", lang_ja_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_ja_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_ja_f328, 1 },
+	{ "Tap to set none", lang_ja_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_ja_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_ja_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_ja_f332, 1 },
+	{ "That's the hotkey button: press another", lang_ja_f333, 1 },
+	{ "The game's own save", lang_ja_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_ja_f335, 1 },
+	{ "This game", lang_ja_f336, 1 },
+	{ "This game differs", lang_ja_f337, 1 },
+	{ "This game has no achievements yet", lang_ja_f338, 1 },
+	{ "Toggle selected shader", lang_ja_f339, 1 },
+	{ "Top brightness", lang_ja_f340, 1 },
+	{ "Touch or HOME", lang_ja_f341, 1 },
+	{ "Turbo A", lang_ja_f342, 1 },
+	{ "Turbo B", lang_ja_f343, 1 },
+	{ "Turbo speed", lang_ja_f344, 1 },
+	{ "Turn second screen", lang_ja_f345, 1 },
+	{ "Unknown version of this game", lang_ja_f346, 1 },
+	{ "Unlocked", lang_ja_f347, 1 },
+	{ "Unlocks sent", lang_ja_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_ja_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_ja_f350, 1 },
+	{ "Unsaved progress is lost", lang_ja_f351, 1 },
+	{ "Up", lang_ja_f352, 1 },
+	{ "Up to the system", lang_ja_f353, 1 },
+	{ "Version", lang_ja_f354, 1 },
+	{ "Volume %d%%", lang_ja_f355, 1 },
+	{ "What D-pad down gives the game.", lang_ja_f356, 1 },
+	{ "What D-pad left gives the game.", lang_ja_f357, 1 },
+	{ "What D-pad right gives the game.", lang_ja_f358, 1 },
+	{ "What D-pad up gives the game.", lang_ja_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_ja_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_ja_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_ja_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_ja_f363, 1 },
+	{ "What the left face button gives the game.", lang_ja_f364, 1 },
+	{ "What the right face button gives the game.", lang_ja_f365, 1 },
+	{ "What the top face button gives the game.", lang_ja_f366, 1 },
+	{ "Which screen the game is on.", lang_ja_f367, 1 },
+	{ "With a second screen", lang_ja_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_ja_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_ja_f370, 1 },
+	{ "With tags, like (USA)", lang_ja_f371, 1 },
+	{ "X button (top)", lang_ja_f372, 1 },
+	{ "Y button (left)", lang_ja_f373, 1 },
+	{ "Yes", lang_ja_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_ja_f375, 1 },
+	{ "Your place is saved", lang_ja_f376, 1 },
+	{ "machine translated", lang_ja_f377, 1 },
+	{ "off", lang_ja_f378, 1 },
+	{ "point", lang_ja_f379, 1 },
+	{ "points", lang_ja_f380, 1 },
+	{ "press the left stick in", lang_ja_f381, 1 },
+	{ "press the right stick in", lang_ja_f382, 1 },
+	{ "push the left stick left", lang_ja_f383, 1 },
+	{ "push the left stick up", lang_ja_f384, 1 },
+	{ "the bottom face button", lang_ja_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_ja_f386, 1 },
+	{ "the left face button", lang_ja_f387, 1 },
+	{ "the left shoulder button", lang_ja_f388, 1 },
+	{ "the right face button", lang_ja_f389, 1 },
+	{ "the right shoulder button", lang_ja_f390, 1 },
+	{ "the second left shoulder button", lang_ja_f391, 1 },
+	{ "the second right shoulder button", lang_ja_f392, 1 },
+	{ "the top face button", lang_ja_f393, 1 },
 };
 
 static const char* const lang_ko_f0[] = { " ms" };
@@ -4107,227 +4127,229 @@ static const char* const lang_ko_f167[] = { "\352\262\214\354\236\204\354\235\20
 static const char* const lang_ko_f168[] = { "\354\227\205\354\240\201\354\235\204 \353\266\210\353\237\254\354\230\244\353\212\224 \354\244\221..." };
 static const char* const lang_ko_f169[] = { "\353\224\224\354\236\220\354\235\270" };
 static const char* const lang_ko_f170[] = { "\352\270\260\353\260\230" };
-static const char* const lang_ko_f171[] = { "\353\262\204\355\212\274 \353\247\244\355\225\221" };
-static const char* const lang_ko_f172[] = { "\354\247\200\353\217\204 \352\260\261\354\213\240" };
-static const char* const lang_ko_f173[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264 \353\260\260\354\234\250" };
-static const char* const lang_ko_f174[] = { "3\354\233\224" };
-static const char* const lang_ko_f175[] = { "\355\231\224\353\251\264 \353\271\204\354\234\250 \353\247\236\354\266\224\352\270\260" };
-static const char* const lang_ko_f176[] = { "\355\231\224\353\251\264 \354\243\274\354\202\254\354\234\250 \353\247\236\354\266\224\352\270\260" };
-static const char* const lang_ko_f177[] = { "\355\201\254\352\270\260\354\231\200 \353\252\250\354\226\221 \353\247\236\354\266\224\352\270\260" };
-static const char* const lang_ko_f178[] = { "\354\265\234\353\214\200: \354\265\234\352\263\240 \354\206\215\353\217\204, \352\270\260\352\270\260\352\260\200 \353\215\224 \353\234\250\352\261\260\354\233\214\354\247\200\352\263\240 \353\260\260\355\204\260\353\246\254\352\260\200 \353\215\224 \353\271\250\353\246\254 \353\213\263\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f179[] = { "\354\265\234\353\214\200\353\241\234 \354\204\244\354\240\225" };
-static const char* const lang_ko_f180[] = { "5\354\233\224" };
-static const char* const lang_ko_f181[] = { "\354\244\221\352\260\204" };
-static const char* const lang_ko_f182[] = { "\353\263\264\355\206\265 (\354\264\210\353\213\271 15\355\232\214)" };
-static const char* const lang_ko_f183[] = { "\353\251\224\353\211\264" };
-static const char* const lang_ko_f184[] = { "\352\262\214\354\236\204 \354\244\221 \354\235\274\354\213\234\354\240\225\354\247\200 \353\251\224\353\211\264" };
-static const char* const lang_ko_f185[] = { "\354\235\264\353\217\231" };
-static const char* const lang_ko_f186[] = { "\354\235\264\353\217\231 \353\260\217 \353\263\200\352\262\275" };
-static const char* const lang_ko_f187[] = { "\353\271\250\353\246\254 \352\260\220\352\270\260 \354\244\221 \354\235\214\354\206\214\352\261\260" };
-static const char* const lang_ko_f188[] = { "\354\235\264\353\246\204" };
-static const char* const lang_ko_f189[] = { "\354\235\264 ROM\354\227\220\353\212\224 \354\227\205\354\240\201\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244 (MD5 %s)" };
-static const char* const lang_ko_f190[] = { "\354\236\220\354\262\264 \354\204\244\354\240\225\354\235\264 \354\236\210\353\212\224 \352\262\214\354\236\204\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f191[] = { "\352\262\214\354\236\204\354\235\204 \353\271\250\353\246\254 \352\260\220\353\212\224 \353\217\231\354\225\210 \354\206\214\353\246\254\353\245\274 \353\202\264\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f192[] = { "\354\227\206\354\235\214" };
-static const char* const lang_ko_f193[] = { "\354\225\204\354\247\201 \354\227\206\354\235\214" };
-static const char* const lang_ko_f194[] = { "\354\235\264 \352\262\214\354\236\204\354\235\200 \353\257\270\354\247\200\354\233\220" };
-static const char* const lang_ko_f195[] = { "\354\225\204\354\247\201 \355\224\214\353\240\210\354\235\264\355\225\230\354\247\200 \354\225\212\354\225\230\354\212\265\353\213\210\353\213\244. \355\224\214\353\240\210\354\235\264\355\225\230\353\251\264 \354\227\254\352\270\260\354\227\220 \355\231\224\353\251\264\354\235\264 \353\202\230\354\230\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f196[] = { "\354\227\206\354\235\214" };
-static const char* const lang_ko_f197[] = { "\355\225\240\353\213\271\353\220\234 \352\262\203 \354\227\206\354\235\214" };
-static const char* const lang_ko_f198[] = { "\354\212\254\353\241\257 %d\354\227\220 \354\225\204\354\247\201 \354\240\200\354\236\245\353\220\234 \352\262\203\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f199[] = { "11\354\233\224" };
-static const char* const lang_ko_f200[] = { "10\354\233\224" };
-static const char* const lang_ko_f201[] = { "\353\201\224" };
-static const char* const lang_ko_f202[] = { "\355\214\250\354\271\230\352\260\200 \354\274\234\354\240\270 \354\236\210\353\212\224 \353\217\231\354\225\210 \352\272\274\354\247\220" };
-static const char* const lang_ko_f203[] = { "\354\225\204\353\213\210\354\232\224. \353\251\224\353\211\264\354\227\220 \353\260\230\354\230\201\355\225\230\353\240\244\353\251\264 BananaOS(\354\204\244\354\240\225 > \354\213\234\354\212\244\355\205\234)\353\245\274 \353\213\244\354\213\234 \354\213\234\354\236\221\355\225\230\354\204\270\354\232\224." };
-static const char* const lang_ko_f204[] = { "\354\225\204\353\213\210\354\232\224: \354\231\274\354\252\275 \354\212\244\355\213\261\354\235\200 \352\262\214\354\236\204\354\227\220\354\204\234 \354\225\204\353\254\264 \354\235\274\353\217\204 \355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f205[] = { "\354\230\244\355\224\204\353\235\274\354\235\270" };
-static const char* const lang_ko_f206[] = { "\354\230\210" };
-static const char* const lang_ko_f207[] = { "\354\230\210. \353\251\224\353\211\264\354\227\220 \353\260\230\354\230\201\355\225\230\353\240\244\353\251\264 BananaOS(\354\204\244\354\240\225 > \354\213\234\354\212\244\355\205\234)\353\245\274 \353\213\244\354\213\234 \354\213\234\354\236\221\355\225\230\354\204\270\354\232\224." };
-static const char* const lang_ko_f208[] = { "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \355\225\230\353\202\230" };
-static const char* const lang_ko_f209[] = { "\355\231\224\353\251\264 \355\225\230\353\202\230" };
-static const char* const lang_ko_f210[] = { "\353\221\220 \355\231\224\353\251\264\354\235\230 \353\252\250\354\226\221\354\235\264 \353\213\244\353\245\274 \353\225\214\353\247\214 \354\240\201\354\232\251\353\220\251\353\213\210\353\213\244. \354\213\244\355\227\230\354\240\201 \352\270\260\353\212\245." };
-static const char* const lang_ko_f211[] = { "\354\227\264\352\270\260" };
-static const char* const lang_ko_f212[] = { "\353\271\240\353\245\270 \353\251\224\353\211\264 \354\227\264\352\270\260" };
-static const char* const lang_ko_f213[] = { "PM" };
-static const char* const lang_ko_f214[] = { "\355\216\230\354\235\264\354\247\200" };
-static const char* const lang_ko_f215[] = { "\355\214\250\355\204\264 \352\260\225\353\217\204" };
-static const char* const lang_ko_f216[] = { "\354\235\274\354\213\234\354\240\225\354\247\200\353\220\250" };
-static const char* const lang_ko_f217[] = { "\354\204\261\353\212\245" };
-static const char* const lang_ko_f218[] = { "\352\262\214\354\236\204 \355\231\224\353\251\264 \353\260\260\354\234\250" };
-static const char* const lang_ko_f219[] = { "\355\231\224\353\251\264 \352\260\200\354\232\264\353\215\260 \353\230\220\353\212\224 \355\225\250\352\273\230 \353\206\223\353\212\224 \352\267\270\353\246\274." };
-static const char* const lang_ko_f220[] = { "\352\263\240\354\240\225" };
-static const char* const lang_ko_f221[] = { "\352\263\240\354\240\225\353\220\250" };
-static const char* const lang_ko_f222[] = { "\352\263\240\354\240\225\353\220\250: \353\260\224\352\260\200 \352\263\204\354\206\215 \353\263\264\354\236\205\353\213\210\353\213\244." };
-static const char* const lang_ko_f223[] = { "\353\213\250\354\210\234" };
-static const char* const lang_ko_f224[] = { "\355\224\214\353\240\210\354\235\264" };
-static const char* const lang_ko_f225[] = { "\354\235\264\353\262\210\354\227\220\353\212\224 \354\227\205\354\240\201 \354\227\206\354\235\264 \355\224\214\353\240\210\354\235\264\355\225\251\353\213\210\353\213\244" };
-static const char* const lang_ko_f226[] = { "%s\354\235\204(\353\245\274) \353\210\204\353\245\264\354\204\270\354\232\224" };
-static const char* const lang_ko_f227[] = { "\353\222\244\353\241\234\353\245\274 \353\210\204\353\245\264\353\251\264 \354\247\200\352\270\210\352\271\214\354\247\200 \354\247\200\354\240\225\355\225\234 \355\202\244\353\245\274 \354\240\200\354\236\245\355\225\230\352\263\240 \353\201\235\353\203\205\353\213\210\353\213\244" };
-static const char* const lang_ko_f228[] = { "\353\262\204\355\212\274\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
-static const char* const lang_ko_f229[] = { "\355\225\234 \353\262\210 \353\210\204\353\245\264\353\251\264 \354\213\234\354\236\221, \353\213\244\354\213\234 \353\210\204\353\245\264\353\251\264 \353\251\210\354\266\244" };
-static const char* const lang_ko_f230[] = { "\353\263\264\353\235\274" };
-static const char* const lang_ko_f231[] = { "\354\212\244\355\213\261\354\235\204 \353\257\270\354\204\270\354\232\224: \354\235\264\352\262\203\354\227\220\353\212\224 \353\262\204\355\212\274\354\235\204 \354\223\270 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f232[] = { "\354\212\244\355\213\261\354\235\204 \354\233\200\354\247\201\354\235\264\354\204\270\354\232\224. \354\235\264 \355\225\255\353\252\251\354\227\220\353\212\224 \355\202\244\353\245\274 \354\223\270 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f233[] = { "\353\271\240\353\245\270 \353\260\224 \355\236\214\355\212\270" };
-static const char* const lang_ko_f234[] = { "\353\271\240\353\245\270 \354\203\201\355\203\234 \353\266\210\353\237\254\354\230\244\352\270\260" };
-static const char* const lang_ko_f235[] = { "\353\271\240\353\245\270 \354\203\201\355\203\234 \354\240\200\354\236\245" };
-static const char* const lang_ko_f236[] = { "\354\242\205\353\243\214" };
-static const char* const lang_ko_f237[] = { "\352\262\214\354\236\204 \354\242\205\353\243\214" };
-static const char* const lang_ko_f238[] = { "\354\242\205\353\243\214\355\225\240\352\271\214\354\232\224?" };
-static const char* const lang_ko_f239[] = { "R \353\262\204\355\212\274" };
-static const char* const lang_ko_f240[] = { "RETROACHIEVEMENTS \302\267 \354\272\220\354\243\274\354\226\274" };
-static const char* const lang_ko_f241[] = { "RETROACHIEVEMENTS \302\267 \355\225\230\353\223\234\354\275\224\354\226\264" };
-static const char* const lang_ko_f242[] = { "\354\206\214\353\246\254\352\260\200 \352\260\210\353\235\274\354\247\200\353\251\264 \354\230\254\353\246\254\354\204\270\354\232\224." };
-static const char* const lang_ko_f243[] = { "%2$u\353\252\205 \354\244\221 %1$u\354\234\204 \302\267 \353\202\264 \354\240\220\354\210\230 %3$s \302\267 \354\265\234\352\263\240 %4$s" };
-static const char* const lang_ko_f244[] = { "\354\265\234\352\267\274 \355\224\214\353\240\210\354\235\264 \354\210\234" };
-static const char* const lang_ko_f245[] = { "\354\264\210\352\270\260\355\231\224" };
-static const char* const lang_ko_f246[] = { "\353\213\250\354\266\225\355\202\244 \354\264\210\352\270\260\355\231\224" };
-static const char* const lang_ko_f247[] = { "\354\204\244\354\240\225 \354\264\210\352\270\260\355\231\224" };
-static const char* const lang_ko_f248[] = { "\353\213\244\354\213\234 \354\213\234\354\236\221" };
-static const char* const lang_ko_f249[] = { "\353\213\244\354\213\234 \354\213\234\354\236\221\355\225\240\352\271\214\354\232\224?" };
-static const char* const lang_ko_f250[] = { "\352\263\204\354\206\215" };
-static const char* const lang_ko_f251[] = { "\354\235\264\354\226\264\354\204\234 \355\224\214\353\240\210\354\235\264\355\225\251\353\213\210\353\213\244. \355\203\255\355\225\230\352\261\260\353\202\230 HOME\354\234\274\353\241\234 \353\251\224\353\211\264" };
-static const char* const lang_ko_f252[] = { "RetroAchievements\353\245\274 \354\213\234\354\236\221\355\225\240 \354\210\230 \354\227\206\354\227\210\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f253[] = { "RetroAchievements\353\212\224 \355\214\250\354\271\230\353\220\234 \352\262\214\354\236\204\354\235\204 \355\227\210\354\232\251\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f254[] = { "RetroAchievements\352\260\200 \352\272\274\354\240\270 \354\236\210\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f255[] = { "\353\220\230\352\260\220\352\270\260" };
-static const char* const lang_ko_f256[] = { "\353\220\230\352\260\220\352\270\260(\353\210\204\353\245\264\353\212\224 \353\217\231\354\225\210)" };
-static const char* const lang_ko_f257[] = { "\353\220\230\352\260\220\352\270\260/\353\271\250\353\246\254 \352\260\220\352\270\260 \355\231\224\353\251\264 \355\221\234\354\213\234" };
-static const char* const lang_ko_f258[] = { "\353\220\230\352\260\220\352\270\260\352\260\200 \354\204\244\354\240\225\354\227\220\354\204\234 \352\272\274\354\240\270 \354\236\210\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f259[] = { "\353\220\230\352\260\220\352\270\260 \352\270\270\354\235\264" };
-static const char* const lang_ko_f260[] = { "\353\220\230\352\260\220\352\270\260 \354\274\234\352\270\260/\353\201\204\352\270\260" };
-static const char* const lang_ko_f261[] = { "\353\220\230\352\260\220\353\212\224 \354\244\221..." };
-static const char* const lang_ko_f262[] = { "\354\230\244\353\245\270\354\252\275" };
-static const char* const lang_ko_f263[] = { "\355\231\224\353\251\264 \354\243\274\354\202\254\354\234\250\353\241\234 \354\213\244\355\226\211: \352\267\234\354\271\231\354\240\201\354\235\270 \353\257\270\354\204\270\355\225\234 \353\201\212\352\271\200\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f264[] = { "\353\252\250\353\223\240 \352\262\214\354\236\204\352\263\274 \352\260\231\352\262\214" };
-static const char* const lang_ko_f265[] = { "\354\240\200\354\236\245" };
-static const char* const lang_ko_f266[] = { "\354\240\200\354\236\245 \354\213\244\355\214\250" };
-static const char* const lang_ko_f267[] = { "\354\240\200\354\236\245\354\227\220 \354\213\244\355\214\250\355\226\210\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f268[] = { "\354\242\205\353\243\214 \354\213\234 \354\240\200\354\236\245" };
-static const char* const lang_ko_f269[] = { "\354\240\220\354\210\230: %s" };
-static const char* const lang_ko_f270[] = { "\355\231\224\353\251\264 \353\260\260\354\271\230" };
-static const char* const lang_ko_f271[] = { "\355\231\224\353\251\264 \353\252\250\354\226\221" };
-static const char* const lang_ko_f272[] = { "\355\231\224\353\251\264" };
-static const char* const lang_ko_f273[] = { "\354\212\244\355\201\254\353\246\260\354\203\267 \354\213\244\355\214\250" };
-static const char* const lang_ko_f274[] = { "\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245\353\220\250" };
-static const char* const lang_ko_f275[] = { "\354\212\244\355\201\254\353\241\244" };
-static const char* const lang_ko_f276[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264" };
-static const char* const lang_ko_f277[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264 \355\201\254\352\270\260" };
-static const char* const lang_ko_f278[] = { "Select" };
-static const char* const lang_ko_f279[] = { "Select\353\202\230 Start\353\245\274 \353\213\250\353\217\205\354\234\274\353\241\234 \353\210\204\353\245\264\353\251\264 \354\227\254\354\240\204\355\236\210 \352\262\214\354\236\204\354\227\220 \354\240\204\353\213\254\353\220\230\352\263\240, L3\353\212\224 \354\227\254\354\240\204\355\236\210 \353\271\240\353\245\270 \353\251\224\353\211\264\353\245\274 \354\227\275\353\213\210\353\213\244" };
-static const char* const lang_ko_f280[] = { "9\354\233\224" };
-static const char* const lang_ko_f281[] = { "\354\204\244\354\240\225" };
-static const char* const lang_ko_f282[] = { "\354\247\200\352\270\210\354\235\200 \354\204\244\354\240\225\353\220\230\354\227\210\354\247\200\353\247\214 %s\354\227\220 \354\223\270 \354\210\230 \354\227\206\354\227\210\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f283[] = { "\355\225\253\355\202\244\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244: \355\225\253\355\202\244 \353\262\204\355\212\274\354\235\204 \353\210\204\353\245\270 \354\261\204 \353\213\244\353\245\270 \353\262\204\355\212\274." };
-static const char* const lang_ko_f284[] = { "\354\235\264 \352\270\260\352\270\260\354\235\230 \352\260\201 \353\262\204\355\212\274\354\235\264 \355\225\230\353\212\224 \354\235\274\354\235\204 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244." };
-static const char* const lang_ko_f285[] = { "\354\204\244\354\240\225" };
-static const char* const lang_ko_f286[] = { "\354\204\244\354\240\225\354\235\264 \352\270\260\353\263\270\352\260\222\354\234\274\353\241\234 \353\217\214\354\225\204\352\260\224\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f287[] = { "\354\205\260\354\235\264\353\215\224" };
-static const char* const lang_ko_f288[] = { "\354\204\240\353\252\205\355\225\230\352\262\214" };
-static const char* const lang_ko_f289[] = { "\353\202\256\354\266\224\353\251\264 \353\212\220\353\246\260 \352\270\260\352\270\260\354\227\220\354\204\234 \354\206\214\353\246\254\352\260\200 \352\260\210\353\235\274\354\247\210 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f290[] = { "FPS \355\221\234\354\213\234" };
-static const char* const lang_ko_f291[] = { "ROM \352\262\275\353\241\234 \355\221\234\354\213\234" };
-static const char* const lang_ko_f292[] = { "\353\202\230\353\236\200\355\236\210" };
-static const char* const lang_ko_f293[] = { "\353\241\234\352\267\270\354\235\270 \354\213\244\355\214\250" };
-static const char* const lang_ko_f294[] = { "\355\201\254\352\270\260 %d" };
-static const char* const lang_ko_f295[] = { "\354\225\204\353\254\264\352\262\203\353\217\204 \353\210\204\353\245\264\354\247\200 \354\225\212\354\234\274\353\251\264 %d\354\264\210 \355\233\204 \352\261\264\353\204\210\353\234\201\353\213\210\353\213\244" };
-static const char* const lang_ko_f296[] = { "\354\212\254\353\241\257 %d" };
-static const char* const lang_ko_f297[] = { "\354\212\254\353\241\257 %d \353\266\210\353\237\254\354\230\264" };
-static const char* const lang_ko_f298[] = { "\354\212\254\353\241\257 %d: \353\271\204\354\226\264 \354\236\210\354\235\214" };
-static const char* const lang_ko_f299[] = { "\353\212\220\353\246\274 (\354\264\210\353\213\271 10\355\232\214)" };
-static const char* const lang_ko_f300[] = { "\354\236\221\352\262\214" };
-static const char* const lang_ko_f301[] = { "\353\215\224 \353\266\200\353\223\234\353\237\275\354\247\200\353\247\214 \354\236\205\353\240\245 \354\247\200\354\227\260\354\235\264 \355\225\234 \355\224\204\353\240\210\354\236\204 \353\212\230\354\226\264\353\202\251\353\213\210\353\213\244." };
-static const char* const lang_ko_f302[] = { "\354\235\274\353\266\200 \355\214\214\354\235\274\354\235\204 \354\230\256\352\270\270 \354\210\230 \354\227\206\354\226\264 %s\354\227\220 \353\202\250\354\225\204 \354\236\210\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f303[] = { "\354\240\225\353\240\254" };
-static const char* const lang_ko_f304[] = { "\354\206\214\353\246\254 \354\247\200\354\227\260" };
-static const char* const lang_ko_f305[] = { "\354\206\215\353\217\204" };
-static const char* const lang_ko_f306[] = { "\354\206\215\353\217\204\354\231\200 \354\206\214\353\246\254" };
-static const char* const lang_ko_f307[] = { "\354\240\225\354\202\254\352\260\201 \355\224\275\354\205\200" };
-static const char* const lang_ko_f308[] = { "\354\234\204\354\225\204\353\236\230\353\241\234" };
-static const char* const lang_ko_f309[] = { "Start" };
-static const char* const lang_ko_f310[] = { "BananaOS \353\252\251\353\241\235\354\227\220\354\204\234 \354\213\234\354\236\221" };
-static const char* const lang_ko_f311[] = { "\352\262\214\354\236\204\354\235\204 \354\213\234\354\236\221\355\225\230\353\251\264 \353\213\253\354\225\230\353\215\230 \352\263\263\354\227\220\354\204\234 \354\235\264\354\226\264\354\247\221\353\213\210\353\213\244." };
-static const char* const lang_ko_f312[] = { "\354\203\201\355\203\234\353\245\274 \353\266\210\353\237\254\354\231\224\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f313[] = { "\354\212\254\353\241\257 %d\354\227\220 \354\203\201\355\203\234\353\245\274 \354\240\200\354\236\245\355\226\210\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f314[] = { "\354\203\201\355\203\234\353\245\274 \354\240\200\354\236\245\355\226\210\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f315[] = { "\353\212\230\354\235\264\352\270\260" };
-static const char* const lang_ko_f316[] = { "\355\231\224\353\251\264 \353\260\224\352\276\270\352\270\260" };
-static const char* const lang_ko_f317[] = { "\354\234\204\353\241\234 \354\212\244\354\231\200\354\235\264\355\224\204\355\225\230\354\227\254 \353\271\240\353\245\270 \353\251\224\353\211\264" };
-static const char* const lang_ko_f318[] = { "\354\213\234\354\212\244\355\205\234" };
-static const char* const lang_ko_f319[] = { "\354\213\234\354\212\244\355\205\234: %s" };
-static const char* const lang_ko_f320[] = { "\355\203\255" };
-static const char* const lang_ko_f321[] = { "ROM \355\214\214\354\235\274 \354\235\264\353\246\204\354\235\230 \355\203\234\352\267\270, \354\230\210: (USA) \353\230\220\353\212\224 (En,Fr,De)." };
-static const char* const lang_ko_f322[] = { "\354\264\254\354\230\201" };
-static const char* const lang_ko_f323[] = { "\354\212\244\355\201\254\353\246\260\354\203\267 \354\260\215\352\270\260" };
-static const char* const lang_ko_f324[] = { "\355\225\234 \353\262\210 \353\215\224" };
-static const char* const lang_ko_f325[] = { "SNES DS\353\245\274 \353\213\253\354\234\274\353\240\244\353\251\264 \353\213\244\354\213\234 \355\203\255\355\225\230\354\204\270\354\232\224." };
-static const char* const lang_ko_f326[] = { "\353\251\224\353\211\264\353\212\224 \355\231\224\353\251\264\354\235\204 \355\203\255\355\225\230\352\261\260\353\202\230 HOME\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
-static const char* const lang_ko_f327[] = { "\355\203\255\355\225\230\354\227\254 \354\225\204\353\254\264\352\262\203\353\217\204 \354\247\200\354\240\225\355\225\230\354\247\200 \354\225\212\352\270\260" };
-static const char* const lang_ko_f328[] = { "\354\235\264 \352\270\260\352\270\260\354\227\220 \354\227\206\353\212\224 \353\262\204\355\212\274\354\235\200 \355\203\255\355\225\230\354\227\254 \352\261\264\353\204\210\353\233\260\354\204\270\354\232\224" };
-static const char* const lang_ko_f329[] = { "\354\235\264\352\262\203\354\235\200 \354\235\264\353\257\270 %s\354\236\205\353\213\210\353\213\244. \353\213\244\353\245\270 \352\262\203\354\235\204 \353\210\204\353\245\264\352\261\260\353\202\230 \355\203\255\355\225\230\354\227\254 \352\261\264\353\204\210\353\233\260\354\204\270\354\232\224." };
-static const char* const lang_ko_f330[] = { "\355\202\244\353\263\264\353\223\234 \355\202\244\354\236\205\353\213\210\353\213\244. \354\227\254\352\270\260\354\204\234\353\212\224 \354\273\250\355\212\270\353\241\244\353\237\254 \353\262\204\355\212\274\354\235\204 \354\247\200\354\240\225\355\225\230\352\263\240 \354\236\210\354\212\265\353\213\210\353\213\244. \355\203\255\355\225\230\353\251\264 \352\261\264\353\204\210\353\234\201\353\213\210\353\213\244." };
-static const char* const lang_ko_f331[] = { "\352\267\270\352\262\203\354\235\200 \355\225\253\355\202\244 \353\262\204\355\212\274\354\236\205\353\213\210\353\213\244: \353\213\244\353\245\270 \352\262\203\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
-static const char* const lang_ko_f332[] = { "\352\262\214\354\236\204 \354\236\220\354\262\264 \354\240\200\354\236\245" };
-static const char* const lang_ko_f333[] = { "\355\225\253\355\202\244 \353\262\204\355\212\274\354\235\200 %s, Select, Start, L3 \353\230\220\353\212\224 R3\354\235\274 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f334[] = { "\354\235\264 \352\262\214\354\236\204" };
-static const char* const lang_ko_f335[] = { "\354\235\264 \352\262\214\354\236\204\354\235\200 \353\213\244\353\246\204" };
-static const char* const lang_ko_f336[] = { "\354\235\264 \352\262\214\354\236\204\354\227\220\353\212\224 \354\225\204\354\247\201 \354\227\205\354\240\201\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244" };
-static const char* const lang_ko_f337[] = { "\354\204\240\355\203\235\355\225\234 \354\205\260\354\235\264\353\215\224 \354\240\204\355\231\230" };
-static const char* const lang_ko_f338[] = { "\354\234\204 \355\231\224\353\251\264 \353\260\235\352\270\260" };
-static const char* const lang_ko_f339[] = { "\355\231\224\353\251\264 \355\203\255 \353\230\220\353\212\224 HOME \355\202\244" };
-static const char* const lang_ko_f340[] = { "Turbo A" };
-static const char* const lang_ko_f341[] = { "Turbo B" };
-static const char* const lang_ko_f342[] = { "\355\204\260\353\263\264 \354\206\215\353\217\204" };
-static const char* const lang_ko_f343[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264 \354\240\204\355\231\230" };
-static const char* const lang_ko_f344[] = { "\354\235\264 \352\262\214\354\236\204\354\235\230 \354\225\214 \354\210\230 \354\227\206\353\212\224 \353\262\204\354\240\204" };
-static const char* const lang_ko_f345[] = { "\353\213\254\354\204\261\355\225\250" };
-static const char* const lang_ko_f346[] = { "\353\213\254\354\204\261 \353\202\264\354\227\255\354\235\204 \354\240\204\354\206\241\355\225\250" };
-static const char* const lang_ko_f347[] = { "\354\227\260\352\262\260\354\235\264 \353\217\214\354\225\204\354\230\244\353\251\264 \353\213\254\354\204\261 \353\202\264\354\227\255\354\235\204 \354\240\204\354\206\241\355\225\251\353\213\210\353\213\244" };
-static const char* const lang_ko_f348[] = { "\352\263\240\354\240\225 \355\225\264\354\240\234\353\220\250: \353\260\224\352\260\200 5\354\264\210 \355\233\204 \354\210\250\352\262\250\354\247\221\353\213\210\353\213\244." };
-static const char* const lang_ko_f349[] = { "\354\240\200\354\236\245 \354\225\210 \353\220\234 \354\247\204\355\226\211\354\235\200 \354\202\254\353\235\274\354\247\220" };
-static const char* const lang_ko_f350[] = { "\354\234\204" };
-static const char* const lang_ko_f351[] = { "\354\213\234\354\212\244\355\205\234\354\235\264 \352\262\260\354\240\225" };
-static const char* const lang_ko_f352[] = { "\353\262\204\354\240\204" };
-static const char* const lang_ko_f353[] = { "\353\263\274\353\245\250 %d%%" };
-static const char* const lang_ko_f354[] = { "\354\213\255\354\236\220\355\202\244 \354\225\204\353\236\230\352\260\200 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f355[] = { "\354\213\255\354\236\220\355\202\244 \354\231\274\354\252\275\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f356[] = { "\354\213\255\354\236\220\355\202\244 \354\230\244\353\245\270\354\252\275\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f357[] = { "\354\213\255\354\236\220\355\202\244 \354\234\204\352\260\200 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f358[] = { "\352\262\214\354\236\204 \354\244\221\354\227\220 \354\235\264 \353\251\224\353\211\264\353\245\274 \354\227\254\353\212\224 \353\260\251\353\262\225. HOME \355\202\244\353\247\214: \355\231\224\353\251\264\354\235\204 \353\247\214\354\240\270\353\217\204 \352\262\214\354\236\204\354\235\264 \354\235\274\354\213\234\354\240\225\354\247\200\353\220\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f359[] = { "L \354\226\264\352\271\250 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f360[] = { "R \354\226\264\352\271\250 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f361[] = { "\354\225\204\353\236\230 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f362[] = { "\354\231\274\354\252\275 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f363[] = { "\354\230\244\353\245\270\354\252\275 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f364[] = { "\354\234\204 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
-static const char* const lang_ko_f365[] = { "\352\262\214\354\236\204\354\235\264 \353\206\223\354\235\264\353\212\224 \355\231\224\353\251\264." };
-static const char* const lang_ko_f366[] = { "\354\247\200\354\233\220\353\220\230\353\212\224 \352\262\214\354\236\204\353\247\214" };
-static const char* const lang_ko_f367[] = { "\353\221\220 \355\231\224\353\251\264\354\235\204 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \355\225\230\353\202\230\354\227\220 \353\263\264\354\235\274 \353\225\214: \353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264\354\235\264 \354\260\250\354\247\200\355\225\230\353\212\224 \355\201\254\352\270\260." };
-static const char* const lang_ko_f368[] = { "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264\352\260\200 \355\225\230\353\202\230\354\235\274 \353\225\214: \352\262\214\354\236\204\353\247\214(\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264\354\234\274\353\241\234 \353\204\230\352\270\270 \354\210\230 \354\236\210\354\235\214), \353\230\220\353\212\224 \353\221\220 \355\231\224\353\251\264 \353\252\250\353\221\220." };
-static const char* const lang_ko_f369[] = { "\355\203\234\352\267\270 \355\217\254\355\225\250, \354\230\210: (USA)" };
-static const char* const lang_ko_f370[] = { "X \353\262\204\355\212\274 (\354\234\204)" };
-static const char* const lang_ko_f371[] = { "Y \353\262\204\355\212\274 (\354\231\274\354\252\275)" };
-static const char* const lang_ko_f372[] = { "\354\230\210" };
-static const char* const lang_ko_f373[] = { "\353\202\230\354\244\221\354\227\220 \354\204\244\354\240\225 > \354\213\234\354\212\244\355\205\234\354\227\220\354\204\234 \353\263\200\352\262\275\355\225\240 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244." };
-static const char* const lang_ko_f374[] = { "\354\247\204\355\226\211 \354\234\204\354\271\230\352\260\200 \354\240\200\354\236\245\353\220\250" };
-static const char* const lang_ko_f375[] = { "\352\270\260\352\263\204 \353\262\210\354\227\255" };
-static const char* const lang_ko_f376[] = { "\352\272\274\354\247\220" };
-static const char* const lang_ko_f377[] = { "\354\240\220" };
-static const char* const lang_ko_f378[] = { "\354\240\220" };
-static const char* const lang_ko_f379[] = { "\354\231\274\354\252\275 \354\212\244\355\213\261\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
-static const char* const lang_ko_f380[] = { "\354\230\244\353\245\270\354\252\275 \354\212\244\355\213\261\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
-static const char* const lang_ko_f381[] = { "\354\231\274\354\252\275 \354\212\244\355\213\261\354\235\204 \354\231\274\354\252\275\354\234\274\353\241\234 \353\257\270\354\204\270\354\232\224" };
-static const char* const lang_ko_f382[] = { "\354\231\274\354\252\275 \354\212\244\355\213\261\354\235\204 \354\234\204\353\241\234 \353\257\270\354\204\270\354\232\224" };
-static const char* const lang_ko_f383[] = { "\354\225\204\353\236\230 \353\262\204\355\212\274" };
-static const char* const lang_ko_f384[] = { "SNES DS \353\251\224\353\211\264\353\245\274 \354\227\254\353\212\224 \353\262\204\355\212\274 (Home, Menu \353\230\220\353\212\224 Function)" };
-static const char* const lang_ko_f385[] = { "\354\231\274\354\252\275 \353\262\204\355\212\274" };
-static const char* const lang_ko_f386[] = { "\354\231\274\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
-static const char* const lang_ko_f387[] = { "\354\230\244\353\245\270\354\252\275 \353\262\204\355\212\274" };
-static const char* const lang_ko_f388[] = { "\354\230\244\353\245\270\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
-static const char* const lang_ko_f389[] = { "\353\221\220 \353\262\210\354\247\270 \354\231\274\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
-static const char* const lang_ko_f390[] = { "\353\221\220 \353\262\210\354\247\270 \354\230\244\353\245\270\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
-static const char* const lang_ko_f391[] = { "\354\234\204 \353\262\204\355\212\274" };
+static const char* const lang_ko_f171[] = { "\354\247\200\353\217\204" };
+static const char* const lang_ko_f172[] = { "\353\262\204\355\212\274 \353\247\244\355\225\221" };
+static const char* const lang_ko_f173[] = { "\354\247\200\353\217\204 \352\260\261\354\213\240" };
+static const char* const lang_ko_f174[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264 \353\260\260\354\234\250" };
+static const char* const lang_ko_f175[] = { "3\354\233\224" };
+static const char* const lang_ko_f176[] = { "\355\231\224\353\251\264 \353\271\204\354\234\250 \353\247\236\354\266\224\352\270\260" };
+static const char* const lang_ko_f177[] = { "\355\231\224\353\251\264 \354\243\274\354\202\254\354\234\250 \353\247\236\354\266\224\352\270\260" };
+static const char* const lang_ko_f178[] = { "\355\201\254\352\270\260\354\231\200 \353\252\250\354\226\221 \353\247\236\354\266\224\352\270\260" };
+static const char* const lang_ko_f179[] = { "\354\265\234\353\214\200: \354\265\234\352\263\240 \354\206\215\353\217\204, \352\270\260\352\270\260\352\260\200 \353\215\224 \353\234\250\352\261\260\354\233\214\354\247\200\352\263\240 \353\260\260\355\204\260\353\246\254\352\260\200 \353\215\224 \353\271\250\353\246\254 \353\213\263\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f180[] = { "\354\265\234\353\214\200\353\241\234 \354\204\244\354\240\225" };
+static const char* const lang_ko_f181[] = { "5\354\233\224" };
+static const char* const lang_ko_f182[] = { "\354\244\221\352\260\204" };
+static const char* const lang_ko_f183[] = { "\353\263\264\355\206\265 (\354\264\210\353\213\271 15\355\232\214)" };
+static const char* const lang_ko_f184[] = { "\353\251\224\353\211\264" };
+static const char* const lang_ko_f185[] = { "\352\262\214\354\236\204 \354\244\221 \354\235\274\354\213\234\354\240\225\354\247\200 \353\251\224\353\211\264" };
+static const char* const lang_ko_f186[] = { "\354\235\264\353\217\231" };
+static const char* const lang_ko_f187[] = { "\354\235\264\353\217\231 \353\260\217 \353\263\200\352\262\275" };
+static const char* const lang_ko_f188[] = { "\353\271\250\353\246\254 \352\260\220\352\270\260 \354\244\221 \354\235\214\354\206\214\352\261\260" };
+static const char* const lang_ko_f189[] = { "\354\235\264\353\246\204" };
+static const char* const lang_ko_f190[] = { "\354\235\264 ROM\354\227\220\353\212\224 \354\227\205\354\240\201\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244 (MD5 %s)" };
+static const char* const lang_ko_f191[] = { "\354\236\220\354\262\264 \354\204\244\354\240\225\354\235\264 \354\236\210\353\212\224 \352\262\214\354\236\204\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f192[] = { "\352\262\214\354\236\204\354\235\204 \353\271\250\353\246\254 \352\260\220\353\212\224 \353\217\231\354\225\210 \354\206\214\353\246\254\353\245\274 \353\202\264\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f193[] = { "\354\227\206\354\235\214" };
+static const char* const lang_ko_f194[] = { "\354\225\204\354\247\201 \354\227\206\354\235\214" };
+static const char* const lang_ko_f195[] = { "\354\235\264 \352\262\214\354\236\204\354\235\200 \353\257\270\354\247\200\354\233\220" };
+static const char* const lang_ko_f196[] = { "\354\225\204\354\247\201 \355\224\214\353\240\210\354\235\264\355\225\230\354\247\200 \354\225\212\354\225\230\354\212\265\353\213\210\353\213\244. \355\224\214\353\240\210\354\235\264\355\225\230\353\251\264 \354\227\254\352\270\260\354\227\220 \355\231\224\353\251\264\354\235\264 \353\202\230\354\230\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f197[] = { "\354\227\206\354\235\214" };
+static const char* const lang_ko_f198[] = { "\355\225\240\353\213\271\353\220\234 \352\262\203 \354\227\206\354\235\214" };
+static const char* const lang_ko_f199[] = { "\354\212\254\353\241\257 %d\354\227\220 \354\225\204\354\247\201 \354\240\200\354\236\245\353\220\234 \352\262\203\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f200[] = { "11\354\233\224" };
+static const char* const lang_ko_f201[] = { "10\354\233\224" };
+static const char* const lang_ko_f202[] = { "\353\201\224" };
+static const char* const lang_ko_f203[] = { "\355\214\250\354\271\230\352\260\200 \354\274\234\354\240\270 \354\236\210\353\212\224 \353\217\231\354\225\210 \352\272\274\354\247\220" };
+static const char* const lang_ko_f204[] = { "\354\225\204\353\213\210\354\232\224. \353\251\224\353\211\264\354\227\220 \353\260\230\354\230\201\355\225\230\353\240\244\353\251\264 BananaOS(\354\204\244\354\240\225 > \354\213\234\354\212\244\355\205\234)\353\245\274 \353\213\244\354\213\234 \354\213\234\354\236\221\355\225\230\354\204\270\354\232\224." };
+static const char* const lang_ko_f205[] = { "\354\225\204\353\213\210\354\232\224: \354\231\274\354\252\275 \354\212\244\355\213\261\354\235\200 \352\262\214\354\236\204\354\227\220\354\204\234 \354\225\204\353\254\264 \354\235\274\353\217\204 \355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f206[] = { "\354\230\244\355\224\204\353\235\274\354\235\270" };
+static const char* const lang_ko_f207[] = { "\354\230\210" };
+static const char* const lang_ko_f208[] = { "\354\230\210. \353\251\224\353\211\264\354\227\220 \353\260\230\354\230\201\355\225\230\353\240\244\353\251\264 BananaOS(\354\204\244\354\240\225 > \354\213\234\354\212\244\355\205\234)\353\245\274 \353\213\244\354\213\234 \354\213\234\354\236\221\355\225\230\354\204\270\354\232\224." };
+static const char* const lang_ko_f209[] = { "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \355\225\230\353\202\230" };
+static const char* const lang_ko_f210[] = { "\355\231\224\353\251\264 \355\225\230\353\202\230" };
+static const char* const lang_ko_f211[] = { "\353\221\220 \355\231\224\353\251\264\354\235\230 \353\252\250\354\226\221\354\235\264 \353\213\244\353\245\274 \353\225\214\353\247\214 \354\240\201\354\232\251\353\220\251\353\213\210\353\213\244. \354\213\244\355\227\230\354\240\201 \352\270\260\353\212\245." };
+static const char* const lang_ko_f212[] = { "\354\227\264\352\270\260" };
+static const char* const lang_ko_f213[] = { "\353\271\240\353\245\270 \353\251\224\353\211\264 \354\227\264\352\270\260" };
+static const char* const lang_ko_f214[] = { "PM" };
+static const char* const lang_ko_f215[] = { "\355\216\230\354\235\264\354\247\200" };
+static const char* const lang_ko_f216[] = { "\355\214\250\355\204\264 \352\260\225\353\217\204" };
+static const char* const lang_ko_f217[] = { "\354\235\274\354\213\234\354\240\225\354\247\200\353\220\250" };
+static const char* const lang_ko_f218[] = { "\354\204\261\353\212\245" };
+static const char* const lang_ko_f219[] = { "\352\262\214\354\236\204 \355\231\224\353\251\264 \353\260\260\354\234\250" };
+static const char* const lang_ko_f220[] = { "\355\231\224\353\251\264 \352\260\200\354\232\264\353\215\260 \353\230\220\353\212\224 \355\225\250\352\273\230 \353\206\223\353\212\224 \352\267\270\353\246\274." };
+static const char* const lang_ko_f221[] = { "\352\263\240\354\240\225" };
+static const char* const lang_ko_f222[] = { "\352\263\240\354\240\225\353\220\250" };
+static const char* const lang_ko_f223[] = { "\352\263\240\354\240\225\353\220\250: \353\260\224\352\260\200 \352\263\204\354\206\215 \353\263\264\354\236\205\353\213\210\353\213\244." };
+static const char* const lang_ko_f224[] = { "\353\213\250\354\210\234" };
+static const char* const lang_ko_f225[] = { "\355\224\214\353\240\210\354\235\264" };
+static const char* const lang_ko_f226[] = { "\354\235\264\353\262\210\354\227\220\353\212\224 \354\227\205\354\240\201 \354\227\206\354\235\264 \355\224\214\353\240\210\354\235\264\355\225\251\353\213\210\353\213\244" };
+static const char* const lang_ko_f227[] = { "%s\354\235\204(\353\245\274) \353\210\204\353\245\264\354\204\270\354\232\224" };
+static const char* const lang_ko_f228[] = { "\353\222\244\353\241\234\353\245\274 \353\210\204\353\245\264\353\251\264 \354\247\200\352\270\210\352\271\214\354\247\200 \354\247\200\354\240\225\355\225\234 \355\202\244\353\245\274 \354\240\200\354\236\245\355\225\230\352\263\240 \353\201\235\353\203\205\353\213\210\353\213\244" };
+static const char* const lang_ko_f229[] = { "\353\262\204\355\212\274\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
+static const char* const lang_ko_f230[] = { "\355\225\234 \353\262\210 \353\210\204\353\245\264\353\251\264 \354\213\234\354\236\221, \353\213\244\354\213\234 \353\210\204\353\245\264\353\251\264 \353\251\210\354\266\244" };
+static const char* const lang_ko_f231[] = { "\353\263\264\353\235\274" };
+static const char* const lang_ko_f232[] = { "\354\212\244\355\213\261\354\235\204 \353\257\270\354\204\270\354\232\224: \354\235\264\352\262\203\354\227\220\353\212\224 \353\262\204\355\212\274\354\235\204 \354\223\270 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f233[] = { "\354\212\244\355\213\261\354\235\204 \354\233\200\354\247\201\354\235\264\354\204\270\354\232\224. \354\235\264 \355\225\255\353\252\251\354\227\220\353\212\224 \355\202\244\353\245\274 \354\223\270 \354\210\230 \354\227\206\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f234[] = { "\353\271\240\353\245\270 \353\260\224 \355\236\214\355\212\270" };
+static const char* const lang_ko_f235[] = { "\353\271\240\353\245\270 \354\203\201\355\203\234 \353\266\210\353\237\254\354\230\244\352\270\260" };
+static const char* const lang_ko_f236[] = { "\353\271\240\353\245\270 \354\203\201\355\203\234 \354\240\200\354\236\245" };
+static const char* const lang_ko_f237[] = { "\354\242\205\353\243\214" };
+static const char* const lang_ko_f238[] = { "\352\262\214\354\236\204 \354\242\205\353\243\214" };
+static const char* const lang_ko_f239[] = { "\354\242\205\353\243\214\355\225\240\352\271\214\354\232\224?" };
+static const char* const lang_ko_f240[] = { "R \353\262\204\355\212\274" };
+static const char* const lang_ko_f241[] = { "RETROACHIEVEMENTS \302\267 \354\272\220\354\243\274\354\226\274" };
+static const char* const lang_ko_f242[] = { "RETROACHIEVEMENTS \302\267 \355\225\230\353\223\234\354\275\224\354\226\264" };
+static const char* const lang_ko_f243[] = { "\354\206\214\353\246\254\352\260\200 \352\260\210\353\235\274\354\247\200\353\251\264 \354\230\254\353\246\254\354\204\270\354\232\224." };
+static const char* const lang_ko_f244[] = { "%2$u\353\252\205 \354\244\221 %1$u\354\234\204 \302\267 \353\202\264 \354\240\220\354\210\230 %3$s \302\267 \354\265\234\352\263\240 %4$s" };
+static const char* const lang_ko_f245[] = { "\354\265\234\352\267\274 \355\224\214\353\240\210\354\235\264 \354\210\234" };
+static const char* const lang_ko_f246[] = { "\354\264\210\352\270\260\355\231\224" };
+static const char* const lang_ko_f247[] = { "\353\213\250\354\266\225\355\202\244 \354\264\210\352\270\260\355\231\224" };
+static const char* const lang_ko_f248[] = { "\354\204\244\354\240\225 \354\264\210\352\270\260\355\231\224" };
+static const char* const lang_ko_f249[] = { "\353\213\244\354\213\234 \354\213\234\354\236\221" };
+static const char* const lang_ko_f250[] = { "\353\213\244\354\213\234 \354\213\234\354\236\221\355\225\240\352\271\214\354\232\224?" };
+static const char* const lang_ko_f251[] = { "\352\263\204\354\206\215" };
+static const char* const lang_ko_f252[] = { "\354\235\264\354\226\264\354\204\234 \355\224\214\353\240\210\354\235\264\355\225\251\353\213\210\353\213\244. \355\203\255\355\225\230\352\261\260\353\202\230 HOME\354\234\274\353\241\234 \353\251\224\353\211\264" };
+static const char* const lang_ko_f253[] = { "RetroAchievements\353\245\274 \354\213\234\354\236\221\355\225\240 \354\210\230 \354\227\206\354\227\210\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f254[] = { "RetroAchievements\353\212\224 \355\214\250\354\271\230\353\220\234 \352\262\214\354\236\204\354\235\204 \355\227\210\354\232\251\355\225\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f255[] = { "RetroAchievements\352\260\200 \352\272\274\354\240\270 \354\236\210\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f256[] = { "\353\220\230\352\260\220\352\270\260" };
+static const char* const lang_ko_f257[] = { "\353\220\230\352\260\220\352\270\260(\353\210\204\353\245\264\353\212\224 \353\217\231\354\225\210)" };
+static const char* const lang_ko_f258[] = { "\353\220\230\352\260\220\352\270\260/\353\271\250\353\246\254 \352\260\220\352\270\260 \355\231\224\353\251\264 \355\221\234\354\213\234" };
+static const char* const lang_ko_f259[] = { "\353\220\230\352\260\220\352\270\260\352\260\200 \354\204\244\354\240\225\354\227\220\354\204\234 \352\272\274\354\240\270 \354\236\210\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f260[] = { "\353\220\230\352\260\220\352\270\260 \352\270\270\354\235\264" };
+static const char* const lang_ko_f261[] = { "\353\220\230\352\260\220\352\270\260 \354\274\234\352\270\260/\353\201\204\352\270\260" };
+static const char* const lang_ko_f262[] = { "\353\220\230\352\260\220\353\212\224 \354\244\221..." };
+static const char* const lang_ko_f263[] = { "\354\230\244\353\245\270\354\252\275" };
+static const char* const lang_ko_f264[] = { "\355\231\224\353\251\264 \354\243\274\354\202\254\354\234\250\353\241\234 \354\213\244\355\226\211: \352\267\234\354\271\231\354\240\201\354\235\270 \353\257\270\354\204\270\355\225\234 \353\201\212\352\271\200\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f265[] = { "\353\252\250\353\223\240 \352\262\214\354\236\204\352\263\274 \352\260\231\352\262\214" };
+static const char* const lang_ko_f266[] = { "\354\240\200\354\236\245" };
+static const char* const lang_ko_f267[] = { "\354\240\200\354\236\245 \354\213\244\355\214\250" };
+static const char* const lang_ko_f268[] = { "\354\240\200\354\236\245\354\227\220 \354\213\244\355\214\250\355\226\210\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f269[] = { "\354\242\205\353\243\214 \354\213\234 \354\240\200\354\236\245" };
+static const char* const lang_ko_f270[] = { "\354\240\220\354\210\230: %s" };
+static const char* const lang_ko_f271[] = { "\355\231\224\353\251\264 \353\260\260\354\271\230" };
+static const char* const lang_ko_f272[] = { "\355\231\224\353\251\264 \353\252\250\354\226\221" };
+static const char* const lang_ko_f273[] = { "\355\231\224\353\251\264" };
+static const char* const lang_ko_f274[] = { "\354\212\244\355\201\254\353\246\260\354\203\267 \354\213\244\355\214\250" };
+static const char* const lang_ko_f275[] = { "\354\212\244\355\201\254\353\246\260\354\203\267 \354\240\200\354\236\245\353\220\250" };
+static const char* const lang_ko_f276[] = { "\354\212\244\355\201\254\353\241\244" };
+static const char* const lang_ko_f277[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264" };
+static const char* const lang_ko_f278[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264 \355\201\254\352\270\260" };
+static const char* const lang_ko_f279[] = { "Select" };
+static const char* const lang_ko_f280[] = { "Select\353\202\230 Start\353\245\274 \353\213\250\353\217\205\354\234\274\353\241\234 \353\210\204\353\245\264\353\251\264 \354\227\254\354\240\204\355\236\210 \352\262\214\354\236\204\354\227\220 \354\240\204\353\213\254\353\220\230\352\263\240, L3\353\212\224 \354\227\254\354\240\204\355\236\210 \353\271\240\353\245\270 \353\251\224\353\211\264\353\245\274 \354\227\275\353\213\210\353\213\244" };
+static const char* const lang_ko_f281[] = { "9\354\233\224" };
+static const char* const lang_ko_f282[] = { "\354\204\244\354\240\225" };
+static const char* const lang_ko_f283[] = { "\354\247\200\352\270\210\354\235\200 \354\204\244\354\240\225\353\220\230\354\227\210\354\247\200\353\247\214 %s\354\227\220 \354\223\270 \354\210\230 \354\227\206\354\227\210\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f284[] = { "\355\225\253\355\202\244\353\245\274 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244: \355\225\253\355\202\244 \353\262\204\355\212\274\354\235\204 \353\210\204\353\245\270 \354\261\204 \353\213\244\353\245\270 \353\262\204\355\212\274." };
+static const char* const lang_ko_f285[] = { "\354\235\264 \352\270\260\352\270\260\354\235\230 \352\260\201 \353\262\204\355\212\274\354\235\264 \355\225\230\353\212\224 \354\235\274\354\235\204 \354\204\244\354\240\225\355\225\251\353\213\210\353\213\244." };
+static const char* const lang_ko_f286[] = { "\354\204\244\354\240\225" };
+static const char* const lang_ko_f287[] = { "\354\204\244\354\240\225\354\235\264 \352\270\260\353\263\270\352\260\222\354\234\274\353\241\234 \353\217\214\354\225\204\352\260\224\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f288[] = { "\354\205\260\354\235\264\353\215\224" };
+static const char* const lang_ko_f289[] = { "\354\204\240\353\252\205\355\225\230\352\262\214" };
+static const char* const lang_ko_f290[] = { "\353\202\256\354\266\224\353\251\264 \353\212\220\353\246\260 \352\270\260\352\270\260\354\227\220\354\204\234 \354\206\214\353\246\254\352\260\200 \352\260\210\353\235\274\354\247\210 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f291[] = { "FPS \355\221\234\354\213\234" };
+static const char* const lang_ko_f292[] = { "ROM \352\262\275\353\241\234 \355\221\234\354\213\234" };
+static const char* const lang_ko_f293[] = { "\353\202\230\353\236\200\355\236\210" };
+static const char* const lang_ko_f294[] = { "\353\241\234\352\267\270\354\235\270 \354\213\244\355\214\250" };
+static const char* const lang_ko_f295[] = { "\355\201\254\352\270\260 %d" };
+static const char* const lang_ko_f296[] = { "\354\225\204\353\254\264\352\262\203\353\217\204 \353\210\204\353\245\264\354\247\200 \354\225\212\354\234\274\353\251\264 %d\354\264\210 \355\233\204 \352\261\264\353\204\210\353\234\201\353\213\210\353\213\244" };
+static const char* const lang_ko_f297[] = { "\354\212\254\353\241\257 %d" };
+static const char* const lang_ko_f298[] = { "\354\212\254\353\241\257 %d \353\266\210\353\237\254\354\230\264" };
+static const char* const lang_ko_f299[] = { "\354\212\254\353\241\257 %d: \353\271\204\354\226\264 \354\236\210\354\235\214" };
+static const char* const lang_ko_f300[] = { "\353\212\220\353\246\274 (\354\264\210\353\213\271 10\355\232\214)" };
+static const char* const lang_ko_f301[] = { "\354\236\221\352\262\214" };
+static const char* const lang_ko_f302[] = { "\353\215\224 \353\266\200\353\223\234\353\237\275\354\247\200\353\247\214 \354\236\205\353\240\245 \354\247\200\354\227\260\354\235\264 \355\225\234 \355\224\204\353\240\210\354\236\204 \353\212\230\354\226\264\353\202\251\353\213\210\353\213\244." };
+static const char* const lang_ko_f303[] = { "\354\235\274\353\266\200 \355\214\214\354\235\274\354\235\204 \354\230\256\352\270\270 \354\210\230 \354\227\206\354\226\264 %s\354\227\220 \353\202\250\354\225\204 \354\236\210\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f304[] = { "\354\240\225\353\240\254" };
+static const char* const lang_ko_f305[] = { "\354\206\214\353\246\254 \354\247\200\354\227\260" };
+static const char* const lang_ko_f306[] = { "\354\206\215\353\217\204" };
+static const char* const lang_ko_f307[] = { "\354\206\215\353\217\204\354\231\200 \354\206\214\353\246\254" };
+static const char* const lang_ko_f308[] = { "\354\240\225\354\202\254\352\260\201 \355\224\275\354\205\200" };
+static const char* const lang_ko_f309[] = { "\354\234\204\354\225\204\353\236\230\353\241\234" };
+static const char* const lang_ko_f310[] = { "Start" };
+static const char* const lang_ko_f311[] = { "BananaOS \353\252\251\353\241\235\354\227\220\354\204\234 \354\213\234\354\236\221" };
+static const char* const lang_ko_f312[] = { "\352\262\214\354\236\204\354\235\204 \354\213\234\354\236\221\355\225\230\353\251\264 \353\213\253\354\225\230\353\215\230 \352\263\263\354\227\220\354\204\234 \354\235\264\354\226\264\354\247\221\353\213\210\353\213\244." };
+static const char* const lang_ko_f313[] = { "\354\203\201\355\203\234\353\245\274 \353\266\210\353\237\254\354\231\224\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f314[] = { "\354\212\254\353\241\257 %d\354\227\220 \354\203\201\355\203\234\353\245\274 \354\240\200\354\236\245\355\226\210\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f315[] = { "\354\203\201\355\203\234\353\245\274 \354\240\200\354\236\245\355\226\210\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f316[] = { "\354\203\201\355\203\234" };
+static const char* const lang_ko_f317[] = { "\353\212\230\354\235\264\352\270\260" };
+static const char* const lang_ko_f318[] = { "\355\231\224\353\251\264 \353\260\224\352\276\270\352\270\260" };
+static const char* const lang_ko_f319[] = { "\354\234\204\353\241\234 \354\212\244\354\231\200\354\235\264\355\224\204\355\225\230\354\227\254 \353\271\240\353\245\270 \353\251\224\353\211\264" };
+static const char* const lang_ko_f320[] = { "\354\213\234\354\212\244\355\205\234" };
+static const char* const lang_ko_f321[] = { "\354\213\234\354\212\244\355\205\234: %s" };
+static const char* const lang_ko_f322[] = { "\355\203\255" };
+static const char* const lang_ko_f323[] = { "ROM \355\214\214\354\235\274 \354\235\264\353\246\204\354\235\230 \355\203\234\352\267\270, \354\230\210: (USA) \353\230\220\353\212\224 (En,Fr,De)." };
+static const char* const lang_ko_f324[] = { "\354\264\254\354\230\201" };
+static const char* const lang_ko_f325[] = { "\354\212\244\355\201\254\353\246\260\354\203\267 \354\260\215\352\270\260" };
+static const char* const lang_ko_f326[] = { "\355\225\234 \353\262\210 \353\215\224" };
+static const char* const lang_ko_f327[] = { "SNES DS\353\245\274 \353\213\253\354\234\274\353\240\244\353\251\264 \353\213\244\354\213\234 \355\203\255\355\225\230\354\204\270\354\232\224." };
+static const char* const lang_ko_f328[] = { "\353\251\224\353\211\264\353\212\224 \355\231\224\353\251\264\354\235\204 \355\203\255\355\225\230\352\261\260\353\202\230 HOME\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
+static const char* const lang_ko_f329[] = { "\355\203\255\355\225\230\354\227\254 \354\225\204\353\254\264\352\262\203\353\217\204 \354\247\200\354\240\225\355\225\230\354\247\200 \354\225\212\352\270\260" };
+static const char* const lang_ko_f330[] = { "\354\235\264 \352\270\260\352\270\260\354\227\220 \354\227\206\353\212\224 \353\262\204\355\212\274\354\235\200 \355\203\255\355\225\230\354\227\254 \352\261\264\353\204\210\353\233\260\354\204\270\354\232\224" };
+static const char* const lang_ko_f331[] = { "\354\235\264\352\262\203\354\235\200 \354\235\264\353\257\270 %s\354\236\205\353\213\210\353\213\244. \353\213\244\353\245\270 \352\262\203\354\235\204 \353\210\204\353\245\264\352\261\260\353\202\230 \355\203\255\355\225\230\354\227\254 \352\261\264\353\204\210\353\233\260\354\204\270\354\232\224." };
+static const char* const lang_ko_f332[] = { "\355\202\244\353\263\264\353\223\234 \355\202\244\354\236\205\353\213\210\353\213\244. \354\227\254\352\270\260\354\204\234\353\212\224 \354\273\250\355\212\270\353\241\244\353\237\254 \353\262\204\355\212\274\354\235\204 \354\247\200\354\240\225\355\225\230\352\263\240 \354\236\210\354\212\265\353\213\210\353\213\244. \355\203\255\355\225\230\353\251\264 \352\261\264\353\204\210\353\234\201\353\213\210\353\213\244." };
+static const char* const lang_ko_f333[] = { "\352\267\270\352\262\203\354\235\200 \355\225\253\355\202\244 \353\262\204\355\212\274\354\236\205\353\213\210\353\213\244: \353\213\244\353\245\270 \352\262\203\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
+static const char* const lang_ko_f334[] = { "\352\262\214\354\236\204 \354\236\220\354\262\264 \354\240\200\354\236\245" };
+static const char* const lang_ko_f335[] = { "\355\225\253\355\202\244 \353\262\204\355\212\274\354\235\200 %s, Select, Start, L3 \353\230\220\353\212\224 R3\354\235\274 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f336[] = { "\354\235\264 \352\262\214\354\236\204" };
+static const char* const lang_ko_f337[] = { "\354\235\264 \352\262\214\354\236\204\354\235\200 \353\213\244\353\246\204" };
+static const char* const lang_ko_f338[] = { "\354\235\264 \352\262\214\354\236\204\354\227\220\353\212\224 \354\225\204\354\247\201 \354\227\205\354\240\201\354\235\264 \354\227\206\354\212\265\353\213\210\353\213\244" };
+static const char* const lang_ko_f339[] = { "\354\204\240\355\203\235\355\225\234 \354\205\260\354\235\264\353\215\224 \354\240\204\355\231\230" };
+static const char* const lang_ko_f340[] = { "\354\234\204 \355\231\224\353\251\264 \353\260\235\352\270\260" };
+static const char* const lang_ko_f341[] = { "\355\231\224\353\251\264 \355\203\255 \353\230\220\353\212\224 HOME \355\202\244" };
+static const char* const lang_ko_f342[] = { "Turbo A" };
+static const char* const lang_ko_f343[] = { "Turbo B" };
+static const char* const lang_ko_f344[] = { "\355\204\260\353\263\264 \354\206\215\353\217\204" };
+static const char* const lang_ko_f345[] = { "\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264 \354\240\204\355\231\230" };
+static const char* const lang_ko_f346[] = { "\354\235\264 \352\262\214\354\236\204\354\235\230 \354\225\214 \354\210\230 \354\227\206\353\212\224 \353\262\204\354\240\204" };
+static const char* const lang_ko_f347[] = { "\353\213\254\354\204\261\355\225\250" };
+static const char* const lang_ko_f348[] = { "\353\213\254\354\204\261 \353\202\264\354\227\255\354\235\204 \354\240\204\354\206\241\355\225\250" };
+static const char* const lang_ko_f349[] = { "\354\227\260\352\262\260\354\235\264 \353\217\214\354\225\204\354\230\244\353\251\264 \353\213\254\354\204\261 \353\202\264\354\227\255\354\235\204 \354\240\204\354\206\241\355\225\251\353\213\210\353\213\244" };
+static const char* const lang_ko_f350[] = { "\352\263\240\354\240\225 \355\225\264\354\240\234\353\220\250: \353\260\224\352\260\200 5\354\264\210 \355\233\204 \354\210\250\352\262\250\354\247\221\353\213\210\353\213\244." };
+static const char* const lang_ko_f351[] = { "\354\240\200\354\236\245 \354\225\210 \353\220\234 \354\247\204\355\226\211\354\235\200 \354\202\254\353\235\274\354\247\220" };
+static const char* const lang_ko_f352[] = { "\354\234\204" };
+static const char* const lang_ko_f353[] = { "\354\213\234\354\212\244\355\205\234\354\235\264 \352\262\260\354\240\225" };
+static const char* const lang_ko_f354[] = { "\353\262\204\354\240\204" };
+static const char* const lang_ko_f355[] = { "\353\263\274\353\245\250 %d%%" };
+static const char* const lang_ko_f356[] = { "\354\213\255\354\236\220\355\202\244 \354\225\204\353\236\230\352\260\200 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f357[] = { "\354\213\255\354\236\220\355\202\244 \354\231\274\354\252\275\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f358[] = { "\354\213\255\354\236\220\355\202\244 \354\230\244\353\245\270\354\252\275\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f359[] = { "\354\213\255\354\236\220\355\202\244 \354\234\204\352\260\200 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f360[] = { "\352\262\214\354\236\204 \354\244\221\354\227\220 \354\235\264 \353\251\224\353\211\264\353\245\274 \354\227\254\353\212\224 \353\260\251\353\262\225. HOME \355\202\244\353\247\214: \355\231\224\353\251\264\354\235\204 \353\247\214\354\240\270\353\217\204 \352\262\214\354\236\204\354\235\264 \354\235\274\354\213\234\354\240\225\354\247\200\353\220\230\354\247\200 \354\225\212\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f361[] = { "L \354\226\264\352\271\250 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f362[] = { "R \354\226\264\352\271\250 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f363[] = { "\354\225\204\353\236\230 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f364[] = { "\354\231\274\354\252\275 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f365[] = { "\354\230\244\353\245\270\354\252\275 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f366[] = { "\354\234\204 \353\262\204\355\212\274\354\235\264 \352\262\214\354\236\204\354\227\220 \354\243\274\353\212\224 \352\262\203." };
+static const char* const lang_ko_f367[] = { "\352\262\214\354\236\204\354\235\264 \353\206\223\354\235\264\353\212\224 \355\231\224\353\251\264." };
+static const char* const lang_ko_f368[] = { "\354\247\200\354\233\220\353\220\230\353\212\224 \352\262\214\354\236\204\353\247\214" };
+static const char* const lang_ko_f369[] = { "\353\221\220 \355\231\224\353\251\264\354\235\204 \353\224\224\354\212\244\355\224\214\353\240\210\354\235\264 \355\225\230\353\202\230\354\227\220 \353\263\264\354\235\274 \353\225\214: \353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264\354\235\264 \354\260\250\354\247\200\355\225\230\353\212\224 \355\201\254\352\270\260." };
+static const char* const lang_ko_f370[] = { "\353\224\224\354\212\244\355\224\214\353\240\210\354\235\264\352\260\200 \355\225\230\353\202\230\354\235\274 \353\225\214: \352\262\214\354\236\204\353\247\214(\353\221\220 \353\262\210\354\247\270 \355\231\224\353\251\264\354\234\274\353\241\234 \353\204\230\352\270\270 \354\210\230 \354\236\210\354\235\214), \353\230\220\353\212\224 \353\221\220 \355\231\224\353\251\264 \353\252\250\353\221\220." };
+static const char* const lang_ko_f371[] = { "\355\203\234\352\267\270 \355\217\254\355\225\250, \354\230\210: (USA)" };
+static const char* const lang_ko_f372[] = { "X \353\262\204\355\212\274 (\354\234\204)" };
+static const char* const lang_ko_f373[] = { "Y \353\262\204\355\212\274 (\354\231\274\354\252\275)" };
+static const char* const lang_ko_f374[] = { "\354\230\210" };
+static const char* const lang_ko_f375[] = { "\353\202\230\354\244\221\354\227\220 \354\204\244\354\240\225 > \354\213\234\354\212\244\355\205\234\354\227\220\354\204\234 \353\263\200\352\262\275\355\225\240 \354\210\230 \354\236\210\354\212\265\353\213\210\353\213\244." };
+static const char* const lang_ko_f376[] = { "\354\247\204\355\226\211 \354\234\204\354\271\230\352\260\200 \354\240\200\354\236\245\353\220\250" };
+static const char* const lang_ko_f377[] = { "\352\270\260\352\263\204 \353\262\210\354\227\255" };
+static const char* const lang_ko_f378[] = { "\352\272\274\354\247\220" };
+static const char* const lang_ko_f379[] = { "\354\240\220" };
+static const char* const lang_ko_f380[] = { "\354\240\220" };
+static const char* const lang_ko_f381[] = { "\354\231\274\354\252\275 \354\212\244\355\213\261\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
+static const char* const lang_ko_f382[] = { "\354\230\244\353\245\270\354\252\275 \354\212\244\355\213\261\354\235\204 \353\210\204\353\245\264\354\204\270\354\232\224" };
+static const char* const lang_ko_f383[] = { "\354\231\274\354\252\275 \354\212\244\355\213\261\354\235\204 \354\231\274\354\252\275\354\234\274\353\241\234 \353\257\270\354\204\270\354\232\224" };
+static const char* const lang_ko_f384[] = { "\354\231\274\354\252\275 \354\212\244\355\213\261\354\235\204 \354\234\204\353\241\234 \353\257\270\354\204\270\354\232\224" };
+static const char* const lang_ko_f385[] = { "\354\225\204\353\236\230 \353\262\204\355\212\274" };
+static const char* const lang_ko_f386[] = { "SNES DS \353\251\224\353\211\264\353\245\274 \354\227\254\353\212\224 \353\262\204\355\212\274 (Home, Menu \353\230\220\353\212\224 Function)" };
+static const char* const lang_ko_f387[] = { "\354\231\274\354\252\275 \353\262\204\355\212\274" };
+static const char* const lang_ko_f388[] = { "\354\231\274\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
+static const char* const lang_ko_f389[] = { "\354\230\244\353\245\270\354\252\275 \353\262\204\355\212\274" };
+static const char* const lang_ko_f390[] = { "\354\230\244\353\245\270\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
+static const char* const lang_ko_f391[] = { "\353\221\220 \353\262\210\354\247\270 \354\231\274\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
+static const char* const lang_ko_f392[] = { "\353\221\220 \353\262\210\354\247\270 \354\230\244\353\245\270\354\252\275 \354\226\264\352\271\250 \353\262\204\355\212\274" };
+static const char* const lang_ko_f393[] = { "\354\234\204 \353\262\204\355\212\274" };
 static const I18nEntry lang_ko_entries[] = {
 	{ " ms", lang_ko_f0, 1 },
 	{ " s", lang_ko_f1, 1 },
@@ -4500,227 +4522,229 @@ static const I18nEntry lang_ko_entries[] = {
 	{ "Loading the achievements...", lang_ko_f168, 1 },
 	{ "Look", lang_ko_f169, 1 },
 	{ "Made from", lang_ko_f170, 1 },
-	{ "Map buttons", lang_ko_f171, 1 },
-	{ "Map refresh", lang_ko_f172, 1 },
-	{ "Map size", lang_ko_f173, 1 },
-	{ "Mar", lang_ko_f174, 1 },
-	{ "Match aspect ratios", lang_ko_f175, 1 },
-	{ "Match display rate", lang_ko_f176, 1 },
-	{ "Match sizes and shapes", lang_ko_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_ko_f178, 1 },
-	{ "Maximum", lang_ko_f179, 1 },
-	{ "May", lang_ko_f180, 1 },
-	{ "Medium", lang_ko_f181, 1 },
-	{ "Medium, 15 a second", lang_ko_f182, 1 },
-	{ "Menu", lang_ko_f183, 1 },
-	{ "Menu opens with", lang_ko_f184, 1 },
-	{ "Move", lang_ko_f185, 1 },
-	{ "Move and change", lang_ko_f186, 1 },
-	{ "Mute fast forward", lang_ko_f187, 1 },
-	{ "Names", lang_ko_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_ko_f189, 1 },
-	{ "No game has settings of its own.", lang_ko_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_ko_f191, 1 },
-	{ "None", lang_ko_f192, 1 },
-	{ "None yet", lang_ko_f193, 1 },
-	{ "Not for this game", lang_ko_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_ko_f195, 1 },
-	{ "Nothing", lang_ko_f196, 1 },
-	{ "Nothing mapped", lang_ko_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_ko_f198, 1 },
-	{ "Nov", lang_ko_f199, 1 },
-	{ "Oct", lang_ko_f200, 1 },
-	{ "Off", lang_ko_f201, 1 },
-	{ "Off while a patch is on", lang_ko_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_ko_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_ko_f204, 1 },
-	{ "Offline", lang_ko_f205, 1 },
-	{ "On", lang_ko_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_ko_f207, 1 },
-	{ "One display", lang_ko_f208, 1 },
-	{ "One screen", lang_ko_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_ko_f210, 1 },
-	{ "Open", lang_ko_f211, 1 },
-	{ "Open quick menu", lang_ko_f212, 1 },
-	{ "PM", lang_ko_f213, 1 },
-	{ "Page", lang_ko_f214, 1 },
-	{ "Pattern strength", lang_ko_f215, 1 },
-	{ "Paused", lang_ko_f216, 1 },
-	{ "Performance", lang_ko_f217, 1 },
-	{ "Picture size", lang_ko_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_ko_f219, 1 },
-	{ "Pin", lang_ko_f220, 1 },
-	{ "Pinned", lang_ko_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_ko_f222, 1 },
-	{ "Plain", lang_ko_f223, 1 },
-	{ "Play", lang_ko_f224, 1 },
-	{ "Playing without achievements this time", lang_ko_f225, 1 },
-	{ "Press %s", lang_ko_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_ko_f227, 1 },
-	{ "Press a button", lang_ko_f228, 1 },
-	{ "Press once to start, again to stop", lang_ko_f229, 1 },
-	{ "Purple", lang_ko_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_ko_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_ko_f232, 1 },
-	{ "Quick bar hint", lang_ko_f233, 1 },
-	{ "Quick load state", lang_ko_f234, 1 },
-	{ "Quick save state", lang_ko_f235, 1 },
-	{ "Quit", lang_ko_f236, 1 },
-	{ "Quit game", lang_ko_f237, 1 },
-	{ "Quit?", lang_ko_f238, 1 },
-	{ "R button", lang_ko_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_ko_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_ko_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_ko_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_ko_f243, 1 },
-	{ "Recently played", lang_ko_f244, 1 },
-	{ "Reset", lang_ko_f245, 1 },
-	{ "Reset hotkeys", lang_ko_f246, 1 },
-	{ "Reset settings", lang_ko_f247, 1 },
-	{ "Restart", lang_ko_f248, 1 },
-	{ "Restart?", lang_ko_f249, 1 },
-	{ "Resume", lang_ko_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_ko_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_ko_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_ko_f253, 1 },
-	{ "RetroAchievements is off", lang_ko_f254, 1 },
-	{ "Rewind", lang_ko_f255, 1 },
-	{ "Rewind (hold)", lang_ko_f256, 1 },
-	{ "Rewind and speed signs", lang_ko_f257, 1 },
-	{ "Rewind is off in the settings.", lang_ko_f258, 1 },
-	{ "Rewind length", lang_ko_f259, 1 },
-	{ "Rewind on/off", lang_ko_f260, 1 },
-	{ "Rewinding...", lang_ko_f261, 1 },
-	{ "Right", lang_ko_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_ko_f263, 1 },
-	{ "Same as all games", lang_ko_f264, 1 },
-	{ "Save", lang_ko_f265, 1 },
-	{ "Save failed", lang_ko_f266, 1 },
-	{ "Save failed.", lang_ko_f267, 1 },
-	{ "Save on quit", lang_ko_f268, 1 },
-	{ "Score: %s", lang_ko_f269, 1 },
-	{ "Screen placement", lang_ko_f270, 1 },
-	{ "Screen shapes", lang_ko_f271, 1 },
-	{ "Screens", lang_ko_f272, 1 },
-	{ "Screenshot failed", lang_ko_f273, 1 },
-	{ "Screenshot saved", lang_ko_f274, 1 },
-	{ "Scroll", lang_ko_f275, 1 },
-	{ "Second screen", lang_ko_f276, 1 },
-	{ "Second screen size", lang_ko_f277, 1 },
-	{ "Select", lang_ko_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_ko_f279, 1 },
-	{ "Sep", lang_ko_f280, 1 },
-	{ "Set", lang_ko_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_ko_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_ko_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_ko_f284, 1 },
-	{ "Settings", lang_ko_f285, 1 },
-	{ "Settings are back to their defaults.", lang_ko_f286, 1 },
-	{ "Shader", lang_ko_f287, 1 },
-	{ "Sharp", lang_ko_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_ko_f289, 1 },
-	{ "Show FPS", lang_ko_f290, 1 },
-	{ "Show ROM path", lang_ko_f291, 1 },
-	{ "Side by side", lang_ko_f292, 1 },
-	{ "Sign-in failed", lang_ko_f293, 1 },
-	{ "Size %d", lang_ko_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_ko_f295, 1 },
-	{ "Slot %d", lang_ko_f296, 1 },
-	{ "Slot %d loaded", lang_ko_f297, 1 },
-	{ "Slot %d: Empty", lang_ko_f298, 1 },
-	{ "Slow, 10 a second", lang_ko_f299, 1 },
-	{ "Small", lang_ko_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_ko_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_ko_f302, 1 },
-	{ "Sort", lang_ko_f303, 1 },
-	{ "Sound delay", lang_ko_f304, 1 },
-	{ "Speed", lang_ko_f305, 1 },
-	{ "Speed and sound", lang_ko_f306, 1 },
-	{ "Square pixels", lang_ko_f307, 1 },
-	{ "Stacked", lang_ko_f308, 1 },
-	{ "Start", lang_ko_f309, 1 },
-	{ "Start from BananaOS's list", lang_ko_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_ko_f311, 1 },
-	{ "State loaded.", lang_ko_f312, 1 },
-	{ "State saved to slot %d", lang_ko_f313, 1 },
-	{ "State saved.", lang_ko_f314, 1 },
-	{ "Stretch", lang_ko_f315, 1 },
-	{ "Swap screens", lang_ko_f316, 1 },
-	{ "Swipe up for quick menu", lang_ko_f317, 1 },
-	{ "System", lang_ko_f318, 1 },
-	{ "System: %s", lang_ko_f319, 1 },
-	{ "Tabs", lang_ko_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_ko_f321, 1 },
-	{ "Take", lang_ko_f322, 1 },
-	{ "Take screenshot", lang_ko_f323, 1 },
-	{ "Tap again", lang_ko_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_ko_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_ko_f326, 1 },
-	{ "Tap to set none", lang_ko_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_ko_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_ko_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_ko_f330, 1 },
-	{ "That's the hotkey button: press another", lang_ko_f331, 1 },
-	{ "The game's own save", lang_ko_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_ko_f333, 1 },
-	{ "This game", lang_ko_f334, 1 },
-	{ "This game differs", lang_ko_f335, 1 },
-	{ "This game has no achievements yet", lang_ko_f336, 1 },
-	{ "Toggle selected shader", lang_ko_f337, 1 },
-	{ "Top brightness", lang_ko_f338, 1 },
-	{ "Touch or HOME", lang_ko_f339, 1 },
-	{ "Turbo A", lang_ko_f340, 1 },
-	{ "Turbo B", lang_ko_f341, 1 },
-	{ "Turbo speed", lang_ko_f342, 1 },
-	{ "Turn second screen", lang_ko_f343, 1 },
-	{ "Unknown version of this game", lang_ko_f344, 1 },
-	{ "Unlocked", lang_ko_f345, 1 },
-	{ "Unlocks sent", lang_ko_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_ko_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_ko_f348, 1 },
-	{ "Unsaved progress is lost", lang_ko_f349, 1 },
-	{ "Up", lang_ko_f350, 1 },
-	{ "Up to the system", lang_ko_f351, 1 },
-	{ "Version", lang_ko_f352, 1 },
-	{ "Volume %d%%", lang_ko_f353, 1 },
-	{ "What D-pad down gives the game.", lang_ko_f354, 1 },
-	{ "What D-pad left gives the game.", lang_ko_f355, 1 },
-	{ "What D-pad right gives the game.", lang_ko_f356, 1 },
-	{ "What D-pad up gives the game.", lang_ko_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_ko_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_ko_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_ko_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_ko_f361, 1 },
-	{ "What the left face button gives the game.", lang_ko_f362, 1 },
-	{ "What the right face button gives the game.", lang_ko_f363, 1 },
-	{ "What the top face button gives the game.", lang_ko_f364, 1 },
-	{ "Which screen the game is on.", lang_ko_f365, 1 },
-	{ "With a second screen", lang_ko_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_ko_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_ko_f368, 1 },
-	{ "With tags, like (USA)", lang_ko_f369, 1 },
-	{ "X button (top)", lang_ko_f370, 1 },
-	{ "Y button (left)", lang_ko_f371, 1 },
-	{ "Yes", lang_ko_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_ko_f373, 1 },
-	{ "Your place is saved", lang_ko_f374, 1 },
-	{ "machine translated", lang_ko_f375, 1 },
-	{ "off", lang_ko_f376, 1 },
-	{ "point", lang_ko_f377, 1 },
-	{ "points", lang_ko_f378, 1 },
-	{ "press the left stick in", lang_ko_f379, 1 },
-	{ "press the right stick in", lang_ko_f380, 1 },
-	{ "push the left stick left", lang_ko_f381, 1 },
-	{ "push the left stick up", lang_ko_f382, 1 },
-	{ "the bottom face button", lang_ko_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_ko_f384, 1 },
-	{ "the left face button", lang_ko_f385, 1 },
-	{ "the left shoulder button", lang_ko_f386, 1 },
-	{ "the right face button", lang_ko_f387, 1 },
-	{ "the right shoulder button", lang_ko_f388, 1 },
-	{ "the second left shoulder button", lang_ko_f389, 1 },
-	{ "the second right shoulder button", lang_ko_f390, 1 },
-	{ "the top face button", lang_ko_f391, 1 },
+	{ "Map", lang_ko_f171, 1 },
+	{ "Map buttons", lang_ko_f172, 1 },
+	{ "Map refresh", lang_ko_f173, 1 },
+	{ "Map size", lang_ko_f174, 1 },
+	{ "Mar", lang_ko_f175, 1 },
+	{ "Match aspect ratios", lang_ko_f176, 1 },
+	{ "Match display rate", lang_ko_f177, 1 },
+	{ "Match sizes and shapes", lang_ko_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_ko_f179, 1 },
+	{ "Maximum", lang_ko_f180, 1 },
+	{ "May", lang_ko_f181, 1 },
+	{ "Medium", lang_ko_f182, 1 },
+	{ "Medium, 15 a second", lang_ko_f183, 1 },
+	{ "Menu", lang_ko_f184, 1 },
+	{ "Menu opens with", lang_ko_f185, 1 },
+	{ "Move", lang_ko_f186, 1 },
+	{ "Move and change", lang_ko_f187, 1 },
+	{ "Mute fast forward", lang_ko_f188, 1 },
+	{ "Names", lang_ko_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_ko_f190, 1 },
+	{ "No game has settings of its own.", lang_ko_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_ko_f192, 1 },
+	{ "None", lang_ko_f193, 1 },
+	{ "None yet", lang_ko_f194, 1 },
+	{ "Not for this game", lang_ko_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_ko_f196, 1 },
+	{ "Nothing", lang_ko_f197, 1 },
+	{ "Nothing mapped", lang_ko_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_ko_f199, 1 },
+	{ "Nov", lang_ko_f200, 1 },
+	{ "Oct", lang_ko_f201, 1 },
+	{ "Off", lang_ko_f202, 1 },
+	{ "Off while a patch is on", lang_ko_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_ko_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_ko_f205, 1 },
+	{ "Offline", lang_ko_f206, 1 },
+	{ "On", lang_ko_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_ko_f208, 1 },
+	{ "One display", lang_ko_f209, 1 },
+	{ "One screen", lang_ko_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_ko_f211, 1 },
+	{ "Open", lang_ko_f212, 1 },
+	{ "Open quick menu", lang_ko_f213, 1 },
+	{ "PM", lang_ko_f214, 1 },
+	{ "Page", lang_ko_f215, 1 },
+	{ "Pattern strength", lang_ko_f216, 1 },
+	{ "Paused", lang_ko_f217, 1 },
+	{ "Performance", lang_ko_f218, 1 },
+	{ "Picture size", lang_ko_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_ko_f220, 1 },
+	{ "Pin", lang_ko_f221, 1 },
+	{ "Pinned", lang_ko_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_ko_f223, 1 },
+	{ "Plain", lang_ko_f224, 1 },
+	{ "Play", lang_ko_f225, 1 },
+	{ "Playing without achievements this time", lang_ko_f226, 1 },
+	{ "Press %s", lang_ko_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_ko_f228, 1 },
+	{ "Press a button", lang_ko_f229, 1 },
+	{ "Press once to start, again to stop", lang_ko_f230, 1 },
+	{ "Purple", lang_ko_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_ko_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_ko_f233, 1 },
+	{ "Quick bar hint", lang_ko_f234, 1 },
+	{ "Quick load state", lang_ko_f235, 1 },
+	{ "Quick save state", lang_ko_f236, 1 },
+	{ "Quit", lang_ko_f237, 1 },
+	{ "Quit game", lang_ko_f238, 1 },
+	{ "Quit?", lang_ko_f239, 1 },
+	{ "R button", lang_ko_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_ko_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_ko_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_ko_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_ko_f244, 1 },
+	{ "Recently played", lang_ko_f245, 1 },
+	{ "Reset", lang_ko_f246, 1 },
+	{ "Reset hotkeys", lang_ko_f247, 1 },
+	{ "Reset settings", lang_ko_f248, 1 },
+	{ "Restart", lang_ko_f249, 1 },
+	{ "Restart?", lang_ko_f250, 1 },
+	{ "Resume", lang_ko_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_ko_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_ko_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_ko_f254, 1 },
+	{ "RetroAchievements is off", lang_ko_f255, 1 },
+	{ "Rewind", lang_ko_f256, 1 },
+	{ "Rewind (hold)", lang_ko_f257, 1 },
+	{ "Rewind and speed signs", lang_ko_f258, 1 },
+	{ "Rewind is off in the settings.", lang_ko_f259, 1 },
+	{ "Rewind length", lang_ko_f260, 1 },
+	{ "Rewind on/off", lang_ko_f261, 1 },
+	{ "Rewinding...", lang_ko_f262, 1 },
+	{ "Right", lang_ko_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_ko_f264, 1 },
+	{ "Same as all games", lang_ko_f265, 1 },
+	{ "Save", lang_ko_f266, 1 },
+	{ "Save failed", lang_ko_f267, 1 },
+	{ "Save failed.", lang_ko_f268, 1 },
+	{ "Save on quit", lang_ko_f269, 1 },
+	{ "Score: %s", lang_ko_f270, 1 },
+	{ "Screen placement", lang_ko_f271, 1 },
+	{ "Screen shapes", lang_ko_f272, 1 },
+	{ "Screens", lang_ko_f273, 1 },
+	{ "Screenshot failed", lang_ko_f274, 1 },
+	{ "Screenshot saved", lang_ko_f275, 1 },
+	{ "Scroll", lang_ko_f276, 1 },
+	{ "Second screen", lang_ko_f277, 1 },
+	{ "Second screen size", lang_ko_f278, 1 },
+	{ "Select", lang_ko_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_ko_f280, 1 },
+	{ "Sep", lang_ko_f281, 1 },
+	{ "Set", lang_ko_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_ko_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_ko_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_ko_f285, 1 },
+	{ "Settings", lang_ko_f286, 1 },
+	{ "Settings are back to their defaults.", lang_ko_f287, 1 },
+	{ "Shader", lang_ko_f288, 1 },
+	{ "Sharp", lang_ko_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_ko_f290, 1 },
+	{ "Show FPS", lang_ko_f291, 1 },
+	{ "Show ROM path", lang_ko_f292, 1 },
+	{ "Side by side", lang_ko_f293, 1 },
+	{ "Sign-in failed", lang_ko_f294, 1 },
+	{ "Size %d", lang_ko_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_ko_f296, 1 },
+	{ "Slot %d", lang_ko_f297, 1 },
+	{ "Slot %d loaded", lang_ko_f298, 1 },
+	{ "Slot %d: Empty", lang_ko_f299, 1 },
+	{ "Slow, 10 a second", lang_ko_f300, 1 },
+	{ "Small", lang_ko_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_ko_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_ko_f303, 1 },
+	{ "Sort", lang_ko_f304, 1 },
+	{ "Sound delay", lang_ko_f305, 1 },
+	{ "Speed", lang_ko_f306, 1 },
+	{ "Speed and sound", lang_ko_f307, 1 },
+	{ "Square pixels", lang_ko_f308, 1 },
+	{ "Stacked", lang_ko_f309, 1 },
+	{ "Start", lang_ko_f310, 1 },
+	{ "Start from BananaOS's list", lang_ko_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_ko_f312, 1 },
+	{ "State loaded.", lang_ko_f313, 1 },
+	{ "State saved to slot %d", lang_ko_f314, 1 },
+	{ "State saved.", lang_ko_f315, 1 },
+	{ "Status", lang_ko_f316, 1 },
+	{ "Stretch", lang_ko_f317, 1 },
+	{ "Swap screens", lang_ko_f318, 1 },
+	{ "Swipe up for quick menu", lang_ko_f319, 1 },
+	{ "System", lang_ko_f320, 1 },
+	{ "System: %s", lang_ko_f321, 1 },
+	{ "Tabs", lang_ko_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_ko_f323, 1 },
+	{ "Take", lang_ko_f324, 1 },
+	{ "Take screenshot", lang_ko_f325, 1 },
+	{ "Tap again", lang_ko_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_ko_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_ko_f328, 1 },
+	{ "Tap to set none", lang_ko_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_ko_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_ko_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_ko_f332, 1 },
+	{ "That's the hotkey button: press another", lang_ko_f333, 1 },
+	{ "The game's own save", lang_ko_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_ko_f335, 1 },
+	{ "This game", lang_ko_f336, 1 },
+	{ "This game differs", lang_ko_f337, 1 },
+	{ "This game has no achievements yet", lang_ko_f338, 1 },
+	{ "Toggle selected shader", lang_ko_f339, 1 },
+	{ "Top brightness", lang_ko_f340, 1 },
+	{ "Touch or HOME", lang_ko_f341, 1 },
+	{ "Turbo A", lang_ko_f342, 1 },
+	{ "Turbo B", lang_ko_f343, 1 },
+	{ "Turbo speed", lang_ko_f344, 1 },
+	{ "Turn second screen", lang_ko_f345, 1 },
+	{ "Unknown version of this game", lang_ko_f346, 1 },
+	{ "Unlocked", lang_ko_f347, 1 },
+	{ "Unlocks sent", lang_ko_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_ko_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_ko_f350, 1 },
+	{ "Unsaved progress is lost", lang_ko_f351, 1 },
+	{ "Up", lang_ko_f352, 1 },
+	{ "Up to the system", lang_ko_f353, 1 },
+	{ "Version", lang_ko_f354, 1 },
+	{ "Volume %d%%", lang_ko_f355, 1 },
+	{ "What D-pad down gives the game.", lang_ko_f356, 1 },
+	{ "What D-pad left gives the game.", lang_ko_f357, 1 },
+	{ "What D-pad right gives the game.", lang_ko_f358, 1 },
+	{ "What D-pad up gives the game.", lang_ko_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_ko_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_ko_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_ko_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_ko_f363, 1 },
+	{ "What the left face button gives the game.", lang_ko_f364, 1 },
+	{ "What the right face button gives the game.", lang_ko_f365, 1 },
+	{ "What the top face button gives the game.", lang_ko_f366, 1 },
+	{ "Which screen the game is on.", lang_ko_f367, 1 },
+	{ "With a second screen", lang_ko_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_ko_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_ko_f370, 1 },
+	{ "With tags, like (USA)", lang_ko_f371, 1 },
+	{ "X button (top)", lang_ko_f372, 1 },
+	{ "Y button (left)", lang_ko_f373, 1 },
+	{ "Yes", lang_ko_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_ko_f375, 1 },
+	{ "Your place is saved", lang_ko_f376, 1 },
+	{ "machine translated", lang_ko_f377, 1 },
+	{ "off", lang_ko_f378, 1 },
+	{ "point", lang_ko_f379, 1 },
+	{ "points", lang_ko_f380, 1 },
+	{ "press the left stick in", lang_ko_f381, 1 },
+	{ "press the right stick in", lang_ko_f382, 1 },
+	{ "push the left stick left", lang_ko_f383, 1 },
+	{ "push the left stick up", lang_ko_f384, 1 },
+	{ "the bottom face button", lang_ko_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_ko_f386, 1 },
+	{ "the left face button", lang_ko_f387, 1 },
+	{ "the left shoulder button", lang_ko_f388, 1 },
+	{ "the right face button", lang_ko_f389, 1 },
+	{ "the right shoulder button", lang_ko_f390, 1 },
+	{ "the second left shoulder button", lang_ko_f391, 1 },
+	{ "the second right shoulder button", lang_ko_f392, 1 },
+	{ "the top face button", lang_ko_f393, 1 },
 };
 
 static const char* const lang_pt_f0[] = { " ms" };
@@ -4894,227 +4918,229 @@ static const char* const lang_pt_f167[] = { "Carregando jogos..." };
 static const char* const lang_pt_f168[] = { "Carregando as conquistas..." };
 static const char* const lang_pt_f169[] = { "Apar\303\252ncia" };
 static const char* const lang_pt_f170[] = { "Feito a partir de" };
-static const char* const lang_pt_f171[] = { "Mapear bot\303\265es" };
-static const char* const lang_pt_f172[] = { "Atualiza\303\247\303\243o do mapa" };
-static const char* const lang_pt_f173[] = { "Escala da segunda tela" };
-static const char* const lang_pt_f174[] = { "mar" };
-static const char* const lang_pt_f175[] = { "Igualar propor\303\247\303\265es" };
-static const char* const lang_pt_f176[] = { "Igualar taxa de atualiza\303\247\303\243o" };
-static const char* const lang_pt_f177[] = { "Igualar tamanhos e formatos" };
-static const char* const lang_pt_f178[] = { "M\303\241x.: velocidade total, um dispositivo mais quente e bateria mais curta." };
-static const char* const lang_pt_f179[] = { "Definir no m\303\241ximo" };
-static const char* const lang_pt_f180[] = { "mai" };
-static const char* const lang_pt_f181[] = { "M\303\251dio" };
-static const char* const lang_pt_f182[] = { "M\303\251dia (15 por segundo)" };
-static const char* const lang_pt_f183[] = { "Menu" };
-static const char* const lang_pt_f184[] = { "Menu de pausa no jogo" };
-static const char* const lang_pt_f185[] = { "Mover" };
-static const char* const lang_pt_f186[] = { "Mover e mudar" };
-static const char* const lang_pt_f187[] = { "Silenciar ao avan\303\247ar r\303\241pido" };
-static const char* const lang_pt_f188[] = { "Nomes" };
-static const char* const lang_pt_f189[] = { "Nenhuma conquista para esta ROM (MD5 %s)" };
-static const char* const lang_pt_f190[] = { "Nenhum jogo tem configura\303\247\303\265es pr\303\263prias." };
-static const char* const lang_pt_f191[] = { "Sem som enquanto o jogo avan\303\247a r\303\241pido." };
-static const char* const lang_pt_f192[] = { "Nenhum" };
-static const char* const lang_pt_f193[] = { "Nenhum ainda" };
-static const char* const lang_pt_f194[] = { "N\303\243o neste jogo" };
-static const char* const lang_pt_f195[] = { "Ainda n\303\243o jogado: depois a imagem aparece aqui." };
-static const char* const lang_pt_f196[] = { "Nada" };
-static const char* const lang_pt_f197[] = { "Nada mapeado" };
-static const char* const lang_pt_f198[] = { "Nada salvo no slot %d ainda" };
-static const char* const lang_pt_f199[] = { "nov" };
-static const char* const lang_pt_f200[] = { "out" };
-static const char* const lang_pt_f201[] = { "N\303\243o" };
-static const char* const lang_pt_f202[] = { "Desativado enquanto um patch est\303\241 ativado" };
-static const char* const lang_pt_f203[] = { "N\303\243o. Reinicie o BananaOS (Configura\303\247\303\265es > Sistema) para que o menu dele use isto." };
-static const char* const lang_pt_f204[] = { "N\303\243o: o anal\303\263gico esquerdo n\303\243o faz nada nos jogos." };
-static const char* const lang_pt_f205[] = { "Offline" };
-static const char* const lang_pt_f206[] = { "Sim" };
-static const char* const lang_pt_f207[] = { "Sim. Reinicie o BananaOS (Configura\303\247\303\265es > Sistema) para que o menu dele use isto." };
-static const char* const lang_pt_f208[] = { "Uma tela" };
+static const char* const lang_pt_f171[] = { "Mapa" };
+static const char* const lang_pt_f172[] = { "Mapear bot\303\265es" };
+static const char* const lang_pt_f173[] = { "Atualiza\303\247\303\243o do mapa" };
+static const char* const lang_pt_f174[] = { "Escala da segunda tela" };
+static const char* const lang_pt_f175[] = { "mar" };
+static const char* const lang_pt_f176[] = { "Igualar propor\303\247\303\265es" };
+static const char* const lang_pt_f177[] = { "Igualar taxa de atualiza\303\247\303\243o" };
+static const char* const lang_pt_f178[] = { "Igualar tamanhos e formatos" };
+static const char* const lang_pt_f179[] = { "M\303\241x.: velocidade total, um dispositivo mais quente e bateria mais curta." };
+static const char* const lang_pt_f180[] = { "Definir no m\303\241ximo" };
+static const char* const lang_pt_f181[] = { "mai" };
+static const char* const lang_pt_f182[] = { "M\303\251dio" };
+static const char* const lang_pt_f183[] = { "M\303\251dia (15 por segundo)" };
+static const char* const lang_pt_f184[] = { "Menu" };
+static const char* const lang_pt_f185[] = { "Menu de pausa no jogo" };
+static const char* const lang_pt_f186[] = { "Mover" };
+static const char* const lang_pt_f187[] = { "Mover e mudar" };
+static const char* const lang_pt_f188[] = { "Silenciar ao avan\303\247ar r\303\241pido" };
+static const char* const lang_pt_f189[] = { "Nomes" };
+static const char* const lang_pt_f190[] = { "Nenhuma conquista para esta ROM (MD5 %s)" };
+static const char* const lang_pt_f191[] = { "Nenhum jogo tem configura\303\247\303\265es pr\303\263prias." };
+static const char* const lang_pt_f192[] = { "Sem som enquanto o jogo avan\303\247a r\303\241pido." };
+static const char* const lang_pt_f193[] = { "Nenhum" };
+static const char* const lang_pt_f194[] = { "Nenhum ainda" };
+static const char* const lang_pt_f195[] = { "N\303\243o neste jogo" };
+static const char* const lang_pt_f196[] = { "Ainda n\303\243o jogado: depois a imagem aparece aqui." };
+static const char* const lang_pt_f197[] = { "Nada" };
+static const char* const lang_pt_f198[] = { "Nada mapeado" };
+static const char* const lang_pt_f199[] = { "Nada salvo no slot %d ainda" };
+static const char* const lang_pt_f200[] = { "nov" };
+static const char* const lang_pt_f201[] = { "out" };
+static const char* const lang_pt_f202[] = { "N\303\243o" };
+static const char* const lang_pt_f203[] = { "Desativado enquanto um patch est\303\241 ativado" };
+static const char* const lang_pt_f204[] = { "N\303\243o. Reinicie o BananaOS (Configura\303\247\303\265es > Sistema) para que o menu dele use isto." };
+static const char* const lang_pt_f205[] = { "N\303\243o: o anal\303\263gico esquerdo n\303\243o faz nada nos jogos." };
+static const char* const lang_pt_f206[] = { "Offline" };
+static const char* const lang_pt_f207[] = { "Sim" };
+static const char* const lang_pt_f208[] = { "Sim. Reinicie o BananaOS (Configura\303\247\303\265es > Sistema) para que o menu dele use isto." };
 static const char* const lang_pt_f209[] = { "Uma tela" };
-static const char* const lang_pt_f210[] = { "S\303\263 quando suas duas telas t\303\252m formatos diferentes. Experimental." };
-static const char* const lang_pt_f211[] = { "Abrir" };
-static const char* const lang_pt_f212[] = { "Abrir o menu r\303\241pido" };
-static const char* const lang_pt_f213[] = { "PM" };
-static const char* const lang_pt_f214[] = { "P\303\241gina" };
-static const char* const lang_pt_f215[] = { "Intensidade do padr\303\243o" };
-static const char* const lang_pt_f216[] = { "Pausado" };
-static const char* const lang_pt_f217[] = { "Desempenho" };
-static const char* const lang_pt_f218[] = { "Escala da tela do jogo" };
-static const char* const lang_pt_f219[] = { "Imagens no meio das telas, ou juntas." };
-static const char* const lang_pt_f220[] = { "Fixar" };
-static const char* const lang_pt_f221[] = { "Fixo" };
-static const char* const lang_pt_f222[] = { "Fixada: a barra fica vis\303\255vel." };
-static const char* const lang_pt_f223[] = { "Simples" };
-static const char* const lang_pt_f224[] = { "Jogar" };
-static const char* const lang_pt_f225[] = { "Jogando sem conquistas desta vez" };
-static const char* const lang_pt_f226[] = { "Pressione %s" };
-static const char* const lang_pt_f227[] = { "Pressione Voltar para terminar, mantendo as teclas definidas at\303\251 agora" };
-static const char* const lang_pt_f228[] = { "Pressione um bot\303\243o" };
-static const char* const lang_pt_f229[] = { "Pressione uma vez para come\303\247ar, de novo para parar" };
-static const char* const lang_pt_f230[] = { "Roxo" };
-static const char* const lang_pt_f231[] = { "Empurre o anal\303\263gico: bot\303\265es n\303\243o valem para este." };
-static const char* const lang_pt_f232[] = { "Mova o anal\303\263gico: teclas n\303\243o valem para este." };
-static const char* const lang_pt_f233[] = { "Dica da barra r\303\241pida" };
-static const char* const lang_pt_f234[] = { "Carregamento r\303\241pido de estado" };
-static const char* const lang_pt_f235[] = { "Salvamento r\303\241pido de estado" };
-static const char* const lang_pt_f236[] = { "Sair" };
-static const char* const lang_pt_f237[] = { "Sair do jogo" };
-static const char* const lang_pt_f238[] = { "Sair?" };
-static const char* const lang_pt_f239[] = { "Bot\303\243o R" };
-static const char* const lang_pt_f240[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
-static const char* const lang_pt_f241[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
-static const char* const lang_pt_f242[] = { "Aumente se o som estiver estalando." };
-static const char* const lang_pt_f243[] = { "Posi\303\247\303\243o %u de %u \302\267 sua pontua\303\247\303\243o %s \302\267 melhor %s" };
-static const char* const lang_pt_f244[] = { "Jogados recentemente" };
-static const char* const lang_pt_f245[] = { "Redefinir" };
-static const char* const lang_pt_f246[] = { "Restaurar atalhos" };
-static const char* const lang_pt_f247[] = { "Restaurar ajustes" };
-static const char* const lang_pt_f248[] = { "Reiniciar" };
-static const char* const lang_pt_f249[] = { "Reiniciar?" };
-static const char* const lang_pt_f250[] = { "Continuar" };
-static const char* const lang_pt_f251[] = { "Retomado. Toque ou HOME para o menu" };
-static const char* const lang_pt_f252[] = { "O RetroAchievements n\303\243o conseguiu iniciar" };
-static const char* const lang_pt_f253[] = { "O RetroAchievements n\303\243o permite jogos com patch" };
-static const char* const lang_pt_f254[] = { "O RetroAchievements est\303\241 desativado" };
-static const char* const lang_pt_f255[] = { "Retroceder" };
-static const char* const lang_pt_f256[] = { "Retroceder (segurar)" };
-static const char* const lang_pt_f257[] = { "Indicadores na tela de retrocesso/avan\303\247o r\303\241pido" };
-static const char* const lang_pt_f258[] = { "Retroceder est\303\241 desativado nas configura\303\247\303\265es." };
-static const char* const lang_pt_f259[] = { "Dura\303\247\303\243o do retrocesso" };
-static const char* const lang_pt_f260[] = { "Retroceder sim/n\303\243o" };
-static const char* const lang_pt_f261[] = { "Retrocedendo..." };
-static const char* const lang_pt_f262[] = { "Direita" };
-static const char* const lang_pt_f263[] = { "Roda na taxa da tela: sem pequenos engasgos regulares." };
-static const char* const lang_pt_f264[] = { "Igual a todos" };
-static const char* const lang_pt_f265[] = { "Salvar" };
-static const char* const lang_pt_f266[] = { "Falha ao salvar" };
-static const char* const lang_pt_f267[] = { "Falha ao salvar." };
-static const char* const lang_pt_f268[] = { "Salvar ao sair" };
-static const char* const lang_pt_f269[] = { "Pontua\303\247\303\243o: %s" };
-static const char* const lang_pt_f270[] = { "Posicionamento das telas" };
-static const char* const lang_pt_f271[] = { "Formatos das telas" };
-static const char* const lang_pt_f272[] = { "Telas" };
-static const char* const lang_pt_f273[] = { "Falha na captura de tela" };
-static const char* const lang_pt_f274[] = { "Captura de tela salva" };
-static const char* const lang_pt_f275[] = { "Rolar" };
-static const char* const lang_pt_f276[] = { "Segunda tela" };
-static const char* const lang_pt_f277[] = { "Tamanho da segunda tela" };
-static const char* const lang_pt_f278[] = { "Select" };
-static const char* const lang_pt_f279[] = { "Select ou Start ainda chegam ao jogo quando tocados sozinhos, e L3 ainda abre o menu r\303\241pido" };
-static const char* const lang_pt_f280[] = { "set" };
-static const char* const lang_pt_f281[] = { "Definir" };
-static const char* const lang_pt_f282[] = { "Definido por ora, mas n\303\243o foi poss\303\255vel gravar %s." };
-static const char* const lang_pt_f283[] = { "Define os atalhos: o bot\303\243o de atalho segurado com outro." };
-static const char* const lang_pt_f284[] = { "Define o que cada bot\303\243o deste dispositivo faz." };
-static const char* const lang_pt_f285[] = { "Configura\303\247\303\265es" };
-static const char* const lang_pt_f286[] = { "As configura\303\247\303\265es voltaram ao padr\303\243o." };
-static const char* const lang_pt_f287[] = { "Shader" };
-static const char* const lang_pt_f288[] = { "N\303\255tido" };
-static const char* const lang_pt_f289[] = { "Menos pode fazer o som estalar em um dispositivo lento." };
-static const char* const lang_pt_f290[] = { "Mostrar FPS" };
-static const char* const lang_pt_f291[] = { "Mostrar caminho da ROM" };
-static const char* const lang_pt_f292[] = { "Lado a lado" };
-static const char* const lang_pt_f293[] = { "Falha ao entrar" };
-static const char* const lang_pt_f294[] = { "Tamanho %d" };
-static const char* const lang_pt_f295[] = { "Pulado em %d s se nada for pressionado" };
-static const char* const lang_pt_f296[] = { "Espa\303\247o %d" };
-static const char* const lang_pt_f297[] = { "Slot %d carregado" };
-static const char* const lang_pt_f298[] = { "Slot %d: vazio" };
-static const char* const lang_pt_f299[] = { "Lenta (10 por segundo)" };
-static const char* const lang_pt_f300[] = { "Pequeno" };
-static const char* const lang_pt_f301[] = { "Mais suave, um quadro a mais de atraso de entrada." };
-static const char* const lang_pt_f302[] = { "Alguns arquivos n\303\243o puderam ser movidos, continuam em %s" };
-static const char* const lang_pt_f303[] = { "Ordenar" };
-static const char* const lang_pt_f304[] = { "Atraso do som" };
-static const char* const lang_pt_f305[] = { "Velocidade" };
-static const char* const lang_pt_f306[] = { "Velocidade e som" };
-static const char* const lang_pt_f307[] = { "Pixels quadrados" };
-static const char* const lang_pt_f308[] = { "Empilhadas" };
-static const char* const lang_pt_f309[] = { "Start" };
-static const char* const lang_pt_f310[] = { "Abrir pela lista do BananaOS" };
-static const char* const lang_pt_f311[] = { "Iniciar um jogo continua de onde voc\303\252 o fechou." };
-static const char* const lang_pt_f312[] = { "Estado carregado." };
-static const char* const lang_pt_f313[] = { "Estado salvo no slot %d" };
-static const char* const lang_pt_f314[] = { "Estado salvo." };
-static const char* const lang_pt_f315[] = { "Esticar" };
-static const char* const lang_pt_f316[] = { "Trocar as telas" };
-static const char* const lang_pt_f317[] = { "Deslize para cima para o menu r\303\241pido" };
-static const char* const lang_pt_f318[] = { "Sistema" };
-static const char* const lang_pt_f319[] = { "Sistema: %s" };
-static const char* const lang_pt_f320[] = { "Abas" };
-static const char* const lang_pt_f321[] = { "As tags no nome do arquivo de uma ROM, como (USA) ou (En,Fr,De)." };
-static const char* const lang_pt_f322[] = { "Capturar" };
-static const char* const lang_pt_f323[] = { "Tirar captura de tela" };
-static const char* const lang_pt_f324[] = { "Toque de novo" };
-static const char* const lang_pt_f325[] = { "Toque de novo para fechar o SNES DS." };
-static const char* const lang_pt_f326[] = { "Toque na tela ou pressione HOME para o menu" };
-static const char* const lang_pt_f327[] = { "Toque para n\303\243o definir nenhum" };
-static const char* const lang_pt_f328[] = { "Toque para pular um bot\303\243o que este dispositivo n\303\243o tem" };
-static const char* const lang_pt_f329[] = { "Este j\303\241 \303\251 %s. Pressione outro, ou toque para pular." };
-static const char* const lang_pt_f330[] = { "Essa \303\251 uma tecla do teclado, e aqui est\303\243o sendo definidos os bot\303\265es de um controle. Toque para pular." };
-static const char* const lang_pt_f331[] = { "Esse \303\251 o bot\303\243o de atalho: pressione outro" };
-static const char* const lang_pt_f332[] = { "Save do pr\303\263prio jogo" };
-static const char* const lang_pt_f333[] = { "O bot\303\243o de atalho pode ser %s, Select, Start, L3 ou R3" };
-static const char* const lang_pt_f334[] = { "Este jogo" };
-static const char* const lang_pt_f335[] = { "Este jogo \303\251 diferente" };
-static const char* const lang_pt_f336[] = { "Este jogo ainda n\303\243o tem conquistas" };
-static const char* const lang_pt_f337[] = { "Alternar o shader selecionado" };
-static const char* const lang_pt_f338[] = { "Brilho da tela de cima" };
-static const char* const lang_pt_f339[] = { "Tocar na tela ou tecla HOME" };
-static const char* const lang_pt_f340[] = { "Turbo A" };
-static const char* const lang_pt_f341[] = { "Turbo B" };
-static const char* const lang_pt_f342[] = { "Velocidade do turbo" };
-static const char* const lang_pt_f343[] = { "Alternar a segunda tela" };
-static const char* const lang_pt_f344[] = { "Vers\303\243o desconhecida deste jogo" };
-static const char* const lang_pt_f345[] = { "Desbloqueado" };
-static const char* const lang_pt_f346[] = { "Desbloqueios enviados" };
-static const char* const lang_pt_f347[] = { "Os desbloqueios ser\303\243o enviados quando a conex\303\243o voltar" };
-static const char* const lang_pt_f348[] = { "Solta: a barra se esconde ap\303\263s 5 segundos." };
-static const char* const lang_pt_f349[] = { "O n\303\243o salvo se perde" };
-static const char* const lang_pt_f350[] = { "Cima" };
-static const char* const lang_pt_f351[] = { "Deixar o sistema decidir" };
-static const char* const lang_pt_f352[] = { "Vers\303\243o" };
-static const char* const lang_pt_f353[] = { "Volume %d%%" };
-static const char* const lang_pt_f354[] = { "O que o direcional para baixo d\303\241 ao jogo." };
-static const char* const lang_pt_f355[] = { "O que o direcional para a esquerda d\303\241 ao jogo." };
-static const char* const lang_pt_f356[] = { "O que o direcional para a direita d\303\241 ao jogo." };
-static const char* const lang_pt_f357[] = { "O que o direcional para cima d\303\241 ao jogo." };
-static const char* const lang_pt_f358[] = { "O que abre este menu durante um jogo. S\303\263 a tecla HOME: tocar na tela n\303\243o pausa o jogo." };
-static const char* const lang_pt_f359[] = { "O que o bot\303\243o de ombro L d\303\241 ao jogo." };
-static const char* const lang_pt_f360[] = { "O que o bot\303\243o de ombro R d\303\241 ao jogo." };
-static const char* const lang_pt_f361[] = { "O que o bot\303\243o de baixo d\303\241 ao jogo." };
-static const char* const lang_pt_f362[] = { "O que o bot\303\243o da esquerda d\303\241 ao jogo." };
-static const char* const lang_pt_f363[] = { "O que o bot\303\243o da direita d\303\241 ao jogo." };
-static const char* const lang_pt_f364[] = { "O que o bot\303\243o de cima d\303\241 ao jogo." };
-static const char* const lang_pt_f365[] = { "Em qual tela o jogo fica." };
-static const char* const lang_pt_f366[] = { "S\303\263 jogos suportados" };
-static const char* const lang_pt_f367[] = { "Com as duas telas numa s\303\263 tela: quanto dela a segunda tela recebe." };
-static const char* const lang_pt_f368[] = { "Com uma tela: s\303\263 o jogo (alterne para a segunda tela), ou as duas telas nela." };
-static const char* const lang_pt_f369[] = { "Com tags, como (USA)" };
-static const char* const lang_pt_f370[] = { "Bot\303\243o X (cima)" };
-static const char* const lang_pt_f371[] = { "Bot\303\243o Y (esquerda)" };
-static const char* const lang_pt_f372[] = { "Sim" };
-static const char* const lang_pt_f373[] = { "Voc\303\252 pode mudar depois em Configura\303\247\303\265es > Sistema." };
-static const char* const lang_pt_f374[] = { "Seu ponto \303\251 salvo" };
-static const char* const lang_pt_f375[] = { "tradu\303\247\303\243o autom\303\241tica" };
-static const char* const lang_pt_f376[] = { "desativado" };
-static const char* const lang_pt_f377[] = { "ponto" };
-static const char* const lang_pt_f378[] = { "pontos" };
-static const char* const lang_pt_f379[] = { "pressione o anal\303\263gico esquerdo" };
-static const char* const lang_pt_f380[] = { "pressione o anal\303\263gico direito" };
-static const char* const lang_pt_f381[] = { "empurre o anal\303\263gico esquerdo para a esquerda" };
-static const char* const lang_pt_f382[] = { "empurre o anal\303\263gico esquerdo para cima" };
-static const char* const lang_pt_f383[] = { "o bot\303\243o de baixo" };
-static const char* const lang_pt_f384[] = { "o bot\303\243o que abre o menu do SNES DS (Home, Menu ou Function)" };
-static const char* const lang_pt_f385[] = { "o bot\303\243o da esquerda" };
-static const char* const lang_pt_f386[] = { "o bot\303\243o de ombro esquerdo" };
-static const char* const lang_pt_f387[] = { "o bot\303\243o da direita" };
-static const char* const lang_pt_f388[] = { "o bot\303\243o de ombro direito" };
-static const char* const lang_pt_f389[] = { "o segundo bot\303\243o de ombro esquerdo" };
-static const char* const lang_pt_f390[] = { "o segundo bot\303\243o de ombro direito" };
-static const char* const lang_pt_f391[] = { "o bot\303\243o de cima" };
+static const char* const lang_pt_f210[] = { "Uma tela" };
+static const char* const lang_pt_f211[] = { "S\303\263 quando suas duas telas t\303\252m formatos diferentes. Experimental." };
+static const char* const lang_pt_f212[] = { "Abrir" };
+static const char* const lang_pt_f213[] = { "Abrir o menu r\303\241pido" };
+static const char* const lang_pt_f214[] = { "PM" };
+static const char* const lang_pt_f215[] = { "P\303\241gina" };
+static const char* const lang_pt_f216[] = { "Intensidade do padr\303\243o" };
+static const char* const lang_pt_f217[] = { "Pausado" };
+static const char* const lang_pt_f218[] = { "Desempenho" };
+static const char* const lang_pt_f219[] = { "Escala da tela do jogo" };
+static const char* const lang_pt_f220[] = { "Imagens no meio das telas, ou juntas." };
+static const char* const lang_pt_f221[] = { "Fixar" };
+static const char* const lang_pt_f222[] = { "Fixo" };
+static const char* const lang_pt_f223[] = { "Fixada: a barra fica vis\303\255vel." };
+static const char* const lang_pt_f224[] = { "Simples" };
+static const char* const lang_pt_f225[] = { "Jogar" };
+static const char* const lang_pt_f226[] = { "Jogando sem conquistas desta vez" };
+static const char* const lang_pt_f227[] = { "Pressione %s" };
+static const char* const lang_pt_f228[] = { "Pressione Voltar para terminar, mantendo as teclas definidas at\303\251 agora" };
+static const char* const lang_pt_f229[] = { "Pressione um bot\303\243o" };
+static const char* const lang_pt_f230[] = { "Pressione uma vez para come\303\247ar, de novo para parar" };
+static const char* const lang_pt_f231[] = { "Roxo" };
+static const char* const lang_pt_f232[] = { "Empurre o anal\303\263gico: bot\303\265es n\303\243o valem para este." };
+static const char* const lang_pt_f233[] = { "Mova o anal\303\263gico: teclas n\303\243o valem para este." };
+static const char* const lang_pt_f234[] = { "Dica da barra r\303\241pida" };
+static const char* const lang_pt_f235[] = { "Carregamento r\303\241pido de estado" };
+static const char* const lang_pt_f236[] = { "Salvamento r\303\241pido de estado" };
+static const char* const lang_pt_f237[] = { "Sair" };
+static const char* const lang_pt_f238[] = { "Sair do jogo" };
+static const char* const lang_pt_f239[] = { "Sair?" };
+static const char* const lang_pt_f240[] = { "Bot\303\243o R" };
+static const char* const lang_pt_f241[] = { "RETROACHIEVEMENTS \302\267 CASUAL" };
+static const char* const lang_pt_f242[] = { "RETROACHIEVEMENTS \302\267 HARDCORE" };
+static const char* const lang_pt_f243[] = { "Aumente se o som estiver estalando." };
+static const char* const lang_pt_f244[] = { "Posi\303\247\303\243o %u de %u \302\267 sua pontua\303\247\303\243o %s \302\267 melhor %s" };
+static const char* const lang_pt_f245[] = { "Jogados recentemente" };
+static const char* const lang_pt_f246[] = { "Redefinir" };
+static const char* const lang_pt_f247[] = { "Restaurar atalhos" };
+static const char* const lang_pt_f248[] = { "Restaurar ajustes" };
+static const char* const lang_pt_f249[] = { "Reiniciar" };
+static const char* const lang_pt_f250[] = { "Reiniciar?" };
+static const char* const lang_pt_f251[] = { "Continuar" };
+static const char* const lang_pt_f252[] = { "Retomado. Toque ou HOME para o menu" };
+static const char* const lang_pt_f253[] = { "O RetroAchievements n\303\243o conseguiu iniciar" };
+static const char* const lang_pt_f254[] = { "O RetroAchievements n\303\243o permite jogos com patch" };
+static const char* const lang_pt_f255[] = { "O RetroAchievements est\303\241 desativado" };
+static const char* const lang_pt_f256[] = { "Retroceder" };
+static const char* const lang_pt_f257[] = { "Retroceder (segurar)" };
+static const char* const lang_pt_f258[] = { "Indicadores na tela de retrocesso/avan\303\247o r\303\241pido" };
+static const char* const lang_pt_f259[] = { "Retroceder est\303\241 desativado nas configura\303\247\303\265es." };
+static const char* const lang_pt_f260[] = { "Dura\303\247\303\243o do retrocesso" };
+static const char* const lang_pt_f261[] = { "Retroceder sim/n\303\243o" };
+static const char* const lang_pt_f262[] = { "Retrocedendo..." };
+static const char* const lang_pt_f263[] = { "Direita" };
+static const char* const lang_pt_f264[] = { "Roda na taxa da tela: sem pequenos engasgos regulares." };
+static const char* const lang_pt_f265[] = { "Igual a todos" };
+static const char* const lang_pt_f266[] = { "Salvar" };
+static const char* const lang_pt_f267[] = { "Falha ao salvar" };
+static const char* const lang_pt_f268[] = { "Falha ao salvar." };
+static const char* const lang_pt_f269[] = { "Salvar ao sair" };
+static const char* const lang_pt_f270[] = { "Pontua\303\247\303\243o: %s" };
+static const char* const lang_pt_f271[] = { "Posicionamento das telas" };
+static const char* const lang_pt_f272[] = { "Formatos das telas" };
+static const char* const lang_pt_f273[] = { "Telas" };
+static const char* const lang_pt_f274[] = { "Falha na captura de tela" };
+static const char* const lang_pt_f275[] = { "Captura de tela salva" };
+static const char* const lang_pt_f276[] = { "Rolar" };
+static const char* const lang_pt_f277[] = { "Segunda tela" };
+static const char* const lang_pt_f278[] = { "Tamanho da segunda tela" };
+static const char* const lang_pt_f279[] = { "Select" };
+static const char* const lang_pt_f280[] = { "Select ou Start ainda chegam ao jogo quando tocados sozinhos, e L3 ainda abre o menu r\303\241pido" };
+static const char* const lang_pt_f281[] = { "set" };
+static const char* const lang_pt_f282[] = { "Definir" };
+static const char* const lang_pt_f283[] = { "Definido por ora, mas n\303\243o foi poss\303\255vel gravar %s." };
+static const char* const lang_pt_f284[] = { "Define os atalhos: o bot\303\243o de atalho segurado com outro." };
+static const char* const lang_pt_f285[] = { "Define o que cada bot\303\243o deste dispositivo faz." };
+static const char* const lang_pt_f286[] = { "Configura\303\247\303\265es" };
+static const char* const lang_pt_f287[] = { "As configura\303\247\303\265es voltaram ao padr\303\243o." };
+static const char* const lang_pt_f288[] = { "Shader" };
+static const char* const lang_pt_f289[] = { "N\303\255tido" };
+static const char* const lang_pt_f290[] = { "Menos pode fazer o som estalar em um dispositivo lento." };
+static const char* const lang_pt_f291[] = { "Mostrar FPS" };
+static const char* const lang_pt_f292[] = { "Mostrar caminho da ROM" };
+static const char* const lang_pt_f293[] = { "Lado a lado" };
+static const char* const lang_pt_f294[] = { "Falha ao entrar" };
+static const char* const lang_pt_f295[] = { "Tamanho %d" };
+static const char* const lang_pt_f296[] = { "Pulado em %d s se nada for pressionado" };
+static const char* const lang_pt_f297[] = { "Espa\303\247o %d" };
+static const char* const lang_pt_f298[] = { "Slot %d carregado" };
+static const char* const lang_pt_f299[] = { "Slot %d: vazio" };
+static const char* const lang_pt_f300[] = { "Lenta (10 por segundo)" };
+static const char* const lang_pt_f301[] = { "Pequeno" };
+static const char* const lang_pt_f302[] = { "Mais suave, um quadro a mais de atraso de entrada." };
+static const char* const lang_pt_f303[] = { "Alguns arquivos n\303\243o puderam ser movidos, continuam em %s" };
+static const char* const lang_pt_f304[] = { "Ordenar" };
+static const char* const lang_pt_f305[] = { "Atraso do som" };
+static const char* const lang_pt_f306[] = { "Velocidade" };
+static const char* const lang_pt_f307[] = { "Velocidade e som" };
+static const char* const lang_pt_f308[] = { "Pixels quadrados" };
+static const char* const lang_pt_f309[] = { "Empilhadas" };
+static const char* const lang_pt_f310[] = { "Start" };
+static const char* const lang_pt_f311[] = { "Abrir pela lista do BananaOS" };
+static const char* const lang_pt_f312[] = { "Iniciar um jogo continua de onde voc\303\252 o fechou." };
+static const char* const lang_pt_f313[] = { "Estado carregado." };
+static const char* const lang_pt_f314[] = { "Estado salvo no slot %d" };
+static const char* const lang_pt_f315[] = { "Estado salvo." };
+static const char* const lang_pt_f316[] = { "Estado" };
+static const char* const lang_pt_f317[] = { "Esticar" };
+static const char* const lang_pt_f318[] = { "Trocar as telas" };
+static const char* const lang_pt_f319[] = { "Deslize para cima para o menu r\303\241pido" };
+static const char* const lang_pt_f320[] = { "Sistema" };
+static const char* const lang_pt_f321[] = { "Sistema: %s" };
+static const char* const lang_pt_f322[] = { "Abas" };
+static const char* const lang_pt_f323[] = { "As tags no nome do arquivo de uma ROM, como (USA) ou (En,Fr,De)." };
+static const char* const lang_pt_f324[] = { "Capturar" };
+static const char* const lang_pt_f325[] = { "Tirar captura de tela" };
+static const char* const lang_pt_f326[] = { "Toque de novo" };
+static const char* const lang_pt_f327[] = { "Toque de novo para fechar o SNES DS." };
+static const char* const lang_pt_f328[] = { "Toque na tela ou pressione HOME para o menu" };
+static const char* const lang_pt_f329[] = { "Toque para n\303\243o definir nenhum" };
+static const char* const lang_pt_f330[] = { "Toque para pular um bot\303\243o que este dispositivo n\303\243o tem" };
+static const char* const lang_pt_f331[] = { "Este j\303\241 \303\251 %s. Pressione outro, ou toque para pular." };
+static const char* const lang_pt_f332[] = { "Essa \303\251 uma tecla do teclado, e aqui est\303\243o sendo definidos os bot\303\265es de um controle. Toque para pular." };
+static const char* const lang_pt_f333[] = { "Esse \303\251 o bot\303\243o de atalho: pressione outro" };
+static const char* const lang_pt_f334[] = { "Save do pr\303\263prio jogo" };
+static const char* const lang_pt_f335[] = { "O bot\303\243o de atalho pode ser %s, Select, Start, L3 ou R3" };
+static const char* const lang_pt_f336[] = { "Este jogo" };
+static const char* const lang_pt_f337[] = { "Este jogo \303\251 diferente" };
+static const char* const lang_pt_f338[] = { "Este jogo ainda n\303\243o tem conquistas" };
+static const char* const lang_pt_f339[] = { "Alternar o shader selecionado" };
+static const char* const lang_pt_f340[] = { "Brilho da tela de cima" };
+static const char* const lang_pt_f341[] = { "Tocar na tela ou tecla HOME" };
+static const char* const lang_pt_f342[] = { "Turbo A" };
+static const char* const lang_pt_f343[] = { "Turbo B" };
+static const char* const lang_pt_f344[] = { "Velocidade do turbo" };
+static const char* const lang_pt_f345[] = { "Alternar a segunda tela" };
+static const char* const lang_pt_f346[] = { "Vers\303\243o desconhecida deste jogo" };
+static const char* const lang_pt_f347[] = { "Desbloqueado" };
+static const char* const lang_pt_f348[] = { "Desbloqueios enviados" };
+static const char* const lang_pt_f349[] = { "Os desbloqueios ser\303\243o enviados quando a conex\303\243o voltar" };
+static const char* const lang_pt_f350[] = { "Solta: a barra se esconde ap\303\263s 5 segundos." };
+static const char* const lang_pt_f351[] = { "O n\303\243o salvo se perde" };
+static const char* const lang_pt_f352[] = { "Cima" };
+static const char* const lang_pt_f353[] = { "Deixar o sistema decidir" };
+static const char* const lang_pt_f354[] = { "Vers\303\243o" };
+static const char* const lang_pt_f355[] = { "Volume %d%%" };
+static const char* const lang_pt_f356[] = { "O que o direcional para baixo d\303\241 ao jogo." };
+static const char* const lang_pt_f357[] = { "O que o direcional para a esquerda d\303\241 ao jogo." };
+static const char* const lang_pt_f358[] = { "O que o direcional para a direita d\303\241 ao jogo." };
+static const char* const lang_pt_f359[] = { "O que o direcional para cima d\303\241 ao jogo." };
+static const char* const lang_pt_f360[] = { "O que abre este menu durante um jogo. S\303\263 a tecla HOME: tocar na tela n\303\243o pausa o jogo." };
+static const char* const lang_pt_f361[] = { "O que o bot\303\243o de ombro L d\303\241 ao jogo." };
+static const char* const lang_pt_f362[] = { "O que o bot\303\243o de ombro R d\303\241 ao jogo." };
+static const char* const lang_pt_f363[] = { "O que o bot\303\243o de baixo d\303\241 ao jogo." };
+static const char* const lang_pt_f364[] = { "O que o bot\303\243o da esquerda d\303\241 ao jogo." };
+static const char* const lang_pt_f365[] = { "O que o bot\303\243o da direita d\303\241 ao jogo." };
+static const char* const lang_pt_f366[] = { "O que o bot\303\243o de cima d\303\241 ao jogo." };
+static const char* const lang_pt_f367[] = { "Em qual tela o jogo fica." };
+static const char* const lang_pt_f368[] = { "S\303\263 jogos suportados" };
+static const char* const lang_pt_f369[] = { "Com as duas telas numa s\303\263 tela: quanto dela a segunda tela recebe." };
+static const char* const lang_pt_f370[] = { "Com uma tela: s\303\263 o jogo (alterne para a segunda tela), ou as duas telas nela." };
+static const char* const lang_pt_f371[] = { "Com tags, como (USA)" };
+static const char* const lang_pt_f372[] = { "Bot\303\243o X (cima)" };
+static const char* const lang_pt_f373[] = { "Bot\303\243o Y (esquerda)" };
+static const char* const lang_pt_f374[] = { "Sim" };
+static const char* const lang_pt_f375[] = { "Voc\303\252 pode mudar depois em Configura\303\247\303\265es > Sistema." };
+static const char* const lang_pt_f376[] = { "Seu ponto \303\251 salvo" };
+static const char* const lang_pt_f377[] = { "tradu\303\247\303\243o autom\303\241tica" };
+static const char* const lang_pt_f378[] = { "desativado" };
+static const char* const lang_pt_f379[] = { "ponto" };
+static const char* const lang_pt_f380[] = { "pontos" };
+static const char* const lang_pt_f381[] = { "pressione o anal\303\263gico esquerdo" };
+static const char* const lang_pt_f382[] = { "pressione o anal\303\263gico direito" };
+static const char* const lang_pt_f383[] = { "empurre o anal\303\263gico esquerdo para a esquerda" };
+static const char* const lang_pt_f384[] = { "empurre o anal\303\263gico esquerdo para cima" };
+static const char* const lang_pt_f385[] = { "o bot\303\243o de baixo" };
+static const char* const lang_pt_f386[] = { "o bot\303\243o que abre o menu do SNES DS (Home, Menu ou Function)" };
+static const char* const lang_pt_f387[] = { "o bot\303\243o da esquerda" };
+static const char* const lang_pt_f388[] = { "o bot\303\243o de ombro esquerdo" };
+static const char* const lang_pt_f389[] = { "o bot\303\243o da direita" };
+static const char* const lang_pt_f390[] = { "o bot\303\243o de ombro direito" };
+static const char* const lang_pt_f391[] = { "o segundo bot\303\243o de ombro esquerdo" };
+static const char* const lang_pt_f392[] = { "o segundo bot\303\243o de ombro direito" };
+static const char* const lang_pt_f393[] = { "o bot\303\243o de cima" };
 static const I18nEntry lang_pt_entries[] = {
 	{ " ms", lang_pt_f0, 1 },
 	{ " s", lang_pt_f1, 1 },
@@ -5287,227 +5313,229 @@ static const I18nEntry lang_pt_entries[] = {
 	{ "Loading the achievements...", lang_pt_f168, 1 },
 	{ "Look", lang_pt_f169, 1 },
 	{ "Made from", lang_pt_f170, 1 },
-	{ "Map buttons", lang_pt_f171, 1 },
-	{ "Map refresh", lang_pt_f172, 1 },
-	{ "Map size", lang_pt_f173, 1 },
-	{ "Mar", lang_pt_f174, 1 },
-	{ "Match aspect ratios", lang_pt_f175, 1 },
-	{ "Match display rate", lang_pt_f176, 1 },
-	{ "Match sizes and shapes", lang_pt_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_pt_f178, 1 },
-	{ "Maximum", lang_pt_f179, 1 },
-	{ "May", lang_pt_f180, 1 },
-	{ "Medium", lang_pt_f181, 1 },
-	{ "Medium, 15 a second", lang_pt_f182, 1 },
-	{ "Menu", lang_pt_f183, 1 },
-	{ "Menu opens with", lang_pt_f184, 1 },
-	{ "Move", lang_pt_f185, 1 },
-	{ "Move and change", lang_pt_f186, 1 },
-	{ "Mute fast forward", lang_pt_f187, 1 },
-	{ "Names", lang_pt_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_pt_f189, 1 },
-	{ "No game has settings of its own.", lang_pt_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_pt_f191, 1 },
-	{ "None", lang_pt_f192, 1 },
-	{ "None yet", lang_pt_f193, 1 },
-	{ "Not for this game", lang_pt_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_pt_f195, 1 },
-	{ "Nothing", lang_pt_f196, 1 },
-	{ "Nothing mapped", lang_pt_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_pt_f198, 1 },
-	{ "Nov", lang_pt_f199, 1 },
-	{ "Oct", lang_pt_f200, 1 },
-	{ "Off", lang_pt_f201, 1 },
-	{ "Off while a patch is on", lang_pt_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_pt_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_pt_f204, 1 },
-	{ "Offline", lang_pt_f205, 1 },
-	{ "On", lang_pt_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_pt_f207, 1 },
-	{ "One display", lang_pt_f208, 1 },
-	{ "One screen", lang_pt_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_pt_f210, 1 },
-	{ "Open", lang_pt_f211, 1 },
-	{ "Open quick menu", lang_pt_f212, 1 },
-	{ "PM", lang_pt_f213, 1 },
-	{ "Page", lang_pt_f214, 1 },
-	{ "Pattern strength", lang_pt_f215, 1 },
-	{ "Paused", lang_pt_f216, 1 },
-	{ "Performance", lang_pt_f217, 1 },
-	{ "Picture size", lang_pt_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_pt_f219, 1 },
-	{ "Pin", lang_pt_f220, 1 },
-	{ "Pinned", lang_pt_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_pt_f222, 1 },
-	{ "Plain", lang_pt_f223, 1 },
-	{ "Play", lang_pt_f224, 1 },
-	{ "Playing without achievements this time", lang_pt_f225, 1 },
-	{ "Press %s", lang_pt_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_pt_f227, 1 },
-	{ "Press a button", lang_pt_f228, 1 },
-	{ "Press once to start, again to stop", lang_pt_f229, 1 },
-	{ "Purple", lang_pt_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_pt_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_pt_f232, 1 },
-	{ "Quick bar hint", lang_pt_f233, 1 },
-	{ "Quick load state", lang_pt_f234, 1 },
-	{ "Quick save state", lang_pt_f235, 1 },
-	{ "Quit", lang_pt_f236, 1 },
-	{ "Quit game", lang_pt_f237, 1 },
-	{ "Quit?", lang_pt_f238, 1 },
-	{ "R button", lang_pt_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_pt_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_pt_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_pt_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_pt_f243, 1 },
-	{ "Recently played", lang_pt_f244, 1 },
-	{ "Reset", lang_pt_f245, 1 },
-	{ "Reset hotkeys", lang_pt_f246, 1 },
-	{ "Reset settings", lang_pt_f247, 1 },
-	{ "Restart", lang_pt_f248, 1 },
-	{ "Restart?", lang_pt_f249, 1 },
-	{ "Resume", lang_pt_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_pt_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_pt_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_pt_f253, 1 },
-	{ "RetroAchievements is off", lang_pt_f254, 1 },
-	{ "Rewind", lang_pt_f255, 1 },
-	{ "Rewind (hold)", lang_pt_f256, 1 },
-	{ "Rewind and speed signs", lang_pt_f257, 1 },
-	{ "Rewind is off in the settings.", lang_pt_f258, 1 },
-	{ "Rewind length", lang_pt_f259, 1 },
-	{ "Rewind on/off", lang_pt_f260, 1 },
-	{ "Rewinding...", lang_pt_f261, 1 },
-	{ "Right", lang_pt_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_pt_f263, 1 },
-	{ "Same as all games", lang_pt_f264, 1 },
-	{ "Save", lang_pt_f265, 1 },
-	{ "Save failed", lang_pt_f266, 1 },
-	{ "Save failed.", lang_pt_f267, 1 },
-	{ "Save on quit", lang_pt_f268, 1 },
-	{ "Score: %s", lang_pt_f269, 1 },
-	{ "Screen placement", lang_pt_f270, 1 },
-	{ "Screen shapes", lang_pt_f271, 1 },
-	{ "Screens", lang_pt_f272, 1 },
-	{ "Screenshot failed", lang_pt_f273, 1 },
-	{ "Screenshot saved", lang_pt_f274, 1 },
-	{ "Scroll", lang_pt_f275, 1 },
-	{ "Second screen", lang_pt_f276, 1 },
-	{ "Second screen size", lang_pt_f277, 1 },
-	{ "Select", lang_pt_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_pt_f279, 1 },
-	{ "Sep", lang_pt_f280, 1 },
-	{ "Set", lang_pt_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_pt_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_pt_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_pt_f284, 1 },
-	{ "Settings", lang_pt_f285, 1 },
-	{ "Settings are back to their defaults.", lang_pt_f286, 1 },
-	{ "Shader", lang_pt_f287, 1 },
-	{ "Sharp", lang_pt_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_pt_f289, 1 },
-	{ "Show FPS", lang_pt_f290, 1 },
-	{ "Show ROM path", lang_pt_f291, 1 },
-	{ "Side by side", lang_pt_f292, 1 },
-	{ "Sign-in failed", lang_pt_f293, 1 },
-	{ "Size %d", lang_pt_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_pt_f295, 1 },
-	{ "Slot %d", lang_pt_f296, 1 },
-	{ "Slot %d loaded", lang_pt_f297, 1 },
-	{ "Slot %d: Empty", lang_pt_f298, 1 },
-	{ "Slow, 10 a second", lang_pt_f299, 1 },
-	{ "Small", lang_pt_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_pt_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_pt_f302, 1 },
-	{ "Sort", lang_pt_f303, 1 },
-	{ "Sound delay", lang_pt_f304, 1 },
-	{ "Speed", lang_pt_f305, 1 },
-	{ "Speed and sound", lang_pt_f306, 1 },
-	{ "Square pixels", lang_pt_f307, 1 },
-	{ "Stacked", lang_pt_f308, 1 },
-	{ "Start", lang_pt_f309, 1 },
-	{ "Start from BananaOS's list", lang_pt_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_pt_f311, 1 },
-	{ "State loaded.", lang_pt_f312, 1 },
-	{ "State saved to slot %d", lang_pt_f313, 1 },
-	{ "State saved.", lang_pt_f314, 1 },
-	{ "Stretch", lang_pt_f315, 1 },
-	{ "Swap screens", lang_pt_f316, 1 },
-	{ "Swipe up for quick menu", lang_pt_f317, 1 },
-	{ "System", lang_pt_f318, 1 },
-	{ "System: %s", lang_pt_f319, 1 },
-	{ "Tabs", lang_pt_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_pt_f321, 1 },
-	{ "Take", lang_pt_f322, 1 },
-	{ "Take screenshot", lang_pt_f323, 1 },
-	{ "Tap again", lang_pt_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_pt_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_pt_f326, 1 },
-	{ "Tap to set none", lang_pt_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_pt_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_pt_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_pt_f330, 1 },
-	{ "That's the hotkey button: press another", lang_pt_f331, 1 },
-	{ "The game's own save", lang_pt_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_pt_f333, 1 },
-	{ "This game", lang_pt_f334, 1 },
-	{ "This game differs", lang_pt_f335, 1 },
-	{ "This game has no achievements yet", lang_pt_f336, 1 },
-	{ "Toggle selected shader", lang_pt_f337, 1 },
-	{ "Top brightness", lang_pt_f338, 1 },
-	{ "Touch or HOME", lang_pt_f339, 1 },
-	{ "Turbo A", lang_pt_f340, 1 },
-	{ "Turbo B", lang_pt_f341, 1 },
-	{ "Turbo speed", lang_pt_f342, 1 },
-	{ "Turn second screen", lang_pt_f343, 1 },
-	{ "Unknown version of this game", lang_pt_f344, 1 },
-	{ "Unlocked", lang_pt_f345, 1 },
-	{ "Unlocks sent", lang_pt_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_pt_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_pt_f348, 1 },
-	{ "Unsaved progress is lost", lang_pt_f349, 1 },
-	{ "Up", lang_pt_f350, 1 },
-	{ "Up to the system", lang_pt_f351, 1 },
-	{ "Version", lang_pt_f352, 1 },
-	{ "Volume %d%%", lang_pt_f353, 1 },
-	{ "What D-pad down gives the game.", lang_pt_f354, 1 },
-	{ "What D-pad left gives the game.", lang_pt_f355, 1 },
-	{ "What D-pad right gives the game.", lang_pt_f356, 1 },
-	{ "What D-pad up gives the game.", lang_pt_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_pt_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_pt_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_pt_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_pt_f361, 1 },
-	{ "What the left face button gives the game.", lang_pt_f362, 1 },
-	{ "What the right face button gives the game.", lang_pt_f363, 1 },
-	{ "What the top face button gives the game.", lang_pt_f364, 1 },
-	{ "Which screen the game is on.", lang_pt_f365, 1 },
-	{ "With a second screen", lang_pt_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_pt_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_pt_f368, 1 },
-	{ "With tags, like (USA)", lang_pt_f369, 1 },
-	{ "X button (top)", lang_pt_f370, 1 },
-	{ "Y button (left)", lang_pt_f371, 1 },
-	{ "Yes", lang_pt_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_pt_f373, 1 },
-	{ "Your place is saved", lang_pt_f374, 1 },
-	{ "machine translated", lang_pt_f375, 1 },
-	{ "off", lang_pt_f376, 1 },
-	{ "point", lang_pt_f377, 1 },
-	{ "points", lang_pt_f378, 1 },
-	{ "press the left stick in", lang_pt_f379, 1 },
-	{ "press the right stick in", lang_pt_f380, 1 },
-	{ "push the left stick left", lang_pt_f381, 1 },
-	{ "push the left stick up", lang_pt_f382, 1 },
-	{ "the bottom face button", lang_pt_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_pt_f384, 1 },
-	{ "the left face button", lang_pt_f385, 1 },
-	{ "the left shoulder button", lang_pt_f386, 1 },
-	{ "the right face button", lang_pt_f387, 1 },
-	{ "the right shoulder button", lang_pt_f388, 1 },
-	{ "the second left shoulder button", lang_pt_f389, 1 },
-	{ "the second right shoulder button", lang_pt_f390, 1 },
-	{ "the top face button", lang_pt_f391, 1 },
+	{ "Map", lang_pt_f171, 1 },
+	{ "Map buttons", lang_pt_f172, 1 },
+	{ "Map refresh", lang_pt_f173, 1 },
+	{ "Map size", lang_pt_f174, 1 },
+	{ "Mar", lang_pt_f175, 1 },
+	{ "Match aspect ratios", lang_pt_f176, 1 },
+	{ "Match display rate", lang_pt_f177, 1 },
+	{ "Match sizes and shapes", lang_pt_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_pt_f179, 1 },
+	{ "Maximum", lang_pt_f180, 1 },
+	{ "May", lang_pt_f181, 1 },
+	{ "Medium", lang_pt_f182, 1 },
+	{ "Medium, 15 a second", lang_pt_f183, 1 },
+	{ "Menu", lang_pt_f184, 1 },
+	{ "Menu opens with", lang_pt_f185, 1 },
+	{ "Move", lang_pt_f186, 1 },
+	{ "Move and change", lang_pt_f187, 1 },
+	{ "Mute fast forward", lang_pt_f188, 1 },
+	{ "Names", lang_pt_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_pt_f190, 1 },
+	{ "No game has settings of its own.", lang_pt_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_pt_f192, 1 },
+	{ "None", lang_pt_f193, 1 },
+	{ "None yet", lang_pt_f194, 1 },
+	{ "Not for this game", lang_pt_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_pt_f196, 1 },
+	{ "Nothing", lang_pt_f197, 1 },
+	{ "Nothing mapped", lang_pt_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_pt_f199, 1 },
+	{ "Nov", lang_pt_f200, 1 },
+	{ "Oct", lang_pt_f201, 1 },
+	{ "Off", lang_pt_f202, 1 },
+	{ "Off while a patch is on", lang_pt_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_pt_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_pt_f205, 1 },
+	{ "Offline", lang_pt_f206, 1 },
+	{ "On", lang_pt_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_pt_f208, 1 },
+	{ "One display", lang_pt_f209, 1 },
+	{ "One screen", lang_pt_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_pt_f211, 1 },
+	{ "Open", lang_pt_f212, 1 },
+	{ "Open quick menu", lang_pt_f213, 1 },
+	{ "PM", lang_pt_f214, 1 },
+	{ "Page", lang_pt_f215, 1 },
+	{ "Pattern strength", lang_pt_f216, 1 },
+	{ "Paused", lang_pt_f217, 1 },
+	{ "Performance", lang_pt_f218, 1 },
+	{ "Picture size", lang_pt_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_pt_f220, 1 },
+	{ "Pin", lang_pt_f221, 1 },
+	{ "Pinned", lang_pt_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_pt_f223, 1 },
+	{ "Plain", lang_pt_f224, 1 },
+	{ "Play", lang_pt_f225, 1 },
+	{ "Playing without achievements this time", lang_pt_f226, 1 },
+	{ "Press %s", lang_pt_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_pt_f228, 1 },
+	{ "Press a button", lang_pt_f229, 1 },
+	{ "Press once to start, again to stop", lang_pt_f230, 1 },
+	{ "Purple", lang_pt_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_pt_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_pt_f233, 1 },
+	{ "Quick bar hint", lang_pt_f234, 1 },
+	{ "Quick load state", lang_pt_f235, 1 },
+	{ "Quick save state", lang_pt_f236, 1 },
+	{ "Quit", lang_pt_f237, 1 },
+	{ "Quit game", lang_pt_f238, 1 },
+	{ "Quit?", lang_pt_f239, 1 },
+	{ "R button", lang_pt_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_pt_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_pt_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_pt_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_pt_f244, 1 },
+	{ "Recently played", lang_pt_f245, 1 },
+	{ "Reset", lang_pt_f246, 1 },
+	{ "Reset hotkeys", lang_pt_f247, 1 },
+	{ "Reset settings", lang_pt_f248, 1 },
+	{ "Restart", lang_pt_f249, 1 },
+	{ "Restart?", lang_pt_f250, 1 },
+	{ "Resume", lang_pt_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_pt_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_pt_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_pt_f254, 1 },
+	{ "RetroAchievements is off", lang_pt_f255, 1 },
+	{ "Rewind", lang_pt_f256, 1 },
+	{ "Rewind (hold)", lang_pt_f257, 1 },
+	{ "Rewind and speed signs", lang_pt_f258, 1 },
+	{ "Rewind is off in the settings.", lang_pt_f259, 1 },
+	{ "Rewind length", lang_pt_f260, 1 },
+	{ "Rewind on/off", lang_pt_f261, 1 },
+	{ "Rewinding...", lang_pt_f262, 1 },
+	{ "Right", lang_pt_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_pt_f264, 1 },
+	{ "Same as all games", lang_pt_f265, 1 },
+	{ "Save", lang_pt_f266, 1 },
+	{ "Save failed", lang_pt_f267, 1 },
+	{ "Save failed.", lang_pt_f268, 1 },
+	{ "Save on quit", lang_pt_f269, 1 },
+	{ "Score: %s", lang_pt_f270, 1 },
+	{ "Screen placement", lang_pt_f271, 1 },
+	{ "Screen shapes", lang_pt_f272, 1 },
+	{ "Screens", lang_pt_f273, 1 },
+	{ "Screenshot failed", lang_pt_f274, 1 },
+	{ "Screenshot saved", lang_pt_f275, 1 },
+	{ "Scroll", lang_pt_f276, 1 },
+	{ "Second screen", lang_pt_f277, 1 },
+	{ "Second screen size", lang_pt_f278, 1 },
+	{ "Select", lang_pt_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_pt_f280, 1 },
+	{ "Sep", lang_pt_f281, 1 },
+	{ "Set", lang_pt_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_pt_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_pt_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_pt_f285, 1 },
+	{ "Settings", lang_pt_f286, 1 },
+	{ "Settings are back to their defaults.", lang_pt_f287, 1 },
+	{ "Shader", lang_pt_f288, 1 },
+	{ "Sharp", lang_pt_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_pt_f290, 1 },
+	{ "Show FPS", lang_pt_f291, 1 },
+	{ "Show ROM path", lang_pt_f292, 1 },
+	{ "Side by side", lang_pt_f293, 1 },
+	{ "Sign-in failed", lang_pt_f294, 1 },
+	{ "Size %d", lang_pt_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_pt_f296, 1 },
+	{ "Slot %d", lang_pt_f297, 1 },
+	{ "Slot %d loaded", lang_pt_f298, 1 },
+	{ "Slot %d: Empty", lang_pt_f299, 1 },
+	{ "Slow, 10 a second", lang_pt_f300, 1 },
+	{ "Small", lang_pt_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_pt_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_pt_f303, 1 },
+	{ "Sort", lang_pt_f304, 1 },
+	{ "Sound delay", lang_pt_f305, 1 },
+	{ "Speed", lang_pt_f306, 1 },
+	{ "Speed and sound", lang_pt_f307, 1 },
+	{ "Square pixels", lang_pt_f308, 1 },
+	{ "Stacked", lang_pt_f309, 1 },
+	{ "Start", lang_pt_f310, 1 },
+	{ "Start from BananaOS's list", lang_pt_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_pt_f312, 1 },
+	{ "State loaded.", lang_pt_f313, 1 },
+	{ "State saved to slot %d", lang_pt_f314, 1 },
+	{ "State saved.", lang_pt_f315, 1 },
+	{ "Status", lang_pt_f316, 1 },
+	{ "Stretch", lang_pt_f317, 1 },
+	{ "Swap screens", lang_pt_f318, 1 },
+	{ "Swipe up for quick menu", lang_pt_f319, 1 },
+	{ "System", lang_pt_f320, 1 },
+	{ "System: %s", lang_pt_f321, 1 },
+	{ "Tabs", lang_pt_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_pt_f323, 1 },
+	{ "Take", lang_pt_f324, 1 },
+	{ "Take screenshot", lang_pt_f325, 1 },
+	{ "Tap again", lang_pt_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_pt_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_pt_f328, 1 },
+	{ "Tap to set none", lang_pt_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_pt_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_pt_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_pt_f332, 1 },
+	{ "That's the hotkey button: press another", lang_pt_f333, 1 },
+	{ "The game's own save", lang_pt_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_pt_f335, 1 },
+	{ "This game", lang_pt_f336, 1 },
+	{ "This game differs", lang_pt_f337, 1 },
+	{ "This game has no achievements yet", lang_pt_f338, 1 },
+	{ "Toggle selected shader", lang_pt_f339, 1 },
+	{ "Top brightness", lang_pt_f340, 1 },
+	{ "Touch or HOME", lang_pt_f341, 1 },
+	{ "Turbo A", lang_pt_f342, 1 },
+	{ "Turbo B", lang_pt_f343, 1 },
+	{ "Turbo speed", lang_pt_f344, 1 },
+	{ "Turn second screen", lang_pt_f345, 1 },
+	{ "Unknown version of this game", lang_pt_f346, 1 },
+	{ "Unlocked", lang_pt_f347, 1 },
+	{ "Unlocks sent", lang_pt_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_pt_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_pt_f350, 1 },
+	{ "Unsaved progress is lost", lang_pt_f351, 1 },
+	{ "Up", lang_pt_f352, 1 },
+	{ "Up to the system", lang_pt_f353, 1 },
+	{ "Version", lang_pt_f354, 1 },
+	{ "Volume %d%%", lang_pt_f355, 1 },
+	{ "What D-pad down gives the game.", lang_pt_f356, 1 },
+	{ "What D-pad left gives the game.", lang_pt_f357, 1 },
+	{ "What D-pad right gives the game.", lang_pt_f358, 1 },
+	{ "What D-pad up gives the game.", lang_pt_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_pt_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_pt_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_pt_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_pt_f363, 1 },
+	{ "What the left face button gives the game.", lang_pt_f364, 1 },
+	{ "What the right face button gives the game.", lang_pt_f365, 1 },
+	{ "What the top face button gives the game.", lang_pt_f366, 1 },
+	{ "Which screen the game is on.", lang_pt_f367, 1 },
+	{ "With a second screen", lang_pt_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_pt_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_pt_f370, 1 },
+	{ "With tags, like (USA)", lang_pt_f371, 1 },
+	{ "X button (top)", lang_pt_f372, 1 },
+	{ "Y button (left)", lang_pt_f373, 1 },
+	{ "Yes", lang_pt_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_pt_f375, 1 },
+	{ "Your place is saved", lang_pt_f376, 1 },
+	{ "machine translated", lang_pt_f377, 1 },
+	{ "off", lang_pt_f378, 1 },
+	{ "point", lang_pt_f379, 1 },
+	{ "points", lang_pt_f380, 1 },
+	{ "press the left stick in", lang_pt_f381, 1 },
+	{ "press the right stick in", lang_pt_f382, 1 },
+	{ "push the left stick left", lang_pt_f383, 1 },
+	{ "push the left stick up", lang_pt_f384, 1 },
+	{ "the bottom face button", lang_pt_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_pt_f386, 1 },
+	{ "the left face button", lang_pt_f387, 1 },
+	{ "the left shoulder button", lang_pt_f388, 1 },
+	{ "the right face button", lang_pt_f389, 1 },
+	{ "the right shoulder button", lang_pt_f390, 1 },
+	{ "the second left shoulder button", lang_pt_f391, 1 },
+	{ "the second right shoulder button", lang_pt_f392, 1 },
+	{ "the top face button", lang_pt_f393, 1 },
 };
 
 static const char* const lang_zh_CN_f0[] = { " \346\257\253\347\247\222" };
@@ -5681,227 +5709,229 @@ static const char* const lang_zh_CN_f167[] = { "\346\255\243\345\234\250\350\275
 static const char* const lang_zh_CN_f168[] = { "\346\255\243\345\234\250\350\275\275\345\205\245\346\210\220\345\260\261\342\200\246" };
 static const char* const lang_zh_CN_f169[] = { "\345\244\226\350\247\202" };
 static const char* const lang_zh_CN_f170[] = { "\345\237\272\344\272\216" };
-static const char* const lang_zh_CN_f171[] = { "\346\214\211\351\224\256\346\230\240\345\260\204" };
-static const char* const lang_zh_CN_f172[] = { "\345\234\260\345\233\276\345\210\267\346\226\260" };
-static const char* const lang_zh_CN_f173[] = { "\345\211\257\345\261\217\347\274\251\346\224\276" };
-static const char* const lang_zh_CN_f174[] = { "3\346\234\210" };
-static const char* const lang_zh_CN_f175[] = { "\345\214\271\351\205\215\346\257\224\344\276\213" };
-static const char* const lang_zh_CN_f176[] = { "\345\214\271\351\205\215\345\261\217\345\271\225\345\210\267\346\226\260\347\216\207" };
-static const char* const lang_zh_CN_f177[] = { "\345\214\271\351\205\215\345\260\272\345\257\270\345\222\214\345\275\242\347\212\266" };
-static const char* const lang_zh_CN_f178[] = { "\346\234\200\351\253\230\357\274\232\345\205\250\351\200\237\357\274\214\346\234\272\345\231\250\346\233\264\347\203\255\343\200\201\346\233\264\350\264\271\347\224\265\343\200\202" };
-static const char* const lang_zh_CN_f179[] = { "\350\256\276\344\270\272\346\234\200\351\253\230" };
-static const char* const lang_zh_CN_f180[] = { "5\346\234\210" };
-static const char* const lang_zh_CN_f181[] = { "\344\270\255" };
-static const char* const lang_zh_CN_f182[] = { "\344\270\255\357\274\210\346\257\217\347\247\222 15 \346\254\241\357\274\211" };
-static const char* const lang_zh_CN_f183[] = { "\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f184[] = { "\346\270\270\346\210\217\344\270\255\347\232\204\346\232\202\345\201\234\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f185[] = { "\347\247\273\345\212\250" };
-static const char* const lang_zh_CN_f186[] = { "\347\247\273\345\212\250\345\222\214\346\233\264\346\224\271" };
-static const char* const lang_zh_CN_f187[] = { "\345\277\253\350\277\233\346\227\266\345\205\263\351\227\255\345\243\260\351\237\263" };
-static const char* const lang_zh_CN_f188[] = { "\345\220\215\347\247\260" };
-static const char* const lang_zh_CN_f189[] = { "\350\277\231\344\270\252 ROM \346\262\241\346\234\211\346\210\220\345\260\261\357\274\210MD5 %s\357\274\211" };
-static const char* const lang_zh_CN_f190[] = { "\346\262\241\346\234\211\346\270\270\346\210\217\344\277\235\345\255\230\350\207\252\345\267\261\347\232\204\350\256\276\347\275\256\343\200\202" };
-static const char* const lang_zh_CN_f191[] = { "\346\270\270\346\210\217\345\277\253\350\277\233\346\227\266\344\270\215\345\217\221\345\207\272\345\243\260\351\237\263\343\200\202" };
-static const char* const lang_zh_CN_f192[] = { "\346\227\240" };
-static const char* const lang_zh_CN_f193[] = { "\350\277\230\346\262\241\346\234\211" };
-static const char* const lang_zh_CN_f194[] = { "\346\255\244\346\270\270\346\210\217\344\270\215\346\224\257\346\214\201" };
-static const char* const lang_zh_CN_f195[] = { "\350\277\230\346\262\241\347\216\251\350\277\207\357\274\232\347\216\251\350\277\207\345\220\216\350\277\231\351\207\214\344\274\232\346\230\276\347\244\272\347\224\273\351\235\242\343\200\202" };
-static const char* const lang_zh_CN_f196[] = { "\346\227\240" };
-static const char* const lang_zh_CN_f197[] = { "\346\262\241\346\234\211\346\230\240\345\260\204\344\273\273\344\275\225\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f198[] = { "%d \345\217\267\347\212\266\346\200\201\350\277\230\346\262\241\346\234\211\345\255\230\346\241\243" };
-static const char* const lang_zh_CN_f199[] = { "11\346\234\210" };
-static const char* const lang_zh_CN_f200[] = { "10\346\234\210" };
-static const char* const lang_zh_CN_f201[] = { "\345\205\263" };
-static const char* const lang_zh_CN_f202[] = { "\345\220\257\347\224\250\350\241\245\344\270\201\346\227\266\345\205\263\351\227\255" };
-static const char* const lang_zh_CN_f203[] = { "\345\267\262\345\205\263\351\227\255\343\200\202\351\207\215\345\220\257 BananaOS\357\274\210\350\256\276\347\275\256 > \347\263\273\347\273\237\357\274\211\345\220\216\345\256\203\347\232\204\350\217\234\345\215\225\346\211\215\344\274\232\347\224\250\344\270\212\343\200\202" };
-static const char* const lang_zh_CN_f204[] = { "\345\205\263\357\274\232\346\270\270\346\210\217\344\270\255\345\267\246\346\221\207\346\235\206\344\270\215\350\265\267\344\275\234\347\224\250\343\200\202" };
-static const char* const lang_zh_CN_f205[] = { "\347\246\273\347\272\277" };
-static const char* const lang_zh_CN_f206[] = { "\345\274\200" };
-static const char* const lang_zh_CN_f207[] = { "\345\267\262\345\274\200\345\220\257\343\200\202\351\207\215\345\220\257 BananaOS\357\274\210\350\256\276\347\275\256 > \347\263\273\347\273\237\357\274\211\345\220\216\345\256\203\347\232\204\350\217\234\345\215\225\346\211\215\344\274\232\347\224\250\344\270\212\343\200\202" };
-static const char* const lang_zh_CN_f208[] = { "\345\215\225\346\230\276\347\244\272\345\261\217" };
-static const char* const lang_zh_CN_f209[] = { "\345\215\225\345\261\217" };
-static const char* const lang_zh_CN_f210[] = { "\345\217\252\345\234\250\344\270\244\345\235\227\345\261\217\345\271\225\345\275\242\347\212\266\344\270\215\345\220\214\346\227\266\347\224\250\343\200\202\345\256\236\351\252\214\346\200\247\345\212\237\350\203\275\343\200\202" };
-static const char* const lang_zh_CN_f211[] = { "\346\211\223\345\274\200" };
-static const char* const lang_zh_CN_f212[] = { "\346\211\223\345\274\200\345\277\253\346\215\267\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f213[] = { "\344\270\213\345\215\210" };
-static const char* const lang_zh_CN_f214[] = { "\347\277\273\351\241\265" };
-static const char* const lang_zh_CN_f215[] = { "\345\233\276\346\241\210\345\274\272\345\272\246" };
-static const char* const lang_zh_CN_f216[] = { "\345\267\262\346\232\202\345\201\234" };
-static const char* const lang_zh_CN_f217[] = { "\346\200\247\350\203\275" };
-static const char* const lang_zh_CN_f218[] = { "\346\270\270\346\210\217\347\224\273\351\235\242\347\274\251\346\224\276" };
-static const char* const lang_zh_CN_f219[] = { "\347\224\273\351\235\242\345\234\250\345\220\204\350\207\252\345\261\217\345\271\225\344\270\255\351\227\264\357\274\214\346\210\226\345\275\274\346\255\244\351\235\240\350\277\221\343\200\202" };
-static const char* const lang_zh_CN_f220[] = { "\345\233\272\345\256\232" };
-static const char* const lang_zh_CN_f221[] = { "\345\267\262\345\233\272\345\256\232" };
-static const char* const lang_zh_CN_f222[] = { "\345\267\262\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\240\217\344\274\232\344\270\200\347\233\264\346\230\276\347\244\272\343\200\202" };
-static const char* const lang_zh_CN_f223[] = { "\347\256\200\346\264\201" };
-static const char* const lang_zh_CN_f224[] = { "\345\274\200\345\247\213" };
-static const char* const lang_zh_CN_f225[] = { "\350\277\231\346\254\241\347\216\251\347\232\204\346\227\266\345\200\231\346\262\241\346\234\211\346\210\220\345\260\261" };
-static const char* const lang_zh_CN_f226[] = { "\350\257\267\346\214\211 %s" };
-static const char* const lang_zh_CN_f227[] = { "\346\214\211\350\277\224\345\233\236\351\224\256\347\273\223\346\235\237\357\274\214\344\277\235\347\225\231\345\267\262\350\256\276\347\275\256\347\232\204\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f228[] = { "\350\257\267\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f229[] = { "\346\214\211\344\270\200\346\254\241\345\274\200\345\247\213\357\274\214\345\206\215\346\214\211\344\270\200\346\254\241\345\201\234\346\255\242" };
-static const char* const lang_zh_CN_f230[] = { "\347\264\253" };
-static const char* const lang_zh_CN_f231[] = { "\350\257\267\346\216\250\345\212\250\346\221\207\346\235\206\357\274\232\350\277\231\344\270\200\351\241\271\344\270\215\346\216\245\345\217\227\346\214\211\351\224\256\343\200\202" };
-static const char* const lang_zh_CN_f232[] = { "\350\257\267\346\216\250\345\212\250\346\221\207\346\235\206\357\274\232\346\255\244\351\241\271\344\270\215\350\203\275\347\224\250\346\214\211\351\224\256\343\200\202" };
-static const char* const lang_zh_CN_f233[] = { "\345\277\253\346\215\267\346\240\217\346\217\220\347\244\272" };
-static const char* const lang_zh_CN_f234[] = { "\345\277\253\351\200\237\350\257\273\345\217\226\347\212\266\346\200\201" };
-static const char* const lang_zh_CN_f235[] = { "\345\277\253\351\200\237\344\277\235\345\255\230\347\212\266\346\200\201" };
-static const char* const lang_zh_CN_f236[] = { "\351\200\200\345\207\272" };
-static const char* const lang_zh_CN_f237[] = { "\351\200\200\345\207\272\346\270\270\346\210\217" };
-static const char* const lang_zh_CN_f238[] = { "\351\200\200\345\207\272\357\274\237" };
-static const char* const lang_zh_CN_f239[] = { "R \351\224\256" };
-static const char* const lang_zh_CN_f240[] = { "\346\210\220\345\260\261 \302\267 \344\274\221\351\227\262\346\250\241\345\274\217" };
-static const char* const lang_zh_CN_f241[] = { "RETROACHIEVEMENTS \302\267 \347\241\254\346\240\270\346\250\241\345\274\217" };
-static const char* const lang_zh_CN_f242[] = { "\345\243\260\351\237\263\346\234\211\346\235\202\351\237\263\345\260\261\350\260\203\351\253\230\343\200\202" };
-static const char* const lang_zh_CN_f243[] = { "\347\254\254 %u \345\220\215\357\274\214\345\205\261 %u \345\220\215 \302\267 \344\275\240\347\232\204\345\210\206\346\225\260 %s \302\267 \346\234\200\344\275\263 %s" };
-static const char* const lang_zh_CN_f244[] = { "\346\234\200\350\277\221\347\216\251\350\277\207" };
-static const char* const lang_zh_CN_f245[] = { "\351\207\215\347\275\256" };
-static const char* const lang_zh_CN_f246[] = { "\351\207\215\347\275\256\345\277\253\346\215\267\351\224\256" };
-static const char* const lang_zh_CN_f247[] = { "\351\207\215\347\275\256\350\256\276\347\275\256" };
-static const char* const lang_zh_CN_f248[] = { "\351\207\215\346\226\260\345\274\200\345\247\213" };
-static const char* const lang_zh_CN_f249[] = { "\351\207\215\346\226\260\345\274\200\345\247\213\357\274\237" };
-static const char* const lang_zh_CN_f250[] = { "\347\273\247\347\273\255" };
-static const char* const lang_zh_CN_f251[] = { "\345\267\262\347\273\247\347\273\255\343\200\202\347\202\271\345\261\217\345\271\225\346\210\226\346\214\211 HOME \346\211\223\345\274\200\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f252[] = { "RetroAchievements \346\227\240\346\263\225\345\220\257\345\212\250" };
-static const char* const lang_zh_CN_f253[] = { "RetroAchievements \344\270\215\345\205\201\350\256\270\346\211\223\350\277\207\350\241\245\344\270\201\347\232\204\346\270\270\346\210\217" };
-static const char* const lang_zh_CN_f254[] = { "RetroAchievements \345\267\262\345\205\263\351\227\255" };
-static const char* const lang_zh_CN_f255[] = { "\345\200\222\345\270\246" };
-static const char* const lang_zh_CN_f256[] = { "\345\200\222\345\270\246\357\274\210\346\214\211\344\275\217\357\274\211" };
-static const char* const lang_zh_CN_f257[] = { "\345\200\222\345\270\246/\345\277\253\350\277\233\345\261\217\345\271\225\346\217\220\347\244\272" };
-static const char* const lang_zh_CN_f258[] = { "\345\200\222\345\270\246\345\267\262\345\234\250\350\256\276\347\275\256\344\270\255\345\205\263\351\227\255\343\200\202" };
-static const char* const lang_zh_CN_f259[] = { "\345\200\222\345\270\246\346\227\266\351\225\277" };
-static const char* const lang_zh_CN_f260[] = { "\345\200\222\345\270\246\345\274\200/\345\205\263" };
-static const char* const lang_zh_CN_f261[] = { "\346\255\243\345\234\250\345\200\222\345\270\246\342\200\246" };
-static const char* const lang_zh_CN_f262[] = { "\345\217\263" };
-static const char* const lang_zh_CN_f263[] = { "\346\214\211\345\261\217\345\271\225\345\210\267\346\226\260\347\216\207\350\277\220\350\241\214\357\274\232\346\262\241\346\234\211\350\247\204\345\210\231\347\232\204\350\275\273\345\276\256\345\215\241\351\241\277\343\200\202" };
-static const char* const lang_zh_CN_f264[] = { "\344\270\216\346\211\200\346\234\211\346\270\270\346\210\217\347\233\270\345\220\214" };
-static const char* const lang_zh_CN_f265[] = { "\344\277\235\345\255\230" };
-static const char* const lang_zh_CN_f266[] = { "\344\277\235\345\255\230\345\244\261\350\264\245" };
-static const char* const lang_zh_CN_f267[] = { "\344\277\235\345\255\230\345\244\261\350\264\245\343\200\202" };
-static const char* const lang_zh_CN_f268[] = { "\351\200\200\345\207\272\346\227\266\344\277\235\345\255\230" };
-static const char* const lang_zh_CN_f269[] = { "\345\210\206\346\225\260\357\274\232%s" };
-static const char* const lang_zh_CN_f270[] = { "\345\261\217\345\271\225\344\275\215\347\275\256" };
-static const char* const lang_zh_CN_f271[] = { "\345\261\217\345\271\225\345\275\242\347\212\266" };
-static const char* const lang_zh_CN_f272[] = { "\345\261\217\345\271\225" };
-static const char* const lang_zh_CN_f273[] = { "\346\210\252\345\233\276\345\244\261\350\264\245" };
-static const char* const lang_zh_CN_f274[] = { "\346\210\252\345\233\276\345\267\262\344\277\235\345\255\230" };
-static const char* const lang_zh_CN_f275[] = { "\346\273\232\345\212\250" };
-static const char* const lang_zh_CN_f276[] = { "\345\211\257\345\261\217" };
-static const char* const lang_zh_CN_f277[] = { "\345\211\257\345\261\217\345\244\247\345\260\217" };
-static const char* const lang_zh_CN_f278[] = { "Select" };
-static const char* const lang_zh_CN_f279[] = { "\345\215\225\347\213\254\346\214\211 Select \346\210\226 Start \344\273\215\344\274\232\344\274\240\347\273\231\346\270\270\346\210\217\357\274\214L3 \344\273\215\344\274\232\346\211\223\345\274\200\345\277\253\346\215\267\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f280[] = { "9\346\234\210" };
-static const char* const lang_zh_CN_f281[] = { "\350\256\276\347\275\256" };
-static const char* const lang_zh_CN_f282[] = { "\346\232\202\346\227\266\345\217\257\347\224\250\357\274\214\344\275\206\346\227\240\346\263\225\345\206\231\345\205\245 %s\343\200\202" };
-static const char* const lang_zh_CN_f283[] = { "\350\256\276\347\275\256\345\277\253\346\215\267\351\224\256\357\274\232\346\214\211\344\275\217\347\203\255\351\224\256\351\224\256\345\206\215\346\214\211\345\217\246\344\270\200\344\270\252\351\224\256\343\200\202" };
-static const char* const lang_zh_CN_f284[] = { "\350\256\276\347\275\256\350\277\231\345\217\260\350\256\276\345\244\207\347\232\204\346\214\211\351\224\256\345\220\204\350\207\252\345\201\232\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f285[] = { "\350\256\276\347\275\256" };
-static const char* const lang_zh_CN_f286[] = { "\350\256\276\347\275\256\345\267\262\346\201\242\345\244\215\351\273\230\350\256\244\343\200\202" };
-static const char* const lang_zh_CN_f287[] = { "\347\224\273\351\235\242\346\273\244\351\225\234" };
-static const char* const lang_zh_CN_f288[] = { "\351\224\220\345\210\251" };
-static const char* const lang_zh_CN_f289[] = { "\345\234\250\346\205\242\347\232\204\346\234\272\345\231\250\344\270\212\350\260\203\347\237\255\345\217\257\350\203\275\350\256\251\345\243\260\351\237\263\346\234\211\346\235\202\351\237\263\343\200\202" };
-static const char* const lang_zh_CN_f290[] = { "\346\230\276\347\244\272\345\270\247\347\216\207" };
-static const char* const lang_zh_CN_f291[] = { "\346\230\276\347\244\272 ROM \350\267\257\345\276\204" };
-static const char* const lang_zh_CN_f292[] = { "\345\267\246\345\217\263\345\271\266\346\216\222" };
-static const char* const lang_zh_CN_f293[] = { "\347\231\273\345\275\225\345\244\261\350\264\245" };
-static const char* const lang_zh_CN_f294[] = { "\345\244\247\345\260\217 %d" };
-static const char* const lang_zh_CN_f295[] = { "%d \347\247\222\345\206\205\346\262\241\346\234\211\346\214\211\351\224\256\345\260\261\350\267\263\350\277\207" };
-static const char* const lang_zh_CN_f296[] = { "\345\255\230\346\241\243\344\275\215 %d" };
-static const char* const lang_zh_CN_f297[] = { "\345\267\262\350\257\273\345\217\226 %d \345\217\267\347\212\266\346\200\201" };
-static const char* const lang_zh_CN_f298[] = { "\345\255\230\346\241\243\344\275\215 %d\357\274\232\347\251\272" };
-static const char* const lang_zh_CN_f299[] = { "\346\205\242\357\274\210\346\257\217\347\247\222 10 \346\254\241\357\274\211" };
-static const char* const lang_zh_CN_f300[] = { "\345\260\217" };
-static const char* const lang_zh_CN_f301[] = { "\346\233\264\345\271\263\346\273\221\357\274\214\344\275\206\345\244\232\344\270\200\345\270\247\350\276\223\345\205\245\345\273\266\350\277\237\343\200\202" };
-static const char* const lang_zh_CN_f302[] = { "\351\203\250\345\210\206\346\226\207\344\273\266\346\227\240\346\263\225\347\247\273\345\212\250\357\274\214\344\273\215\345\234\250 %s" };
-static const char* const lang_zh_CN_f303[] = { "\346\216\222\345\272\217" };
-static const char* const lang_zh_CN_f304[] = { "\345\243\260\351\237\263\345\273\266\350\277\237" };
-static const char* const lang_zh_CN_f305[] = { "\351\200\237\345\272\246" };
-static const char* const lang_zh_CN_f306[] = { "\351\200\237\345\272\246\345\222\214\345\243\260\351\237\263" };
-static const char* const lang_zh_CN_f307[] = { "\346\226\271\345\275\242\345\203\217\347\264\240" };
-static const char* const lang_zh_CN_f308[] = { "\344\270\212\344\270\213\345\217\240\346\224\276" };
-static const char* const lang_zh_CN_f309[] = { "Start" };
-static const char* const lang_zh_CN_f310[] = { "\344\273\216 BananaOS \345\210\227\350\241\250\345\220\257\345\212\250" };
-static const char* const lang_zh_CN_f311[] = { "\345\220\257\345\212\250\346\270\270\346\210\217\346\227\266\344\273\216\344\270\212\346\254\241\345\205\263\351\227\255\347\232\204\345\234\260\346\226\271\347\273\247\347\273\255\343\200\202" };
-static const char* const lang_zh_CN_f312[] = { "\347\212\266\346\200\201\345\267\262\350\257\273\345\217\226\343\200\202" };
-static const char* const lang_zh_CN_f313[] = { "\345\267\262\344\277\235\345\255\230\345\210\260 %d \345\217\267\347\212\266\346\200\201" };
-static const char* const lang_zh_CN_f314[] = { "\347\212\266\346\200\201\345\267\262\344\277\235\345\255\230\343\200\202" };
-static const char* const lang_zh_CN_f315[] = { "\346\213\211\344\274\270" };
-static const char* const lang_zh_CN_f316[] = { "\344\272\244\346\215\242\345\261\217\345\271\225" };
-static const char* const lang_zh_CN_f317[] = { "\344\270\212\346\273\221\346\211\223\345\274\200\345\277\253\346\215\267\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f318[] = { "\347\263\273\347\273\237" };
-static const char* const lang_zh_CN_f319[] = { "\347\263\273\347\273\237\357\274\232%s" };
-static const char* const lang_zh_CN_f320[] = { "\346\240\207\347\255\276\351\241\265" };
-static const char* const lang_zh_CN_f321[] = { "ROM \346\226\207\344\273\266\345\220\215\351\207\214\347\232\204\346\240\207\347\255\276\357\274\214\344\276\213\345\246\202 (USA) \346\210\226 (En,Fr,De)\343\200\202" };
-static const char* const lang_zh_CN_f322[] = { "\346\210\252\345\217\226" };
-static const char* const lang_zh_CN_f323[] = { "\346\210\252\345\233\276" };
-static const char* const lang_zh_CN_f324[] = { "\345\206\215\347\202\271\344\270\200\346\254\241" };
-static const char* const lang_zh_CN_f325[] = { "\345\206\215\347\202\271\344\270\200\346\254\241\351\200\200\345\207\272 SNES DS\343\200\202" };
-static const char* const lang_zh_CN_f326[] = { "\347\202\271\345\261\217\345\271\225\346\210\226\346\214\211 HOME \346\211\223\345\274\200\350\217\234\345\215\225" };
-static const char* const lang_zh_CN_f327[] = { "\347\202\271\345\207\273\345\217\257\350\256\276\344\270\272\346\227\240" };
-static const char* const lang_zh_CN_f328[] = { "\347\202\271\345\207\273\345\217\257\350\267\263\350\277\207\350\277\231\345\217\260\350\256\276\345\244\207\344\270\212\346\262\241\346\234\211\347\232\204\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f329[] = { "\351\202\243\344\270\252\345\267\262\347\273\217\346\230\257 %s \344\272\206\343\200\202\350\257\267\346\214\211\345\217\246\344\270\200\344\270\252\357\274\214\346\210\226\347\202\271\345\207\273\350\267\263\350\277\207\343\200\202" };
-static const char* const lang_zh_CN_f330[] = { "\350\277\231\346\230\257\351\224\256\347\233\230\346\214\211\351\224\256\357\274\214\350\200\214\350\277\231\351\207\214\350\256\276\347\275\256\347\232\204\346\230\257\346\211\213\346\237\204\347\232\204\346\214\211\351\222\256\343\200\202\350\275\273\350\247\246\350\267\263\350\277\207\343\200\202" };
-static const char* const lang_zh_CN_f331[] = { "\351\202\243\345\260\261\346\230\257\347\203\255\351\224\256\351\224\256\357\274\232\350\257\267\346\214\211\345\217\246\344\270\200\344\270\252" };
-static const char* const lang_zh_CN_f332[] = { "\346\270\270\346\210\217\350\207\252\345\270\246\345\255\230\346\241\243" };
-static const char* const lang_zh_CN_f333[] = { "\347\203\255\351\224\256\351\224\256\345\217\257\344\273\245\346\230\257 %s\343\200\201Select\343\200\201Start\343\200\201L3 \346\210\226 R3" };
-static const char* const lang_zh_CN_f334[] = { "\346\234\254\346\270\270\346\210\217" };
-static const char* const lang_zh_CN_f335[] = { "\346\255\244\346\270\270\346\210\217\344\270\215\345\220\214" };
-static const char* const lang_zh_CN_f336[] = { "\350\277\231\344\270\252\346\270\270\346\210\217\350\277\230\346\262\241\346\234\211\346\210\220\345\260\261" };
-static const char* const lang_zh_CN_f337[] = { "\345\210\207\346\215\242\346\211\200\351\200\211\346\273\244\351\225\234" };
-static const char* const lang_zh_CN_f338[] = { "\344\270\212\345\261\217\344\272\256\345\272\246" };
-static const char* const lang_zh_CN_f339[] = { "\347\202\271\345\261\217\345\271\225\346\210\226\346\214\211 HOME \351\224\256" };
-static const char* const lang_zh_CN_f340[] = { "\350\277\236\345\217\221 A" };
-static const char* const lang_zh_CN_f341[] = { "\350\277\236\345\217\221 B" };
-static const char* const lang_zh_CN_f342[] = { "\350\277\236\345\217\221\351\200\237\345\272\246" };
-static const char* const lang_zh_CN_f343[] = { "\345\210\207\346\215\242\345\211\257\345\261\217" };
-static const char* const lang_zh_CN_f344[] = { "\350\277\231\344\270\252\346\270\270\346\210\217\347\232\204\347\211\210\346\234\254\346\234\252\347\237\245" };
-static const char* const lang_zh_CN_f345[] = { "\345\267\262\350\247\243\351\224\201" };
-static const char* const lang_zh_CN_f346[] = { "\350\247\243\351\224\201\350\256\260\345\275\225\345\267\262\345\217\221\351\200\201" };
-static const char* const lang_zh_CN_f347[] = { "\346\201\242\345\244\215\350\201\224\347\275\221\345\220\216\345\260\206\345\217\221\351\200\201\350\247\243\351\224\201\350\256\260\345\275\225" };
-static const char* const lang_zh_CN_f348[] = { "\345\267\262\345\217\226\346\266\210\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\240\217 5 \347\247\222\345\220\216\351\232\220\350\227\217\343\200\202" };
-static const char* const lang_zh_CN_f349[] = { "\346\234\252\344\277\235\345\255\230\347\232\204\350\277\233\345\272\246\344\274\232\344\270\242\345\244\261" };
-static const char* const lang_zh_CN_f350[] = { "\344\270\212" };
-static const char* const lang_zh_CN_f351[] = { "\347\224\261\347\263\273\347\273\237\345\206\263\345\256\232" };
-static const char* const lang_zh_CN_f352[] = { "\347\211\210\346\234\254" };
-static const char* const lang_zh_CN_f353[] = { "\351\237\263\351\207\217 %d%%" };
-static const char* const lang_zh_CN_f354[] = { "\345\215\201\345\255\227\351\224\256\344\270\213\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f355[] = { "\345\215\201\345\255\227\351\224\256\345\267\246\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f356[] = { "\345\215\201\345\255\227\351\224\256\345\217\263\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f357[] = { "\345\215\201\345\255\227\351\224\256\344\270\212\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f358[] = { "\346\270\270\346\210\217\344\270\255\347\224\250\344\273\200\344\271\210\346\211\223\345\274\200\350\277\231\344\270\252\350\217\234\345\215\225\343\200\202\344\273\205 HOME \351\224\256\357\274\232\350\247\246\346\221\270\345\261\217\345\271\225\344\270\215\344\274\232\346\232\202\345\201\234\346\270\270\346\210\217\343\200\202" };
-static const char* const lang_zh_CN_f359[] = { "L \350\202\251\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f360[] = { "R \350\202\251\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f361[] = { "\344\270\213\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f362[] = { "\345\267\246\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f363[] = { "\345\217\263\351\235\242\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f364[] = { "\344\270\212\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
-static const char* const lang_zh_CN_f365[] = { "\346\270\270\346\210\217\345\234\250\345\223\252\345\235\227\345\261\217\345\271\225\344\270\212\343\200\202" };
-static const char* const lang_zh_CN_f366[] = { "\344\273\205\346\224\257\346\214\201\347\232\204\346\270\270\346\210\217" };
-static const char* const lang_zh_CN_f367[] = { "\344\270\244\344\270\252\345\261\217\345\271\225\345\234\250\344\270\200\344\270\252\346\230\276\347\244\272\345\261\217\344\270\212\346\227\266\357\274\232\345\211\257\345\261\217\345\215\240\345\244\232\345\244\247\343\200\202" };
-static const char* const lang_zh_CN_f368[] = { "\345\215\225\344\270\252\346\230\276\347\244\272\345\261\217\346\227\266\357\274\232\345\217\252\346\230\276\347\244\272\346\270\270\346\210\217\357\274\210\345\217\257\345\210\207\345\210\260\345\211\257\345\261\217\357\274\211\357\274\214\346\210\226\344\270\244\344\270\252\345\261\217\345\271\225\351\203\275\346\230\276\347\244\272\343\200\202" };
-static const char* const lang_zh_CN_f369[] = { "\345\270\246\346\240\207\347\255\276\357\274\214\345\246\202 (USA)" };
-static const char* const lang_zh_CN_f370[] = { "X\357\274\210\344\270\212\357\274\211\351\224\256" };
-static const char* const lang_zh_CN_f371[] = { "Y\357\274\210\345\267\246\357\274\211\351\224\256" };
-static const char* const lang_zh_CN_f372[] = { "\346\230\257" };
-static const char* const lang_zh_CN_f373[] = { "\344\273\245\345\220\216\345\217\257\344\273\245\345\234\250 \350\256\276\347\275\256 > \347\263\273\347\273\237 \344\270\255\346\233\264\346\224\271\343\200\202" };
-static const char* const lang_zh_CN_f374[] = { "\344\274\232\344\277\235\345\255\230\345\275\223\345\211\215\344\275\215\347\275\256" };
-static const char* const lang_zh_CN_f375[] = { "\346\234\272\345\231\250\347\277\273\350\257\221" };
-static const char* const lang_zh_CN_f376[] = { "\345\205\263" };
-static const char* const lang_zh_CN_f377[] = { "\345\210\206" };
-static const char* const lang_zh_CN_f378[] = { "\345\210\206" };
-static const char* const lang_zh_CN_f379[] = { "\346\212\212\345\267\246\346\221\207\346\235\206\346\214\211\344\270\213\345\216\273" };
-static const char* const lang_zh_CN_f380[] = { "\346\212\212\345\217\263\346\221\207\346\235\206\346\214\211\344\270\213\345\216\273" };
-static const char* const lang_zh_CN_f381[] = { "\346\212\212\345\267\246\346\221\207\346\235\206\345\276\200\345\267\246\346\216\250" };
-static const char* const lang_zh_CN_f382[] = { "\346\212\212\345\267\246\346\221\207\346\235\206\345\276\200\344\270\212\346\216\250" };
-static const char* const lang_zh_CN_f383[] = { "\344\270\213\351\235\242\347\232\204\344\270\273\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f384[] = { "\346\211\223\345\274\200 SNES DS \350\217\234\345\215\225\347\232\204\351\224\256\357\274\210Home\343\200\201Menu \346\210\226 Function\357\274\211" };
-static const char* const lang_zh_CN_f385[] = { "\345\267\246\350\276\271\347\232\204\344\270\273\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f386[] = { "\345\267\246\350\202\251\351\224\256" };
-static const char* const lang_zh_CN_f387[] = { "\345\217\263\350\276\271\347\232\204\344\270\273\346\214\211\351\224\256" };
-static const char* const lang_zh_CN_f388[] = { "\345\217\263\350\202\251\351\224\256" };
-static const char* const lang_zh_CN_f389[] = { "\345\267\246\350\276\271\347\254\254\344\272\214\344\270\252\350\202\251\351\224\256" };
-static const char* const lang_zh_CN_f390[] = { "\345\217\263\350\276\271\347\254\254\344\272\214\344\270\252\350\202\251\351\224\256" };
-static const char* const lang_zh_CN_f391[] = { "\344\270\212\351\235\242\347\232\204\344\270\273\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f171[] = { "\345\234\260\345\233\276" };
+static const char* const lang_zh_CN_f172[] = { "\346\214\211\351\224\256\346\230\240\345\260\204" };
+static const char* const lang_zh_CN_f173[] = { "\345\234\260\345\233\276\345\210\267\346\226\260" };
+static const char* const lang_zh_CN_f174[] = { "\345\211\257\345\261\217\347\274\251\346\224\276" };
+static const char* const lang_zh_CN_f175[] = { "3\346\234\210" };
+static const char* const lang_zh_CN_f176[] = { "\345\214\271\351\205\215\346\257\224\344\276\213" };
+static const char* const lang_zh_CN_f177[] = { "\345\214\271\351\205\215\345\261\217\345\271\225\345\210\267\346\226\260\347\216\207" };
+static const char* const lang_zh_CN_f178[] = { "\345\214\271\351\205\215\345\260\272\345\257\270\345\222\214\345\275\242\347\212\266" };
+static const char* const lang_zh_CN_f179[] = { "\346\234\200\351\253\230\357\274\232\345\205\250\351\200\237\357\274\214\346\234\272\345\231\250\346\233\264\347\203\255\343\200\201\346\233\264\350\264\271\347\224\265\343\200\202" };
+static const char* const lang_zh_CN_f180[] = { "\350\256\276\344\270\272\346\234\200\351\253\230" };
+static const char* const lang_zh_CN_f181[] = { "5\346\234\210" };
+static const char* const lang_zh_CN_f182[] = { "\344\270\255" };
+static const char* const lang_zh_CN_f183[] = { "\344\270\255\357\274\210\346\257\217\347\247\222 15 \346\254\241\357\274\211" };
+static const char* const lang_zh_CN_f184[] = { "\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f185[] = { "\346\270\270\346\210\217\344\270\255\347\232\204\346\232\202\345\201\234\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f186[] = { "\347\247\273\345\212\250" };
+static const char* const lang_zh_CN_f187[] = { "\347\247\273\345\212\250\345\222\214\346\233\264\346\224\271" };
+static const char* const lang_zh_CN_f188[] = { "\345\277\253\350\277\233\346\227\266\345\205\263\351\227\255\345\243\260\351\237\263" };
+static const char* const lang_zh_CN_f189[] = { "\345\220\215\347\247\260" };
+static const char* const lang_zh_CN_f190[] = { "\350\277\231\344\270\252 ROM \346\262\241\346\234\211\346\210\220\345\260\261\357\274\210MD5 %s\357\274\211" };
+static const char* const lang_zh_CN_f191[] = { "\346\262\241\346\234\211\346\270\270\346\210\217\344\277\235\345\255\230\350\207\252\345\267\261\347\232\204\350\256\276\347\275\256\343\200\202" };
+static const char* const lang_zh_CN_f192[] = { "\346\270\270\346\210\217\345\277\253\350\277\233\346\227\266\344\270\215\345\217\221\345\207\272\345\243\260\351\237\263\343\200\202" };
+static const char* const lang_zh_CN_f193[] = { "\346\227\240" };
+static const char* const lang_zh_CN_f194[] = { "\350\277\230\346\262\241\346\234\211" };
+static const char* const lang_zh_CN_f195[] = { "\346\255\244\346\270\270\346\210\217\344\270\215\346\224\257\346\214\201" };
+static const char* const lang_zh_CN_f196[] = { "\350\277\230\346\262\241\347\216\251\350\277\207\357\274\232\347\216\251\350\277\207\345\220\216\350\277\231\351\207\214\344\274\232\346\230\276\347\244\272\347\224\273\351\235\242\343\200\202" };
+static const char* const lang_zh_CN_f197[] = { "\346\227\240" };
+static const char* const lang_zh_CN_f198[] = { "\346\262\241\346\234\211\346\230\240\345\260\204\344\273\273\344\275\225\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f199[] = { "%d \345\217\267\347\212\266\346\200\201\350\277\230\346\262\241\346\234\211\345\255\230\346\241\243" };
+static const char* const lang_zh_CN_f200[] = { "11\346\234\210" };
+static const char* const lang_zh_CN_f201[] = { "10\346\234\210" };
+static const char* const lang_zh_CN_f202[] = { "\345\205\263" };
+static const char* const lang_zh_CN_f203[] = { "\345\220\257\347\224\250\350\241\245\344\270\201\346\227\266\345\205\263\351\227\255" };
+static const char* const lang_zh_CN_f204[] = { "\345\267\262\345\205\263\351\227\255\343\200\202\351\207\215\345\220\257 BananaOS\357\274\210\350\256\276\347\275\256 > \347\263\273\347\273\237\357\274\211\345\220\216\345\256\203\347\232\204\350\217\234\345\215\225\346\211\215\344\274\232\347\224\250\344\270\212\343\200\202" };
+static const char* const lang_zh_CN_f205[] = { "\345\205\263\357\274\232\346\270\270\346\210\217\344\270\255\345\267\246\346\221\207\346\235\206\344\270\215\350\265\267\344\275\234\347\224\250\343\200\202" };
+static const char* const lang_zh_CN_f206[] = { "\347\246\273\347\272\277" };
+static const char* const lang_zh_CN_f207[] = { "\345\274\200" };
+static const char* const lang_zh_CN_f208[] = { "\345\267\262\345\274\200\345\220\257\343\200\202\351\207\215\345\220\257 BananaOS\357\274\210\350\256\276\347\275\256 > \347\263\273\347\273\237\357\274\211\345\220\216\345\256\203\347\232\204\350\217\234\345\215\225\346\211\215\344\274\232\347\224\250\344\270\212\343\200\202" };
+static const char* const lang_zh_CN_f209[] = { "\345\215\225\346\230\276\347\244\272\345\261\217" };
+static const char* const lang_zh_CN_f210[] = { "\345\215\225\345\261\217" };
+static const char* const lang_zh_CN_f211[] = { "\345\217\252\345\234\250\344\270\244\345\235\227\345\261\217\345\271\225\345\275\242\347\212\266\344\270\215\345\220\214\346\227\266\347\224\250\343\200\202\345\256\236\351\252\214\346\200\247\345\212\237\350\203\275\343\200\202" };
+static const char* const lang_zh_CN_f212[] = { "\346\211\223\345\274\200" };
+static const char* const lang_zh_CN_f213[] = { "\346\211\223\345\274\200\345\277\253\346\215\267\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f214[] = { "\344\270\213\345\215\210" };
+static const char* const lang_zh_CN_f215[] = { "\347\277\273\351\241\265" };
+static const char* const lang_zh_CN_f216[] = { "\345\233\276\346\241\210\345\274\272\345\272\246" };
+static const char* const lang_zh_CN_f217[] = { "\345\267\262\346\232\202\345\201\234" };
+static const char* const lang_zh_CN_f218[] = { "\346\200\247\350\203\275" };
+static const char* const lang_zh_CN_f219[] = { "\346\270\270\346\210\217\347\224\273\351\235\242\347\274\251\346\224\276" };
+static const char* const lang_zh_CN_f220[] = { "\347\224\273\351\235\242\345\234\250\345\220\204\350\207\252\345\261\217\345\271\225\344\270\255\351\227\264\357\274\214\346\210\226\345\275\274\346\255\244\351\235\240\350\277\221\343\200\202" };
+static const char* const lang_zh_CN_f221[] = { "\345\233\272\345\256\232" };
+static const char* const lang_zh_CN_f222[] = { "\345\267\262\345\233\272\345\256\232" };
+static const char* const lang_zh_CN_f223[] = { "\345\267\262\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\240\217\344\274\232\344\270\200\347\233\264\346\230\276\347\244\272\343\200\202" };
+static const char* const lang_zh_CN_f224[] = { "\347\256\200\346\264\201" };
+static const char* const lang_zh_CN_f225[] = { "\345\274\200\345\247\213" };
+static const char* const lang_zh_CN_f226[] = { "\350\277\231\346\254\241\347\216\251\347\232\204\346\227\266\345\200\231\346\262\241\346\234\211\346\210\220\345\260\261" };
+static const char* const lang_zh_CN_f227[] = { "\350\257\267\346\214\211 %s" };
+static const char* const lang_zh_CN_f228[] = { "\346\214\211\350\277\224\345\233\236\351\224\256\347\273\223\346\235\237\357\274\214\344\277\235\347\225\231\345\267\262\350\256\276\347\275\256\347\232\204\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f229[] = { "\350\257\267\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f230[] = { "\346\214\211\344\270\200\346\254\241\345\274\200\345\247\213\357\274\214\345\206\215\346\214\211\344\270\200\346\254\241\345\201\234\346\255\242" };
+static const char* const lang_zh_CN_f231[] = { "\347\264\253" };
+static const char* const lang_zh_CN_f232[] = { "\350\257\267\346\216\250\345\212\250\346\221\207\346\235\206\357\274\232\350\277\231\344\270\200\351\241\271\344\270\215\346\216\245\345\217\227\346\214\211\351\224\256\343\200\202" };
+static const char* const lang_zh_CN_f233[] = { "\350\257\267\346\216\250\345\212\250\346\221\207\346\235\206\357\274\232\346\255\244\351\241\271\344\270\215\350\203\275\347\224\250\346\214\211\351\224\256\343\200\202" };
+static const char* const lang_zh_CN_f234[] = { "\345\277\253\346\215\267\346\240\217\346\217\220\347\244\272" };
+static const char* const lang_zh_CN_f235[] = { "\345\277\253\351\200\237\350\257\273\345\217\226\347\212\266\346\200\201" };
+static const char* const lang_zh_CN_f236[] = { "\345\277\253\351\200\237\344\277\235\345\255\230\347\212\266\346\200\201" };
+static const char* const lang_zh_CN_f237[] = { "\351\200\200\345\207\272" };
+static const char* const lang_zh_CN_f238[] = { "\351\200\200\345\207\272\346\270\270\346\210\217" };
+static const char* const lang_zh_CN_f239[] = { "\351\200\200\345\207\272\357\274\237" };
+static const char* const lang_zh_CN_f240[] = { "R \351\224\256" };
+static const char* const lang_zh_CN_f241[] = { "\346\210\220\345\260\261 \302\267 \344\274\221\351\227\262\346\250\241\345\274\217" };
+static const char* const lang_zh_CN_f242[] = { "RETROACHIEVEMENTS \302\267 \347\241\254\346\240\270\346\250\241\345\274\217" };
+static const char* const lang_zh_CN_f243[] = { "\345\243\260\351\237\263\346\234\211\346\235\202\351\237\263\345\260\261\350\260\203\351\253\230\343\200\202" };
+static const char* const lang_zh_CN_f244[] = { "\347\254\254 %u \345\220\215\357\274\214\345\205\261 %u \345\220\215 \302\267 \344\275\240\347\232\204\345\210\206\346\225\260 %s \302\267 \346\234\200\344\275\263 %s" };
+static const char* const lang_zh_CN_f245[] = { "\346\234\200\350\277\221\347\216\251\350\277\207" };
+static const char* const lang_zh_CN_f246[] = { "\351\207\215\347\275\256" };
+static const char* const lang_zh_CN_f247[] = { "\351\207\215\347\275\256\345\277\253\346\215\267\351\224\256" };
+static const char* const lang_zh_CN_f248[] = { "\351\207\215\347\275\256\350\256\276\347\275\256" };
+static const char* const lang_zh_CN_f249[] = { "\351\207\215\346\226\260\345\274\200\345\247\213" };
+static const char* const lang_zh_CN_f250[] = { "\351\207\215\346\226\260\345\274\200\345\247\213\357\274\237" };
+static const char* const lang_zh_CN_f251[] = { "\347\273\247\347\273\255" };
+static const char* const lang_zh_CN_f252[] = { "\345\267\262\347\273\247\347\273\255\343\200\202\347\202\271\345\261\217\345\271\225\346\210\226\346\214\211 HOME \346\211\223\345\274\200\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f253[] = { "RetroAchievements \346\227\240\346\263\225\345\220\257\345\212\250" };
+static const char* const lang_zh_CN_f254[] = { "RetroAchievements \344\270\215\345\205\201\350\256\270\346\211\223\350\277\207\350\241\245\344\270\201\347\232\204\346\270\270\346\210\217" };
+static const char* const lang_zh_CN_f255[] = { "RetroAchievements \345\267\262\345\205\263\351\227\255" };
+static const char* const lang_zh_CN_f256[] = { "\345\200\222\345\270\246" };
+static const char* const lang_zh_CN_f257[] = { "\345\200\222\345\270\246\357\274\210\346\214\211\344\275\217\357\274\211" };
+static const char* const lang_zh_CN_f258[] = { "\345\200\222\345\270\246/\345\277\253\350\277\233\345\261\217\345\271\225\346\217\220\347\244\272" };
+static const char* const lang_zh_CN_f259[] = { "\345\200\222\345\270\246\345\267\262\345\234\250\350\256\276\347\275\256\344\270\255\345\205\263\351\227\255\343\200\202" };
+static const char* const lang_zh_CN_f260[] = { "\345\200\222\345\270\246\346\227\266\351\225\277" };
+static const char* const lang_zh_CN_f261[] = { "\345\200\222\345\270\246\345\274\200/\345\205\263" };
+static const char* const lang_zh_CN_f262[] = { "\346\255\243\345\234\250\345\200\222\345\270\246\342\200\246" };
+static const char* const lang_zh_CN_f263[] = { "\345\217\263" };
+static const char* const lang_zh_CN_f264[] = { "\346\214\211\345\261\217\345\271\225\345\210\267\346\226\260\347\216\207\350\277\220\350\241\214\357\274\232\346\262\241\346\234\211\350\247\204\345\210\231\347\232\204\350\275\273\345\276\256\345\215\241\351\241\277\343\200\202" };
+static const char* const lang_zh_CN_f265[] = { "\344\270\216\346\211\200\346\234\211\346\270\270\346\210\217\347\233\270\345\220\214" };
+static const char* const lang_zh_CN_f266[] = { "\344\277\235\345\255\230" };
+static const char* const lang_zh_CN_f267[] = { "\344\277\235\345\255\230\345\244\261\350\264\245" };
+static const char* const lang_zh_CN_f268[] = { "\344\277\235\345\255\230\345\244\261\350\264\245\343\200\202" };
+static const char* const lang_zh_CN_f269[] = { "\351\200\200\345\207\272\346\227\266\344\277\235\345\255\230" };
+static const char* const lang_zh_CN_f270[] = { "\345\210\206\346\225\260\357\274\232%s" };
+static const char* const lang_zh_CN_f271[] = { "\345\261\217\345\271\225\344\275\215\347\275\256" };
+static const char* const lang_zh_CN_f272[] = { "\345\261\217\345\271\225\345\275\242\347\212\266" };
+static const char* const lang_zh_CN_f273[] = { "\345\261\217\345\271\225" };
+static const char* const lang_zh_CN_f274[] = { "\346\210\252\345\233\276\345\244\261\350\264\245" };
+static const char* const lang_zh_CN_f275[] = { "\346\210\252\345\233\276\345\267\262\344\277\235\345\255\230" };
+static const char* const lang_zh_CN_f276[] = { "\346\273\232\345\212\250" };
+static const char* const lang_zh_CN_f277[] = { "\345\211\257\345\261\217" };
+static const char* const lang_zh_CN_f278[] = { "\345\211\257\345\261\217\345\244\247\345\260\217" };
+static const char* const lang_zh_CN_f279[] = { "Select" };
+static const char* const lang_zh_CN_f280[] = { "\345\215\225\347\213\254\346\214\211 Select \346\210\226 Start \344\273\215\344\274\232\344\274\240\347\273\231\346\270\270\346\210\217\357\274\214L3 \344\273\215\344\274\232\346\211\223\345\274\200\345\277\253\346\215\267\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f281[] = { "9\346\234\210" };
+static const char* const lang_zh_CN_f282[] = { "\350\256\276\347\275\256" };
+static const char* const lang_zh_CN_f283[] = { "\346\232\202\346\227\266\345\217\257\347\224\250\357\274\214\344\275\206\346\227\240\346\263\225\345\206\231\345\205\245 %s\343\200\202" };
+static const char* const lang_zh_CN_f284[] = { "\350\256\276\347\275\256\345\277\253\346\215\267\351\224\256\357\274\232\346\214\211\344\275\217\347\203\255\351\224\256\351\224\256\345\206\215\346\214\211\345\217\246\344\270\200\344\270\252\351\224\256\343\200\202" };
+static const char* const lang_zh_CN_f285[] = { "\350\256\276\347\275\256\350\277\231\345\217\260\350\256\276\345\244\207\347\232\204\346\214\211\351\224\256\345\220\204\350\207\252\345\201\232\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f286[] = { "\350\256\276\347\275\256" };
+static const char* const lang_zh_CN_f287[] = { "\350\256\276\347\275\256\345\267\262\346\201\242\345\244\215\351\273\230\350\256\244\343\200\202" };
+static const char* const lang_zh_CN_f288[] = { "\347\224\273\351\235\242\346\273\244\351\225\234" };
+static const char* const lang_zh_CN_f289[] = { "\351\224\220\345\210\251" };
+static const char* const lang_zh_CN_f290[] = { "\345\234\250\346\205\242\347\232\204\346\234\272\345\231\250\344\270\212\350\260\203\347\237\255\345\217\257\350\203\275\350\256\251\345\243\260\351\237\263\346\234\211\346\235\202\351\237\263\343\200\202" };
+static const char* const lang_zh_CN_f291[] = { "\346\230\276\347\244\272\345\270\247\347\216\207" };
+static const char* const lang_zh_CN_f292[] = { "\346\230\276\347\244\272 ROM \350\267\257\345\276\204" };
+static const char* const lang_zh_CN_f293[] = { "\345\267\246\345\217\263\345\271\266\346\216\222" };
+static const char* const lang_zh_CN_f294[] = { "\347\231\273\345\275\225\345\244\261\350\264\245" };
+static const char* const lang_zh_CN_f295[] = { "\345\244\247\345\260\217 %d" };
+static const char* const lang_zh_CN_f296[] = { "%d \347\247\222\345\206\205\346\262\241\346\234\211\346\214\211\351\224\256\345\260\261\350\267\263\350\277\207" };
+static const char* const lang_zh_CN_f297[] = { "\345\255\230\346\241\243\344\275\215 %d" };
+static const char* const lang_zh_CN_f298[] = { "\345\267\262\350\257\273\345\217\226 %d \345\217\267\347\212\266\346\200\201" };
+static const char* const lang_zh_CN_f299[] = { "\345\255\230\346\241\243\344\275\215 %d\357\274\232\347\251\272" };
+static const char* const lang_zh_CN_f300[] = { "\346\205\242\357\274\210\346\257\217\347\247\222 10 \346\254\241\357\274\211" };
+static const char* const lang_zh_CN_f301[] = { "\345\260\217" };
+static const char* const lang_zh_CN_f302[] = { "\346\233\264\345\271\263\346\273\221\357\274\214\344\275\206\345\244\232\344\270\200\345\270\247\350\276\223\345\205\245\345\273\266\350\277\237\343\200\202" };
+static const char* const lang_zh_CN_f303[] = { "\351\203\250\345\210\206\346\226\207\344\273\266\346\227\240\346\263\225\347\247\273\345\212\250\357\274\214\344\273\215\345\234\250 %s" };
+static const char* const lang_zh_CN_f304[] = { "\346\216\222\345\272\217" };
+static const char* const lang_zh_CN_f305[] = { "\345\243\260\351\237\263\345\273\266\350\277\237" };
+static const char* const lang_zh_CN_f306[] = { "\351\200\237\345\272\246" };
+static const char* const lang_zh_CN_f307[] = { "\351\200\237\345\272\246\345\222\214\345\243\260\351\237\263" };
+static const char* const lang_zh_CN_f308[] = { "\346\226\271\345\275\242\345\203\217\347\264\240" };
+static const char* const lang_zh_CN_f309[] = { "\344\270\212\344\270\213\345\217\240\346\224\276" };
+static const char* const lang_zh_CN_f310[] = { "Start" };
+static const char* const lang_zh_CN_f311[] = { "\344\273\216 BananaOS \345\210\227\350\241\250\345\220\257\345\212\250" };
+static const char* const lang_zh_CN_f312[] = { "\345\220\257\345\212\250\346\270\270\346\210\217\346\227\266\344\273\216\344\270\212\346\254\241\345\205\263\351\227\255\347\232\204\345\234\260\346\226\271\347\273\247\347\273\255\343\200\202" };
+static const char* const lang_zh_CN_f313[] = { "\347\212\266\346\200\201\345\267\262\350\257\273\345\217\226\343\200\202" };
+static const char* const lang_zh_CN_f314[] = { "\345\267\262\344\277\235\345\255\230\345\210\260 %d \345\217\267\347\212\266\346\200\201" };
+static const char* const lang_zh_CN_f315[] = { "\347\212\266\346\200\201\345\267\262\344\277\235\345\255\230\343\200\202" };
+static const char* const lang_zh_CN_f316[] = { "\347\212\266\346\200\201" };
+static const char* const lang_zh_CN_f317[] = { "\346\213\211\344\274\270" };
+static const char* const lang_zh_CN_f318[] = { "\344\272\244\346\215\242\345\261\217\345\271\225" };
+static const char* const lang_zh_CN_f319[] = { "\344\270\212\346\273\221\346\211\223\345\274\200\345\277\253\346\215\267\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f320[] = { "\347\263\273\347\273\237" };
+static const char* const lang_zh_CN_f321[] = { "\347\263\273\347\273\237\357\274\232%s" };
+static const char* const lang_zh_CN_f322[] = { "\346\240\207\347\255\276\351\241\265" };
+static const char* const lang_zh_CN_f323[] = { "ROM \346\226\207\344\273\266\345\220\215\351\207\214\347\232\204\346\240\207\347\255\276\357\274\214\344\276\213\345\246\202 (USA) \346\210\226 (En,Fr,De)\343\200\202" };
+static const char* const lang_zh_CN_f324[] = { "\346\210\252\345\217\226" };
+static const char* const lang_zh_CN_f325[] = { "\346\210\252\345\233\276" };
+static const char* const lang_zh_CN_f326[] = { "\345\206\215\347\202\271\344\270\200\346\254\241" };
+static const char* const lang_zh_CN_f327[] = { "\345\206\215\347\202\271\344\270\200\346\254\241\351\200\200\345\207\272 SNES DS\343\200\202" };
+static const char* const lang_zh_CN_f328[] = { "\347\202\271\345\261\217\345\271\225\346\210\226\346\214\211 HOME \346\211\223\345\274\200\350\217\234\345\215\225" };
+static const char* const lang_zh_CN_f329[] = { "\347\202\271\345\207\273\345\217\257\350\256\276\344\270\272\346\227\240" };
+static const char* const lang_zh_CN_f330[] = { "\347\202\271\345\207\273\345\217\257\350\267\263\350\277\207\350\277\231\345\217\260\350\256\276\345\244\207\344\270\212\346\262\241\346\234\211\347\232\204\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f331[] = { "\351\202\243\344\270\252\345\267\262\347\273\217\346\230\257 %s \344\272\206\343\200\202\350\257\267\346\214\211\345\217\246\344\270\200\344\270\252\357\274\214\346\210\226\347\202\271\345\207\273\350\267\263\350\277\207\343\200\202" };
+static const char* const lang_zh_CN_f332[] = { "\350\277\231\346\230\257\351\224\256\347\233\230\346\214\211\351\224\256\357\274\214\350\200\214\350\277\231\351\207\214\350\256\276\347\275\256\347\232\204\346\230\257\346\211\213\346\237\204\347\232\204\346\214\211\351\222\256\343\200\202\350\275\273\350\247\246\350\267\263\350\277\207\343\200\202" };
+static const char* const lang_zh_CN_f333[] = { "\351\202\243\345\260\261\346\230\257\347\203\255\351\224\256\351\224\256\357\274\232\350\257\267\346\214\211\345\217\246\344\270\200\344\270\252" };
+static const char* const lang_zh_CN_f334[] = { "\346\270\270\346\210\217\350\207\252\345\270\246\345\255\230\346\241\243" };
+static const char* const lang_zh_CN_f335[] = { "\347\203\255\351\224\256\351\224\256\345\217\257\344\273\245\346\230\257 %s\343\200\201Select\343\200\201Start\343\200\201L3 \346\210\226 R3" };
+static const char* const lang_zh_CN_f336[] = { "\346\234\254\346\270\270\346\210\217" };
+static const char* const lang_zh_CN_f337[] = { "\346\255\244\346\270\270\346\210\217\344\270\215\345\220\214" };
+static const char* const lang_zh_CN_f338[] = { "\350\277\231\344\270\252\346\270\270\346\210\217\350\277\230\346\262\241\346\234\211\346\210\220\345\260\261" };
+static const char* const lang_zh_CN_f339[] = { "\345\210\207\346\215\242\346\211\200\351\200\211\346\273\244\351\225\234" };
+static const char* const lang_zh_CN_f340[] = { "\344\270\212\345\261\217\344\272\256\345\272\246" };
+static const char* const lang_zh_CN_f341[] = { "\347\202\271\345\261\217\345\271\225\346\210\226\346\214\211 HOME \351\224\256" };
+static const char* const lang_zh_CN_f342[] = { "\350\277\236\345\217\221 A" };
+static const char* const lang_zh_CN_f343[] = { "\350\277\236\345\217\221 B" };
+static const char* const lang_zh_CN_f344[] = { "\350\277\236\345\217\221\351\200\237\345\272\246" };
+static const char* const lang_zh_CN_f345[] = { "\345\210\207\346\215\242\345\211\257\345\261\217" };
+static const char* const lang_zh_CN_f346[] = { "\350\277\231\344\270\252\346\270\270\346\210\217\347\232\204\347\211\210\346\234\254\346\234\252\347\237\245" };
+static const char* const lang_zh_CN_f347[] = { "\345\267\262\350\247\243\351\224\201" };
+static const char* const lang_zh_CN_f348[] = { "\350\247\243\351\224\201\350\256\260\345\275\225\345\267\262\345\217\221\351\200\201" };
+static const char* const lang_zh_CN_f349[] = { "\346\201\242\345\244\215\350\201\224\347\275\221\345\220\216\345\260\206\345\217\221\351\200\201\350\247\243\351\224\201\350\256\260\345\275\225" };
+static const char* const lang_zh_CN_f350[] = { "\345\267\262\345\217\226\346\266\210\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\240\217 5 \347\247\222\345\220\216\351\232\220\350\227\217\343\200\202" };
+static const char* const lang_zh_CN_f351[] = { "\346\234\252\344\277\235\345\255\230\347\232\204\350\277\233\345\272\246\344\274\232\344\270\242\345\244\261" };
+static const char* const lang_zh_CN_f352[] = { "\344\270\212" };
+static const char* const lang_zh_CN_f353[] = { "\347\224\261\347\263\273\347\273\237\345\206\263\345\256\232" };
+static const char* const lang_zh_CN_f354[] = { "\347\211\210\346\234\254" };
+static const char* const lang_zh_CN_f355[] = { "\351\237\263\351\207\217 %d%%" };
+static const char* const lang_zh_CN_f356[] = { "\345\215\201\345\255\227\351\224\256\344\270\213\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f357[] = { "\345\215\201\345\255\227\351\224\256\345\267\246\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f358[] = { "\345\215\201\345\255\227\351\224\256\345\217\263\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f359[] = { "\345\215\201\345\255\227\351\224\256\344\270\212\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f360[] = { "\346\270\270\346\210\217\344\270\255\347\224\250\344\273\200\344\271\210\346\211\223\345\274\200\350\277\231\344\270\252\350\217\234\345\215\225\343\200\202\344\273\205 HOME \351\224\256\357\274\232\350\247\246\346\221\270\345\261\217\345\271\225\344\270\215\344\274\232\346\232\202\345\201\234\346\270\270\346\210\217\343\200\202" };
+static const char* const lang_zh_CN_f361[] = { "L \350\202\251\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f362[] = { "R \350\202\251\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f363[] = { "\344\270\213\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f364[] = { "\345\267\246\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f365[] = { "\345\217\263\351\235\242\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f366[] = { "\344\270\212\351\224\256\347\273\231\346\270\270\346\210\217\344\273\200\344\271\210\343\200\202" };
+static const char* const lang_zh_CN_f367[] = { "\346\270\270\346\210\217\345\234\250\345\223\252\345\235\227\345\261\217\345\271\225\344\270\212\343\200\202" };
+static const char* const lang_zh_CN_f368[] = { "\344\273\205\346\224\257\346\214\201\347\232\204\346\270\270\346\210\217" };
+static const char* const lang_zh_CN_f369[] = { "\344\270\244\344\270\252\345\261\217\345\271\225\345\234\250\344\270\200\344\270\252\346\230\276\347\244\272\345\261\217\344\270\212\346\227\266\357\274\232\345\211\257\345\261\217\345\215\240\345\244\232\345\244\247\343\200\202" };
+static const char* const lang_zh_CN_f370[] = { "\345\215\225\344\270\252\346\230\276\347\244\272\345\261\217\346\227\266\357\274\232\345\217\252\346\230\276\347\244\272\346\270\270\346\210\217\357\274\210\345\217\257\345\210\207\345\210\260\345\211\257\345\261\217\357\274\211\357\274\214\346\210\226\344\270\244\344\270\252\345\261\217\345\271\225\351\203\275\346\230\276\347\244\272\343\200\202" };
+static const char* const lang_zh_CN_f371[] = { "\345\270\246\346\240\207\347\255\276\357\274\214\345\246\202 (USA)" };
+static const char* const lang_zh_CN_f372[] = { "X\357\274\210\344\270\212\357\274\211\351\224\256" };
+static const char* const lang_zh_CN_f373[] = { "Y\357\274\210\345\267\246\357\274\211\351\224\256" };
+static const char* const lang_zh_CN_f374[] = { "\346\230\257" };
+static const char* const lang_zh_CN_f375[] = { "\344\273\245\345\220\216\345\217\257\344\273\245\345\234\250 \350\256\276\347\275\256 > \347\263\273\347\273\237 \344\270\255\346\233\264\346\224\271\343\200\202" };
+static const char* const lang_zh_CN_f376[] = { "\344\274\232\344\277\235\345\255\230\345\275\223\345\211\215\344\275\215\347\275\256" };
+static const char* const lang_zh_CN_f377[] = { "\346\234\272\345\231\250\347\277\273\350\257\221" };
+static const char* const lang_zh_CN_f378[] = { "\345\205\263" };
+static const char* const lang_zh_CN_f379[] = { "\345\210\206" };
+static const char* const lang_zh_CN_f380[] = { "\345\210\206" };
+static const char* const lang_zh_CN_f381[] = { "\346\212\212\345\267\246\346\221\207\346\235\206\346\214\211\344\270\213\345\216\273" };
+static const char* const lang_zh_CN_f382[] = { "\346\212\212\345\217\263\346\221\207\346\235\206\346\214\211\344\270\213\345\216\273" };
+static const char* const lang_zh_CN_f383[] = { "\346\212\212\345\267\246\346\221\207\346\235\206\345\276\200\345\267\246\346\216\250" };
+static const char* const lang_zh_CN_f384[] = { "\346\212\212\345\267\246\346\221\207\346\235\206\345\276\200\344\270\212\346\216\250" };
+static const char* const lang_zh_CN_f385[] = { "\344\270\213\351\235\242\347\232\204\344\270\273\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f386[] = { "\346\211\223\345\274\200 SNES DS \350\217\234\345\215\225\347\232\204\351\224\256\357\274\210Home\343\200\201Menu \346\210\226 Function\357\274\211" };
+static const char* const lang_zh_CN_f387[] = { "\345\267\246\350\276\271\347\232\204\344\270\273\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f388[] = { "\345\267\246\350\202\251\351\224\256" };
+static const char* const lang_zh_CN_f389[] = { "\345\217\263\350\276\271\347\232\204\344\270\273\346\214\211\351\224\256" };
+static const char* const lang_zh_CN_f390[] = { "\345\217\263\350\202\251\351\224\256" };
+static const char* const lang_zh_CN_f391[] = { "\345\267\246\350\276\271\347\254\254\344\272\214\344\270\252\350\202\251\351\224\256" };
+static const char* const lang_zh_CN_f392[] = { "\345\217\263\350\276\271\347\254\254\344\272\214\344\270\252\350\202\251\351\224\256" };
+static const char* const lang_zh_CN_f393[] = { "\344\270\212\351\235\242\347\232\204\344\270\273\346\214\211\351\224\256" };
 static const I18nEntry lang_zh_CN_entries[] = {
 	{ " ms", lang_zh_CN_f0, 1 },
 	{ " s", lang_zh_CN_f1, 1 },
@@ -6074,227 +6104,229 @@ static const I18nEntry lang_zh_CN_entries[] = {
 	{ "Loading the achievements...", lang_zh_CN_f168, 1 },
 	{ "Look", lang_zh_CN_f169, 1 },
 	{ "Made from", lang_zh_CN_f170, 1 },
-	{ "Map buttons", lang_zh_CN_f171, 1 },
-	{ "Map refresh", lang_zh_CN_f172, 1 },
-	{ "Map size", lang_zh_CN_f173, 1 },
-	{ "Mar", lang_zh_CN_f174, 1 },
-	{ "Match aspect ratios", lang_zh_CN_f175, 1 },
-	{ "Match display rate", lang_zh_CN_f176, 1 },
-	{ "Match sizes and shapes", lang_zh_CN_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_zh_CN_f178, 1 },
-	{ "Maximum", lang_zh_CN_f179, 1 },
-	{ "May", lang_zh_CN_f180, 1 },
-	{ "Medium", lang_zh_CN_f181, 1 },
-	{ "Medium, 15 a second", lang_zh_CN_f182, 1 },
-	{ "Menu", lang_zh_CN_f183, 1 },
-	{ "Menu opens with", lang_zh_CN_f184, 1 },
-	{ "Move", lang_zh_CN_f185, 1 },
-	{ "Move and change", lang_zh_CN_f186, 1 },
-	{ "Mute fast forward", lang_zh_CN_f187, 1 },
-	{ "Names", lang_zh_CN_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_zh_CN_f189, 1 },
-	{ "No game has settings of its own.", lang_zh_CN_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_zh_CN_f191, 1 },
-	{ "None", lang_zh_CN_f192, 1 },
-	{ "None yet", lang_zh_CN_f193, 1 },
-	{ "Not for this game", lang_zh_CN_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_zh_CN_f195, 1 },
-	{ "Nothing", lang_zh_CN_f196, 1 },
-	{ "Nothing mapped", lang_zh_CN_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_zh_CN_f198, 1 },
-	{ "Nov", lang_zh_CN_f199, 1 },
-	{ "Oct", lang_zh_CN_f200, 1 },
-	{ "Off", lang_zh_CN_f201, 1 },
-	{ "Off while a patch is on", lang_zh_CN_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_CN_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_zh_CN_f204, 1 },
-	{ "Offline", lang_zh_CN_f205, 1 },
-	{ "On", lang_zh_CN_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_CN_f207, 1 },
-	{ "One display", lang_zh_CN_f208, 1 },
-	{ "One screen", lang_zh_CN_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_zh_CN_f210, 1 },
-	{ "Open", lang_zh_CN_f211, 1 },
-	{ "Open quick menu", lang_zh_CN_f212, 1 },
-	{ "PM", lang_zh_CN_f213, 1 },
-	{ "Page", lang_zh_CN_f214, 1 },
-	{ "Pattern strength", lang_zh_CN_f215, 1 },
-	{ "Paused", lang_zh_CN_f216, 1 },
-	{ "Performance", lang_zh_CN_f217, 1 },
-	{ "Picture size", lang_zh_CN_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_zh_CN_f219, 1 },
-	{ "Pin", lang_zh_CN_f220, 1 },
-	{ "Pinned", lang_zh_CN_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_zh_CN_f222, 1 },
-	{ "Plain", lang_zh_CN_f223, 1 },
-	{ "Play", lang_zh_CN_f224, 1 },
-	{ "Playing without achievements this time", lang_zh_CN_f225, 1 },
-	{ "Press %s", lang_zh_CN_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_zh_CN_f227, 1 },
-	{ "Press a button", lang_zh_CN_f228, 1 },
-	{ "Press once to start, again to stop", lang_zh_CN_f229, 1 },
-	{ "Purple", lang_zh_CN_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_zh_CN_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_zh_CN_f232, 1 },
-	{ "Quick bar hint", lang_zh_CN_f233, 1 },
-	{ "Quick load state", lang_zh_CN_f234, 1 },
-	{ "Quick save state", lang_zh_CN_f235, 1 },
-	{ "Quit", lang_zh_CN_f236, 1 },
-	{ "Quit game", lang_zh_CN_f237, 1 },
-	{ "Quit?", lang_zh_CN_f238, 1 },
-	{ "R button", lang_zh_CN_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_zh_CN_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_zh_CN_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_zh_CN_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_zh_CN_f243, 1 },
-	{ "Recently played", lang_zh_CN_f244, 1 },
-	{ "Reset", lang_zh_CN_f245, 1 },
-	{ "Reset hotkeys", lang_zh_CN_f246, 1 },
-	{ "Reset settings", lang_zh_CN_f247, 1 },
-	{ "Restart", lang_zh_CN_f248, 1 },
-	{ "Restart?", lang_zh_CN_f249, 1 },
-	{ "Resume", lang_zh_CN_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_zh_CN_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_zh_CN_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_zh_CN_f253, 1 },
-	{ "RetroAchievements is off", lang_zh_CN_f254, 1 },
-	{ "Rewind", lang_zh_CN_f255, 1 },
-	{ "Rewind (hold)", lang_zh_CN_f256, 1 },
-	{ "Rewind and speed signs", lang_zh_CN_f257, 1 },
-	{ "Rewind is off in the settings.", lang_zh_CN_f258, 1 },
-	{ "Rewind length", lang_zh_CN_f259, 1 },
-	{ "Rewind on/off", lang_zh_CN_f260, 1 },
-	{ "Rewinding...", lang_zh_CN_f261, 1 },
-	{ "Right", lang_zh_CN_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_zh_CN_f263, 1 },
-	{ "Same as all games", lang_zh_CN_f264, 1 },
-	{ "Save", lang_zh_CN_f265, 1 },
-	{ "Save failed", lang_zh_CN_f266, 1 },
-	{ "Save failed.", lang_zh_CN_f267, 1 },
-	{ "Save on quit", lang_zh_CN_f268, 1 },
-	{ "Score: %s", lang_zh_CN_f269, 1 },
-	{ "Screen placement", lang_zh_CN_f270, 1 },
-	{ "Screen shapes", lang_zh_CN_f271, 1 },
-	{ "Screens", lang_zh_CN_f272, 1 },
-	{ "Screenshot failed", lang_zh_CN_f273, 1 },
-	{ "Screenshot saved", lang_zh_CN_f274, 1 },
-	{ "Scroll", lang_zh_CN_f275, 1 },
-	{ "Second screen", lang_zh_CN_f276, 1 },
-	{ "Second screen size", lang_zh_CN_f277, 1 },
-	{ "Select", lang_zh_CN_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_zh_CN_f279, 1 },
-	{ "Sep", lang_zh_CN_f280, 1 },
-	{ "Set", lang_zh_CN_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_zh_CN_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_zh_CN_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_zh_CN_f284, 1 },
-	{ "Settings", lang_zh_CN_f285, 1 },
-	{ "Settings are back to their defaults.", lang_zh_CN_f286, 1 },
-	{ "Shader", lang_zh_CN_f287, 1 },
-	{ "Sharp", lang_zh_CN_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_zh_CN_f289, 1 },
-	{ "Show FPS", lang_zh_CN_f290, 1 },
-	{ "Show ROM path", lang_zh_CN_f291, 1 },
-	{ "Side by side", lang_zh_CN_f292, 1 },
-	{ "Sign-in failed", lang_zh_CN_f293, 1 },
-	{ "Size %d", lang_zh_CN_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_zh_CN_f295, 1 },
-	{ "Slot %d", lang_zh_CN_f296, 1 },
-	{ "Slot %d loaded", lang_zh_CN_f297, 1 },
-	{ "Slot %d: Empty", lang_zh_CN_f298, 1 },
-	{ "Slow, 10 a second", lang_zh_CN_f299, 1 },
-	{ "Small", lang_zh_CN_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_zh_CN_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_zh_CN_f302, 1 },
-	{ "Sort", lang_zh_CN_f303, 1 },
-	{ "Sound delay", lang_zh_CN_f304, 1 },
-	{ "Speed", lang_zh_CN_f305, 1 },
-	{ "Speed and sound", lang_zh_CN_f306, 1 },
-	{ "Square pixels", lang_zh_CN_f307, 1 },
-	{ "Stacked", lang_zh_CN_f308, 1 },
-	{ "Start", lang_zh_CN_f309, 1 },
-	{ "Start from BananaOS's list", lang_zh_CN_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_zh_CN_f311, 1 },
-	{ "State loaded.", lang_zh_CN_f312, 1 },
-	{ "State saved to slot %d", lang_zh_CN_f313, 1 },
-	{ "State saved.", lang_zh_CN_f314, 1 },
-	{ "Stretch", lang_zh_CN_f315, 1 },
-	{ "Swap screens", lang_zh_CN_f316, 1 },
-	{ "Swipe up for quick menu", lang_zh_CN_f317, 1 },
-	{ "System", lang_zh_CN_f318, 1 },
-	{ "System: %s", lang_zh_CN_f319, 1 },
-	{ "Tabs", lang_zh_CN_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_zh_CN_f321, 1 },
-	{ "Take", lang_zh_CN_f322, 1 },
-	{ "Take screenshot", lang_zh_CN_f323, 1 },
-	{ "Tap again", lang_zh_CN_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_zh_CN_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_zh_CN_f326, 1 },
-	{ "Tap to set none", lang_zh_CN_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_zh_CN_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_zh_CN_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_zh_CN_f330, 1 },
-	{ "That's the hotkey button: press another", lang_zh_CN_f331, 1 },
-	{ "The game's own save", lang_zh_CN_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_zh_CN_f333, 1 },
-	{ "This game", lang_zh_CN_f334, 1 },
-	{ "This game differs", lang_zh_CN_f335, 1 },
-	{ "This game has no achievements yet", lang_zh_CN_f336, 1 },
-	{ "Toggle selected shader", lang_zh_CN_f337, 1 },
-	{ "Top brightness", lang_zh_CN_f338, 1 },
-	{ "Touch or HOME", lang_zh_CN_f339, 1 },
-	{ "Turbo A", lang_zh_CN_f340, 1 },
-	{ "Turbo B", lang_zh_CN_f341, 1 },
-	{ "Turbo speed", lang_zh_CN_f342, 1 },
-	{ "Turn second screen", lang_zh_CN_f343, 1 },
-	{ "Unknown version of this game", lang_zh_CN_f344, 1 },
-	{ "Unlocked", lang_zh_CN_f345, 1 },
-	{ "Unlocks sent", lang_zh_CN_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_zh_CN_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_zh_CN_f348, 1 },
-	{ "Unsaved progress is lost", lang_zh_CN_f349, 1 },
-	{ "Up", lang_zh_CN_f350, 1 },
-	{ "Up to the system", lang_zh_CN_f351, 1 },
-	{ "Version", lang_zh_CN_f352, 1 },
-	{ "Volume %d%%", lang_zh_CN_f353, 1 },
-	{ "What D-pad down gives the game.", lang_zh_CN_f354, 1 },
-	{ "What D-pad left gives the game.", lang_zh_CN_f355, 1 },
-	{ "What D-pad right gives the game.", lang_zh_CN_f356, 1 },
-	{ "What D-pad up gives the game.", lang_zh_CN_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_zh_CN_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_zh_CN_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_zh_CN_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_zh_CN_f361, 1 },
-	{ "What the left face button gives the game.", lang_zh_CN_f362, 1 },
-	{ "What the right face button gives the game.", lang_zh_CN_f363, 1 },
-	{ "What the top face button gives the game.", lang_zh_CN_f364, 1 },
-	{ "Which screen the game is on.", lang_zh_CN_f365, 1 },
-	{ "With a second screen", lang_zh_CN_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_zh_CN_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_zh_CN_f368, 1 },
-	{ "With tags, like (USA)", lang_zh_CN_f369, 1 },
-	{ "X button (top)", lang_zh_CN_f370, 1 },
-	{ "Y button (left)", lang_zh_CN_f371, 1 },
-	{ "Yes", lang_zh_CN_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_zh_CN_f373, 1 },
-	{ "Your place is saved", lang_zh_CN_f374, 1 },
-	{ "machine translated", lang_zh_CN_f375, 1 },
-	{ "off", lang_zh_CN_f376, 1 },
-	{ "point", lang_zh_CN_f377, 1 },
-	{ "points", lang_zh_CN_f378, 1 },
-	{ "press the left stick in", lang_zh_CN_f379, 1 },
-	{ "press the right stick in", lang_zh_CN_f380, 1 },
-	{ "push the left stick left", lang_zh_CN_f381, 1 },
-	{ "push the left stick up", lang_zh_CN_f382, 1 },
-	{ "the bottom face button", lang_zh_CN_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_zh_CN_f384, 1 },
-	{ "the left face button", lang_zh_CN_f385, 1 },
-	{ "the left shoulder button", lang_zh_CN_f386, 1 },
-	{ "the right face button", lang_zh_CN_f387, 1 },
-	{ "the right shoulder button", lang_zh_CN_f388, 1 },
-	{ "the second left shoulder button", lang_zh_CN_f389, 1 },
-	{ "the second right shoulder button", lang_zh_CN_f390, 1 },
-	{ "the top face button", lang_zh_CN_f391, 1 },
+	{ "Map", lang_zh_CN_f171, 1 },
+	{ "Map buttons", lang_zh_CN_f172, 1 },
+	{ "Map refresh", lang_zh_CN_f173, 1 },
+	{ "Map size", lang_zh_CN_f174, 1 },
+	{ "Mar", lang_zh_CN_f175, 1 },
+	{ "Match aspect ratios", lang_zh_CN_f176, 1 },
+	{ "Match display rate", lang_zh_CN_f177, 1 },
+	{ "Match sizes and shapes", lang_zh_CN_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_zh_CN_f179, 1 },
+	{ "Maximum", lang_zh_CN_f180, 1 },
+	{ "May", lang_zh_CN_f181, 1 },
+	{ "Medium", lang_zh_CN_f182, 1 },
+	{ "Medium, 15 a second", lang_zh_CN_f183, 1 },
+	{ "Menu", lang_zh_CN_f184, 1 },
+	{ "Menu opens with", lang_zh_CN_f185, 1 },
+	{ "Move", lang_zh_CN_f186, 1 },
+	{ "Move and change", lang_zh_CN_f187, 1 },
+	{ "Mute fast forward", lang_zh_CN_f188, 1 },
+	{ "Names", lang_zh_CN_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_zh_CN_f190, 1 },
+	{ "No game has settings of its own.", lang_zh_CN_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_zh_CN_f192, 1 },
+	{ "None", lang_zh_CN_f193, 1 },
+	{ "None yet", lang_zh_CN_f194, 1 },
+	{ "Not for this game", lang_zh_CN_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_zh_CN_f196, 1 },
+	{ "Nothing", lang_zh_CN_f197, 1 },
+	{ "Nothing mapped", lang_zh_CN_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_zh_CN_f199, 1 },
+	{ "Nov", lang_zh_CN_f200, 1 },
+	{ "Oct", lang_zh_CN_f201, 1 },
+	{ "Off", lang_zh_CN_f202, 1 },
+	{ "Off while a patch is on", lang_zh_CN_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_CN_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_zh_CN_f205, 1 },
+	{ "Offline", lang_zh_CN_f206, 1 },
+	{ "On", lang_zh_CN_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_CN_f208, 1 },
+	{ "One display", lang_zh_CN_f209, 1 },
+	{ "One screen", lang_zh_CN_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_zh_CN_f211, 1 },
+	{ "Open", lang_zh_CN_f212, 1 },
+	{ "Open quick menu", lang_zh_CN_f213, 1 },
+	{ "PM", lang_zh_CN_f214, 1 },
+	{ "Page", lang_zh_CN_f215, 1 },
+	{ "Pattern strength", lang_zh_CN_f216, 1 },
+	{ "Paused", lang_zh_CN_f217, 1 },
+	{ "Performance", lang_zh_CN_f218, 1 },
+	{ "Picture size", lang_zh_CN_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_zh_CN_f220, 1 },
+	{ "Pin", lang_zh_CN_f221, 1 },
+	{ "Pinned", lang_zh_CN_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_zh_CN_f223, 1 },
+	{ "Plain", lang_zh_CN_f224, 1 },
+	{ "Play", lang_zh_CN_f225, 1 },
+	{ "Playing without achievements this time", lang_zh_CN_f226, 1 },
+	{ "Press %s", lang_zh_CN_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_zh_CN_f228, 1 },
+	{ "Press a button", lang_zh_CN_f229, 1 },
+	{ "Press once to start, again to stop", lang_zh_CN_f230, 1 },
+	{ "Purple", lang_zh_CN_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_zh_CN_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_zh_CN_f233, 1 },
+	{ "Quick bar hint", lang_zh_CN_f234, 1 },
+	{ "Quick load state", lang_zh_CN_f235, 1 },
+	{ "Quick save state", lang_zh_CN_f236, 1 },
+	{ "Quit", lang_zh_CN_f237, 1 },
+	{ "Quit game", lang_zh_CN_f238, 1 },
+	{ "Quit?", lang_zh_CN_f239, 1 },
+	{ "R button", lang_zh_CN_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_zh_CN_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_zh_CN_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_zh_CN_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_zh_CN_f244, 1 },
+	{ "Recently played", lang_zh_CN_f245, 1 },
+	{ "Reset", lang_zh_CN_f246, 1 },
+	{ "Reset hotkeys", lang_zh_CN_f247, 1 },
+	{ "Reset settings", lang_zh_CN_f248, 1 },
+	{ "Restart", lang_zh_CN_f249, 1 },
+	{ "Restart?", lang_zh_CN_f250, 1 },
+	{ "Resume", lang_zh_CN_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_zh_CN_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_zh_CN_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_zh_CN_f254, 1 },
+	{ "RetroAchievements is off", lang_zh_CN_f255, 1 },
+	{ "Rewind", lang_zh_CN_f256, 1 },
+	{ "Rewind (hold)", lang_zh_CN_f257, 1 },
+	{ "Rewind and speed signs", lang_zh_CN_f258, 1 },
+	{ "Rewind is off in the settings.", lang_zh_CN_f259, 1 },
+	{ "Rewind length", lang_zh_CN_f260, 1 },
+	{ "Rewind on/off", lang_zh_CN_f261, 1 },
+	{ "Rewinding...", lang_zh_CN_f262, 1 },
+	{ "Right", lang_zh_CN_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_zh_CN_f264, 1 },
+	{ "Same as all games", lang_zh_CN_f265, 1 },
+	{ "Save", lang_zh_CN_f266, 1 },
+	{ "Save failed", lang_zh_CN_f267, 1 },
+	{ "Save failed.", lang_zh_CN_f268, 1 },
+	{ "Save on quit", lang_zh_CN_f269, 1 },
+	{ "Score: %s", lang_zh_CN_f270, 1 },
+	{ "Screen placement", lang_zh_CN_f271, 1 },
+	{ "Screen shapes", lang_zh_CN_f272, 1 },
+	{ "Screens", lang_zh_CN_f273, 1 },
+	{ "Screenshot failed", lang_zh_CN_f274, 1 },
+	{ "Screenshot saved", lang_zh_CN_f275, 1 },
+	{ "Scroll", lang_zh_CN_f276, 1 },
+	{ "Second screen", lang_zh_CN_f277, 1 },
+	{ "Second screen size", lang_zh_CN_f278, 1 },
+	{ "Select", lang_zh_CN_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_zh_CN_f280, 1 },
+	{ "Sep", lang_zh_CN_f281, 1 },
+	{ "Set", lang_zh_CN_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_zh_CN_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_zh_CN_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_zh_CN_f285, 1 },
+	{ "Settings", lang_zh_CN_f286, 1 },
+	{ "Settings are back to their defaults.", lang_zh_CN_f287, 1 },
+	{ "Shader", lang_zh_CN_f288, 1 },
+	{ "Sharp", lang_zh_CN_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_zh_CN_f290, 1 },
+	{ "Show FPS", lang_zh_CN_f291, 1 },
+	{ "Show ROM path", lang_zh_CN_f292, 1 },
+	{ "Side by side", lang_zh_CN_f293, 1 },
+	{ "Sign-in failed", lang_zh_CN_f294, 1 },
+	{ "Size %d", lang_zh_CN_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_zh_CN_f296, 1 },
+	{ "Slot %d", lang_zh_CN_f297, 1 },
+	{ "Slot %d loaded", lang_zh_CN_f298, 1 },
+	{ "Slot %d: Empty", lang_zh_CN_f299, 1 },
+	{ "Slow, 10 a second", lang_zh_CN_f300, 1 },
+	{ "Small", lang_zh_CN_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_zh_CN_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_zh_CN_f303, 1 },
+	{ "Sort", lang_zh_CN_f304, 1 },
+	{ "Sound delay", lang_zh_CN_f305, 1 },
+	{ "Speed", lang_zh_CN_f306, 1 },
+	{ "Speed and sound", lang_zh_CN_f307, 1 },
+	{ "Square pixels", lang_zh_CN_f308, 1 },
+	{ "Stacked", lang_zh_CN_f309, 1 },
+	{ "Start", lang_zh_CN_f310, 1 },
+	{ "Start from BananaOS's list", lang_zh_CN_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_zh_CN_f312, 1 },
+	{ "State loaded.", lang_zh_CN_f313, 1 },
+	{ "State saved to slot %d", lang_zh_CN_f314, 1 },
+	{ "State saved.", lang_zh_CN_f315, 1 },
+	{ "Status", lang_zh_CN_f316, 1 },
+	{ "Stretch", lang_zh_CN_f317, 1 },
+	{ "Swap screens", lang_zh_CN_f318, 1 },
+	{ "Swipe up for quick menu", lang_zh_CN_f319, 1 },
+	{ "System", lang_zh_CN_f320, 1 },
+	{ "System: %s", lang_zh_CN_f321, 1 },
+	{ "Tabs", lang_zh_CN_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_zh_CN_f323, 1 },
+	{ "Take", lang_zh_CN_f324, 1 },
+	{ "Take screenshot", lang_zh_CN_f325, 1 },
+	{ "Tap again", lang_zh_CN_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_zh_CN_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_zh_CN_f328, 1 },
+	{ "Tap to set none", lang_zh_CN_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_zh_CN_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_zh_CN_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_zh_CN_f332, 1 },
+	{ "That's the hotkey button: press another", lang_zh_CN_f333, 1 },
+	{ "The game's own save", lang_zh_CN_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_zh_CN_f335, 1 },
+	{ "This game", lang_zh_CN_f336, 1 },
+	{ "This game differs", lang_zh_CN_f337, 1 },
+	{ "This game has no achievements yet", lang_zh_CN_f338, 1 },
+	{ "Toggle selected shader", lang_zh_CN_f339, 1 },
+	{ "Top brightness", lang_zh_CN_f340, 1 },
+	{ "Touch or HOME", lang_zh_CN_f341, 1 },
+	{ "Turbo A", lang_zh_CN_f342, 1 },
+	{ "Turbo B", lang_zh_CN_f343, 1 },
+	{ "Turbo speed", lang_zh_CN_f344, 1 },
+	{ "Turn second screen", lang_zh_CN_f345, 1 },
+	{ "Unknown version of this game", lang_zh_CN_f346, 1 },
+	{ "Unlocked", lang_zh_CN_f347, 1 },
+	{ "Unlocks sent", lang_zh_CN_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_zh_CN_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_zh_CN_f350, 1 },
+	{ "Unsaved progress is lost", lang_zh_CN_f351, 1 },
+	{ "Up", lang_zh_CN_f352, 1 },
+	{ "Up to the system", lang_zh_CN_f353, 1 },
+	{ "Version", lang_zh_CN_f354, 1 },
+	{ "Volume %d%%", lang_zh_CN_f355, 1 },
+	{ "What D-pad down gives the game.", lang_zh_CN_f356, 1 },
+	{ "What D-pad left gives the game.", lang_zh_CN_f357, 1 },
+	{ "What D-pad right gives the game.", lang_zh_CN_f358, 1 },
+	{ "What D-pad up gives the game.", lang_zh_CN_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_zh_CN_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_zh_CN_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_zh_CN_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_zh_CN_f363, 1 },
+	{ "What the left face button gives the game.", lang_zh_CN_f364, 1 },
+	{ "What the right face button gives the game.", lang_zh_CN_f365, 1 },
+	{ "What the top face button gives the game.", lang_zh_CN_f366, 1 },
+	{ "Which screen the game is on.", lang_zh_CN_f367, 1 },
+	{ "With a second screen", lang_zh_CN_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_zh_CN_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_zh_CN_f370, 1 },
+	{ "With tags, like (USA)", lang_zh_CN_f371, 1 },
+	{ "X button (top)", lang_zh_CN_f372, 1 },
+	{ "Y button (left)", lang_zh_CN_f373, 1 },
+	{ "Yes", lang_zh_CN_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_zh_CN_f375, 1 },
+	{ "Your place is saved", lang_zh_CN_f376, 1 },
+	{ "machine translated", lang_zh_CN_f377, 1 },
+	{ "off", lang_zh_CN_f378, 1 },
+	{ "point", lang_zh_CN_f379, 1 },
+	{ "points", lang_zh_CN_f380, 1 },
+	{ "press the left stick in", lang_zh_CN_f381, 1 },
+	{ "press the right stick in", lang_zh_CN_f382, 1 },
+	{ "push the left stick left", lang_zh_CN_f383, 1 },
+	{ "push the left stick up", lang_zh_CN_f384, 1 },
+	{ "the bottom face button", lang_zh_CN_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_zh_CN_f386, 1 },
+	{ "the left face button", lang_zh_CN_f387, 1 },
+	{ "the left shoulder button", lang_zh_CN_f388, 1 },
+	{ "the right face button", lang_zh_CN_f389, 1 },
+	{ "the right shoulder button", lang_zh_CN_f390, 1 },
+	{ "the second left shoulder button", lang_zh_CN_f391, 1 },
+	{ "the second right shoulder button", lang_zh_CN_f392, 1 },
+	{ "the top face button", lang_zh_CN_f393, 1 },
 };
 
 static const char* const lang_zh_TW_f0[] = { " \346\257\253\347\247\222" };
@@ -6468,227 +6500,229 @@ static const char* const lang_zh_TW_f167[] = { "\346\255\243\345\234\250\350\274
 static const char* const lang_zh_TW_f168[] = { "\346\255\243\345\234\250\350\274\211\345\205\245\346\210\220\345\260\261\342\200\246" };
 static const char* const lang_zh_TW_f169[] = { "\345\244\226\350\247\200" };
 static const char* const lang_zh_TW_f170[] = { "\345\237\272\346\226\274" };
-static const char* const lang_zh_TW_f171[] = { "\346\214\211\351\215\265\345\260\215\346\230\240" };
-static const char* const lang_zh_TW_f172[] = { "\345\234\260\345\234\226\351\207\215\346\226\260\346\225\264\347\220\206" };
-static const char* const lang_zh_TW_f173[] = { "\345\211\257\345\261\217\347\270\256\346\224\276" };
-static const char* const lang_zh_TW_f174[] = { "3\346\234\210" };
-static const char* const lang_zh_TW_f175[] = { "\345\214\271\351\205\215\346\257\224\344\276\213" };
-static const char* const lang_zh_TW_f176[] = { "\345\214\271\351\205\215\350\236\242\345\271\225\351\207\215\346\226\260\346\225\264\347\220\206\347\216\207" };
-static const char* const lang_zh_TW_f177[] = { "\345\214\271\351\205\215\345\260\272\345\257\270\345\222\214\345\275\242\347\213\200" };
-static const char* const lang_zh_TW_f178[] = { "\346\234\200\351\253\230\357\274\232\345\205\250\351\200\237\357\274\214\346\251\237\345\231\250\346\233\264\347\206\261\343\200\201\346\233\264\350\262\273\351\233\273\343\200\202" };
-static const char* const lang_zh_TW_f179[] = { "\350\250\255\347\202\272\346\234\200\351\253\230" };
-static const char* const lang_zh_TW_f180[] = { "5\346\234\210" };
-static const char* const lang_zh_TW_f181[] = { "\344\270\255" };
-static const char* const lang_zh_TW_f182[] = { "\344\270\255\357\274\210\346\257\217\347\247\222 15 \346\254\241\357\274\211" };
-static const char* const lang_zh_TW_f183[] = { "\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f184[] = { "\351\201\212\346\210\262\344\270\255\347\232\204\346\232\253\345\201\234\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f185[] = { "\347\247\273\345\213\225" };
-static const char* const lang_zh_TW_f186[] = { "\347\247\273\345\213\225\345\222\214\350\256\212\346\233\264" };
-static const char* const lang_zh_TW_f187[] = { "\345\277\253\351\200\262\346\231\202\351\227\234\351\226\211\350\201\262\351\237\263" };
-static const char* const lang_zh_TW_f188[] = { "\345\220\215\347\250\261" };
-static const char* const lang_zh_TW_f189[] = { "\351\200\231\345\200\213 ROM \346\262\222\346\234\211\346\210\220\345\260\261\357\274\210MD5 %s\357\274\211" };
-static const char* const lang_zh_TW_f190[] = { "\346\262\222\346\234\211\351\201\212\346\210\262\345\204\262\345\255\230\350\207\252\345\267\261\347\232\204\350\250\255\345\256\232\343\200\202" };
-static const char* const lang_zh_TW_f191[] = { "\351\201\212\346\210\262\345\277\253\351\200\262\346\231\202\344\270\215\347\231\274\345\207\272\350\201\262\351\237\263\343\200\202" };
-static const char* const lang_zh_TW_f192[] = { "\347\204\241" };
-static const char* const lang_zh_TW_f193[] = { "\351\202\204\346\262\222\346\234\211" };
-static const char* const lang_zh_TW_f194[] = { "\346\255\244\351\201\212\346\210\262\344\270\215\346\224\257\346\217\264" };
-static const char* const lang_zh_TW_f195[] = { "\351\202\204\346\262\222\347\216\251\351\201\216\357\274\232\347\216\251\351\201\216\345\276\214\351\200\231\350\243\241\346\234\203\351\241\257\347\244\272\347\225\253\351\235\242\343\200\202" };
-static const char* const lang_zh_TW_f196[] = { "\347\204\241" };
-static const char* const lang_zh_TW_f197[] = { "\346\262\222\346\234\211\345\260\215\346\230\240\344\273\273\344\275\225\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f198[] = { "\347\213\200\346\205\213 %d \351\202\204\346\262\222\346\234\211\345\255\230\346\252\224" };
-static const char* const lang_zh_TW_f199[] = { "11\346\234\210" };
-static const char* const lang_zh_TW_f200[] = { "10\346\234\210" };
-static const char* const lang_zh_TW_f201[] = { "\351\227\234" };
-static const char* const lang_zh_TW_f202[] = { "\345\225\237\347\224\250\350\243\234\344\270\201\346\231\202\351\227\234\351\226\211" };
-static const char* const lang_zh_TW_f203[] = { "\345\267\262\351\227\234\351\226\211\343\200\202\351\207\215\345\225\237 BananaOS\357\274\210\350\250\255\345\256\232 > \347\263\273\347\265\261\357\274\211\345\276\214\345\256\203\347\232\204\351\201\270\345\226\256\346\211\215\346\234\203\347\224\250\344\270\212\343\200\202" };
-static const char* const lang_zh_TW_f204[] = { "\351\227\234\357\274\232\351\201\212\346\210\262\344\270\255\345\267\246\346\220\226\346\241\277\344\270\215\350\265\267\344\275\234\347\224\250\343\200\202" };
-static const char* const lang_zh_TW_f205[] = { "\351\233\242\347\267\232" };
-static const char* const lang_zh_TW_f206[] = { "\351\226\213" };
-static const char* const lang_zh_TW_f207[] = { "\345\267\262\351\226\213\345\225\237\343\200\202\351\207\215\345\225\237 BananaOS\357\274\210\350\250\255\345\256\232 > \347\263\273\347\265\261\357\274\211\345\276\214\345\256\203\347\232\204\351\201\270\345\226\256\346\211\215\346\234\203\347\224\250\344\270\212\343\200\202" };
-static const char* const lang_zh_TW_f208[] = { "\345\226\256\350\236\242\345\271\225" };
+static const char* const lang_zh_TW_f171[] = { "\345\234\260\345\234\226" };
+static const char* const lang_zh_TW_f172[] = { "\346\214\211\351\215\265\345\260\215\346\230\240" };
+static const char* const lang_zh_TW_f173[] = { "\345\234\260\345\234\226\351\207\215\346\226\260\346\225\264\347\220\206" };
+static const char* const lang_zh_TW_f174[] = { "\345\211\257\345\261\217\347\270\256\346\224\276" };
+static const char* const lang_zh_TW_f175[] = { "3\346\234\210" };
+static const char* const lang_zh_TW_f176[] = { "\345\214\271\351\205\215\346\257\224\344\276\213" };
+static const char* const lang_zh_TW_f177[] = { "\345\214\271\351\205\215\350\236\242\345\271\225\351\207\215\346\226\260\346\225\264\347\220\206\347\216\207" };
+static const char* const lang_zh_TW_f178[] = { "\345\214\271\351\205\215\345\260\272\345\257\270\345\222\214\345\275\242\347\213\200" };
+static const char* const lang_zh_TW_f179[] = { "\346\234\200\351\253\230\357\274\232\345\205\250\351\200\237\357\274\214\346\251\237\345\231\250\346\233\264\347\206\261\343\200\201\346\233\264\350\262\273\351\233\273\343\200\202" };
+static const char* const lang_zh_TW_f180[] = { "\350\250\255\347\202\272\346\234\200\351\253\230" };
+static const char* const lang_zh_TW_f181[] = { "5\346\234\210" };
+static const char* const lang_zh_TW_f182[] = { "\344\270\255" };
+static const char* const lang_zh_TW_f183[] = { "\344\270\255\357\274\210\346\257\217\347\247\222 15 \346\254\241\357\274\211" };
+static const char* const lang_zh_TW_f184[] = { "\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f185[] = { "\351\201\212\346\210\262\344\270\255\347\232\204\346\232\253\345\201\234\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f186[] = { "\347\247\273\345\213\225" };
+static const char* const lang_zh_TW_f187[] = { "\347\247\273\345\213\225\345\222\214\350\256\212\346\233\264" };
+static const char* const lang_zh_TW_f188[] = { "\345\277\253\351\200\262\346\231\202\351\227\234\351\226\211\350\201\262\351\237\263" };
+static const char* const lang_zh_TW_f189[] = { "\345\220\215\347\250\261" };
+static const char* const lang_zh_TW_f190[] = { "\351\200\231\345\200\213 ROM \346\262\222\346\234\211\346\210\220\345\260\261\357\274\210MD5 %s\357\274\211" };
+static const char* const lang_zh_TW_f191[] = { "\346\262\222\346\234\211\351\201\212\346\210\262\345\204\262\345\255\230\350\207\252\345\267\261\347\232\204\350\250\255\345\256\232\343\200\202" };
+static const char* const lang_zh_TW_f192[] = { "\351\201\212\346\210\262\345\277\253\351\200\262\346\231\202\344\270\215\347\231\274\345\207\272\350\201\262\351\237\263\343\200\202" };
+static const char* const lang_zh_TW_f193[] = { "\347\204\241" };
+static const char* const lang_zh_TW_f194[] = { "\351\202\204\346\262\222\346\234\211" };
+static const char* const lang_zh_TW_f195[] = { "\346\255\244\351\201\212\346\210\262\344\270\215\346\224\257\346\217\264" };
+static const char* const lang_zh_TW_f196[] = { "\351\202\204\346\262\222\347\216\251\351\201\216\357\274\232\347\216\251\351\201\216\345\276\214\351\200\231\350\243\241\346\234\203\351\241\257\347\244\272\347\225\253\351\235\242\343\200\202" };
+static const char* const lang_zh_TW_f197[] = { "\347\204\241" };
+static const char* const lang_zh_TW_f198[] = { "\346\262\222\346\234\211\345\260\215\346\230\240\344\273\273\344\275\225\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f199[] = { "\347\213\200\346\205\213 %d \351\202\204\346\262\222\346\234\211\345\255\230\346\252\224" };
+static const char* const lang_zh_TW_f200[] = { "11\346\234\210" };
+static const char* const lang_zh_TW_f201[] = { "10\346\234\210" };
+static const char* const lang_zh_TW_f202[] = { "\351\227\234" };
+static const char* const lang_zh_TW_f203[] = { "\345\225\237\347\224\250\350\243\234\344\270\201\346\231\202\351\227\234\351\226\211" };
+static const char* const lang_zh_TW_f204[] = { "\345\267\262\351\227\234\351\226\211\343\200\202\351\207\215\345\225\237 BananaOS\357\274\210\350\250\255\345\256\232 > \347\263\273\347\265\261\357\274\211\345\276\214\345\256\203\347\232\204\351\201\270\345\226\256\346\211\215\346\234\203\347\224\250\344\270\212\343\200\202" };
+static const char* const lang_zh_TW_f205[] = { "\351\227\234\357\274\232\351\201\212\346\210\262\344\270\255\345\267\246\346\220\226\346\241\277\344\270\215\350\265\267\344\275\234\347\224\250\343\200\202" };
+static const char* const lang_zh_TW_f206[] = { "\351\233\242\347\267\232" };
+static const char* const lang_zh_TW_f207[] = { "\351\226\213" };
+static const char* const lang_zh_TW_f208[] = { "\345\267\262\351\226\213\345\225\237\343\200\202\351\207\215\345\225\237 BananaOS\357\274\210\350\250\255\345\256\232 > \347\263\273\347\265\261\357\274\211\345\276\214\345\256\203\347\232\204\351\201\270\345\226\256\346\211\215\346\234\203\347\224\250\344\270\212\343\200\202" };
 static const char* const lang_zh_TW_f209[] = { "\345\226\256\350\236\242\345\271\225" };
-static const char* const lang_zh_TW_f210[] = { "\345\217\252\345\234\250\345\205\251\345\241\212\350\236\242\345\271\225\345\275\242\347\213\200\344\270\215\345\220\214\346\231\202\347\224\250\343\200\202\345\257\246\351\251\227\346\200\247\345\212\237\350\203\275\343\200\202" };
-static const char* const lang_zh_TW_f211[] = { "\351\226\213\345\225\237" };
-static const char* const lang_zh_TW_f212[] = { "\351\226\213\345\225\237\345\277\253\346\215\267\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f213[] = { "\344\270\213\345\215\210" };
-static const char* const lang_zh_TW_f214[] = { "\347\277\273\351\240\201" };
-static const char* const lang_zh_TW_f215[] = { "\345\234\226\346\241\210\345\274\267\345\272\246" };
-static const char* const lang_zh_TW_f216[] = { "\345\267\262\346\232\253\345\201\234" };
-static const char* const lang_zh_TW_f217[] = { "\346\225\210\350\203\275" };
-static const char* const lang_zh_TW_f218[] = { "\351\201\212\346\210\262\347\225\253\351\235\242\347\270\256\346\224\276" };
-static const char* const lang_zh_TW_f219[] = { "\347\225\253\351\235\242\345\234\250\345\220\204\350\207\252\350\236\242\345\271\225\344\270\255\351\226\223\357\274\214\346\210\226\345\275\274\346\255\244\351\235\240\350\277\221\343\200\202" };
-static const char* const lang_zh_TW_f220[] = { "\345\233\272\345\256\232" };
-static const char* const lang_zh_TW_f221[] = { "\345\267\262\345\233\272\345\256\232" };
-static const char* const lang_zh_TW_f222[] = { "\345\267\262\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\254\204\346\234\203\344\270\200\347\233\264\351\241\257\347\244\272\343\200\202" };
-static const char* const lang_zh_TW_f223[] = { "\347\260\241\346\275\224" };
-static const char* const lang_zh_TW_f224[] = { "\351\226\213\345\247\213" };
-static const char* const lang_zh_TW_f225[] = { "\351\200\231\346\254\241\347\216\251\347\232\204\346\231\202\345\200\231\346\262\222\346\234\211\346\210\220\345\260\261" };
-static const char* const lang_zh_TW_f226[] = { "\350\253\213\346\214\211 %s" };
-static const char* const lang_zh_TW_f227[] = { "\346\214\211\350\277\224\345\233\236\351\215\265\347\265\220\346\235\237\357\274\214\344\277\235\347\225\231\345\267\262\350\250\255\345\256\232\347\232\204\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f228[] = { "\350\253\213\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f229[] = { "\346\214\211\344\270\200\346\254\241\351\226\213\345\247\213\357\274\214\345\206\215\346\214\211\344\270\200\346\254\241\345\201\234\346\255\242" };
-static const char* const lang_zh_TW_f230[] = { "\347\264\253" };
-static const char* const lang_zh_TW_f231[] = { "\350\253\213\346\216\250\345\213\225\346\220\226\346\241\277\357\274\232\351\200\231\344\270\200\351\240\205\344\270\215\346\216\245\345\217\227\346\214\211\351\215\265\343\200\202" };
-static const char* const lang_zh_TW_f232[] = { "\350\253\213\346\216\250\345\213\225\346\220\226\346\241\277\357\274\232\346\255\244\351\240\205\344\270\215\350\203\275\347\224\250\346\214\211\351\215\265\343\200\202" };
-static const char* const lang_zh_TW_f233[] = { "\345\277\253\346\215\267\346\254\204\346\217\220\347\244\272" };
-static const char* const lang_zh_TW_f234[] = { "\345\277\253\351\200\237\350\256\200\345\217\226\347\213\200\346\205\213" };
-static const char* const lang_zh_TW_f235[] = { "\345\277\253\351\200\237\345\204\262\345\255\230\347\213\200\346\205\213" };
-static const char* const lang_zh_TW_f236[] = { "\351\200\200\345\207\272" };
-static const char* const lang_zh_TW_f237[] = { "\351\233\242\351\226\213\351\201\212\346\210\262" };
-static const char* const lang_zh_TW_f238[] = { "\351\233\242\351\226\213\357\274\237" };
-static const char* const lang_zh_TW_f239[] = { "R \351\215\265" };
-static const char* const lang_zh_TW_f240[] = { "\346\210\220\345\260\261 \302\267 \344\274\221\351\226\222\346\250\241\345\274\217" };
-static const char* const lang_zh_TW_f241[] = { "RETROACHIEVEMENTS \302\267 \347\241\254\346\240\270\346\250\241\345\274\217" };
-static const char* const lang_zh_TW_f242[] = { "\350\201\262\351\237\263\346\234\211\351\233\234\351\237\263\345\260\261\350\252\277\351\253\230\343\200\202" };
-static const char* const lang_zh_TW_f243[] = { "\347\254\254 %u \345\220\215\357\274\214\345\205\261 %u \345\220\215 \302\267 \344\275\240\347\232\204\345\210\206\346\225\270 %s \302\267 \346\234\200\344\275\263 %s" };
-static const char* const lang_zh_TW_f244[] = { "\346\234\200\350\277\221\347\216\251\351\201\216" };
-static const char* const lang_zh_TW_f245[] = { "\351\207\215\347\275\256" };
-static const char* const lang_zh_TW_f246[] = { "\351\207\215\350\250\255\345\277\253\351\200\237\351\215\265" };
-static const char* const lang_zh_TW_f247[] = { "\351\207\215\350\250\255\350\250\255\345\256\232" };
-static const char* const lang_zh_TW_f248[] = { "\351\207\215\346\226\260\351\226\213\345\247\213" };
-static const char* const lang_zh_TW_f249[] = { "\351\207\215\346\226\260\351\226\213\345\247\213\357\274\237" };
-static const char* const lang_zh_TW_f250[] = { "\347\271\274\347\272\214" };
-static const char* const lang_zh_TW_f251[] = { "\345\267\262\347\271\274\347\272\214\343\200\202\351\273\236\350\236\242\345\271\225\346\210\226\346\214\211 HOME \351\226\213\345\225\237\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f252[] = { "RetroAchievements \347\204\241\346\263\225\345\225\237\345\213\225" };
-static const char* const lang_zh_TW_f253[] = { "RetroAchievements \344\270\215\345\205\201\350\250\261\346\211\223\351\201\216\350\243\234\344\270\201\347\232\204\351\201\212\346\210\262" };
-static const char* const lang_zh_TW_f254[] = { "RetroAchievements \345\267\262\351\227\234\351\226\211" };
-static const char* const lang_zh_TW_f255[] = { "\345\200\222\345\270\266" };
-static const char* const lang_zh_TW_f256[] = { "\345\200\222\345\270\266\357\274\210\346\214\211\344\275\217\357\274\211" };
-static const char* const lang_zh_TW_f257[] = { "\345\200\222\345\270\266/\345\277\253\351\200\262\350\236\242\345\271\225\346\217\220\347\244\272" };
-static const char* const lang_zh_TW_f258[] = { "\345\200\222\345\270\266\345\267\262\345\234\250\350\250\255\345\256\232\344\270\255\351\227\234\351\226\211\343\200\202" };
-static const char* const lang_zh_TW_f259[] = { "\345\200\222\345\270\266\346\231\202\351\225\267" };
-static const char* const lang_zh_TW_f260[] = { "\345\200\222\345\270\266\351\226\213/\351\227\234" };
-static const char* const lang_zh_TW_f261[] = { "\346\255\243\345\234\250\345\200\222\345\270\266\342\200\246" };
-static const char* const lang_zh_TW_f262[] = { "\345\217\263" };
-static const char* const lang_zh_TW_f263[] = { "\346\214\211\350\236\242\345\271\225\351\207\215\346\226\260\346\225\264\347\220\206\347\216\207\345\237\267\350\241\214\357\274\232\346\262\222\346\234\211\350\246\217\345\211\207\347\232\204\350\274\225\345\276\256\345\215\241\351\240\223\343\200\202" };
-static const char* const lang_zh_TW_f264[] = { "\350\210\207\346\211\200\346\234\211\351\201\212\346\210\262\347\233\270\345\220\214" };
-static const char* const lang_zh_TW_f265[] = { "\345\204\262\345\255\230" };
-static const char* const lang_zh_TW_f266[] = { "\345\204\262\345\255\230\345\244\261\346\225\227" };
-static const char* const lang_zh_TW_f267[] = { "\345\204\262\345\255\230\345\244\261\346\225\227\343\200\202" };
-static const char* const lang_zh_TW_f268[] = { "\351\200\200\345\207\272\346\231\202\345\204\262\345\255\230" };
-static const char* const lang_zh_TW_f269[] = { "\345\210\206\346\225\270\357\274\232%s" };
-static const char* const lang_zh_TW_f270[] = { "\350\236\242\345\271\225\344\275\215\347\275\256" };
-static const char* const lang_zh_TW_f271[] = { "\350\236\242\345\271\225\345\275\242\347\213\200" };
-static const char* const lang_zh_TW_f272[] = { "\350\236\242\345\271\225" };
-static const char* const lang_zh_TW_f273[] = { "\346\210\252\345\234\226\345\244\261\346\225\227" };
-static const char* const lang_zh_TW_f274[] = { "\346\210\252\345\234\226\345\267\262\345\204\262\345\255\230" };
-static const char* const lang_zh_TW_f275[] = { "\346\215\262\345\213\225" };
-static const char* const lang_zh_TW_f276[] = { "\345\211\257\345\261\217" };
-static const char* const lang_zh_TW_f277[] = { "\345\211\257\345\261\217\345\244\247\345\260\217" };
-static const char* const lang_zh_TW_f278[] = { "Select" };
-static const char* const lang_zh_TW_f279[] = { "\345\226\256\347\215\250\346\214\211 Select \346\210\226 Start \344\273\215\346\234\203\345\202\263\347\265\246\351\201\212\346\210\262\357\274\214L3 \344\273\215\346\234\203\351\226\213\345\225\237\345\277\253\346\215\267\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f280[] = { "9\346\234\210" };
-static const char* const lang_zh_TW_f281[] = { "\350\250\255\345\256\232" };
-static const char* const lang_zh_TW_f282[] = { "\346\232\253\346\231\202\345\217\257\347\224\250\357\274\214\344\275\206\347\204\241\346\263\225\345\257\253\345\205\245 %s\343\200\202" };
-static const char* const lang_zh_TW_f283[] = { "\350\250\255\345\256\232\345\277\253\346\215\267\351\215\265\357\274\232\346\214\211\344\275\217\347\206\261\351\215\265\351\215\265\345\206\215\346\214\211\345\217\246\344\270\200\345\200\213\351\215\265\343\200\202" };
-static const char* const lang_zh_TW_f284[] = { "\350\250\255\345\256\232\351\200\231\350\207\272\350\243\235\347\275\256\347\232\204\346\214\211\351\215\265\345\220\204\350\207\252\345\201\232\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f285[] = { "\350\250\255\345\256\232" };
-static const char* const lang_zh_TW_f286[] = { "\350\250\255\345\256\232\345\267\262\346\201\242\345\276\251\351\240\220\350\250\255\343\200\202" };
-static const char* const lang_zh_TW_f287[] = { "\347\225\253\351\235\242\346\277\276\351\217\241" };
-static const char* const lang_zh_TW_f288[] = { "\351\212\263\345\210\251" };
-static const char* const lang_zh_TW_f289[] = { "\345\234\250\346\205\242\347\232\204\346\251\237\345\231\250\344\270\212\350\252\277\347\237\255\345\217\257\350\203\275\350\256\223\350\201\262\351\237\263\346\234\211\351\233\234\351\237\263\343\200\202" };
-static const char* const lang_zh_TW_f290[] = { "\351\241\257\347\244\272\345\271\200\347\216\207" };
-static const char* const lang_zh_TW_f291[] = { "\351\241\257\347\244\272 ROM \350\267\257\345\276\221" };
-static const char* const lang_zh_TW_f292[] = { "\345\267\246\345\217\263\344\270\246\346\216\222" };
-static const char* const lang_zh_TW_f293[] = { "\347\231\273\345\205\245\345\244\261\346\225\227" };
-static const char* const lang_zh_TW_f294[] = { "\345\244\247\345\260\217 %d" };
-static const char* const lang_zh_TW_f295[] = { "%d \347\247\222\345\205\247\346\262\222\346\234\211\346\214\211\351\215\265\345\260\261\350\267\263\351\201\216" };
-static const char* const lang_zh_TW_f296[] = { "\345\255\230\346\252\224\344\275\215 %d" };
-static const char* const lang_zh_TW_f297[] = { "\345\267\262\350\256\200\345\217\226\347\213\200\346\205\213 %d" };
-static const char* const lang_zh_TW_f298[] = { "\345\255\230\346\252\224\346\254\204\344\275\215 %d\357\274\232\347\251\272" };
-static const char* const lang_zh_TW_f299[] = { "\346\205\242\357\274\210\346\257\217\347\247\222 10 \346\254\241\357\274\211" };
-static const char* const lang_zh_TW_f300[] = { "\345\260\217" };
-static const char* const lang_zh_TW_f301[] = { "\346\233\264\345\271\263\346\273\221\357\274\214\344\275\206\345\244\232\344\270\200\345\271\200\350\274\270\345\205\245\345\273\266\351\201\262\343\200\202" };
-static const char* const lang_zh_TW_f302[] = { "\351\203\250\345\210\206\346\252\224\346\241\210\347\204\241\346\263\225\347\247\273\345\213\225\357\274\214\344\273\215\345\234\250 %s" };
-static const char* const lang_zh_TW_f303[] = { "\346\216\222\345\272\217" };
-static const char* const lang_zh_TW_f304[] = { "\350\201\262\351\237\263\345\273\266\351\201\262" };
-static const char* const lang_zh_TW_f305[] = { "\351\200\237\345\272\246" };
-static const char* const lang_zh_TW_f306[] = { "\351\200\237\345\272\246\345\222\214\350\201\262\351\237\263" };
-static const char* const lang_zh_TW_f307[] = { "\346\226\271\345\275\242\345\203\217\347\264\240" };
-static const char* const lang_zh_TW_f308[] = { "\344\270\212\344\270\213\347\226\212\346\224\276" };
-static const char* const lang_zh_TW_f309[] = { "Start" };
-static const char* const lang_zh_TW_f310[] = { "\345\276\236 BananaOS \345\210\227\350\241\250\345\225\237\345\213\225" };
-static const char* const lang_zh_TW_f311[] = { "\345\225\237\345\213\225\351\201\212\346\210\262\346\231\202\345\276\236\344\270\212\346\254\241\351\227\234\351\226\211\347\232\204\345\234\260\346\226\271\347\271\274\347\272\214\343\200\202" };
-static const char* const lang_zh_TW_f312[] = { "\347\213\200\346\205\213\345\267\262\350\256\200\345\217\226\343\200\202" };
-static const char* const lang_zh_TW_f313[] = { "\345\267\262\345\204\262\345\255\230\345\210\260\347\213\200\346\205\213 %d" };
-static const char* const lang_zh_TW_f314[] = { "\347\213\200\346\205\213\345\267\262\345\204\262\345\255\230\343\200\202" };
-static const char* const lang_zh_TW_f315[] = { "\346\213\211\344\274\270" };
-static const char* const lang_zh_TW_f316[] = { "\344\272\244\346\217\233\350\236\242\345\271\225" };
-static const char* const lang_zh_TW_f317[] = { "\344\270\212\346\273\221\351\226\213\345\225\237\345\277\253\346\215\267\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f318[] = { "\347\263\273\347\265\261" };
-static const char* const lang_zh_TW_f319[] = { "\347\263\273\347\265\261\357\274\232%s" };
-static const char* const lang_zh_TW_f320[] = { "\345\210\206\351\240\201" };
-static const char* const lang_zh_TW_f321[] = { "ROM \346\252\224\345\220\215\350\243\241\347\232\204\346\250\231\347\261\244\357\274\214\344\276\213\345\246\202 (USA) \346\210\226 (En,Fr,De)\343\200\202" };
-static const char* const lang_zh_TW_f322[] = { "\346\223\267\345\217\226" };
-static const char* const lang_zh_TW_f323[] = { "\346\210\252\345\234\226" };
-static const char* const lang_zh_TW_f324[] = { "\345\206\215\351\273\236\344\270\200\346\254\241" };
-static const char* const lang_zh_TW_f325[] = { "\345\206\215\351\273\236\344\270\200\346\254\241\351\200\200\345\207\272 SNES DS\343\200\202" };
-static const char* const lang_zh_TW_f326[] = { "\351\273\236\350\236\242\345\271\225\346\210\226\346\214\211 HOME \351\226\213\345\225\237\351\201\270\345\226\256" };
-static const char* const lang_zh_TW_f327[] = { "\351\273\236\351\201\270\345\217\257\350\250\255\347\202\272\347\204\241" };
-static const char* const lang_zh_TW_f328[] = { "\351\273\236\351\201\270\345\217\257\350\267\263\351\201\216\351\200\231\350\207\272\350\243\235\347\275\256\344\270\212\346\262\222\346\234\211\347\232\204\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f329[] = { "\351\202\243\345\200\213\345\267\262\347\266\223\346\230\257 %s \344\272\206\343\200\202\350\253\213\346\214\211\345\217\246\344\270\200\345\200\213\357\274\214\346\210\226\351\273\236\351\201\270\350\267\263\351\201\216\343\200\202" };
-static const char* const lang_zh_TW_f330[] = { "\351\200\231\346\230\257\351\215\265\347\233\244\346\214\211\351\215\265\357\274\214\350\200\214\351\200\231\350\243\241\350\250\255\345\256\232\347\232\204\346\230\257\346\216\247\345\210\266\345\231\250\347\232\204\346\214\211\351\210\225\343\200\202\350\274\225\350\247\270\347\225\245\351\201\216\343\200\202" };
-static const char* const lang_zh_TW_f331[] = { "\351\202\243\345\260\261\346\230\257\347\206\261\351\215\265\351\215\265\357\274\232\350\253\213\346\214\211\345\217\246\344\270\200\345\200\213" };
-static const char* const lang_zh_TW_f332[] = { "\351\201\212\346\210\262\345\205\247\345\273\272\345\255\230\346\252\224" };
-static const char* const lang_zh_TW_f333[] = { "\347\206\261\351\215\265\351\215\265\345\217\257\344\273\245\346\230\257 %s\343\200\201Select\343\200\201Start\343\200\201L3 \346\210\226 R3" };
-static const char* const lang_zh_TW_f334[] = { "\346\234\254\351\201\212\346\210\262" };
-static const char* const lang_zh_TW_f335[] = { "\346\255\244\351\201\212\346\210\262\344\270\215\345\220\214" };
-static const char* const lang_zh_TW_f336[] = { "\351\200\231\345\200\213\351\201\212\346\210\262\351\202\204\346\262\222\346\234\211\346\210\220\345\260\261" };
-static const char* const lang_zh_TW_f337[] = { "\345\210\207\346\217\233\346\211\200\351\201\270\346\277\276\351\217\241" };
-static const char* const lang_zh_TW_f338[] = { "\344\270\212\345\261\217\344\272\256\345\272\246" };
-static const char* const lang_zh_TW_f339[] = { "\351\273\236\350\236\242\345\271\225\346\210\226\346\214\211 HOME \351\215\265" };
-static const char* const lang_zh_TW_f340[] = { "\351\200\243\347\231\274 A" };
-static const char* const lang_zh_TW_f341[] = { "\351\200\243\347\231\274 B" };
-static const char* const lang_zh_TW_f342[] = { "\351\200\243\347\231\274\351\200\237\345\272\246" };
-static const char* const lang_zh_TW_f343[] = { "\345\210\207\346\217\233\345\211\257\345\261\217" };
-static const char* const lang_zh_TW_f344[] = { "\351\200\231\345\200\213\351\201\212\346\210\262\347\232\204\347\211\210\346\234\254\346\234\252\347\237\245" };
-static const char* const lang_zh_TW_f345[] = { "\345\267\262\350\247\243\351\216\226" };
-static const char* const lang_zh_TW_f346[] = { "\350\247\243\351\216\226\350\250\230\351\214\204\345\267\262\345\202\263\351\200\201" };
-static const char* const lang_zh_TW_f347[] = { "\346\201\242\345\276\251\351\200\243\347\267\232\345\276\214\345\260\207\345\202\263\351\200\201\350\247\243\351\216\226\350\250\230\351\214\204" };
-static const char* const lang_zh_TW_f348[] = { "\345\267\262\345\217\226\346\266\210\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\254\204 5 \347\247\222\345\276\214\351\232\261\350\227\217\343\200\202" };
-static const char* const lang_zh_TW_f349[] = { "\346\234\252\345\204\262\345\255\230\347\232\204\351\200\262\345\272\246\346\234\203\351\201\272\345\244\261" };
-static const char* const lang_zh_TW_f350[] = { "\344\270\212" };
-static const char* const lang_zh_TW_f351[] = { "\347\224\261\347\263\273\347\265\261\346\261\272\345\256\232" };
-static const char* const lang_zh_TW_f352[] = { "\347\211\210\346\234\254" };
-static const char* const lang_zh_TW_f353[] = { "\351\237\263\351\207\217 %d%%" };
-static const char* const lang_zh_TW_f354[] = { "\345\215\201\345\255\227\351\215\265\344\270\213\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f355[] = { "\345\215\201\345\255\227\351\215\265\345\267\246\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f356[] = { "\345\215\201\345\255\227\351\215\265\345\217\263\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f357[] = { "\345\215\201\345\255\227\351\215\265\344\270\212\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f358[] = { "\351\201\212\346\210\262\344\270\255\347\224\250\344\273\200\351\272\274\351\226\213\345\225\237\351\200\231\345\200\213\351\201\270\345\226\256\343\200\202\345\203\205 HOME \351\215\265\357\274\232\350\247\270\347\242\260\350\236\242\345\271\225\344\270\215\346\234\203\346\232\253\345\201\234\351\201\212\346\210\262\343\200\202" };
-static const char* const lang_zh_TW_f359[] = { "L \350\202\251\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f360[] = { "R \350\202\251\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f361[] = { "\344\270\213\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f362[] = { "\345\267\246\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f363[] = { "\345\217\263\351\235\242\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f364[] = { "\344\270\212\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
-static const char* const lang_zh_TW_f365[] = { "\351\201\212\346\210\262\345\234\250\345\223\252\345\241\212\350\236\242\345\271\225\344\270\212\343\200\202" };
-static const char* const lang_zh_TW_f366[] = { "\345\203\205\346\224\257\346\217\264\347\232\204\351\201\212\346\210\262" };
-static const char* const lang_zh_TW_f367[] = { "\345\205\251\345\200\213\350\236\242\345\271\225\345\234\250\344\270\200\345\200\213\350\236\242\345\271\225\344\270\212\346\231\202\357\274\232\345\211\257\345\261\217\344\275\224\345\244\232\345\244\247\343\200\202" };
-static const char* const lang_zh_TW_f368[] = { "\345\226\256\344\270\200\350\236\242\345\271\225\346\231\202\357\274\232\345\217\252\351\241\257\347\244\272\351\201\212\346\210\262\357\274\210\345\217\257\345\210\207\345\210\260\345\211\257\345\261\217\357\274\211\357\274\214\346\210\226\345\205\251\345\200\213\350\236\242\345\271\225\351\203\275\351\241\257\347\244\272\343\200\202" };
-static const char* const lang_zh_TW_f369[] = { "\345\270\266\346\250\231\347\261\244\357\274\214\345\246\202 (USA)" };
-static const char* const lang_zh_TW_f370[] = { "X\357\274\210\344\270\212\357\274\211\351\215\265" };
-static const char* const lang_zh_TW_f371[] = { "Y\357\274\210\345\267\246\357\274\211\351\215\265" };
-static const char* const lang_zh_TW_f372[] = { "\346\230\257" };
-static const char* const lang_zh_TW_f373[] = { "\344\271\213\345\276\214\345\217\257\344\273\245\345\234\250 \350\250\255\345\256\232 > \347\263\273\347\265\261 \344\270\255\350\256\212\346\233\264\343\200\202" };
-static const char* const lang_zh_TW_f374[] = { "\346\234\203\345\204\262\345\255\230\347\233\256\345\211\215\344\275\215\347\275\256" };
-static const char* const lang_zh_TW_f375[] = { "\346\251\237\345\231\250\347\277\273\350\255\257" };
-static const char* const lang_zh_TW_f376[] = { "\351\227\234" };
-static const char* const lang_zh_TW_f377[] = { "\345\210\206" };
-static const char* const lang_zh_TW_f378[] = { "\345\210\206" };
-static const char* const lang_zh_TW_f379[] = { "\346\212\212\345\267\246\346\220\226\346\241\277\346\214\211\344\270\213\345\216\273" };
-static const char* const lang_zh_TW_f380[] = { "\346\212\212\345\217\263\346\220\226\346\241\277\346\214\211\344\270\213\345\216\273" };
-static const char* const lang_zh_TW_f381[] = { "\346\212\212\345\267\246\346\220\226\346\241\277\345\276\200\345\267\246\346\216\250" };
-static const char* const lang_zh_TW_f382[] = { "\346\212\212\345\267\246\346\220\226\346\241\277\345\276\200\344\270\212\346\216\250" };
-static const char* const lang_zh_TW_f383[] = { "\344\270\213\351\235\242\347\232\204\344\270\273\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f384[] = { "\351\226\213\345\225\237 SNES DS \351\201\270\345\226\256\347\232\204\351\215\265\357\274\210Home\343\200\201Menu \346\210\226 Function\357\274\211" };
-static const char* const lang_zh_TW_f385[] = { "\345\267\246\351\202\212\347\232\204\344\270\273\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f386[] = { "\345\267\246\350\202\251\351\215\265" };
-static const char* const lang_zh_TW_f387[] = { "\345\217\263\351\202\212\347\232\204\344\270\273\346\214\211\351\215\265" };
-static const char* const lang_zh_TW_f388[] = { "\345\217\263\350\202\251\351\215\265" };
-static const char* const lang_zh_TW_f389[] = { "\345\267\246\351\202\212\347\254\254\344\272\214\345\200\213\350\202\251\351\215\265" };
-static const char* const lang_zh_TW_f390[] = { "\345\217\263\351\202\212\347\254\254\344\272\214\345\200\213\350\202\251\351\215\265" };
-static const char* const lang_zh_TW_f391[] = { "\344\270\212\351\235\242\347\232\204\344\270\273\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f210[] = { "\345\226\256\350\236\242\345\271\225" };
+static const char* const lang_zh_TW_f211[] = { "\345\217\252\345\234\250\345\205\251\345\241\212\350\236\242\345\271\225\345\275\242\347\213\200\344\270\215\345\220\214\346\231\202\347\224\250\343\200\202\345\257\246\351\251\227\346\200\247\345\212\237\350\203\275\343\200\202" };
+static const char* const lang_zh_TW_f212[] = { "\351\226\213\345\225\237" };
+static const char* const lang_zh_TW_f213[] = { "\351\226\213\345\225\237\345\277\253\346\215\267\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f214[] = { "\344\270\213\345\215\210" };
+static const char* const lang_zh_TW_f215[] = { "\347\277\273\351\240\201" };
+static const char* const lang_zh_TW_f216[] = { "\345\234\226\346\241\210\345\274\267\345\272\246" };
+static const char* const lang_zh_TW_f217[] = { "\345\267\262\346\232\253\345\201\234" };
+static const char* const lang_zh_TW_f218[] = { "\346\225\210\350\203\275" };
+static const char* const lang_zh_TW_f219[] = { "\351\201\212\346\210\262\347\225\253\351\235\242\347\270\256\346\224\276" };
+static const char* const lang_zh_TW_f220[] = { "\347\225\253\351\235\242\345\234\250\345\220\204\350\207\252\350\236\242\345\271\225\344\270\255\351\226\223\357\274\214\346\210\226\345\275\274\346\255\244\351\235\240\350\277\221\343\200\202" };
+static const char* const lang_zh_TW_f221[] = { "\345\233\272\345\256\232" };
+static const char* const lang_zh_TW_f222[] = { "\345\267\262\345\233\272\345\256\232" };
+static const char* const lang_zh_TW_f223[] = { "\345\267\262\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\254\204\346\234\203\344\270\200\347\233\264\351\241\257\347\244\272\343\200\202" };
+static const char* const lang_zh_TW_f224[] = { "\347\260\241\346\275\224" };
+static const char* const lang_zh_TW_f225[] = { "\351\226\213\345\247\213" };
+static const char* const lang_zh_TW_f226[] = { "\351\200\231\346\254\241\347\216\251\347\232\204\346\231\202\345\200\231\346\262\222\346\234\211\346\210\220\345\260\261" };
+static const char* const lang_zh_TW_f227[] = { "\350\253\213\346\214\211 %s" };
+static const char* const lang_zh_TW_f228[] = { "\346\214\211\350\277\224\345\233\236\351\215\265\347\265\220\346\235\237\357\274\214\344\277\235\347\225\231\345\267\262\350\250\255\345\256\232\347\232\204\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f229[] = { "\350\253\213\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f230[] = { "\346\214\211\344\270\200\346\254\241\351\226\213\345\247\213\357\274\214\345\206\215\346\214\211\344\270\200\346\254\241\345\201\234\346\255\242" };
+static const char* const lang_zh_TW_f231[] = { "\347\264\253" };
+static const char* const lang_zh_TW_f232[] = { "\350\253\213\346\216\250\345\213\225\346\220\226\346\241\277\357\274\232\351\200\231\344\270\200\351\240\205\344\270\215\346\216\245\345\217\227\346\214\211\351\215\265\343\200\202" };
+static const char* const lang_zh_TW_f233[] = { "\350\253\213\346\216\250\345\213\225\346\220\226\346\241\277\357\274\232\346\255\244\351\240\205\344\270\215\350\203\275\347\224\250\346\214\211\351\215\265\343\200\202" };
+static const char* const lang_zh_TW_f234[] = { "\345\277\253\346\215\267\346\254\204\346\217\220\347\244\272" };
+static const char* const lang_zh_TW_f235[] = { "\345\277\253\351\200\237\350\256\200\345\217\226\347\213\200\346\205\213" };
+static const char* const lang_zh_TW_f236[] = { "\345\277\253\351\200\237\345\204\262\345\255\230\347\213\200\346\205\213" };
+static const char* const lang_zh_TW_f237[] = { "\351\200\200\345\207\272" };
+static const char* const lang_zh_TW_f238[] = { "\351\233\242\351\226\213\351\201\212\346\210\262" };
+static const char* const lang_zh_TW_f239[] = { "\351\233\242\351\226\213\357\274\237" };
+static const char* const lang_zh_TW_f240[] = { "R \351\215\265" };
+static const char* const lang_zh_TW_f241[] = { "\346\210\220\345\260\261 \302\267 \344\274\221\351\226\222\346\250\241\345\274\217" };
+static const char* const lang_zh_TW_f242[] = { "RETROACHIEVEMENTS \302\267 \347\241\254\346\240\270\346\250\241\345\274\217" };
+static const char* const lang_zh_TW_f243[] = { "\350\201\262\351\237\263\346\234\211\351\233\234\351\237\263\345\260\261\350\252\277\351\253\230\343\200\202" };
+static const char* const lang_zh_TW_f244[] = { "\347\254\254 %u \345\220\215\357\274\214\345\205\261 %u \345\220\215 \302\267 \344\275\240\347\232\204\345\210\206\346\225\270 %s \302\267 \346\234\200\344\275\263 %s" };
+static const char* const lang_zh_TW_f245[] = { "\346\234\200\350\277\221\347\216\251\351\201\216" };
+static const char* const lang_zh_TW_f246[] = { "\351\207\215\347\275\256" };
+static const char* const lang_zh_TW_f247[] = { "\351\207\215\350\250\255\345\277\253\351\200\237\351\215\265" };
+static const char* const lang_zh_TW_f248[] = { "\351\207\215\350\250\255\350\250\255\345\256\232" };
+static const char* const lang_zh_TW_f249[] = { "\351\207\215\346\226\260\351\226\213\345\247\213" };
+static const char* const lang_zh_TW_f250[] = { "\351\207\215\346\226\260\351\226\213\345\247\213\357\274\237" };
+static const char* const lang_zh_TW_f251[] = { "\347\271\274\347\272\214" };
+static const char* const lang_zh_TW_f252[] = { "\345\267\262\347\271\274\347\272\214\343\200\202\351\273\236\350\236\242\345\271\225\346\210\226\346\214\211 HOME \351\226\213\345\225\237\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f253[] = { "RetroAchievements \347\204\241\346\263\225\345\225\237\345\213\225" };
+static const char* const lang_zh_TW_f254[] = { "RetroAchievements \344\270\215\345\205\201\350\250\261\346\211\223\351\201\216\350\243\234\344\270\201\347\232\204\351\201\212\346\210\262" };
+static const char* const lang_zh_TW_f255[] = { "RetroAchievements \345\267\262\351\227\234\351\226\211" };
+static const char* const lang_zh_TW_f256[] = { "\345\200\222\345\270\266" };
+static const char* const lang_zh_TW_f257[] = { "\345\200\222\345\270\266\357\274\210\346\214\211\344\275\217\357\274\211" };
+static const char* const lang_zh_TW_f258[] = { "\345\200\222\345\270\266/\345\277\253\351\200\262\350\236\242\345\271\225\346\217\220\347\244\272" };
+static const char* const lang_zh_TW_f259[] = { "\345\200\222\345\270\266\345\267\262\345\234\250\350\250\255\345\256\232\344\270\255\351\227\234\351\226\211\343\200\202" };
+static const char* const lang_zh_TW_f260[] = { "\345\200\222\345\270\266\346\231\202\351\225\267" };
+static const char* const lang_zh_TW_f261[] = { "\345\200\222\345\270\266\351\226\213/\351\227\234" };
+static const char* const lang_zh_TW_f262[] = { "\346\255\243\345\234\250\345\200\222\345\270\266\342\200\246" };
+static const char* const lang_zh_TW_f263[] = { "\345\217\263" };
+static const char* const lang_zh_TW_f264[] = { "\346\214\211\350\236\242\345\271\225\351\207\215\346\226\260\346\225\264\347\220\206\347\216\207\345\237\267\350\241\214\357\274\232\346\262\222\346\234\211\350\246\217\345\211\207\347\232\204\350\274\225\345\276\256\345\215\241\351\240\223\343\200\202" };
+static const char* const lang_zh_TW_f265[] = { "\350\210\207\346\211\200\346\234\211\351\201\212\346\210\262\347\233\270\345\220\214" };
+static const char* const lang_zh_TW_f266[] = { "\345\204\262\345\255\230" };
+static const char* const lang_zh_TW_f267[] = { "\345\204\262\345\255\230\345\244\261\346\225\227" };
+static const char* const lang_zh_TW_f268[] = { "\345\204\262\345\255\230\345\244\261\346\225\227\343\200\202" };
+static const char* const lang_zh_TW_f269[] = { "\351\200\200\345\207\272\346\231\202\345\204\262\345\255\230" };
+static const char* const lang_zh_TW_f270[] = { "\345\210\206\346\225\270\357\274\232%s" };
+static const char* const lang_zh_TW_f271[] = { "\350\236\242\345\271\225\344\275\215\347\275\256" };
+static const char* const lang_zh_TW_f272[] = { "\350\236\242\345\271\225\345\275\242\347\213\200" };
+static const char* const lang_zh_TW_f273[] = { "\350\236\242\345\271\225" };
+static const char* const lang_zh_TW_f274[] = { "\346\210\252\345\234\226\345\244\261\346\225\227" };
+static const char* const lang_zh_TW_f275[] = { "\346\210\252\345\234\226\345\267\262\345\204\262\345\255\230" };
+static const char* const lang_zh_TW_f276[] = { "\346\215\262\345\213\225" };
+static const char* const lang_zh_TW_f277[] = { "\345\211\257\345\261\217" };
+static const char* const lang_zh_TW_f278[] = { "\345\211\257\345\261\217\345\244\247\345\260\217" };
+static const char* const lang_zh_TW_f279[] = { "Select" };
+static const char* const lang_zh_TW_f280[] = { "\345\226\256\347\215\250\346\214\211 Select \346\210\226 Start \344\273\215\346\234\203\345\202\263\347\265\246\351\201\212\346\210\262\357\274\214L3 \344\273\215\346\234\203\351\226\213\345\225\237\345\277\253\346\215\267\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f281[] = { "9\346\234\210" };
+static const char* const lang_zh_TW_f282[] = { "\350\250\255\345\256\232" };
+static const char* const lang_zh_TW_f283[] = { "\346\232\253\346\231\202\345\217\257\347\224\250\357\274\214\344\275\206\347\204\241\346\263\225\345\257\253\345\205\245 %s\343\200\202" };
+static const char* const lang_zh_TW_f284[] = { "\350\250\255\345\256\232\345\277\253\346\215\267\351\215\265\357\274\232\346\214\211\344\275\217\347\206\261\351\215\265\351\215\265\345\206\215\346\214\211\345\217\246\344\270\200\345\200\213\351\215\265\343\200\202" };
+static const char* const lang_zh_TW_f285[] = { "\350\250\255\345\256\232\351\200\231\350\207\272\350\243\235\347\275\256\347\232\204\346\214\211\351\215\265\345\220\204\350\207\252\345\201\232\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f286[] = { "\350\250\255\345\256\232" };
+static const char* const lang_zh_TW_f287[] = { "\350\250\255\345\256\232\345\267\262\346\201\242\345\276\251\351\240\220\350\250\255\343\200\202" };
+static const char* const lang_zh_TW_f288[] = { "\347\225\253\351\235\242\346\277\276\351\217\241" };
+static const char* const lang_zh_TW_f289[] = { "\351\212\263\345\210\251" };
+static const char* const lang_zh_TW_f290[] = { "\345\234\250\346\205\242\347\232\204\346\251\237\345\231\250\344\270\212\350\252\277\347\237\255\345\217\257\350\203\275\350\256\223\350\201\262\351\237\263\346\234\211\351\233\234\351\237\263\343\200\202" };
+static const char* const lang_zh_TW_f291[] = { "\351\241\257\347\244\272\345\271\200\347\216\207" };
+static const char* const lang_zh_TW_f292[] = { "\351\241\257\347\244\272 ROM \350\267\257\345\276\221" };
+static const char* const lang_zh_TW_f293[] = { "\345\267\246\345\217\263\344\270\246\346\216\222" };
+static const char* const lang_zh_TW_f294[] = { "\347\231\273\345\205\245\345\244\261\346\225\227" };
+static const char* const lang_zh_TW_f295[] = { "\345\244\247\345\260\217 %d" };
+static const char* const lang_zh_TW_f296[] = { "%d \347\247\222\345\205\247\346\262\222\346\234\211\346\214\211\351\215\265\345\260\261\350\267\263\351\201\216" };
+static const char* const lang_zh_TW_f297[] = { "\345\255\230\346\252\224\344\275\215 %d" };
+static const char* const lang_zh_TW_f298[] = { "\345\267\262\350\256\200\345\217\226\347\213\200\346\205\213 %d" };
+static const char* const lang_zh_TW_f299[] = { "\345\255\230\346\252\224\346\254\204\344\275\215 %d\357\274\232\347\251\272" };
+static const char* const lang_zh_TW_f300[] = { "\346\205\242\357\274\210\346\257\217\347\247\222 10 \346\254\241\357\274\211" };
+static const char* const lang_zh_TW_f301[] = { "\345\260\217" };
+static const char* const lang_zh_TW_f302[] = { "\346\233\264\345\271\263\346\273\221\357\274\214\344\275\206\345\244\232\344\270\200\345\271\200\350\274\270\345\205\245\345\273\266\351\201\262\343\200\202" };
+static const char* const lang_zh_TW_f303[] = { "\351\203\250\345\210\206\346\252\224\346\241\210\347\204\241\346\263\225\347\247\273\345\213\225\357\274\214\344\273\215\345\234\250 %s" };
+static const char* const lang_zh_TW_f304[] = { "\346\216\222\345\272\217" };
+static const char* const lang_zh_TW_f305[] = { "\350\201\262\351\237\263\345\273\266\351\201\262" };
+static const char* const lang_zh_TW_f306[] = { "\351\200\237\345\272\246" };
+static const char* const lang_zh_TW_f307[] = { "\351\200\237\345\272\246\345\222\214\350\201\262\351\237\263" };
+static const char* const lang_zh_TW_f308[] = { "\346\226\271\345\275\242\345\203\217\347\264\240" };
+static const char* const lang_zh_TW_f309[] = { "\344\270\212\344\270\213\347\226\212\346\224\276" };
+static const char* const lang_zh_TW_f310[] = { "Start" };
+static const char* const lang_zh_TW_f311[] = { "\345\276\236 BananaOS \345\210\227\350\241\250\345\225\237\345\213\225" };
+static const char* const lang_zh_TW_f312[] = { "\345\225\237\345\213\225\351\201\212\346\210\262\346\231\202\345\276\236\344\270\212\346\254\241\351\227\234\351\226\211\347\232\204\345\234\260\346\226\271\347\271\274\347\272\214\343\200\202" };
+static const char* const lang_zh_TW_f313[] = { "\347\213\200\346\205\213\345\267\262\350\256\200\345\217\226\343\200\202" };
+static const char* const lang_zh_TW_f314[] = { "\345\267\262\345\204\262\345\255\230\345\210\260\347\213\200\346\205\213 %d" };
+static const char* const lang_zh_TW_f315[] = { "\347\213\200\346\205\213\345\267\262\345\204\262\345\255\230\343\200\202" };
+static const char* const lang_zh_TW_f316[] = { "\347\213\200\346\205\213" };
+static const char* const lang_zh_TW_f317[] = { "\346\213\211\344\274\270" };
+static const char* const lang_zh_TW_f318[] = { "\344\272\244\346\217\233\350\236\242\345\271\225" };
+static const char* const lang_zh_TW_f319[] = { "\344\270\212\346\273\221\351\226\213\345\225\237\345\277\253\346\215\267\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f320[] = { "\347\263\273\347\265\261" };
+static const char* const lang_zh_TW_f321[] = { "\347\263\273\347\265\261\357\274\232%s" };
+static const char* const lang_zh_TW_f322[] = { "\345\210\206\351\240\201" };
+static const char* const lang_zh_TW_f323[] = { "ROM \346\252\224\345\220\215\350\243\241\347\232\204\346\250\231\347\261\244\357\274\214\344\276\213\345\246\202 (USA) \346\210\226 (En,Fr,De)\343\200\202" };
+static const char* const lang_zh_TW_f324[] = { "\346\223\267\345\217\226" };
+static const char* const lang_zh_TW_f325[] = { "\346\210\252\345\234\226" };
+static const char* const lang_zh_TW_f326[] = { "\345\206\215\351\273\236\344\270\200\346\254\241" };
+static const char* const lang_zh_TW_f327[] = { "\345\206\215\351\273\236\344\270\200\346\254\241\351\200\200\345\207\272 SNES DS\343\200\202" };
+static const char* const lang_zh_TW_f328[] = { "\351\273\236\350\236\242\345\271\225\346\210\226\346\214\211 HOME \351\226\213\345\225\237\351\201\270\345\226\256" };
+static const char* const lang_zh_TW_f329[] = { "\351\273\236\351\201\270\345\217\257\350\250\255\347\202\272\347\204\241" };
+static const char* const lang_zh_TW_f330[] = { "\351\273\236\351\201\270\345\217\257\350\267\263\351\201\216\351\200\231\350\207\272\350\243\235\347\275\256\344\270\212\346\262\222\346\234\211\347\232\204\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f331[] = { "\351\202\243\345\200\213\345\267\262\347\266\223\346\230\257 %s \344\272\206\343\200\202\350\253\213\346\214\211\345\217\246\344\270\200\345\200\213\357\274\214\346\210\226\351\273\236\351\201\270\350\267\263\351\201\216\343\200\202" };
+static const char* const lang_zh_TW_f332[] = { "\351\200\231\346\230\257\351\215\265\347\233\244\346\214\211\351\215\265\357\274\214\350\200\214\351\200\231\350\243\241\350\250\255\345\256\232\347\232\204\346\230\257\346\216\247\345\210\266\345\231\250\347\232\204\346\214\211\351\210\225\343\200\202\350\274\225\350\247\270\347\225\245\351\201\216\343\200\202" };
+static const char* const lang_zh_TW_f333[] = { "\351\202\243\345\260\261\346\230\257\347\206\261\351\215\265\351\215\265\357\274\232\350\253\213\346\214\211\345\217\246\344\270\200\345\200\213" };
+static const char* const lang_zh_TW_f334[] = { "\351\201\212\346\210\262\345\205\247\345\273\272\345\255\230\346\252\224" };
+static const char* const lang_zh_TW_f335[] = { "\347\206\261\351\215\265\351\215\265\345\217\257\344\273\245\346\230\257 %s\343\200\201Select\343\200\201Start\343\200\201L3 \346\210\226 R3" };
+static const char* const lang_zh_TW_f336[] = { "\346\234\254\351\201\212\346\210\262" };
+static const char* const lang_zh_TW_f337[] = { "\346\255\244\351\201\212\346\210\262\344\270\215\345\220\214" };
+static const char* const lang_zh_TW_f338[] = { "\351\200\231\345\200\213\351\201\212\346\210\262\351\202\204\346\262\222\346\234\211\346\210\220\345\260\261" };
+static const char* const lang_zh_TW_f339[] = { "\345\210\207\346\217\233\346\211\200\351\201\270\346\277\276\351\217\241" };
+static const char* const lang_zh_TW_f340[] = { "\344\270\212\345\261\217\344\272\256\345\272\246" };
+static const char* const lang_zh_TW_f341[] = { "\351\273\236\350\236\242\345\271\225\346\210\226\346\214\211 HOME \351\215\265" };
+static const char* const lang_zh_TW_f342[] = { "\351\200\243\347\231\274 A" };
+static const char* const lang_zh_TW_f343[] = { "\351\200\243\347\231\274 B" };
+static const char* const lang_zh_TW_f344[] = { "\351\200\243\347\231\274\351\200\237\345\272\246" };
+static const char* const lang_zh_TW_f345[] = { "\345\210\207\346\217\233\345\211\257\345\261\217" };
+static const char* const lang_zh_TW_f346[] = { "\351\200\231\345\200\213\351\201\212\346\210\262\347\232\204\347\211\210\346\234\254\346\234\252\347\237\245" };
+static const char* const lang_zh_TW_f347[] = { "\345\267\262\350\247\243\351\216\226" };
+static const char* const lang_zh_TW_f348[] = { "\350\247\243\351\216\226\350\250\230\351\214\204\345\267\262\345\202\263\351\200\201" };
+static const char* const lang_zh_TW_f349[] = { "\346\201\242\345\276\251\351\200\243\347\267\232\345\276\214\345\260\207\345\202\263\351\200\201\350\247\243\351\216\226\350\250\230\351\214\204" };
+static const char* const lang_zh_TW_f350[] = { "\345\267\262\345\217\226\346\266\210\345\233\272\345\256\232\357\274\232\345\277\253\346\215\267\346\254\204 5 \347\247\222\345\276\214\351\232\261\350\227\217\343\200\202" };
+static const char* const lang_zh_TW_f351[] = { "\346\234\252\345\204\262\345\255\230\347\232\204\351\200\262\345\272\246\346\234\203\351\201\272\345\244\261" };
+static const char* const lang_zh_TW_f352[] = { "\344\270\212" };
+static const char* const lang_zh_TW_f353[] = { "\347\224\261\347\263\273\347\265\261\346\261\272\345\256\232" };
+static const char* const lang_zh_TW_f354[] = { "\347\211\210\346\234\254" };
+static const char* const lang_zh_TW_f355[] = { "\351\237\263\351\207\217 %d%%" };
+static const char* const lang_zh_TW_f356[] = { "\345\215\201\345\255\227\351\215\265\344\270\213\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f357[] = { "\345\215\201\345\255\227\351\215\265\345\267\246\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f358[] = { "\345\215\201\345\255\227\351\215\265\345\217\263\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f359[] = { "\345\215\201\345\255\227\351\215\265\344\270\212\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f360[] = { "\351\201\212\346\210\262\344\270\255\347\224\250\344\273\200\351\272\274\351\226\213\345\225\237\351\200\231\345\200\213\351\201\270\345\226\256\343\200\202\345\203\205 HOME \351\215\265\357\274\232\350\247\270\347\242\260\350\236\242\345\271\225\344\270\215\346\234\203\346\232\253\345\201\234\351\201\212\346\210\262\343\200\202" };
+static const char* const lang_zh_TW_f361[] = { "L \350\202\251\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f362[] = { "R \350\202\251\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f363[] = { "\344\270\213\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f364[] = { "\345\267\246\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f365[] = { "\345\217\263\351\235\242\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f366[] = { "\344\270\212\351\215\265\347\265\246\351\201\212\346\210\262\344\273\200\351\272\274\343\200\202" };
+static const char* const lang_zh_TW_f367[] = { "\351\201\212\346\210\262\345\234\250\345\223\252\345\241\212\350\236\242\345\271\225\344\270\212\343\200\202" };
+static const char* const lang_zh_TW_f368[] = { "\345\203\205\346\224\257\346\217\264\347\232\204\351\201\212\346\210\262" };
+static const char* const lang_zh_TW_f369[] = { "\345\205\251\345\200\213\350\236\242\345\271\225\345\234\250\344\270\200\345\200\213\350\236\242\345\271\225\344\270\212\346\231\202\357\274\232\345\211\257\345\261\217\344\275\224\345\244\232\345\244\247\343\200\202" };
+static const char* const lang_zh_TW_f370[] = { "\345\226\256\344\270\200\350\236\242\345\271\225\346\231\202\357\274\232\345\217\252\351\241\257\347\244\272\351\201\212\346\210\262\357\274\210\345\217\257\345\210\207\345\210\260\345\211\257\345\261\217\357\274\211\357\274\214\346\210\226\345\205\251\345\200\213\350\236\242\345\271\225\351\203\275\351\241\257\347\244\272\343\200\202" };
+static const char* const lang_zh_TW_f371[] = { "\345\270\266\346\250\231\347\261\244\357\274\214\345\246\202 (USA)" };
+static const char* const lang_zh_TW_f372[] = { "X\357\274\210\344\270\212\357\274\211\351\215\265" };
+static const char* const lang_zh_TW_f373[] = { "Y\357\274\210\345\267\246\357\274\211\351\215\265" };
+static const char* const lang_zh_TW_f374[] = { "\346\230\257" };
+static const char* const lang_zh_TW_f375[] = { "\344\271\213\345\276\214\345\217\257\344\273\245\345\234\250 \350\250\255\345\256\232 > \347\263\273\347\265\261 \344\270\255\350\256\212\346\233\264\343\200\202" };
+static const char* const lang_zh_TW_f376[] = { "\346\234\203\345\204\262\345\255\230\347\233\256\345\211\215\344\275\215\347\275\256" };
+static const char* const lang_zh_TW_f377[] = { "\346\251\237\345\231\250\347\277\273\350\255\257" };
+static const char* const lang_zh_TW_f378[] = { "\351\227\234" };
+static const char* const lang_zh_TW_f379[] = { "\345\210\206" };
+static const char* const lang_zh_TW_f380[] = { "\345\210\206" };
+static const char* const lang_zh_TW_f381[] = { "\346\212\212\345\267\246\346\220\226\346\241\277\346\214\211\344\270\213\345\216\273" };
+static const char* const lang_zh_TW_f382[] = { "\346\212\212\345\217\263\346\220\226\346\241\277\346\214\211\344\270\213\345\216\273" };
+static const char* const lang_zh_TW_f383[] = { "\346\212\212\345\267\246\346\220\226\346\241\277\345\276\200\345\267\246\346\216\250" };
+static const char* const lang_zh_TW_f384[] = { "\346\212\212\345\267\246\346\220\226\346\241\277\345\276\200\344\270\212\346\216\250" };
+static const char* const lang_zh_TW_f385[] = { "\344\270\213\351\235\242\347\232\204\344\270\273\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f386[] = { "\351\226\213\345\225\237 SNES DS \351\201\270\345\226\256\347\232\204\351\215\265\357\274\210Home\343\200\201Menu \346\210\226 Function\357\274\211" };
+static const char* const lang_zh_TW_f387[] = { "\345\267\246\351\202\212\347\232\204\344\270\273\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f388[] = { "\345\267\246\350\202\251\351\215\265" };
+static const char* const lang_zh_TW_f389[] = { "\345\217\263\351\202\212\347\232\204\344\270\273\346\214\211\351\215\265" };
+static const char* const lang_zh_TW_f390[] = { "\345\217\263\350\202\251\351\215\265" };
+static const char* const lang_zh_TW_f391[] = { "\345\267\246\351\202\212\347\254\254\344\272\214\345\200\213\350\202\251\351\215\265" };
+static const char* const lang_zh_TW_f392[] = { "\345\217\263\351\202\212\347\254\254\344\272\214\345\200\213\350\202\251\351\215\265" };
+static const char* const lang_zh_TW_f393[] = { "\344\270\212\351\235\242\347\232\204\344\270\273\346\214\211\351\215\265" };
 static const I18nEntry lang_zh_TW_entries[] = {
 	{ " ms", lang_zh_TW_f0, 1 },
 	{ " s", lang_zh_TW_f1, 1 },
@@ -6861,238 +6895,240 @@ static const I18nEntry lang_zh_TW_entries[] = {
 	{ "Loading the achievements...", lang_zh_TW_f168, 1 },
 	{ "Look", lang_zh_TW_f169, 1 },
 	{ "Made from", lang_zh_TW_f170, 1 },
-	{ "Map buttons", lang_zh_TW_f171, 1 },
-	{ "Map refresh", lang_zh_TW_f172, 1 },
-	{ "Map size", lang_zh_TW_f173, 1 },
-	{ "Mar", lang_zh_TW_f174, 1 },
-	{ "Match aspect ratios", lang_zh_TW_f175, 1 },
-	{ "Match display rate", lang_zh_TW_f176, 1 },
-	{ "Match sizes and shapes", lang_zh_TW_f177, 1 },
-	{ "Max: full speed, a warmer device and a shorter battery.", lang_zh_TW_f178, 1 },
-	{ "Maximum", lang_zh_TW_f179, 1 },
-	{ "May", lang_zh_TW_f180, 1 },
-	{ "Medium", lang_zh_TW_f181, 1 },
-	{ "Medium, 15 a second", lang_zh_TW_f182, 1 },
-	{ "Menu", lang_zh_TW_f183, 1 },
-	{ "Menu opens with", lang_zh_TW_f184, 1 },
-	{ "Move", lang_zh_TW_f185, 1 },
-	{ "Move and change", lang_zh_TW_f186, 1 },
-	{ "Mute fast forward", lang_zh_TW_f187, 1 },
-	{ "Names", lang_zh_TW_f188, 1 },
-	{ "No achievements for this ROM (MD5 %s)", lang_zh_TW_f189, 1 },
-	{ "No game has settings of its own.", lang_zh_TW_f190, 1 },
-	{ "No sound while the game is fast-forwarded.", lang_zh_TW_f191, 1 },
-	{ "None", lang_zh_TW_f192, 1 },
-	{ "None yet", lang_zh_TW_f193, 1 },
-	{ "Not for this game", lang_zh_TW_f194, 1 },
-	{ "Not played yet: its picture comes here after the first time.", lang_zh_TW_f195, 1 },
-	{ "Nothing", lang_zh_TW_f196, 1 },
-	{ "Nothing mapped", lang_zh_TW_f197, 1 },
-	{ "Nothing saved in slot %d yet", lang_zh_TW_f198, 1 },
-	{ "Nov", lang_zh_TW_f199, 1 },
-	{ "Oct", lang_zh_TW_f200, 1 },
-	{ "Off", lang_zh_TW_f201, 1 },
-	{ "Off while a patch is on", lang_zh_TW_f202, 1 },
-	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_TW_f203, 1 },
-	{ "Off: the left stick does nothing in games.", lang_zh_TW_f204, 1 },
-	{ "Offline", lang_zh_TW_f205, 1 },
-	{ "On", lang_zh_TW_f206, 1 },
-	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_TW_f207, 1 },
-	{ "One display", lang_zh_TW_f208, 1 },
-	{ "One screen", lang_zh_TW_f209, 1 },
-	{ "Only when your two screens differ in shape. Experimental.", lang_zh_TW_f210, 1 },
-	{ "Open", lang_zh_TW_f211, 1 },
-	{ "Open quick menu", lang_zh_TW_f212, 1 },
-	{ "PM", lang_zh_TW_f213, 1 },
-	{ "Page", lang_zh_TW_f214, 1 },
-	{ "Pattern strength", lang_zh_TW_f215, 1 },
-	{ "Paused", lang_zh_TW_f216, 1 },
-	{ "Performance", lang_zh_TW_f217, 1 },
-	{ "Picture size", lang_zh_TW_f218, 1 },
-	{ "Pictures in the middle of their screens, or close together.", lang_zh_TW_f219, 1 },
-	{ "Pin", lang_zh_TW_f220, 1 },
-	{ "Pinned", lang_zh_TW_f221, 1 },
-	{ "Pinned: the bar stays up.", lang_zh_TW_f222, 1 },
-	{ "Plain", lang_zh_TW_f223, 1 },
-	{ "Play", lang_zh_TW_f224, 1 },
-	{ "Playing without achievements this time", lang_zh_TW_f225, 1 },
-	{ "Press %s", lang_zh_TW_f226, 1 },
-	{ "Press Back to finish, keeping the keys set so far", lang_zh_TW_f227, 1 },
-	{ "Press a button", lang_zh_TW_f228, 1 },
-	{ "Press once to start, again to stop", lang_zh_TW_f229, 1 },
-	{ "Purple", lang_zh_TW_f230, 1 },
-	{ "Push the stick: buttons don't count for this one.", lang_zh_TW_f231, 1 },
-	{ "Push the stick: keys don't count for this one.", lang_zh_TW_f232, 1 },
-	{ "Quick bar hint", lang_zh_TW_f233, 1 },
-	{ "Quick load state", lang_zh_TW_f234, 1 },
-	{ "Quick save state", lang_zh_TW_f235, 1 },
-	{ "Quit", lang_zh_TW_f236, 1 },
-	{ "Quit game", lang_zh_TW_f237, 1 },
-	{ "Quit?", lang_zh_TW_f238, 1 },
-	{ "R button", lang_zh_TW_f239, 1 },
-	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_zh_TW_f240, 1 },
-	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_zh_TW_f241, 1 },
-	{ "Raise it if the sound crackles.", lang_zh_TW_f242, 1 },
-	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_zh_TW_f243, 1 },
-	{ "Recently played", lang_zh_TW_f244, 1 },
-	{ "Reset", lang_zh_TW_f245, 1 },
-	{ "Reset hotkeys", lang_zh_TW_f246, 1 },
-	{ "Reset settings", lang_zh_TW_f247, 1 },
-	{ "Restart", lang_zh_TW_f248, 1 },
-	{ "Restart?", lang_zh_TW_f249, 1 },
-	{ "Resume", lang_zh_TW_f250, 1 },
-	{ "Resumed. Tap or HOME for the menu", lang_zh_TW_f251, 1 },
-	{ "RetroAchievements couldn't start", lang_zh_TW_f252, 1 },
-	{ "RetroAchievements doesn't allow patched games", lang_zh_TW_f253, 1 },
-	{ "RetroAchievements is off", lang_zh_TW_f254, 1 },
-	{ "Rewind", lang_zh_TW_f255, 1 },
-	{ "Rewind (hold)", lang_zh_TW_f256, 1 },
-	{ "Rewind and speed signs", lang_zh_TW_f257, 1 },
-	{ "Rewind is off in the settings.", lang_zh_TW_f258, 1 },
-	{ "Rewind length", lang_zh_TW_f259, 1 },
-	{ "Rewind on/off", lang_zh_TW_f260, 1 },
-	{ "Rewinding...", lang_zh_TW_f261, 1 },
-	{ "Right", lang_zh_TW_f262, 1 },
-	{ "Run at the display's rate: no small regular stutter.", lang_zh_TW_f263, 1 },
-	{ "Same as all games", lang_zh_TW_f264, 1 },
-	{ "Save", lang_zh_TW_f265, 1 },
-	{ "Save failed", lang_zh_TW_f266, 1 },
-	{ "Save failed.", lang_zh_TW_f267, 1 },
-	{ "Save on quit", lang_zh_TW_f268, 1 },
-	{ "Score: %s", lang_zh_TW_f269, 1 },
-	{ "Screen placement", lang_zh_TW_f270, 1 },
-	{ "Screen shapes", lang_zh_TW_f271, 1 },
-	{ "Screens", lang_zh_TW_f272, 1 },
-	{ "Screenshot failed", lang_zh_TW_f273, 1 },
-	{ "Screenshot saved", lang_zh_TW_f274, 1 },
-	{ "Scroll", lang_zh_TW_f275, 1 },
-	{ "Second screen", lang_zh_TW_f276, 1 },
-	{ "Second screen size", lang_zh_TW_f277, 1 },
-	{ "Select", lang_zh_TW_f278, 1 },
-	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_zh_TW_f279, 1 },
-	{ "Sep", lang_zh_TW_f280, 1 },
-	{ "Set", lang_zh_TW_f281, 1 },
-	{ "Set for now, but %s couldn't be written.", lang_zh_TW_f282, 1 },
-	{ "Sets the shortcuts: the hotkey button held with another.", lang_zh_TW_f283, 1 },
-	{ "Sets which of this device's buttons does what.", lang_zh_TW_f284, 1 },
-	{ "Settings", lang_zh_TW_f285, 1 },
-	{ "Settings are back to their defaults.", lang_zh_TW_f286, 1 },
-	{ "Shader", lang_zh_TW_f287, 1 },
-	{ "Sharp", lang_zh_TW_f288, 1 },
-	{ "Shorter can make the sound crackle on a slow device.", lang_zh_TW_f289, 1 },
-	{ "Show FPS", lang_zh_TW_f290, 1 },
-	{ "Show ROM path", lang_zh_TW_f291, 1 },
-	{ "Side by side", lang_zh_TW_f292, 1 },
-	{ "Sign-in failed", lang_zh_TW_f293, 1 },
-	{ "Size %d", lang_zh_TW_f294, 1 },
-	{ "Skipped in %d s if nothing is pressed", lang_zh_TW_f295, 1 },
-	{ "Slot %d", lang_zh_TW_f296, 1 },
-	{ "Slot %d loaded", lang_zh_TW_f297, 1 },
-	{ "Slot %d: Empty", lang_zh_TW_f298, 1 },
-	{ "Slow, 10 a second", lang_zh_TW_f299, 1 },
-	{ "Small", lang_zh_TW_f300, 1 },
-	{ "Smoother, one frame more input delay.", lang_zh_TW_f301, 1 },
-	{ "Some files couldn't be moved, they're still in %s", lang_zh_TW_f302, 1 },
-	{ "Sort", lang_zh_TW_f303, 1 },
-	{ "Sound delay", lang_zh_TW_f304, 1 },
-	{ "Speed", lang_zh_TW_f305, 1 },
-	{ "Speed and sound", lang_zh_TW_f306, 1 },
-	{ "Square pixels", lang_zh_TW_f307, 1 },
-	{ "Stacked", lang_zh_TW_f308, 1 },
-	{ "Start", lang_zh_TW_f309, 1 },
-	{ "Start from BananaOS's list", lang_zh_TW_f310, 1 },
-	{ "Starting a game picks up where you closed it.", lang_zh_TW_f311, 1 },
-	{ "State loaded.", lang_zh_TW_f312, 1 },
-	{ "State saved to slot %d", lang_zh_TW_f313, 1 },
-	{ "State saved.", lang_zh_TW_f314, 1 },
-	{ "Stretch", lang_zh_TW_f315, 1 },
-	{ "Swap screens", lang_zh_TW_f316, 1 },
-	{ "Swipe up for quick menu", lang_zh_TW_f317, 1 },
-	{ "System", lang_zh_TW_f318, 1 },
-	{ "System: %s", lang_zh_TW_f319, 1 },
-	{ "Tabs", lang_zh_TW_f320, 1 },
-	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_zh_TW_f321, 1 },
-	{ "Take", lang_zh_TW_f322, 1 },
-	{ "Take screenshot", lang_zh_TW_f323, 1 },
-	{ "Tap again", lang_zh_TW_f324, 1 },
-	{ "Tap again to close SNES DS.", lang_zh_TW_f325, 1 },
-	{ "Tap the screen or press HOME for the menu", lang_zh_TW_f326, 1 },
-	{ "Tap to set none", lang_zh_TW_f327, 1 },
-	{ "Tap to skip a button this device doesn't have", lang_zh_TW_f328, 1 },
-	{ "That one is already %s. Press another, or tap to skip.", lang_zh_TW_f329, 1 },
-	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_zh_TW_f330, 1 },
-	{ "That's the hotkey button: press another", lang_zh_TW_f331, 1 },
-	{ "The game's own save", lang_zh_TW_f332, 1 },
-	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_zh_TW_f333, 1 },
-	{ "This game", lang_zh_TW_f334, 1 },
-	{ "This game differs", lang_zh_TW_f335, 1 },
-	{ "This game has no achievements yet", lang_zh_TW_f336, 1 },
-	{ "Toggle selected shader", lang_zh_TW_f337, 1 },
-	{ "Top brightness", lang_zh_TW_f338, 1 },
-	{ "Touch or HOME", lang_zh_TW_f339, 1 },
-	{ "Turbo A", lang_zh_TW_f340, 1 },
-	{ "Turbo B", lang_zh_TW_f341, 1 },
-	{ "Turbo speed", lang_zh_TW_f342, 1 },
-	{ "Turn second screen", lang_zh_TW_f343, 1 },
-	{ "Unknown version of this game", lang_zh_TW_f344, 1 },
-	{ "Unlocked", lang_zh_TW_f345, 1 },
-	{ "Unlocks sent", lang_zh_TW_f346, 1 },
-	{ "Unlocks will be sent when the connection is back", lang_zh_TW_f347, 1 },
-	{ "Unpinned: the bar hides after 5 seconds.", lang_zh_TW_f348, 1 },
-	{ "Unsaved progress is lost", lang_zh_TW_f349, 1 },
-	{ "Up", lang_zh_TW_f350, 1 },
-	{ "Up to the system", lang_zh_TW_f351, 1 },
-	{ "Version", lang_zh_TW_f352, 1 },
-	{ "Volume %d%%", lang_zh_TW_f353, 1 },
-	{ "What D-pad down gives the game.", lang_zh_TW_f354, 1 },
-	{ "What D-pad left gives the game.", lang_zh_TW_f355, 1 },
-	{ "What D-pad right gives the game.", lang_zh_TW_f356, 1 },
-	{ "What D-pad up gives the game.", lang_zh_TW_f357, 1 },
-	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_zh_TW_f358, 1 },
-	{ "What the L shoulder button gives the game.", lang_zh_TW_f359, 1 },
-	{ "What the R shoulder button gives the game.", lang_zh_TW_f360, 1 },
-	{ "What the bottom face button gives the game.", lang_zh_TW_f361, 1 },
-	{ "What the left face button gives the game.", lang_zh_TW_f362, 1 },
-	{ "What the right face button gives the game.", lang_zh_TW_f363, 1 },
-	{ "What the top face button gives the game.", lang_zh_TW_f364, 1 },
-	{ "Which screen the game is on.", lang_zh_TW_f365, 1 },
-	{ "With a second screen", lang_zh_TW_f366, 1 },
-	{ "With both screens on one display: how much of it the second screen gets.", lang_zh_TW_f367, 1 },
-	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_zh_TW_f368, 1 },
-	{ "With tags, like (USA)", lang_zh_TW_f369, 1 },
-	{ "X button (top)", lang_zh_TW_f370, 1 },
-	{ "Y button (left)", lang_zh_TW_f371, 1 },
-	{ "Yes", lang_zh_TW_f372, 1 },
-	{ "You can change it later in Settings > System.", lang_zh_TW_f373, 1 },
-	{ "Your place is saved", lang_zh_TW_f374, 1 },
-	{ "machine translated", lang_zh_TW_f375, 1 },
-	{ "off", lang_zh_TW_f376, 1 },
-	{ "point", lang_zh_TW_f377, 1 },
-	{ "points", lang_zh_TW_f378, 1 },
-	{ "press the left stick in", lang_zh_TW_f379, 1 },
-	{ "press the right stick in", lang_zh_TW_f380, 1 },
-	{ "push the left stick left", lang_zh_TW_f381, 1 },
-	{ "push the left stick up", lang_zh_TW_f382, 1 },
-	{ "the bottom face button", lang_zh_TW_f383, 1 },
-	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_zh_TW_f384, 1 },
-	{ "the left face button", lang_zh_TW_f385, 1 },
-	{ "the left shoulder button", lang_zh_TW_f386, 1 },
-	{ "the right face button", lang_zh_TW_f387, 1 },
-	{ "the right shoulder button", lang_zh_TW_f388, 1 },
-	{ "the second left shoulder button", lang_zh_TW_f389, 1 },
-	{ "the second right shoulder button", lang_zh_TW_f390, 1 },
-	{ "the top face button", lang_zh_TW_f391, 1 },
+	{ "Map", lang_zh_TW_f171, 1 },
+	{ "Map buttons", lang_zh_TW_f172, 1 },
+	{ "Map refresh", lang_zh_TW_f173, 1 },
+	{ "Map size", lang_zh_TW_f174, 1 },
+	{ "Mar", lang_zh_TW_f175, 1 },
+	{ "Match aspect ratios", lang_zh_TW_f176, 1 },
+	{ "Match display rate", lang_zh_TW_f177, 1 },
+	{ "Match sizes and shapes", lang_zh_TW_f178, 1 },
+	{ "Max: full speed, a warmer device and a shorter battery.", lang_zh_TW_f179, 1 },
+	{ "Maximum", lang_zh_TW_f180, 1 },
+	{ "May", lang_zh_TW_f181, 1 },
+	{ "Medium", lang_zh_TW_f182, 1 },
+	{ "Medium, 15 a second", lang_zh_TW_f183, 1 },
+	{ "Menu", lang_zh_TW_f184, 1 },
+	{ "Menu opens with", lang_zh_TW_f185, 1 },
+	{ "Move", lang_zh_TW_f186, 1 },
+	{ "Move and change", lang_zh_TW_f187, 1 },
+	{ "Mute fast forward", lang_zh_TW_f188, 1 },
+	{ "Names", lang_zh_TW_f189, 1 },
+	{ "No achievements for this ROM (MD5 %s)", lang_zh_TW_f190, 1 },
+	{ "No game has settings of its own.", lang_zh_TW_f191, 1 },
+	{ "No sound while the game is fast-forwarded.", lang_zh_TW_f192, 1 },
+	{ "None", lang_zh_TW_f193, 1 },
+	{ "None yet", lang_zh_TW_f194, 1 },
+	{ "Not for this game", lang_zh_TW_f195, 1 },
+	{ "Not played yet: its picture comes here after the first time.", lang_zh_TW_f196, 1 },
+	{ "Nothing", lang_zh_TW_f197, 1 },
+	{ "Nothing mapped", lang_zh_TW_f198, 1 },
+	{ "Nothing saved in slot %d yet", lang_zh_TW_f199, 1 },
+	{ "Nov", lang_zh_TW_f200, 1 },
+	{ "Oct", lang_zh_TW_f201, 1 },
+	{ "Off", lang_zh_TW_f202, 1 },
+	{ "Off while a patch is on", lang_zh_TW_f203, 1 },
+	{ "Off. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_TW_f204, 1 },
+	{ "Off: the left stick does nothing in games.", lang_zh_TW_f205, 1 },
+	{ "Offline", lang_zh_TW_f206, 1 },
+	{ "On", lang_zh_TW_f207, 1 },
+	{ "On. Restart BananaOS (Settings > System) for its menu to use it.", lang_zh_TW_f208, 1 },
+	{ "One display", lang_zh_TW_f209, 1 },
+	{ "One screen", lang_zh_TW_f210, 1 },
+	{ "Only when your two screens differ in shape. Experimental.", lang_zh_TW_f211, 1 },
+	{ "Open", lang_zh_TW_f212, 1 },
+	{ "Open quick menu", lang_zh_TW_f213, 1 },
+	{ "PM", lang_zh_TW_f214, 1 },
+	{ "Page", lang_zh_TW_f215, 1 },
+	{ "Pattern strength", lang_zh_TW_f216, 1 },
+	{ "Paused", lang_zh_TW_f217, 1 },
+	{ "Performance", lang_zh_TW_f218, 1 },
+	{ "Picture size", lang_zh_TW_f219, 1 },
+	{ "Pictures in the middle of their screens, or close together.", lang_zh_TW_f220, 1 },
+	{ "Pin", lang_zh_TW_f221, 1 },
+	{ "Pinned", lang_zh_TW_f222, 1 },
+	{ "Pinned: the bar stays up.", lang_zh_TW_f223, 1 },
+	{ "Plain", lang_zh_TW_f224, 1 },
+	{ "Play", lang_zh_TW_f225, 1 },
+	{ "Playing without achievements this time", lang_zh_TW_f226, 1 },
+	{ "Press %s", lang_zh_TW_f227, 1 },
+	{ "Press Back to finish, keeping the keys set so far", lang_zh_TW_f228, 1 },
+	{ "Press a button", lang_zh_TW_f229, 1 },
+	{ "Press once to start, again to stop", lang_zh_TW_f230, 1 },
+	{ "Purple", lang_zh_TW_f231, 1 },
+	{ "Push the stick: buttons don't count for this one.", lang_zh_TW_f232, 1 },
+	{ "Push the stick: keys don't count for this one.", lang_zh_TW_f233, 1 },
+	{ "Quick bar hint", lang_zh_TW_f234, 1 },
+	{ "Quick load state", lang_zh_TW_f235, 1 },
+	{ "Quick save state", lang_zh_TW_f236, 1 },
+	{ "Quit", lang_zh_TW_f237, 1 },
+	{ "Quit game", lang_zh_TW_f238, 1 },
+	{ "Quit?", lang_zh_TW_f239, 1 },
+	{ "R button", lang_zh_TW_f240, 1 },
+	{ "RETROACHIEVEMENTS \302\267 CASUAL", lang_zh_TW_f241, 1 },
+	{ "RETROACHIEVEMENTS \302\267 HARDCORE", lang_zh_TW_f242, 1 },
+	{ "Raise it if the sound crackles.", lang_zh_TW_f243, 1 },
+	{ "Rank %u of %u \302\267 your score %s \302\267 best %s", lang_zh_TW_f244, 1 },
+	{ "Recently played", lang_zh_TW_f245, 1 },
+	{ "Reset", lang_zh_TW_f246, 1 },
+	{ "Reset hotkeys", lang_zh_TW_f247, 1 },
+	{ "Reset settings", lang_zh_TW_f248, 1 },
+	{ "Restart", lang_zh_TW_f249, 1 },
+	{ "Restart?", lang_zh_TW_f250, 1 },
+	{ "Resume", lang_zh_TW_f251, 1 },
+	{ "Resumed. Tap or HOME for the menu", lang_zh_TW_f252, 1 },
+	{ "RetroAchievements couldn't start", lang_zh_TW_f253, 1 },
+	{ "RetroAchievements doesn't allow patched games", lang_zh_TW_f254, 1 },
+	{ "RetroAchievements is off", lang_zh_TW_f255, 1 },
+	{ "Rewind", lang_zh_TW_f256, 1 },
+	{ "Rewind (hold)", lang_zh_TW_f257, 1 },
+	{ "Rewind and speed signs", lang_zh_TW_f258, 1 },
+	{ "Rewind is off in the settings.", lang_zh_TW_f259, 1 },
+	{ "Rewind length", lang_zh_TW_f260, 1 },
+	{ "Rewind on/off", lang_zh_TW_f261, 1 },
+	{ "Rewinding...", lang_zh_TW_f262, 1 },
+	{ "Right", lang_zh_TW_f263, 1 },
+	{ "Run at the display's rate: no small regular stutter.", lang_zh_TW_f264, 1 },
+	{ "Same as all games", lang_zh_TW_f265, 1 },
+	{ "Save", lang_zh_TW_f266, 1 },
+	{ "Save failed", lang_zh_TW_f267, 1 },
+	{ "Save failed.", lang_zh_TW_f268, 1 },
+	{ "Save on quit", lang_zh_TW_f269, 1 },
+	{ "Score: %s", lang_zh_TW_f270, 1 },
+	{ "Screen placement", lang_zh_TW_f271, 1 },
+	{ "Screen shapes", lang_zh_TW_f272, 1 },
+	{ "Screens", lang_zh_TW_f273, 1 },
+	{ "Screenshot failed", lang_zh_TW_f274, 1 },
+	{ "Screenshot saved", lang_zh_TW_f275, 1 },
+	{ "Scroll", lang_zh_TW_f276, 1 },
+	{ "Second screen", lang_zh_TW_f277, 1 },
+	{ "Second screen size", lang_zh_TW_f278, 1 },
+	{ "Select", lang_zh_TW_f279, 1 },
+	{ "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu", lang_zh_TW_f280, 1 },
+	{ "Sep", lang_zh_TW_f281, 1 },
+	{ "Set", lang_zh_TW_f282, 1 },
+	{ "Set for now, but %s couldn't be written.", lang_zh_TW_f283, 1 },
+	{ "Sets the shortcuts: the hotkey button held with another.", lang_zh_TW_f284, 1 },
+	{ "Sets which of this device's buttons does what.", lang_zh_TW_f285, 1 },
+	{ "Settings", lang_zh_TW_f286, 1 },
+	{ "Settings are back to their defaults.", lang_zh_TW_f287, 1 },
+	{ "Shader", lang_zh_TW_f288, 1 },
+	{ "Sharp", lang_zh_TW_f289, 1 },
+	{ "Shorter can make the sound crackle on a slow device.", lang_zh_TW_f290, 1 },
+	{ "Show FPS", lang_zh_TW_f291, 1 },
+	{ "Show ROM path", lang_zh_TW_f292, 1 },
+	{ "Side by side", lang_zh_TW_f293, 1 },
+	{ "Sign-in failed", lang_zh_TW_f294, 1 },
+	{ "Size %d", lang_zh_TW_f295, 1 },
+	{ "Skipped in %d s if nothing is pressed", lang_zh_TW_f296, 1 },
+	{ "Slot %d", lang_zh_TW_f297, 1 },
+	{ "Slot %d loaded", lang_zh_TW_f298, 1 },
+	{ "Slot %d: Empty", lang_zh_TW_f299, 1 },
+	{ "Slow, 10 a second", lang_zh_TW_f300, 1 },
+	{ "Small", lang_zh_TW_f301, 1 },
+	{ "Smoother, one frame more input delay.", lang_zh_TW_f302, 1 },
+	{ "Some files couldn't be moved, they're still in %s", lang_zh_TW_f303, 1 },
+	{ "Sort", lang_zh_TW_f304, 1 },
+	{ "Sound delay", lang_zh_TW_f305, 1 },
+	{ "Speed", lang_zh_TW_f306, 1 },
+	{ "Speed and sound", lang_zh_TW_f307, 1 },
+	{ "Square pixels", lang_zh_TW_f308, 1 },
+	{ "Stacked", lang_zh_TW_f309, 1 },
+	{ "Start", lang_zh_TW_f310, 1 },
+	{ "Start from BananaOS's list", lang_zh_TW_f311, 1 },
+	{ "Starting a game picks up where you closed it.", lang_zh_TW_f312, 1 },
+	{ "State loaded.", lang_zh_TW_f313, 1 },
+	{ "State saved to slot %d", lang_zh_TW_f314, 1 },
+	{ "State saved.", lang_zh_TW_f315, 1 },
+	{ "Status", lang_zh_TW_f316, 1 },
+	{ "Stretch", lang_zh_TW_f317, 1 },
+	{ "Swap screens", lang_zh_TW_f318, 1 },
+	{ "Swipe up for quick menu", lang_zh_TW_f319, 1 },
+	{ "System", lang_zh_TW_f320, 1 },
+	{ "System: %s", lang_zh_TW_f321, 1 },
+	{ "Tabs", lang_zh_TW_f322, 1 },
+	{ "Tags in a ROM's file name, like (USA) or (En,Fr,De).", lang_zh_TW_f323, 1 },
+	{ "Take", lang_zh_TW_f324, 1 },
+	{ "Take screenshot", lang_zh_TW_f325, 1 },
+	{ "Tap again", lang_zh_TW_f326, 1 },
+	{ "Tap again to close SNES DS.", lang_zh_TW_f327, 1 },
+	{ "Tap the screen or press HOME for the menu", lang_zh_TW_f328, 1 },
+	{ "Tap to set none", lang_zh_TW_f329, 1 },
+	{ "Tap to skip a button this device doesn't have", lang_zh_TW_f330, 1 },
+	{ "That one is already %s. Press another, or tap to skip.", lang_zh_TW_f331, 1 },
+	{ "That's a keyboard key, and this is setting a controller's buttons. Tap to skip.", lang_zh_TW_f332, 1 },
+	{ "That's the hotkey button: press another", lang_zh_TW_f333, 1 },
+	{ "The game's own save", lang_zh_TW_f334, 1 },
+	{ "The hotkey button can be %s, Select, Start, L3 or R3", lang_zh_TW_f335, 1 },
+	{ "This game", lang_zh_TW_f336, 1 },
+	{ "This game differs", lang_zh_TW_f337, 1 },
+	{ "This game has no achievements yet", lang_zh_TW_f338, 1 },
+	{ "Toggle selected shader", lang_zh_TW_f339, 1 },
+	{ "Top brightness", lang_zh_TW_f340, 1 },
+	{ "Touch or HOME", lang_zh_TW_f341, 1 },
+	{ "Turbo A", lang_zh_TW_f342, 1 },
+	{ "Turbo B", lang_zh_TW_f343, 1 },
+	{ "Turbo speed", lang_zh_TW_f344, 1 },
+	{ "Turn second screen", lang_zh_TW_f345, 1 },
+	{ "Unknown version of this game", lang_zh_TW_f346, 1 },
+	{ "Unlocked", lang_zh_TW_f347, 1 },
+	{ "Unlocks sent", lang_zh_TW_f348, 1 },
+	{ "Unlocks will be sent when the connection is back", lang_zh_TW_f349, 1 },
+	{ "Unpinned: the bar hides after 5 seconds.", lang_zh_TW_f350, 1 },
+	{ "Unsaved progress is lost", lang_zh_TW_f351, 1 },
+	{ "Up", lang_zh_TW_f352, 1 },
+	{ "Up to the system", lang_zh_TW_f353, 1 },
+	{ "Version", lang_zh_TW_f354, 1 },
+	{ "Volume %d%%", lang_zh_TW_f355, 1 },
+	{ "What D-pad down gives the game.", lang_zh_TW_f356, 1 },
+	{ "What D-pad left gives the game.", lang_zh_TW_f357, 1 },
+	{ "What D-pad right gives the game.", lang_zh_TW_f358, 1 },
+	{ "What D-pad up gives the game.", lang_zh_TW_f359, 1 },
+	{ "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game.", lang_zh_TW_f360, 1 },
+	{ "What the L shoulder button gives the game.", lang_zh_TW_f361, 1 },
+	{ "What the R shoulder button gives the game.", lang_zh_TW_f362, 1 },
+	{ "What the bottom face button gives the game.", lang_zh_TW_f363, 1 },
+	{ "What the left face button gives the game.", lang_zh_TW_f364, 1 },
+	{ "What the right face button gives the game.", lang_zh_TW_f365, 1 },
+	{ "What the top face button gives the game.", lang_zh_TW_f366, 1 },
+	{ "Which screen the game is on.", lang_zh_TW_f367, 1 },
+	{ "With a second screen", lang_zh_TW_f368, 1 },
+	{ "With both screens on one display: how much of it the second screen gets.", lang_zh_TW_f369, 1 },
+	{ "With one display: the game alone (flip to the second screen), or both screens on it.", lang_zh_TW_f370, 1 },
+	{ "With tags, like (USA)", lang_zh_TW_f371, 1 },
+	{ "X button (top)", lang_zh_TW_f372, 1 },
+	{ "Y button (left)", lang_zh_TW_f373, 1 },
+	{ "Yes", lang_zh_TW_f374, 1 },
+	{ "You can change it later in Settings > System.", lang_zh_TW_f375, 1 },
+	{ "Your place is saved", lang_zh_TW_f376, 1 },
+	{ "machine translated", lang_zh_TW_f377, 1 },
+	{ "off", lang_zh_TW_f378, 1 },
+	{ "point", lang_zh_TW_f379, 1 },
+	{ "points", lang_zh_TW_f380, 1 },
+	{ "press the left stick in", lang_zh_TW_f381, 1 },
+	{ "press the right stick in", lang_zh_TW_f382, 1 },
+	{ "push the left stick left", lang_zh_TW_f383, 1 },
+	{ "push the left stick up", lang_zh_TW_f384, 1 },
+	{ "the bottom face button", lang_zh_TW_f385, 1 },
+	{ "the button that opens SNES DS's menu (Home, Menu or Function)", lang_zh_TW_f386, 1 },
+	{ "the left face button", lang_zh_TW_f387, 1 },
+	{ "the left shoulder button", lang_zh_TW_f388, 1 },
+	{ "the right face button", lang_zh_TW_f389, 1 },
+	{ "the right shoulder button", lang_zh_TW_f390, 1 },
+	{ "the second left shoulder button", lang_zh_TW_f391, 1 },
+	{ "the second right shoulder button", lang_zh_TW_f392, 1 },
+	{ "the top face button", lang_zh_TW_f393, 1 },
 };
 
 const I18nLang i18nLangs[] = {
-	{ "de", "Deutsch", "", PL_ONE_OTHER, 0, 1, lang_de_entries, 392 },
-	{ "es", "Espa\303\261ol", "", PL_ONE_OTHER, 0, 1, lang_es_entries, 392 },
-	{ "fr", "Fran\303\247ais", "fr_FR fr_CA fr_BE fr_CH", PL_FRENCH, 0, 1, lang_fr_entries, 392 },
-	{ "it", "Italiano", "it_IT it_CH", PL_ONE_OTHER, 0, 1, lang_it_entries, 392 },
-	{ "ja", "\346\227\245\346\234\254\350\252\236", "ja_JP ja", PL_NONE, 3, 1, lang_ja_entries, 392 },
-	{ "ko", "\355\225\234\352\265\255\354\226\264", "ko_KR ko", PL_NONE, 4, 1, lang_ko_entries, 392 },
-	{ "pt", "Portugu\303\252s", "pt_BR pt_PT", PL_FRENCH, 0, 1, lang_pt_entries, 392 },
-	{ "zh_CN", "\347\256\200\344\275\223\344\270\255\346\226\207", "zh_CN zh_SG zh_Hans zh", PL_NONE, 1, 1, lang_zh_CN_entries, 392 },
-	{ "zh_TW", "\347\271\201\351\253\224\344\270\255\346\226\207", "zh_TW zh_HK zh_MO zh_Hant", PL_NONE, 2, 1, lang_zh_TW_entries, 392 },
+	{ "de", "Deutsch", "", PL_ONE_OTHER, 0, 1, lang_de_entries, 394 },
+	{ "es", "Espa\303\261ol", "", PL_ONE_OTHER, 0, 1, lang_es_entries, 394 },
+	{ "fr", "Fran\303\247ais", "fr_FR fr_CA fr_BE fr_CH", PL_FRENCH, 0, 1, lang_fr_entries, 394 },
+	{ "it", "Italiano", "it_IT it_CH", PL_ONE_OTHER, 0, 1, lang_it_entries, 394 },
+	{ "ja", "\346\227\245\346\234\254\350\252\236", "ja_JP ja", PL_NONE, 3, 1, lang_ja_entries, 394 },
+	{ "ko", "\355\225\234\352\265\255\354\226\264", "ko_KR ko", PL_NONE, 4, 1, lang_ko_entries, 394 },
+	{ "pt", "Portugu\303\252s", "pt_BR pt_PT", PL_FRENCH, 0, 1, lang_pt_entries, 394 },
+	{ "zh_CN", "\347\256\200\344\275\223\344\270\255\346\226\207", "zh_CN zh_SG zh_Hans zh", PL_NONE, 1, 1, lang_zh_CN_entries, 394 },
+	{ "zh_TW", "\347\271\201\351\253\224\344\270\255\346\226\207", "zh_TW zh_HK zh_MO zh_Hant", PL_NONE, 2, 1, lang_zh_TW_entries, 394 },
 };
 const int i18nLangCount = 9;

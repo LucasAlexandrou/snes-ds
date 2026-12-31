@@ -734,7 +734,7 @@ msgstr ""
 msgid "How the pixels are enlarged, on both screens. Sharp: every pixel the same size."
 msgstr ""
 
-#: games/super_castlevania_iv/profile.c
+#: games/incantation/profile.c games/super_castlevania_iv/profile.c games/super_star_wars/profile.c games/super_turrican/profile.c
 msgid "HUD"
 msgstr ""
 
@@ -857,6 +857,10 @@ msgstr ""
 
 #: src/library.c:879
 msgid "Made from"
+msgstr ""
+
+#: games/metal_warriors/profile.c
+msgid "Map"
 msgstr ""
 
 #: src/library.c:872 src/mapper.c:262 src/mapper.c:270
@@ -1584,6 +1588,10 @@ msgstr ""
 
 #: src/game.c:696
 msgid "State saved."
+msgstr ""
+
+#: games/secret_of_evermore/profile.c
+msgid "Status"
 msgstr ""
 
 #: src/config.c:418

@@ -1199,3 +1199,9 @@ msgstr "はい"
 
 msgid "Your place is saved"
 msgstr "続きは保存されます"
+
+msgid "Map"
+msgstr "マップ"
+
+msgid "Status"
+msgstr "ステータス"

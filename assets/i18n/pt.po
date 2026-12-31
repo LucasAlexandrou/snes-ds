@@ -1202,3 +1202,9 @@ msgstr "Sim"
 
 msgid "Your place is saved"
 msgstr "Seu ponto é salvo"
+
+msgid "Map"
+msgstr "Mapa"
+
+msgid "Status"
+msgstr "Estado"

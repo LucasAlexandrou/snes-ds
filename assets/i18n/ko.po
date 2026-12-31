@@ -1199,3 +1199,9 @@ msgstr "예"
 
 msgid "Your place is saved"
 msgstr "진행 위치가 저장됨"
+
+msgid "Map"
+msgstr "지도"
+
+msgid "Status"
+msgstr "상태"

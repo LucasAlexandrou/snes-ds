@@ -1202,3 +1202,9 @@ msgstr "Oui"
 
 msgid "Your place is saved"
 msgstr "Ta partie est gardée"
+
+msgid "Map"
+msgstr "Carte"
+
+msgid "Status"
+msgstr "Statut"

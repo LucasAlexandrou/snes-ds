@@ -1201,3 +1201,9 @@ msgstr "Ja"
 
 msgid "Your place is saved"
 msgstr "Dein Stand wird gesichert"
+
+msgid "Map"
+msgstr "Karte"
+
+msgid "Status"
+msgstr "Status"

@@ -1202,3 +1202,9 @@ msgstr "Sì"
 
 msgid "Your place is saved"
 msgstr "La posizione viene salvata"
+
+msgid "Map"
+msgstr "Mappa"
+
+msgid "Status"
+msgstr "Stato"

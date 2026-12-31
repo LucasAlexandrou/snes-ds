@@ -1199,3 +1199,9 @@ msgstr "是"
 
 msgid "Your place is saved"
 msgstr "會儲存目前位置"
+
+msgid "Map"
+msgstr "地圖"
+
+msgid "Status"
+msgstr "狀態"

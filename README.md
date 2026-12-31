@@ -60,6 +60,11 @@ of the game.
 | Super Castlevania IV | Score, health, hearts, time and subweapon | On a real RG DS |
 | Super Metroid | Area map, energy, ammo and minimap | On a PC only |
 | Illusion of Gaia | Dungeon radar, items, health | On a PC only |
+| Metal Warriors | The mission's map | On a PC only |
+| Secret of Evermore | Status page of the boy or the dog | On a PC only |
+| Incantation | Lives, energy, coins and items | On a PC only |
+| Super Star Wars | Character, health, score, time and weapon | On a PC only |
+| Super Turrican | Score, time, energy, weapon and lives | On a PC only |
 | Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
 | Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |
 
@@ -108,7 +113,8 @@ approved this app for hardcore.
 
 ## Known issues
 
-- The RG DS Plus hasn't been tested, and Super Metroid and Illusion of Gaia haven't been tested on a real device.
+- The RG DS Plus hasn't been tested, and Super Metroid, Illusion of Gaia, Metal Warriors, Secret of Evermore,
+  Incantation, Super Star Wars and Super Turrican haven't been tested on a real device.
 - In Cybernator, later stages may not show everything correctly.
 - Yoshi's Island is heavy to emulate and may slow down.
 - The first start of a shader can take a moment.

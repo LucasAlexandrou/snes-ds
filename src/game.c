@@ -9,6 +9,7 @@
 #include "i18n.h"
 #include "library.h"
 #include "look.h"
+#include "overlay.h"
 #include "paths.h"
 #include "profiles.h"
 #include "ra.h"
@@ -612,6 +613,10 @@ static void draw_pause_top(int o) {
 	}
 	/* what the selected row does, where there's no picture to see it in */
 	const char* note = achOpen || curTab == TB_GAME || (display && r->item != M_SCOPE) ? NULL : row_note(r);
+	/* (an overlay with nowhere to be: said, or the row would seem to do nothing) */
+	if (display && !strncmp(key, "overlay", 7) && strcmp(cfg->overlay, "off") && !overlay_room(o, SNES_W, second ? SNES_H : gameTexH, second ? cfg->mapScale : cfg->scale)
+	    && !(!strcmp(cfg->overlay, "own") && overlay_own_file(o, second ? cfg->mapScale : cfg->scale)))
+		note = N_("The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size.");
 	if (note) {
 		float nh = look_wrap(o, TF_BODY, 0, 0, w - 52, 22, note, p->text, false) + 28;
 		ui_fill(o, look_rect(o, 0, y - nh, w, nh), p->body);
@@ -850,6 +855,7 @@ static void upload(void) {
 }
 static void rebuild_textures(void) {
 	free_textures();
+	overlay_forget();
 	ui_free_image(logoTex);
 	ui_load_logo(cfg, romPath, emu.code, logoTex, &logoW, &logoH);
 	ui_textures_reset();
@@ -917,8 +923,10 @@ static void draw_picture(int s, bool second) {
 	if (second) {
 		ui_image_pixels(s, secondTex, SNES_W, SNES_H, cfg->mapScale);
 		if (shown.empty || !cfg->map) draw_idle(s);
+		overlay_draw(s, SNES_W, SNES_H, cfg->mapScale);
 	} else {
 		ui_image_pixels(s, gameTex, SNES_W, gameTexH, cfg->scale);
+		overlay_draw(s, SNES_W, gameTexH, cfg->scale);
 	}
 }
 
@@ -1016,6 +1024,8 @@ static void setting_applied(const Setting* st) {
 		pacing_update();
 	} else if (!strcmp(k, "rewind") || !strcmp(k, "rewind_seconds")) {
 		rewind_setup();
+	} else if (!strcmp(k, "overlay")) {
+		overlay_forget(); /* (files put there meanwhile are found) */
 	} else if (!strcmp(k, "look")) {
 		look_set(cfg->look);
 	} else if (!strcmp(k, "map")) {
@@ -1272,7 +1282,7 @@ enum GameExit game_run(Config* c, const char* rom, bool fromLibrary) {
 
 /* does this device have what the setting is about? */
 static bool setting_fits(const char* k) {
-	if (!strcmp(k, "swap") || !strcmp(k, "screen_placement") || !strcmp(k, "brightness_bottom")) return nScreens >= 2;
+	if (!strcmp(k, "swap") || !strcmp(k, "screen_placement") || !strcmp(k, "brightness_bottom") || !strcmp(k, "overlay_screens")) return nScreens >= 2;
 	if (!strcmp(k, "single_layout") || !strcmp(k, "single_size")) return ui_one_display();
 	if (!strcmp(k, "screen_match")) return ui_screens_differ();
 	if (!strcmp(k, "performance")) return clocks_available();
@@ -1486,6 +1496,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	rewindBox = 0, wasRewinding = false;
 	pacedFallback = false;
 	ui_load_logo(cfg, rom, emu.code, logoTex, &logoW, &logoH);
+	overlay_setup(cfg, gp.base);
 	menu_rows(fromLibrary);
 	pacing_update();
 	rewind_setup();
@@ -1853,6 +1864,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	emu_rewind_free();
 	emu_close(&emu); /* writes the battery save */
 	free_textures();
+	overlay_setup(cfg, NULL);
 	ui_free_image(logoTex);
 	return exitTo;
 }

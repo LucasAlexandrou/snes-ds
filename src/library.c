@@ -6,6 +6,7 @@
 #include "profiles.h"
 #include "i18n.h"
 #include "look.h"
+#include "overlay.h"
 #include "ui.h"
 #include "emu.h"
 #include "esinteg.h"
@@ -986,7 +987,7 @@ static void draw_settings(const Config* cfg, int scr) {
 }
 
 /* the top screen meanwhile: the row in full, and what it does */
-static void draw_settings_top(int scr) {
+static void draw_settings_top(const Config* cfg, int scr) {
 	const LookPal* p = look_pal();
 	float w = look_w(scr), h = look_h(scr);
 	const char *title, *note;
@@ -998,6 +999,19 @@ static void draw_settings_top(int scr) {
 		const Setting* st = config_setting(setIds[setList.sel]);
 		title = st->label, note = st->note;
 		if (!strcmp(st->key, "lcd_strength")) note = N_("How dark the grid, scanlines, LCD and CRT patterns are. The other shaders have no pattern.");
+	}
+	if (setPage == SP_DISPLAY && !strncmp(setIds[setList.sel], "overlay", 7)) {
+		/* as a game would have it, the words where its picture goes */
+		SDL_Rect a = ui_image_rect(scr, SNES_W, SNES_H, cfg->scale);
+		if (strcmp(cfg->overlay, "off") && !overlay_room(scr, SNES_W, SNES_H, cfg->scale) && !(!strcmp(cfg->overlay, "own") && overlay_own_file(scr, cfg->scale)))
+			note = N_("The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size.");
+		ui_fill(scr, (SDL_Rect) { 0, 0, screens[scr].rect.w, screens[scr].rect.h }, (SDL_Color) { 0, 0, 0, 255 });
+		ui_fill(scr, a, p->bar);
+		overlay_draw(scr, SNES_W, SNES_H, cfg->scale);
+		float u = look_u(scr), x = a.x / u + 26, tw = a.w / u - 52;
+		look_text(scr, TF_BOLD, x, 116, 34, title, p->barText, -1, tw);
+		look_wrap(scr, TF_BODY, x, 150, tw, 26, note, p->barText, true);
+		return;
 	}
 	look_body(scr);
 	look_header(scr, "SNES DS", "Settings");
@@ -1025,6 +1039,7 @@ static void setting_changed(Config* cfg, const Setting* st) {
 	if (!strcmp(st->key, "performance")) clocks_set(cfg->perfMax);
 	if (!strcmp(st->key, "language")) i18n_set(cfg->language), ui_language_changed();
 	if (!strcmp(st->key, "look")) look_set(cfg->look);
+	if (!strcmp(st->key, "overlay")) overlay_forget();
 	if (!strncmp(st->key, "brightness_", 11)) ui_brightness(cfg->brightTop, cfg->brightBottom);
 	if (!strcmp(st->key, "show_all") || !strcmp(st->key, "name_tags")) setRescan = true;
 	if (!strcmp(st->key, "screen_match") || !strcmp(st->key, "screen_placement")) ui_layout_pictures();
@@ -1326,6 +1341,7 @@ static void list_again(Config* cfg) {
 }
 
 bool library_run(Config* cfg, char* outPath, size_t outSize) {
+	overlay_setup(cfg, NULL);
 	double tLib = trace_ms();
 	trace("library: opening the game list");
 	if (!cfg->languageAsked) library_language_ask(cfg); /* (a first install) */
@@ -1405,7 +1421,7 @@ bool library_run(Config* cfg, char* outPath, size_t outSize) {
 			}
 			ui_clear();
 			draw_settings(cfg, ls);
-			if (nScreens > 1) draw_settings_top(ui_other_screen());
+			if (nScreens > 1) draw_settings_top(cfg, ui_other_screen());
 			ui_present();
 			SDL_Delay(15);
 			continue;

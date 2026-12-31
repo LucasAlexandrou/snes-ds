@@ -147,6 +147,8 @@ void ui_present_budget(int first, Uint64 frameStart, double budgetMs);
 int ui_texts_made(void); /* texts drawn into a texture since the start: a still menu makes none */
 SDL_Renderer* ui_ren(int screen);
 /* Draws a texture (one per view, indexed by view) letterboxed into a screen area. */
+/* the part r of a texture of the screen's own size, in its place, pixel for pixel */
+void ui_image_part(int screen, SDL_Texture* const* texPerView, SDL_Rect r);
 void ui_image(int screen, SDL_Texture* const* texPerView, int w, int h, const char* mode, const SDL_Rect* areaLocal);
 /* A game's picture on its screen: placed by mode (fill, square, integer,
  * stretch: config.h scale), enlarged as Display > Shader says. */

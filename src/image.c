@@ -90,6 +90,18 @@ SDL_Surface* image_load(const char* path) {
 	return s;
 }
 
+/* An image's size without decoding it; false if it can't be told. */
+bool image_size(const char* path, int* w, int* h) {
+	unsigned char head[64] = { 0 };
+	FILE* f = fopen(path, "rb");
+	if (!f) return false;
+	size_t n = fread(head, 1, sizeof(head), f);
+	fclose(f);
+	if (is_webp(head, n)) return WebPGetInfo(head, n, w, h) != 0;
+	int comp;
+	return stbi_info(path, w, h, &comp) != 0;
+}
+
 /* Why image_load(path) gave nothing, in a few words for the log: a format
  * it doesn't read (WebP, GIF...) whatever the file's name says, or stb's
  * reason. */

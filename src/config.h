@@ -33,6 +33,8 @@ typedef struct Config {
 	bool swap;         /* map on the first (left/top) screen instead of the second */
 	char scale[16];    /* game: fill (4:3) | square (8:7) | integer | stretch */
 	char mapScale[16]; /* second screen: the same */
+	char overlay[8];   /* round the pictures, where they leave room: snesds | own (overlays/ PNGs) | off */
+	char overlayOn[8]; /* both | top | bottom: which screens, wherever the game is */
 	char borderColor[16]; /* RRGGBB behind the map screen (outside the map image) */
 	int shader;        /* SH_*: how both screens' pictures are enlarged (Display > Shader) */
 	int lcdStrength;   /* the patterns' darkness, 0..100 */

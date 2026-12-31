@@ -7,6 +7,8 @@ D = "snes-dual/"
 files = {"SNES DS Dual.sh": "dist/SNES DS Dual.sh", D + "README.txt": "dist/README.txt", D + "snes-dual": "build/arm/snes-dual"}
 for f in ("launch.sh", "runnable.sh", "banana-pick.sh", "banana-play.sh", "gamecontrollerdb.txt"):
     files[D + f] = "dist/" + f
+for f in ["README.txt"] + [f"templates/{m}-{s}.png" for m in ("square", "whole") for s in ("640x480", "1024x768")]:
+    files[D + "overlays/" + f] = "dist/overlays/" + f
 L = D + "licenses/"
 files.update({L + "SNES-DS-GPL-3.0.txt": "LICENSE", L + "CREDITS.md": "CREDITS.md", L + "LakeSnes-MIT.txt": "third_party/lakesnes/LICENSE.txt",
               L + "ares-ISC.txt": "third_party/ares/LICENSE", L + "zip-miniz-Unlicense.txt": "third_party/zip/UNLICENSE",
@@ -17,7 +19,7 @@ out = f"build/snes-ds-v{v}-bananaos-aarch64.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for name, src in files.items():
         data = open(src, "rb").read()
-        if not src.startswith("build/"):
+        if not src.startswith("build/") and not src.endswith(".png"):
             data = data.replace(b"\r\n", b"\n")
         i = zipfile.ZipInfo(name, (2026, 12, 31, 0, 0, 0))
         i.compress_type = zipfile.ZIP_DEFLATED

@@ -1695,6 +1695,12 @@ void ui_image(int screen, SDL_Texture* const* texPerView, int w, int h, const ch
 }
 
 
+void ui_image_part(int screen, SDL_Texture* const* texPerView, SDL_Rect r) {
+	Screen* s = &screens[screen];
+	SDL_Rect to = { s->rect.x + r.x, s->rect.y + r.y, r.w, r.h };
+	if (texPerView[s->view]) SDL_RenderCopy(views[s->view].ren, texPerView[s->view], &r, &to);
+}
+
 static PipeEntry* pipe_lookup(PipeEntry* cache, int w, int h, int k, int strength, bool* hit) {
 	PipeEntry* victim = &cache[0];
 	for (int i = 0; i < PIPE_CACHE; ++i) {

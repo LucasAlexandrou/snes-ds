@@ -63,7 +63,7 @@ os.makedirs(D + "/st")
 base = lambda r: os.path.splitext(os.path.basename(r))[0]
 G, O, P = f"{D}/st/{base(rom)}.cfg", f"{D}/st/{base(other)}.cfg", f"{D}/st/prefs.cfg"
 # as 0.2.0 left them, its theme and color included; both games with a map size of their own
-open(P, "w").write("scale = fill\nmap_scale = fill\ntheme = light\naccent = red\nauto_load = 0\nshow_fps = 0\n")
+open(P, "w").write("scale = fill\nmap_scale = fill\ntheme = light\naccent = red\nauto_load = 0\noverlay = off\nshow_fps = 0\n")
 for f in (G, O):
     open(f, "w").write("map_scale = square\n")
 otherWas = open(O).read()

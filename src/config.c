@@ -25,6 +25,8 @@ void config_defaults(Config* c) {
 	strcpy(c->saveExt, "sav");
 	strcpy(c->scale, "fill");
 	strcpy(c->mapScale, "fill");
+	strcpy(c->overlay, "snesds");
+	strcpy(c->overlayOn, "both");
 	strcpy(c->look, "purple");
 	strcpy(c->hotkey, "home");
 	for (int i = 0; i < HK_COUNT; ++i) strcpy(c->hotkeyBtn[i], hotkeyDefaults[i]);
@@ -100,6 +102,8 @@ static bool set_option(Config* c, const char* key, const char* val) {
 	BOOL("swap", swap)
 	STR("scale", scale)
 	STR("map_scale", mapScale)
+	STR("overlay", overlay)
+	STR("overlay_screens", overlayOn)
 	if (!strcmp(key, "shader")) {
 		for (int i = 0; i < SH_COUNT; ++i) {
 			if (!strcasecmp(val, shaderNames[i])) c->shader = i;
@@ -249,7 +253,7 @@ static int nCliKeys;
  * (folders, accounts, updates, how the screens are found, hotkeys, the
  * touch panel) is for all games. */
 static const char* const perGameKeys[] = {
-	"swap", "scale", "map_scale", "border_color", "shader", "lcd_strength", "frame_buffer", "match_display", "map", "map_interval",
+	"swap", "scale", "map_scale", "overlay", "overlay_screens", "border_color", "shader", "lcd_strength", "frame_buffer", "match_display", "map", "map_interval",
 	"logo_background", "rewind", "rewind_seconds", "fast_forward", "ff_speed", "ff_mute", "ff_rewind_signs", "show_fps", "audio_latency",
 	"screen_match", "screen_placement", "save_on_quit", "auto_load", "left_stick_dpad", "pause_menu", "turbo_rate", "brightness_top",
 	"brightness_bottom", "button_right", "button_bottom", "button_top", "button_left", "button_l", "button_r", "button_dpad_up",
@@ -423,6 +427,8 @@ static const SettingChoice chPlace[] = { { "center", "Centered", 0 }, { "no_gap"
 static const SettingChoice chSingleLayout[] = { { "off", "Game only", 0 }, { "auto", "Both, automatic", 0 }, { "side", "Side by side", 0 }, { "stacked", "Stacked", 0 } };
 static const SettingChoice chPadCover[] = { { "auto", "Automatic", 0 }, { "on", "On", 0 }, { "off", "Off", 0 } };
 static const SettingChoice chSingleSize[] = { { "equal", "Equal", 0 }, { "medium", "Medium", 0 }, { "small", "Small", 0 } };
+static const SettingChoice chOverlay[] = { { "snesds", "SNES DS", 0 }, { "own", "My own", 0 }, { "off", "Off", 0 } };
+static const SettingChoice chOverlayOn[] = { { "both", "Both screens", 0 }, { "top", "Top screen", 0 }, { "bottom", "Bottom screen", 0 } };
 static const SettingChoice chFace[] = {
 	{ "a", "A", 0 }, { "b", "B", 0 }, { "x", "X", 0 }, { "y", "Y", 0 }, { "l", "L", 0 }, { "r", "R", 0 },
 	{ "up", "Up", 0 }, { "down", "Down", 0 }, { "left", "Left", 0 }, { "right", "Right", 0 }, { "start", "Start", 0 }, { "select", "Select", 0 },
@@ -449,6 +455,8 @@ static const Setting settingsTable[] = {
 	{ "look", "Look", SF_STR, OFFB(look), ARR(chLook), 0, 0, 0, NULL, "The menus' colors, after the two SNES consoles. For all games." },
 	{ "scale", "Picture size", SF_STR, OFFB(scale), ARR(chScale), 0, 0, 0, NULL, "How the game's picture fills its screen." },
 	{ "map_scale", "Map size", SF_STR, OFFB(mapScale), ARR(chScale), 0, 0, 0, NULL, "How the map or menu fills its screen." },
+	{ "overlay", "Overlay", SF_STR, OFFB(overlay), ARR(chOverlay), 0, 0, 0, NULL, "What is around the picture when Picture size or Map size leaves room. My own: your PNG files from the overlays folder." },
+	{ "overlay_screens", "Overlay on", SF_STR, OFFB(overlayOn), ARR(chOverlayOn), 0, 0, 0, NULL, "Swapping the screens doesn't move it." },
 	{ "shader", "Shader", SF_INT, OFFB(shader), ARR(chShader), 0, 0, 0, NULL, "How the pixels are enlarged, on both screens. Sharp: every pixel the same size." },
 	{ "lcd_strength", "Pattern strength", SF_INT, OFFB(lcdStrength), NULL, 0, 0, 100, 5, "%", "How dark the grid, scanlines, LCD and CRT patterns are." },
 
@@ -494,7 +502,7 @@ static const Setting settingsTable[] = {
 
 /* the settings pages the pause menu and Settings share, in order */
 const char* const* config_page(int page) {
-	static const char* const display[] = { "look", "scale", "map_scale", "shader", "lcd_strength", "swap", "brightness_top", "brightness_bottom", "screen_placement",
+	static const char* const display[] = { "look", "scale", "map_scale", "overlay", "overlay_screens", "shader", "lcd_strength", "swap", "brightness_top", "brightness_bottom", "screen_placement",
 		                                   "screen_match", "single_layout", "single_size", "map", "map_interval", "logo_background", NULL };
 	static const char* const controls[] = { "left_stick_dpad", "button_right", "button_bottom", "button_top", "button_left", "button_l", "button_r", "button_dpad_up",
 		                                    "button_dpad_down", "button_dpad_left", "button_dpad_right", "turbo_rate", "pause_menu", NULL };

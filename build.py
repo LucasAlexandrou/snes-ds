@@ -26,7 +26,7 @@ if a.target == "harness":
     src = ["tools/harness.c"] + ["src/%s.c" % f for f in ("core", "mapcap", "screen2", "profiles", "romfile")]
     src += glob.glob("games/*.c") + glob.glob("games/*/*.c") + glob.glob("third_party/lakesnes/*.c") + ["third_party/zip/zip.c"]
     os.makedirs("build", exist_ok=True)
-    exe = "build/h.exe" if os.name == "nt" else "build/harness"
+    exe = "build/snesds-test.exe" if os.name == "nt" else "build/harness"
     sys.exit(subprocess.run([a.zig, "cc", "-O3", "-fno-sanitize=undefined", "-w", "-Ithird_party", "-Isrc", "-Ithird_party/lakesnes", "-Ithird_party/zip",
                              *src, "-o", exe, *([] if os.name == "nt" else ["-lpthread", "-lm"])]).returncode)
 if not os.path.exists("src/fonts_data.c"):

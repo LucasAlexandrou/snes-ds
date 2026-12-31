@@ -1,0 +1,16 @@
+# Incantation: from power-on to stage 1, in control. Leaves in OUTDIR:
+#   play     the start of stage 1
+until 0x26 0xFF 0x7E 900
+wait 300
+expect 0x52 00     # the title
+both 200 title empty
+tap START
+until 0x52 0xFF 0x01 600
+wait 300
+both 60 play empty # (no map: the HUD over the title)
+expect 0x52 01
+save play
+split 4 0 224
+wait 1
+splitbox           # the HUD: lines 4-27 at most
+split 0

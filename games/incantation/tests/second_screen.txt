@@ -1,0 +1,18 @@
+# Incantation: what goes to the second screen in play, paused, with a boss's power bar, after
+# dying and after the last life
+load play
+hold RIGHT 200
+both 60 walking
+tap START
+wait 30
+both 60 paused
+tap START
+wait 30
+poke 0xCAA 1       # the boss's power bar
+wait 5
+both 60 boss
+poke 0x70A 1       # the stage starts again, as after losing a life
+wait 400
+expect 0x52 01
+both 60 again
+sheet s

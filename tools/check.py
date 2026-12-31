@@ -7,13 +7,13 @@ later ones can use the states earlier ones leave. The ROM is the one in ROMDIR
 with a CRC32 of the game's profile. NAME.expected beside NAME.txt holds the
 "hash" lines it must print. Exits 1 if anything failed.
 
-HARNESS says which harness (build/h.exe or build/harness by default)."""
+HARNESS says which harness (build/snesds-test.exe or build/harness by default)."""
 import glob, os, re, subprocess, sys, zlib
 
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 if len(sys.argv) < 2:
     sys.exit(__doc__)
-harness = os.environ.get("HARNESS") or next(h for h in ("build/h.exe", "build/harness") if os.path.exists(h))
+harness = os.environ.get("HARNESS") or next(h for h in ("build/snesds-test.exe", "build/harness") if os.path.exists(h))
 roms = {}
 for f in glob.glob(os.path.join(glob.escape(sys.argv[1]), "*")):
     if f.lower().endswith((".sfc", ".smc")):

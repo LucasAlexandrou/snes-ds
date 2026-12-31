@@ -120,7 +120,8 @@ approved this app for hardcore.
 - The first start of a shader can take a moment.
 
 If something goes wrong, [open an issue](https://github.com/LucasAlexandrou/snes-ds/issues) and attach
-`snes-dual/snes-dual.log`. Please don't attach games.
+`snes-dual/snes-dual.log` (the last start; `snes-dual.old.log` is the one before, then `old2.log` to `old9.log`).
+Please don't attach games.
 
 ## Build it yourself
 

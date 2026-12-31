@@ -9,7 +9,18 @@
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
 LOG="$DIR/snes-dual.log"
-[ -f "$LOG" ] && mv -f "$LOG" "$DIR/snes-dual.old.log" # (the run before)
+# The 9 runs before it are kept: old.log the last one, then old2.log to old9.log.
+# Each moves up one, as far as the first number that's free.
+old() { [ "$1" = 1 ] && O="$DIR/snes-dual.old.log" || O="$DIR/snes-dual.old$1.log"; }
+if [ -f "$LOG" ]; then
+	n=1
+	while old $n; [ $n -lt 9 ] && [ -f "$O" ]; do n=$((n + 1)); done
+	while [ $n -gt 1 ]; do
+		to="$O"; n=$((n - 1)); old $n
+		mv -f "$O" "$to"
+	done
+	mv -f "$LOG" "$O"
+fi
 : > "$LOG"
 cd "$DIR" || exit 1
 

@@ -6,6 +6,7 @@
   Incantation, Super Star Wars and Super Turrican (their HUDs). Tested on a PC only.
 - Overlays around the picture where it leaves room (Square pixels, Whole number): four of SNES DS's own, light and
   dark, or your PNG files, several sets if you like, for every game or one. Display > Overlay and Overlay on. See [docs/OVERLAYS.md](docs/OVERLAYS.md).
+- The logs of the last 10 starts are kept, not 2: `snes-dual.log`, `snes-dual.old.log`, then `old2.log` to `old9.log`.
 
 ## 0.1.0 (2026-12-31)
 

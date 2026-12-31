@@ -14,7 +14,8 @@ Remove: switch that row off first, then delete "SNES DS Dual.sh" and the folder 
 Battery saves are BananaOS's own (/data/saves/snes). Before SNES DS first writes one, it copies it to
 snes-dual/states/save-backups.
 
-In a game: HOME opens the menu, or swipe up on the bottom screen. Problems: snes-dual/snes-dual.log says what happened.
+In a game: HOME opens the menu, or swipe up on the bottom screen. Problems: snes-dual/snes-dual.log says what happened
+the last time SNES DS was started, snes-dual.old.log the time before, then old2.log to old9.log.
 Colors: Settings > Display > Look (Purple or Four colors). In a game, the menu's Display, Controls and Speed tabs change
 this game or all games: "Applies to" at the top says which.
 Overlays: Display > Overlay, with Picture size on Square pixels or Whole number. Your own go in snes-dual/overlays: the

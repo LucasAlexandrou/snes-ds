@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/LucasAlexandrou/snes-ds/releases/latest">Download</a> ·
   <a href="#install">Install</a> ·
-  <a href="#supported-games">Supported games</a> ·
+  <a href="SUPPORTED-GAMES.md">Supported games</a> ·
   <a href="#credits">Credits</a> ·
   <a href="#ai-disclosure">AI disclosure</a>
 </p>
@@ -63,8 +63,9 @@ of the game.
 | Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
 | Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |
 
-These are the USA versions. Each game's exact version is in its folder in [`games/`](games). Other SNES games are listed
-too and play on one screen. Games that need an extra chip in the cartridge don't work, except the Super FX.
+These are the USA versions. **[SUPPORTED-GAMES.md](SUPPORTED-GAMES.md)** has the exact versions, what each game shows and
+when, and how to ask for another. Other SNES games are listed in the app too and play on one screen. Games that need an
+extra chip in the cartridge mostly don't work, except the Super FX.
 
 ## Devices
 

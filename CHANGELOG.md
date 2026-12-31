@@ -1,9 +1,9 @@
 # Changelog
 
-## 0.2.0 (not out yet)
+## 0.2.0 (2026-12-31)
 
 - Five more games with a second screen: Metal Warriors (the mission's map), Secret of Evermore (the status page),
-  Incantation, Super Star Wars and Super Turrican (their HUDs). Tested on a PC only.
+  Incantation, Super Star Wars and Super Turrican (their HUDs). All five were tried on a real RG DS.
 - Overlays around the picture where it leaves room (Square pixels, Whole number): four of SNES DS's own, light and
   dark, or your PNG files, several sets if you like, for every game or one. Display > Overlay and Overlay on. See [docs/OVERLAYS.md](docs/OVERLAYS.md).
 - The game's logo instead of its name on the second screen while there's nothing else, or only the HUD, and in the game

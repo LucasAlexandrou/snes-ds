@@ -21,9 +21,9 @@
 
 ## Games
 
-| A Link to the Past | Super Metroid | Super Castlevania IV |
+| Secret of Evermore | Super Metroid | Super Castlevania IV |
 |:---:|:---:|:---:|
-| <img src="docs/images/zelda.png" alt="A Link to the Past: Link's house above, the world map with Link on it below" width="260"> | <img src="docs/images/super-metroid.png" alt="Super Metroid: Samus on her ship above, the area map and the HUD below" width="260"> | <img src="docs/images/super-castlevania-iv.png" alt="Super Castlevania IV: the first stage above, the HUD below" width="260"> |
+| <img src="docs/images/secret-of-evermore.png" alt="Secret of Evermore: the boy in the forest above, his status page below" width="260"> | <img src="docs/images/super-metroid.png" alt="Super Metroid: Samus on her ship above, the area map and the HUD below" width="260"> | <img src="docs/images/super-castlevania-iv.png" alt="Super Castlevania IV: the first stage above, the HUD and the game's logo below" width="260"> |
 | **Cybernator** | **Illusion of Gaia** | **A Link to the Past, in a dungeon** |
 | <img src="docs/images/cybernator.png" alt="Cybernator: the first stage above, its map and the HUD below" width="260"> | <img src="docs/images/illusion-of-gaia.png" alt="Illusion of Gaia: a dungeon above, its radar and the HUD below" width="260"> | <img src="docs/images/zelda-dungeon.png" alt="A Link to the Past: the Sanctuary above, the dungeon map below" width="260"> |
 
@@ -42,6 +42,8 @@ A second, silent copy of the game runs in the background. It opens the map (or t
 the second screen while you keep playing. Everything on that screen is the game's own graphics, drawn from your own copy
 of the game.
 
+- **The game's logo** where there's no map yet, or only the HUD to show. SNES DS makes it on your device from your own
+  copy's title screen, once per game. No logos are included.
 - **Picture:** fills the 4:3 screen with every pixel the same size, or square pixels, whole-number or stretched.
 - **Shaders:** Sharp, Sharp + grid, Sharp + scanlines, LCD, LCD subpixels, CRT, Soft and Plain.
 - **Settings for this game or for all games,** changed while you play, with the picture showing each change.
@@ -50,6 +52,21 @@ of the game.
 - **Starts from BananaOS's own Super Nintendo list,** if you switch that on.
 - Touch, button mapping, hotkeys, favorites, and menus in ten languages. The translations are by machine, and many of
   the longer explanations are still in English.
+
+### Overlays
+
+The usual picture size, **Fill, 4:3**, leaves no room around the game. **Square pixels** and **Whole number** do, and an
+overlay fills that space instead of black bars.
+
+| Purple light, with Square pixels | Four colors dark, with Whole number |
+|:---:|:---:|
+| <img src="docs/images/overlay-purple-light.png" alt="Secret of Evermore with the Purple light overlay on both sides of each screen" width="260"> | <img src="docs/images/overlay-four-colors-dark.png" alt="Super Castlevania IV with the Four colors dark overlay all around each screen" width="260"> |
+
+- **Four are built in:** one for each menu look, light and dark. They fit the RG DS and the RG DS Plus.
+- **Switch while you play:** press HOME, then **Display > Overlay**. **Overlay on** picks the top screen, the bottom
+  screen or both. In the game list, both are in **Settings > Display**.
+- **Use your own:** put PNG files in the `overlays` folder, for every game or just one, and as several sets if you like.
+  [docs/OVERLAYS.md](docs/OVERLAYS.md) has the sizes, the file names and templates.
 
 ## Supported games
 
@@ -60,11 +77,11 @@ of the game.
 | Super Castlevania IV | Score, health, hearts, time and subweapon | On a real RG DS |
 | Super Metroid | Area map, energy, ammo and minimap | On a PC only |
 | Illusion of Gaia | Dungeon radar, items, health | On a PC only |
-| Metal Warriors | The mission's map | On a PC only |
-| Secret of Evermore | Status page of the boy or the dog | On a PC only |
-| Incantation | Lives, energy, coins and items | On a PC only |
-| Super Star Wars | Character, health, score, time and weapon | On a PC only |
-| Super Turrican | Score, time, energy, weapon and lives | On a PC only |
+| Metal Warriors | The mission's map | On a real RG DS |
+| Secret of Evermore | Status page of the boy or the dog | On a real RG DS (only the start of the game was checked closely) |
+| Incantation | Lives, energy, coins and items | On a real RG DS (only the first stage was checked closely) |
+| Super Star Wars | Character, health, score, time and weapon | On a real RG DS (only the first stage was checked closely) |
+| Super Turrican | Score, time, energy, weapon and lives | On a real RG DS |
 | Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
 | Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |
 
@@ -76,12 +93,12 @@ extra chip in the cartridge mostly don't work, except the Super FX.
 
 | Device | System | Status |
 |---|---|---|
-| Anbernic RG DS | BananaOS | Tested: Zelda, Cybernator and Super Castlevania IV run at 60 frames a second |
+| Anbernic RG DS | BananaOS | Tested with eight games. The seven whose speed was measured run at 60 frames a second: Zelda, Cybernator, Super Castlevania IV, Metal Warriors, Secret of Evermore, Incantation and Super Star Wars |
 | Anbernic RG DS Plus | BananaOS | Should work, but nobody has tested it yet |
 
 ## Install
 
-1. Download `snes-ds-v0.1.0-bananaos-aarch64.zip` from the
+1. Download `snes-ds-v0.2.0-bananaos-aarch64.zip` from the
    [releases page](https://github.com/LucasAlexandrou/snes-ds/releases/latest).
 2. Unzip it into the `roms/ports` folder of your SD card. `SNES DS Dual.sh` and the folder `snes-dual` should both be
    directly inside `ports`.
@@ -92,8 +109,8 @@ In a game, press **HOME** for the menu, or swipe up on the bottom screen.
 
 The app's folder is called `snes-dual`, so it can sit next to the older SNES-DS without the two mixing.
 
-**Update:** unzip the new version over the old one. Your settings and save states are in `snes-dual/states` and stay. If
-you used one of the test versions (up to 0.3.1-dev), 0.1.0 is newer: only the numbering started again.
+**Update:** unzip the new version over the old one. Your settings and save states are in `snes-dual/states` and stay.
+Test versions numbered up to 0.3.1-dev are older than 0.1.0: only the numbering started again.
 
 **Your saves:** the app uses BananaOS's own battery saves in `/data/saves/snes`, so you can carry on in either emulator.
 Before it writes to one for the first time, it keeps a copy in `snes-dual/states/save-backups`.
@@ -113,9 +130,10 @@ approved this app for hardcore.
 
 ## Known issues
 
-- The RG DS Plus hasn't been tested, and Super Metroid, Illusion of Gaia, Metal Warriors, Secret of Evermore,
-  Incantation, Super Star Wars and Super Turrican haven't been tested on a real device.
-- In Cybernator, later stages may not show everything correctly.
+- The RG DS Plus hasn't been tested, and Super Metroid and Illusion of Gaia haven't been tested on a real device.
+- In Cybernator, Incantation, Super Star Wars and Secret of Evermore, later parts of the game may not show everything
+  correctly.
+- Super Mario World and Yoshi's Island show their name instead of their logo.
 - Yoshi's Island is heavy to emulate and may slow down.
 - The first start of a shader can take a moment.
 
@@ -146,9 +164,9 @@ python tools/check.py PATH_TO_YOUR_GAMES
 SNES DS is mostly built on other people's work:
 
 - **[GBA DS](https://github.com/kyannon/gba-ds)** by kyannon and contributors: the idea, and the base of the settings,
-  game list, pause menu, RetroAchievements and BananaOS support. The menus here have a new design on top of its code.
+  game list, pause menu, RetroAchievements and BananaOS support, and the way overlays and game logos work. The menus here have a new design on top of its code.
 - **[SNES-DS](https://github.com/lunasvalle02-design/SNES-DS)** by lunasvalle02-design: the second screen for SNES games,
-  five of the seven supported games, the Super FX and a much faster core.
+  five of the twelve supported games, the Super FX and a much faster core.
 - **[LakeSnes](https://github.com/angelo-wf/LakeSnes)** by angelo_wf and contributors: the SNES emulator itself.
 - **[ares](https://github.com/ares-emulator/ares)**, which the Super FX emulation is modelled on.
 - **[rcheevos](https://github.com/RetroAchievements/rcheevos)** and the RetroAchievements team.

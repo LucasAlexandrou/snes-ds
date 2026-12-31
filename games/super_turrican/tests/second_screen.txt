@@ -69,6 +69,81 @@ hold RIGHT+Y 60
 hold RIGHT+B 40
 hold RIGHT+Y 40
 hold LEFT+Y 10
-wait 900
-both 200 continue
-sheet s
+wait 60
+both 5 continue
+save continue
+wait 1500
+both 5 over empty
+# every other stage, from the continue screen
+load continue
+poke 0x49E 2
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage2
+load continue
+poke 0x49E 3
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage3
+load continue
+poke 0x49E 4
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage4
+load continue
+poke 0x49E 5
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage5
+load continue
+poke 0x49E 6
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage6
+load continue
+poke 0x49E 7
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage7
+load continue
+poke 0x49E 8
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage8
+load continue
+poke 0x49E 9
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage9
+load continue
+poke 0x49E 10
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage10
+load continue
+poke 0x49E 11
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage11
+load continue
+poke 0x49E 12
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage12
+load continue
+poke 0x49E 13
+tap START
+wait 420
+expect 0x431C 04
+both 60 stage13

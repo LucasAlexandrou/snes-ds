@@ -615,7 +615,7 @@ static void draw_pause_top(int o) {
 	const char* note = achOpen || curTab == TB_GAME || (display && r->item != M_SCOPE) ? NULL : row_note(r);
 	/* (an overlay with nowhere to be: said, or the row would seem to do nothing) */
 	if (display && !strncmp(key, "overlay", 7) && strcmp(cfg->overlay, "off") && !overlay_room(o, SNES_W, second ? SNES_H : gameTexH, second ? cfg->mapScale : cfg->scale)
-	    && !(!strcmp(cfg->overlay, "own") && overlay_own_file(o, second ? cfg->mapScale : cfg->scale)))
+	    && !overlay_own_file(o, second ? cfg->mapScale : cfg->scale))
 		note = N_("The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size.");
 	if (note) {
 		float nh = look_wrap(o, TF_BODY, 0, 0, w - 52, 22, note, p->text, false) + 28;
@@ -977,7 +977,7 @@ static void game_keys_reload(void) {
 }
 
 static void write_setting(const char* path, const char* header, const Config* c, const Setting* st) {
-	char lines[2][2][24];
+	char lines[2][2][SETTING_TEXT];
 	const char* kv[2][2];
 	int n = config_setting_lines(c, st, lines);
 	for (int i = 0; i < n; ++i) kv[i][0] = lines[i][0], kv[i][1] = lines[i][1];
@@ -1048,7 +1048,7 @@ static void setting_applied(const Setting* st) {
  * for it goes. This game: kept for this one; the same as all games' again, it
  * needs no value of its own. */
 static void own_value_drop(const Setting* st) {
-	char lines[2][2][24];
+	char lines[2][2][SETTING_TEXT];
 	const char* keys[2];
 	int n = config_setting_lines(cfg, st, lines);
 	for (int i = 0; i < n; ++i) keys[i] = lines[i][0];
@@ -1056,7 +1056,7 @@ static void own_value_drop(const Setting* st) {
 	game_keys_reload();
 }
 static bool same_value(const Setting* st) {
-	char a[2][2][24], b[2][2][24];
+	char a[2][2][SETTING_TEXT], b[2][2][SETTING_TEXT];
 	int n = config_setting_lines(cfg, st, a);
 	config_setting_lines(&uniCfg, st, b);
 	for (int i = 0; i < n; ++i)

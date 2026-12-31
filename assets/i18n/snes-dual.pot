@@ -4,15 +4,15 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
-#: src/config.c:495
+#: src/config.c:497
 msgid " ms"
 msgstr ""
 
-#: src/config.c:491
+#: src/config.c:493
 msgid " s"
 msgstr ""
 
-#: src/config.c:453
+#: src/config.c:455
 msgid "\"Swipe up for quick menu\" at a game's start."
 msgstr ""
 
@@ -116,11 +116,11 @@ msgstr ""
 msgid "00:00"
 msgstr ""
 
-#: src/config.c:439
+#: src/config.c:441
 msgid "1 minute"
 msgstr ""
 
-#: src/config.c:439
+#: src/config.c:441
 msgid "10 s"
 msgstr ""
 
@@ -128,67 +128,67 @@ msgstr ""
 msgid "100%"
 msgstr ""
 
-#: src/config.c:440
+#: src/config.c:442
 msgid "128 ms"
 msgstr ""
 
-#: src/config.c:439
+#: src/config.c:441
 msgid "15 s"
 msgstr ""
 
-#: src/config.c:440
+#: src/config.c:442
 msgid "192 ms"
 msgstr ""
 
-#: src/config.c:439
+#: src/config.c:441
 msgid "2 minutes"
 msgstr ""
 
-#: src/config.c:438
+#: src/config.c:440
 msgid "2x"
 msgstr ""
 
-#: src/config.c:439
+#: src/config.c:441
 msgid "30 s"
 msgstr ""
 
-#: src/config.c:440
+#: src/config.c:442
 msgid "32 ms"
 msgstr ""
 
-#: src/config.c:438
+#: src/config.c:440
 msgid "3x"
 msgstr ""
 
-#: src/config.c:438
+#: src/config.c:440
 msgid "4x"
 msgstr ""
 
-#: src/config.c:439
+#: src/config.c:441
 msgid "5 minutes"
 msgstr ""
 
-#: src/config.c:438
+#: src/config.c:440
 msgid "5x"
 msgstr ""
 
-#: src/config.c:440
+#: src/config.c:442
 msgid "64 ms"
 msgstr ""
 
-#: src/config.c:440
+#: src/config.c:442
 msgid "96 ms"
 msgstr ""
 
-#: src/config.c:433
+#: src/config.c:435
 msgid "A"
 msgstr ""
 
-#: src/config.c:476
+#: src/config.c:478
 msgid "A button (right)"
 msgstr ""
 
-#: src/config.c:469
+#: src/config.c:471
 msgid "A controller that folds over the bottom of a phone held upright, such as the 8BitDo FlipPad: the screens move up above it. Automatic: while one is plugged in."
 msgstr ""
 
@@ -245,7 +245,7 @@ msgstr ""
 msgid "Area map and HUD"
 msgstr ""
 
-#: src/config.c:438
+#: src/config.c:440
 msgid "As fast as it goes"
 msgstr ""
 
@@ -253,23 +253,23 @@ msgstr ""
 msgid "Aug"
 msgstr ""
 
-#: src/config.c:452
+#: src/config.c:454
 msgid "Auto-load"
 msgstr ""
 
-#: src/config.c:424 src/config.c:428 src/config.c:443 src/library.c:1252
+#: src/config.c:424 src/config.c:428 src/config.c:445 src/library.c:1252
 msgid "Automatic"
 msgstr ""
 
-#: src/config.c:447
+#: src/config.c:449
 msgid "Automatic follows the system. Text that isn't translated yet stays in English."
 msgstr ""
 
-#: src/config.c:433
+#: src/config.c:435
 msgid "B"
 msgstr ""
 
-#: src/config.c:477
+#: src/config.c:479
 msgid "B button (bottom)"
 msgstr ""
 
@@ -298,7 +298,7 @@ msgstr ""
 msgid "Barlow by Jeremy Tribby, Jost by indestructible type and Noto by Google. Licence: SIL Open Font License."
 msgstr ""
 
-#: src/config.c:499
+#: src/config.c:501
 msgid "Behind the game's name when the second screen has nothing to show."
 msgstr ""
 
@@ -306,7 +306,7 @@ msgstr ""
 msgid "Black"
 msgstr ""
 
-#: src/config.c:431
+#: src/config.c:433
 msgid "Both screens"
 msgstr ""
 
@@ -314,11 +314,11 @@ msgstr ""
 msgid "Both, automatic"
 msgstr ""
 
-#: src/config.c:473
+#: src/config.c:475
 msgid "Bottom brightness"
 msgstr ""
 
-#: src/config.c:431
+#: src/config.c:433
 msgid "Bottom screen"
 msgstr ""
 
@@ -418,7 +418,7 @@ msgstr ""
 msgid "Closest to gap"
 msgstr ""
 
-#: src/config.c:451
+#: src/config.c:453
 msgid "Closing a game saves where you are."
 msgstr ""
 
@@ -426,7 +426,7 @@ msgstr ""
 msgid "Continues your game"
 msgstr ""
 
-#: src/config.c:469
+#: src/config.c:471
 msgid "Controller over screen"
 msgstr ""
 
@@ -469,19 +469,19 @@ msgstr ""
 msgid "CRT"
 msgstr ""
 
-#: src/config.c:483
+#: src/config.c:485
 msgid "D-pad down"
 msgstr ""
 
-#: src/config.c:484
+#: src/config.c:486
 msgid "D-pad left"
 msgstr ""
 
-#: src/config.c:485
+#: src/config.c:487
 msgid "D-pad right"
 msgstr ""
 
-#: src/config.c:482
+#: src/config.c:484
 msgid "D-pad up"
 msgstr ""
 
@@ -489,11 +489,11 @@ msgstr ""
 msgid "Dark grey"
 msgstr ""
 
-#: src/config.c:473
+#: src/config.c:475
 msgid "Darkens the bottom screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
 msgstr ""
 
-#: src/config.c:472
+#: src/config.c:474
 msgid "Darkens the top screen, in this app only: the device's own brightness is left alone (and this can't go above it)."
 msgstr ""
 
@@ -526,15 +526,15 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: src/config.c:434 src/hotkeys.c:20 src/mapper.c:25
+#: src/config.c:436 src/hotkeys.c:20 src/mapper.c:25
 msgid "Down"
 msgstr ""
 
-#: src/config.c:499
+#: src/config.c:501
 msgid "Empty screen"
 msgstr ""
 
-#: src/config.c:443 src/library.c:1252
+#: src/config.c:445 src/library.c:1252
 msgid "English"
 msgstr ""
 
@@ -542,15 +542,15 @@ msgstr ""
 msgid "Equal"
 msgstr ""
 
-#: src/config.c:444
+#: src/config.c:446
 msgid "Every 0.5 s"
 msgstr ""
 
-#: src/config.c:444
+#: src/config.c:446
 msgid "Every 1.5 s"
 msgstr ""
 
-#: src/config.c:444
+#: src/config.c:446
 msgid "Every 3 s"
 msgstr ""
 
@@ -558,7 +558,7 @@ msgstr ""
 msgid "Every button was skipped, so nothing changed."
 msgstr ""
 
-#: src/config.c:444
+#: src/config.c:446
 msgid "Every second"
 msgstr ""
 
@@ -566,7 +566,7 @@ msgstr ""
 msgid "Exit"
 msgstr ""
 
-#: src/config.c:492
+#: src/config.c:494
 msgid "Fast forward"
 msgstr ""
 
@@ -590,7 +590,7 @@ msgstr ""
 msgid "Fast forwarding..."
 msgstr ""
 
-#: src/config.c:437
+#: src/config.c:439
 msgid "Fast, 20 a second"
 msgstr ""
 
@@ -614,11 +614,19 @@ msgstr ""
 msgid "Four colors"
 msgstr ""
 
-#: src/config.c:489
+#: src/config.c:431
+msgid "Four colors dark"
+msgstr ""
+
+#: src/config.c:431
+msgid "Four colors light"
+msgstr ""
+
+#: src/config.c:491
 msgid "Frame buffer"
 msgstr ""
 
-#: src/config.c:470
+#: src/config.c:472
 msgid "Frames a second above the game, all the time."
 msgstr ""
 
@@ -634,11 +642,11 @@ msgstr ""
 msgid "GAME COMPLETED"
 msgstr ""
 
-#: src/config.c:450
+#: src/config.c:452
 msgid "Game list"
 msgstr ""
 
-#: src/config.c:449
+#: src/config.c:451
 msgid "Game names"
 msgstr ""
 
@@ -658,7 +666,7 @@ msgstr ""
 msgid "Games"
 msgstr ""
 
-#: src/config.c:448
+#: src/config.c:450
 msgid "Games shown"
 msgstr ""
 
@@ -666,7 +674,7 @@ msgstr ""
 msgid "Games with a second screen start in SNES DS when picked in BananaOS's own Super Nintendo list. All others keep starting in its usual emulator. Restart BananaOS after switching this."
 msgstr ""
 
-#: src/config.c:448
+#: src/config.c:450
 msgid "Games without second-screen support play on one screen."
 msgstr ""
 
@@ -674,11 +682,11 @@ msgstr ""
 msgid "Held on its own or with the hotkey button. The game doesn't get this button"
 msgstr ""
 
-#: src/config.c:490
+#: src/config.c:492
 msgid "Hold L2 to go back in time."
 msgstr ""
 
-#: src/config.c:492
+#: src/config.c:494
 msgid "Hold R2 to play faster."
 msgstr ""
 
@@ -698,7 +706,7 @@ msgstr ""
 msgid "Hotkeys"
 msgstr ""
 
-#: src/config.c:461
+#: src/config.c:463
 msgid "How dark the grid, scanlines, LCD and CRT patterns are."
 msgstr ""
 
@@ -706,23 +714,23 @@ msgstr ""
 msgid "How dark the grid, scanlines, LCD and CRT patterns are. The other shaders have no pattern."
 msgstr ""
 
-#: src/config.c:491
+#: src/config.c:493
 msgid "How far back it goes."
 msgstr ""
 
-#: src/config.c:486
+#: src/config.c:488
 msgid "How fast Turbo A and Turbo B press."
 msgstr ""
 
-#: src/config.c:456
+#: src/config.c:458
 msgid "How the game's picture fills its screen."
 msgstr ""
 
-#: src/config.c:457
+#: src/config.c:459
 msgid "How the map or menu fills its screen."
 msgstr ""
 
-#: src/config.c:460
+#: src/config.c:462
 msgid "How the pixels are enlarged, on both screens. Sharp: every pixel the same size."
 msgstr ""
 
@@ -755,19 +763,19 @@ msgstr ""
 msgid "Kept as it was in %d s if nothing is pressed"
 msgstr ""
 
-#: src/config.c:433
+#: src/config.c:435
 msgid "L"
 msgstr ""
 
-#: src/config.c:480
+#: src/config.c:482
 msgid "L button"
 msgstr ""
 
-#: src/config.c:447 src/library.c:1222 src/library.c:1248
+#: src/config.c:449 src/library.c:1222 src/library.c:1248
 msgid "Language"
 msgstr ""
 
-#: src/config.c:463
+#: src/config.c:465
 msgid "Layout"
 msgstr ""
 
@@ -795,11 +803,11 @@ msgstr ""
 msgid "LEADERBOARD SUBMITTED"
 msgstr ""
 
-#: src/config.c:434 src/hotkeys.c:20 src/mapper.c:26
+#: src/config.c:436 src/hotkeys.c:20 src/mapper.c:26
 msgid "Left"
 msgstr ""
 
-#: src/config.c:474
+#: src/config.c:476
 msgid "Left stick as D-pad"
 msgstr ""
 
@@ -839,11 +847,11 @@ msgstr ""
 msgid "Logos, 3 columns"
 msgstr ""
 
-#: src/config.c:455
+#: src/config.c:457
 msgid "Look"
 msgstr ""
 
-#: src/config.c:557
+#: src/config.c:578
 msgid "machine translated"
 msgstr ""
 
@@ -855,11 +863,11 @@ msgstr ""
 msgid "Map buttons"
 msgstr ""
 
-#: src/config.c:500
+#: src/config.c:502
 msgid "Map refresh"
 msgstr ""
 
-#: src/config.c:457
+#: src/config.c:459
 msgid "Map size"
 msgstr ""
 
@@ -871,7 +879,7 @@ msgstr ""
 msgid "Match aspect ratios"
 msgstr ""
 
-#: src/config.c:488
+#: src/config.c:490
 msgid "Match display rate"
 msgstr ""
 
@@ -879,11 +887,11 @@ msgstr ""
 msgid "Match sizes and shapes"
 msgstr ""
 
-#: src/config.c:496
+#: src/config.c:498
 msgid "Max: full speed, a warmer device and a shorter battery."
 msgstr ""
 
-#: src/config.c:441
+#: src/config.c:443
 msgid "Maximum"
 msgstr ""
 
@@ -895,7 +903,7 @@ msgstr ""
 msgid "Medium"
 msgstr ""
 
-#: src/config.c:437
+#: src/config.c:439
 msgid "Medium, 15 a second"
 msgstr ""
 
@@ -903,7 +911,7 @@ msgstr ""
 msgid "Menu"
 msgstr ""
 
-#: src/config.c:475
+#: src/config.c:477
 msgid "Menu opens with"
 msgstr ""
 
@@ -915,11 +923,11 @@ msgstr ""
 msgid "Move and change"
 msgstr ""
 
-#: src/config.c:493
+#: src/config.c:495
 msgid "Mute fast forward"
 msgstr ""
 
-#: src/config.c:430
+#: src/config.c:532
 msgid "My own"
 msgstr ""
 
@@ -927,7 +935,7 @@ msgstr ""
 msgid "Names"
 msgstr ""
 
-#: src/config.c:450
+#: src/config.c:452
 msgid "Names, or the logos from your logo folder."
 msgstr ""
 
@@ -944,7 +952,7 @@ msgstr ""
 msgid "No game has settings of its own."
 msgstr ""
 
-#: src/config.c:493
+#: src/config.c:495
 msgid "No sound while the game is fast-forwarded."
 msgstr ""
 
@@ -964,7 +972,7 @@ msgstr ""
 msgid "Not played yet: its picture comes here after the first time."
 msgstr ""
 
-#: src/config.c:435
+#: src/config.c:437
 msgid "Nothing"
 msgstr ""
 
@@ -989,11 +997,11 @@ msgstr ""
 msgid "Oct"
 msgstr ""
 
-#: src/config.c:414 src/config.c:428 src/config.c:430 src/config.c:438 ...
+#: src/config.c:414 src/config.c:428 src/config.c:440 src/library.c:631 ...
 msgid "Off"
 msgstr ""
 
-#: src/config.c:438
+#: src/config.c:440
 msgid "off"
 msgstr ""
 
@@ -1005,11 +1013,11 @@ msgstr ""
 msgid "Off. Restart BananaOS (Settings > System) for its menu to use it."
 msgstr ""
 
-#: src/config.c:498
+#: src/config.c:500
 msgid "Off: every game plays like an ordinary SNES game."
 msgstr ""
 
-#: src/config.c:474
+#: src/config.c:476
 msgid "Off: the left stick does nothing in games."
 msgstr ""
 
@@ -1025,7 +1033,7 @@ msgstr ""
 msgid "On. Restart BananaOS (Settings > System) for its menu to use it."
 msgstr ""
 
-#: src/config.c:467
+#: src/config.c:469
 msgid "One display"
 msgstr ""
 
@@ -1033,11 +1041,11 @@ msgstr ""
 msgid "One screen"
 msgstr ""
 
-#: src/config.c:463
+#: src/config.c:465
 msgid "One screen: SNES DS uses only one screen, as on a device that has one. Counts from the next start of SNES DS."
 msgstr ""
 
-#: src/config.c:465
+#: src/config.c:467
 msgid "Only when your two screens differ in shape. Experimental."
 msgstr ""
 
@@ -1049,11 +1057,11 @@ msgstr ""
 msgid "Open quick menu"
 msgstr ""
 
-#: src/config.c:458
+#: src/config.c:460
 msgid "Overlay"
 msgstr ""
 
-#: src/config.c:459
+#: src/config.c:461
 msgid "Overlay on"
 msgstr ""
 
@@ -1061,7 +1069,7 @@ msgstr ""
 msgid "Page"
 msgstr ""
 
-#: src/config.c:461
+#: src/config.c:463
 msgid "Pattern strength"
 msgstr ""
 
@@ -1073,15 +1081,15 @@ msgstr ""
 msgid "Paused"
 msgstr ""
 
-#: src/config.c:496
+#: src/config.c:498
 msgid "Performance"
 msgstr ""
 
-#: src/config.c:456
+#: src/config.c:458
 msgid "Picture size"
 msgstr ""
 
-#: src/config.c:466
+#: src/config.c:468
 msgid "Pictures in the middle of their screens, or close together."
 msgstr ""
 
@@ -1150,6 +1158,14 @@ msgstr ""
 msgid "Purple"
 msgstr ""
 
+#: src/config.c:431
+msgid "Purple dark"
+msgstr ""
+
+#: src/config.c:431
+msgid "Purple light"
+msgstr ""
+
 #: src/mapper.c:42
 msgid "push the left stick left"
 msgstr ""
@@ -1170,7 +1186,7 @@ msgstr ""
 msgid "Puts every setting back to how it started. The games' own settings, saves and states stay."
 msgstr ""
 
-#: src/config.c:453
+#: src/config.c:455
 msgid "Quick bar hint"
 msgstr ""
 
@@ -1194,11 +1210,11 @@ msgstr ""
 msgid "Quit?"
 msgstr ""
 
-#: src/config.c:433
+#: src/config.c:435
 msgid "R"
 msgstr ""
 
-#: src/config.c:481
+#: src/config.c:483
 msgid "R button"
 msgstr ""
 
@@ -1206,7 +1222,7 @@ msgstr ""
 msgid "Radar, items and HUD"
 msgstr ""
 
-#: src/config.c:495
+#: src/config.c:497
 msgid "Raise it if the sound crackles."
 msgstr ""
 
@@ -1267,7 +1283,7 @@ msgstr ""
 msgid "RETROACHIEVEMENTS · HARDCORE"
 msgstr ""
 
-#: src/config.c:490
+#: src/config.c:492
 msgid "Rewind"
 msgstr ""
 
@@ -1275,7 +1291,7 @@ msgstr ""
 msgid "Rewind (hold)"
 msgstr ""
 
-#: src/config.c:494
+#: src/config.c:496
 msgid "Rewind and speed signs"
 msgstr ""
 
@@ -1283,7 +1299,7 @@ msgstr ""
 msgid "Rewind is off in the settings."
 msgstr ""
 
-#: src/config.c:491
+#: src/config.c:493
 msgid "Rewind length"
 msgstr ""
 
@@ -1295,11 +1311,11 @@ msgstr ""
 msgid "Rewinding..."
 msgstr ""
 
-#: src/config.c:434 src/hotkeys.c:20 src/mapper.c:27
+#: src/config.c:436 src/hotkeys.c:20 src/mapper.c:27
 msgid "Right"
 msgstr ""
 
-#: src/config.c:488
+#: src/config.c:490
 msgid "Run at the display's rate: no small regular stutter."
 msgstr ""
 
@@ -1319,7 +1335,7 @@ msgstr ""
 msgid "Save failed."
 msgstr ""
 
-#: src/config.c:451
+#: src/config.c:453
 msgid "Save on quit"
 msgstr ""
 
@@ -1332,15 +1348,15 @@ msgstr ""
 msgid "Score: %s"
 msgstr ""
 
-#: src/config.c:466
+#: src/config.c:468
 msgid "Screen placement"
 msgstr ""
 
-#: src/config.c:465
+#: src/config.c:467
 msgid "Screen shapes"
 msgstr ""
 
-#: src/config.c:464
+#: src/config.c:466
 msgid "Screens"
 msgstr ""
 
@@ -1356,11 +1372,11 @@ msgstr ""
 msgid "Scroll"
 msgstr ""
 
-#: src/config.c:498 src/library.c:631
+#: src/config.c:500 src/library.c:631
 msgid "Second screen"
 msgstr ""
 
-#: src/config.c:468
+#: src/config.c:470
 msgid "Second screen size"
 msgstr ""
 
@@ -1368,7 +1384,7 @@ msgstr ""
 msgid "Second screens"
 msgstr ""
 
-#: src/config.c:434 src/game.c:648 src/library.c:981
+#: src/config.c:436 src/game.c:648 src/library.c:981
 msgid "Select"
 msgstr ""
 
@@ -1409,7 +1425,7 @@ msgstr ""
 msgid "Settings are back to their defaults."
 msgstr ""
 
-#: src/config.c:460 src/game.c:1639
+#: src/config.c:462 src/game.c:1639
 msgid "Shader"
 msgstr ""
 
@@ -1429,11 +1445,11 @@ msgstr ""
 msgid "Sharp-Shimmerless by Woohyun Kang. Licence: CC0."
 msgstr ""
 
-#: src/config.c:500
+#: src/config.c:502
 msgid "Shorter can make the sound crackle on a slow device."
 msgstr ""
 
-#: src/config.c:470
+#: src/config.c:472
 msgid "Show FPS"
 msgstr ""
 
@@ -1484,7 +1500,7 @@ msgstr ""
 msgid "Slot %d: Empty"
 msgstr ""
 
-#: src/config.c:437
+#: src/config.c:439
 msgid "Slow, 10 a second"
 msgstr ""
 
@@ -1492,7 +1508,7 @@ msgstr ""
 msgid "Small"
 msgstr ""
 
-#: src/config.c:489
+#: src/config.c:491
 msgid "Smoother, one frame more input delay."
 msgstr ""
 
@@ -1500,7 +1516,7 @@ msgstr ""
 msgid "SNES core"
 msgstr ""
 
-#: src/config.c:430 src/hotkeys.c:156 src/library.c:820 src/library.c:1017 ...
+#: src/hotkeys.c:156 src/library.c:820 src/library.c:1017 src/library.c:1220 ...
 msgid "SNES DS"
 msgstr ""
 
@@ -1521,7 +1537,7 @@ msgstr ""
 msgid "Sort"
 msgstr ""
 
-#: src/config.c:495
+#: src/config.c:497
 msgid "Sound delay"
 msgstr ""
 
@@ -1545,7 +1561,7 @@ msgstr ""
 msgid "Stage map and HUD"
 msgstr ""
 
-#: src/config.c:434
+#: src/config.c:436
 msgid "Start"
 msgstr ""
 
@@ -1553,7 +1569,7 @@ msgstr ""
 msgid "Start from BananaOS's list"
 msgstr ""
 
-#: src/config.c:452
+#: src/config.c:454
 msgid "Starting a game picks up where you closed it."
 msgstr ""
 
@@ -1578,7 +1594,7 @@ msgstr ""
 msgid "Swap screens"
 msgstr ""
 
-#: src/config.c:459
+#: src/config.c:461
 msgid "Swapping the screens doesn't move it."
 msgstr ""
 
@@ -1599,7 +1615,7 @@ msgstr ""
 msgid "Tabs"
 msgstr ""
 
-#: src/config.c:449
+#: src/config.c:451
 msgid "Tags in a ROM's file name, like (USA) or (En,Fr,De)."
 msgstr ""
 
@@ -1689,7 +1705,7 @@ msgstr ""
 msgid "the left shoulder button"
 msgstr ""
 
-#: src/config.c:455
+#: src/config.c:457
 msgid "The menus' colors, after the two SNES consoles. For all games."
 msgstr ""
 
@@ -1717,7 +1733,7 @@ msgstr ""
 msgid "the second right shoulder button"
 msgstr ""
 
-#: src/config.c:494
+#: src/config.c:496
 msgid "The sign on the second screen while rewinding or fast-forwarding."
 msgstr ""
 
@@ -1757,11 +1773,11 @@ msgstr ""
 msgid "Toggle selected shader"
 msgstr ""
 
-#: src/config.c:472
+#: src/config.c:474
 msgid "Top brightness"
 msgstr ""
 
-#: src/config.c:431
+#: src/config.c:433
 msgid "Top screen"
 msgstr ""
 
@@ -1769,23 +1785,23 @@ msgstr ""
 msgid "Touch or HOME"
 msgstr ""
 
-#: src/config.c:435
+#: src/config.c:437
 msgid "Turbo A"
 msgstr ""
 
-#: src/config.c:435
+#: src/config.c:437
 msgid "Turbo B"
 msgstr ""
 
-#: src/config.c:486
+#: src/config.c:488
 msgid "Turbo speed"
 msgstr ""
 
-#: src/config.c:435
+#: src/config.c:437
 msgid "Turbo X"
 msgstr ""
 
-#: src/config.c:435
+#: src/config.c:437
 msgid "Turbo Y"
 msgstr ""
 
@@ -1817,11 +1833,11 @@ msgstr ""
 msgid "Unsaved progress is lost"
 msgstr ""
 
-#: src/config.c:434 src/hotkeys.c:20 src/mapper.c:24
+#: src/config.c:436 src/hotkeys.c:20 src/mapper.c:24
 msgid "Up"
 msgstr ""
 
-#: src/config.c:441
+#: src/config.c:443
 msgid "Up to the system"
 msgstr ""
 
@@ -1834,19 +1850,19 @@ msgstr ""
 msgid "Volume %d%%"
 msgstr ""
 
-#: src/config.c:483
+#: src/config.c:485
 msgid "What D-pad down gives the game."
 msgstr ""
 
-#: src/config.c:484
+#: src/config.c:486
 msgid "What D-pad left gives the game."
 msgstr ""
 
-#: src/config.c:485
+#: src/config.c:487
 msgid "What D-pad right gives the game."
 msgstr ""
 
-#: src/config.c:482
+#: src/config.c:484
 msgid "What D-pad up gives the game."
 msgstr ""
 
@@ -1854,35 +1870,35 @@ msgstr ""
 msgid "What each button does, the hotkeys and the left stick."
 msgstr ""
 
-#: src/config.c:458
-msgid "What is around the picture when Picture size or Map size leaves room. My own: your PNG files from the overlays folder."
-msgstr ""
-
-#: src/config.c:475
-msgid "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game."
+#: src/config.c:460
+msgid "What is around the picture when Picture size or Map size leaves room. Your own PNG files and folders from the overlays folder are here too."
 msgstr ""
 
 #: src/config.c:477
-msgid "What the bottom face button gives the game."
-msgstr ""
-
-#: src/config.c:480
-msgid "What the L shoulder button gives the game."
+msgid "What opens this menu during a game. HOME key only: a touch on the screen doesn't pause the game."
 msgstr ""
 
 #: src/config.c:479
-msgid "What the left face button gives the game."
+msgid "What the bottom face button gives the game."
+msgstr ""
+
+#: src/config.c:482
+msgid "What the L shoulder button gives the game."
 msgstr ""
 
 #: src/config.c:481
+msgid "What the left face button gives the game."
+msgstr ""
+
+#: src/config.c:483
 msgid "What the R shoulder button gives the game."
 msgstr ""
 
-#: src/config.c:476
+#: src/config.c:478
 msgid "What the right face button gives the game."
 msgstr ""
 
-#: src/config.c:478
+#: src/config.c:480
 msgid "What the top face button gives the game."
 msgstr ""
 
@@ -1894,7 +1910,7 @@ msgstr ""
 msgid "Which games are listed and how, and what happens when one starts and ends."
 msgstr ""
 
-#: src/config.c:464
+#: src/config.c:466
 msgid "Which screen the game is on."
 msgstr ""
 
@@ -1906,11 +1922,11 @@ msgstr ""
 msgid "With a second screen"
 msgstr ""
 
-#: src/config.c:468
+#: src/config.c:470
 msgid "With both screens on one display: how much of it the second screen gets."
 msgstr ""
 
-#: src/config.c:467
+#: src/config.c:469
 msgid "With one display: the game alone (flip to the second screen), or both screens on it."
 msgstr ""
 
@@ -1926,19 +1942,19 @@ msgstr ""
 msgid "World map, dungeon map"
 msgstr ""
 
-#: src/config.c:433
+#: src/config.c:435
 msgid "X"
 msgstr ""
 
-#: src/config.c:478
+#: src/config.c:480
 msgid "X button (top)"
 msgstr ""
 
-#: src/config.c:433
+#: src/config.c:435
 msgid "Y"
 msgstr ""
 
-#: src/config.c:479
+#: src/config.c:481
 msgid "Y button (left)"
 msgstr ""
 

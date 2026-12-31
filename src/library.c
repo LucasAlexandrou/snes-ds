@@ -1003,7 +1003,7 @@ static void draw_settings_top(const Config* cfg, int scr) {
 	if (setPage == SP_DISPLAY && !strncmp(setIds[setList.sel], "overlay", 7)) {
 		/* as a game would have it, the words where its picture goes */
 		SDL_Rect a = ui_image_rect(scr, SNES_W, SNES_H, cfg->scale);
-		if (strcmp(cfg->overlay, "off") && !overlay_room(scr, SNES_W, SNES_H, cfg->scale) && !(!strcmp(cfg->overlay, "own") && overlay_own_file(scr, cfg->scale)))
+		if (strcmp(cfg->overlay, "off") && !overlay_room(scr, SNES_W, SNES_H, cfg->scale) && !overlay_own_file(scr, cfg->scale))
 			note = N_("The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size.");
 		ui_fill(scr, (SDL_Rect) { 0, 0, screens[scr].rect.w, screens[scr].rect.h }, (SDL_Color) { 0, 0, 0, 255 });
 		ui_fill(scr, a, p->bar);
@@ -1022,7 +1022,7 @@ static void draw_settings_top(const Config* cfg, int scr) {
 
 /* a setting changed in the menu: kept in prefs.cfg (for all games) and put to use */
 static void setting_changed(Config* cfg, const Setting* st) {
-	char lines[2][2][24];
+	char lines[2][2][SETTING_TEXT];
 	const char* kv[2][2];
 	int n = config_setting_lines(cfg, st, lines);
 	for (int i = 0; i < n; ++i) kv[i][0] = lines[i][0], kv[i][1] = lines[i][1];

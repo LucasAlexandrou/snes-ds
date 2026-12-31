@@ -13,6 +13,10 @@ screen, see-through where the game's picture shows.
 For one game only, put its ROM's file name without the ending and a "-" in
 front: "Game Name (USA)-top-square.png".
 
+For several overlays, make a folder here for each and put its pictures inside:
+"My bezel/top-square.png". The menu's Overlay row then lists "My bezel". Loose
+pictures in this folder are "My own" there.
+
 A screen without a picture of its own gets the SNES DS one. A picture that
 can't be read is named in snes-dual.log. This folder is yours: an update only
 replaces this README and the templates.

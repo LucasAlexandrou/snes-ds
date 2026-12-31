@@ -2,8 +2,8 @@
 
 ## 0.2.0 (not out yet)
 
-- Overlays around the picture where it leaves room (Square pixels, Whole number): SNES DS's own, in either look, or your
-  PNG files, for every game or one. Display > Overlay and Overlay on. See [docs/OVERLAYS.md](docs/OVERLAYS.md).
+- Overlays around the picture where it leaves room (Square pixels, Whole number): four of SNES DS's own, light and
+  dark, or your PNG files, several sets if you like, for every game or one. Display > Overlay and Overlay on. See [docs/OVERLAYS.md](docs/OVERLAYS.md).
 
 ## 0.1.0 (2026-12-31)
 

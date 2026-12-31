@@ -11,7 +11,7 @@
 
 /* the settings to follow and the game's name ("" for none): its own files come first */
 void overlay_setup(const Config* c, const char* base);
-/* drops every picture made; the next draw reads the files again */
+/* drops every picture made and lists the player's again; the next draw reads the files anew */
 void overlay_forget(void);
 /* over screen s, round a w x h picture shown in this mode (ui_image_rect) */
 void overlay_draw(int s, int w, int h, const char* mode);

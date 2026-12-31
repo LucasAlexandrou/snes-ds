@@ -57,12 +57,14 @@ def png(name, color, w=640, h=480, hole=None, alpha=255):
 
 def clear():
     for f in os.listdir(D + "/a/overlays"):
-        os.remove(f"{D}/a/overlays/{f}")
+        if f.endswith(".png"):
+            os.remove(f"{D}/a/overlays/{f}")
 
 
 S, P = (640, 480), (1024, 768)
 RED, GREEN, BLUE, GOLD = (200, 20, 20), (20, 200, 20), (20, 20, 200), (200, 160, 20)
 BODY = {"purple": (0xD2, 0xCF, 0xD7), "colors": (0xD6, 0xD4, 0xCF)}
+FOUR = {"purple-light": BODY["purple"], "purple-dark": (0x36, 0x35, 0x3B), "colors-light": BODY["colors"], "colors-dark": (0x34, 0x37, 0x3B)}
 
 
 def same_inside(a, b, size, mode, scr):
@@ -76,13 +78,20 @@ for size in (S, P):
     for mode, name in (("fill", "fill"), ("square", "square"), ("integer", "whole"), ("stretch", "stretch")):
         m = (f"--scale={mode}", f"--map_scale={mode}", "--map=0")
         _, off = run(size, *m, "--overlay=off", n="off")
-        for look in BODY:
-            _, on = run(size, *m, "--look=" + look)
+        for look in FOUR:
+            _, on = run(size, *m, "--overlay=" + look)
             ok = all(same_inside(off, on, size, name, s) for s in (0, 1))
             for s in (0, 1):
                 corner = on.at(3, s * size[1] + 3)
-                ok &= corner == BODY[look] if name in ("square", "whole") else corner == off.at(3, s * size[1] + 3)
+                ok &= corner == FOUR[look] if name in ("square", "whole") else corner == off.at(3, s * size[1] + 3)
             check(f"{size[0]}x{size[1]} {name} {look}", ok)
+print("-- not chosen yet: the light one of the look; chosen: with either look")
+for look in BODY:
+    for o in ("auto", "snesds"):  # (snesds: 0.2.0-test1's)
+        _, b = run(S, "--scale=square", "--look=" + look, "--overlay=" + o)
+        check(f"{o} {look}", b.at(3, 3) == BODY[look])
+_, b = run(S, "--scale=square", "--look=purple", "--overlay=colors-dark")
+check("colors-dark in the Purple look", b.at(3, 3) == FOUR["colors-dark"])
 print("-- with every shader")
 for sh in ("sharp", "grid", "scanlines", "lcd", "subpixel", "crt", "soft", "nearest"):
     m = ("--scale=square", "--map_scale=integer", "--map=0", "--shader=" + sh)
@@ -143,6 +152,21 @@ check("half see-through on black", all(abs(a - e) <= 2 for a, e in zip(b.at(3, 3
 png("top-fill", GOLD, hole=(20, 20, 600, 440))
 _, b = run(S, *OWN, "--scale=fill")
 check("over the picture where you drew", b.at(3, 3) == GOLD)
+print("-- folders")
+clear()
+for d, c in (("My bezel", BLUE), ("templates", GOLD)):
+    os.makedirs(f"{D}/a/overlays/{d}")
+    png(d + "/top", c)
+os.makedirs(D + "/a/overlays/Empty")
+png("top", RED)
+_, b = run(S, *SQ, "--overlay=own/My bezel")
+check("a folder's file", b.at(3, 3) == BLUE and b.at(3, 483) == BODY["purple"])
+png("My bezel/" + g + "-top", GREEN)
+_, b = run(S, *SQ, "--overlay=own/My bezel")
+check("the game's own in it", b.at(3, 3) == GREEN)
+log, b = run(S, *SQ, "--overlay=own/Gone")
+check("a folder that's gone: SNES DS's own", b.at(3, 3) == BODY["purple"] and "no file of your own" in log)
+os.remove(f"{D}/a/overlays/My bezel/{g}-top.png")
 print("-- a game that shows fewer lines")
 if len(sys.argv) > 3:
     r2, st = sys.argv[2:4]
@@ -177,14 +201,21 @@ def shot(n):
 
 for b in "HOME R DOWN DOWN".split():  # (Picture size, Map size, Overlay)
     press(b)
-shot("m0"), press("RIGHT"), shot("m1"), press("RIGHT"), shot("m2"), press("RIGHT"), press("DOWN"), press("LEFT"), shot("m3"), press("UP"), press("X")
+for i in range(8):
+    shot(f"m{i}"), press("RIGHT")
+press("LEFT"), press("LEFT"), press("DOWN"), press("LEFT"), shot("m8")
 log, _ = run(S, *SQ, script="\n".join(out), n="none")
-px = [Bmp(f"{D}/m{i}.bmp").at(3, 3) for i in range(4)]
-print("   ", *[l for l in log.splitlines() if l.startswith("setting:")], sep="\n    ")
-check("SNES DS, My own, Off, seen at once", px[:3] == [BODY["purple"], RED, (0, 0, 0)])
-check("Overlay on: Bottom screen, seen at once", px[3] == (0, 0, 0))
+px = [Bmp(f"{D}/m{i}.bmp").at(3, 3) for i in range(9)]
+names = [l.split("= ")[1][:-12] for l in log.splitlines() if l.startswith("setting: overlay =")]
+print("   ", ", ".join(names))
+check("each by its name", names[:7] == ["Purple dark", "Four colors light", "Four colors dark", "My own", "My bezel", "Off", "Purple light"])
+check("each seen at once", px[:8] == [FOUR["purple-light"], FOUR["purple-dark"], FOUR["colors-light"], FOUR["colors-dark"], RED, BLUE, (0, 0, 0), FOUR["purple-light"]])
+check("Overlay on: Bottom screen, seen at once", px[8] == (0, 0, 0))
 kv = open(f"{D}/st/{g}.cfg").read()
-check("kept for this game", "overlay_screens = bottom" in kv)
+check("kept for this game", "overlay_screens = bottom" in kv and "overlay = off" in kv)
+open(f"{D}/st/{g}.cfg", "w").write("overlay = own/My bezel\n")
+_, b = run(S, *SQ)
+check("a folder kept in a game's settings", b.at(3, 3) == BLUE)
 shutil.rmtree(D + "/st")
 print("-- Take screenshot")
 t, out = 700, []

@@ -33,7 +33,8 @@ typedef struct Config {
 	bool swap;         /* map on the first (left/top) screen instead of the second */
 	char scale[16];    /* game: fill (4:3) | square (8:7) | integer | stretch */
 	char mapScale[16]; /* second screen: the same */
-	char overlay[8];   /* round the pictures, where they leave room: snesds | own (overlays/ PNGs) | off */
+	char overlay[72];  /* round the pictures, where they leave room: auto (the light one of the look) | purple-light | purple-dark |
+	                    * colors-light | colors-dark | own (the PNGs in overlays/) | own/<folder> (in overlays/<folder>/) | off */
 	char overlayOn[8]; /* both | top | bottom: which screens, wherever the game is */
 	char borderColor[16]; /* RRGGBB behind the map screen (outside the map image) */
 	int shader;        /* SH_*: how both screens' pictures are enlarged (Display > Shader) */
@@ -128,7 +129,8 @@ void config_defaults(Config* c);
  * rows, from this table. A setting is a bool, an int or a string in Config
  * with a list of choices (each with the text snes-dual.cfg uses), or a number
  * in a range; fast forward is two keys in one row. */
-enum { SF_BOOL, SF_INT, SF_STR, SF_FF };
+enum { SF_BOOL, SF_INT, SF_STR, SF_FF, SF_OVERLAY };
+#define SETTING_TEXT 80 /* a setting's value as the files have it, at most */
 typedef struct {
 	const char* value; /* as snes-dual.cfg writes it */
 	const char* label; /* as the menu says it */
@@ -159,7 +161,10 @@ void config_setting_text(const Config* c, const Setting* s, char* out, size_t n)
 /* step by dir (+1 / -1), round at the ends; false if nothing changed */
 bool config_setting_step(Config* c, const Setting* s, int dir);
 /* the lines snes-dual.cfg would hold for the setting's value: [n][2] key, value; returns n */
-int config_setting_lines(const Config* c, const Setting* s, char lines[2][2][24]);
+/* Display > Overlay's choices: SNES DS's four, then the player's, as found (overlay.c): loose files
+ * in overlays/ and the folders there */
+void config_overlay_list(bool loose, int n, const char folders[][64]);
+int config_setting_lines(const Config* c, const Setting* s, char lines[2][2][SETTING_TEXT]);
 /* Updates (or adds) key = value lines in a file of the app's own (prefs.cfg), keeping
  * every other line. */
 void config_kv_update(const char* path, const char* header, int n, const char* const kv[][2]);

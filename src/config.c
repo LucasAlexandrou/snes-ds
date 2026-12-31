@@ -25,7 +25,7 @@ void config_defaults(Config* c) {
 	strcpy(c->saveExt, "sav");
 	strcpy(c->scale, "fill");
 	strcpy(c->mapScale, "fill");
-	strcpy(c->overlay, "snesds");
+	strcpy(c->overlay, "auto");
 	strcpy(c->overlayOn, "both");
 	strcpy(c->look, "purple");
 	strcpy(c->hotkey, "home");
@@ -427,7 +427,9 @@ static const SettingChoice chPlace[] = { { "center", "Centered", 0 }, { "no_gap"
 static const SettingChoice chSingleLayout[] = { { "off", "Game only", 0 }, { "auto", "Both, automatic", 0 }, { "side", "Side by side", 0 }, { "stacked", "Stacked", 0 } };
 static const SettingChoice chPadCover[] = { { "auto", "Automatic", 0 }, { "on", "On", 0 }, { "off", "Off", 0 } };
 static const SettingChoice chSingleSize[] = { { "equal", "Equal", 0 }, { "medium", "Medium", 0 }, { "small", "Small", 0 } };
-static const SettingChoice chOverlay[] = { { "snesds", "SNES DS", 0 }, { "own", "My own", 0 }, { "off", "Off", 0 } };
+#define OVERLAYS 40
+static SettingChoice chOverlay[OVERLAYS] = { { "purple-light", N_("Purple light"), 0 }, { "purple-dark", N_("Purple dark"), 0 }, { "colors-light", N_("Four colors light"), 0 }, { "colors-dark", N_("Four colors dark"), 0 }, { "off", "Off", 0 } };
+static int nOverlay = 5;
 static const SettingChoice chOverlayOn[] = { { "both", "Both screens", 0 }, { "top", "Top screen", 0 }, { "bottom", "Bottom screen", 0 } };
 static const SettingChoice chFace[] = {
 	{ "a", "A", 0 }, { "b", "B", 0 }, { "x", "X", 0 }, { "y", "Y", 0 }, { "l", "L", 0 }, { "r", "R", 0 },
@@ -455,7 +457,7 @@ static const Setting settingsTable[] = {
 	{ "look", "Look", SF_STR, OFFB(look), ARR(chLook), 0, 0, 0, NULL, "The menus' colors, after the two SNES consoles. For all games." },
 	{ "scale", "Picture size", SF_STR, OFFB(scale), ARR(chScale), 0, 0, 0, NULL, "How the game's picture fills its screen." },
 	{ "map_scale", "Map size", SF_STR, OFFB(mapScale), ARR(chScale), 0, 0, 0, NULL, "How the map or menu fills its screen." },
-	{ "overlay", "Overlay", SF_STR, OFFB(overlay), ARR(chOverlay), 0, 0, 0, NULL, "What is around the picture when Picture size or Map size leaves room. My own: your PNG files from the overlays folder." },
+	{ "overlay", "Overlay", SF_OVERLAY, OFFB(overlay), chOverlay, 5, 0, 0, 0, NULL, "What is around the picture when Picture size or Map size leaves room. Your own PNG files and folders from the overlays folder are here too." },
 	{ "overlay_screens", "Overlay on", SF_STR, OFFB(overlayOn), ARR(chOverlayOn), 0, 0, 0, NULL, "Swapping the screens doesn't move it." },
 	{ "shader", "Shader", SF_INT, OFFB(shader), ARR(chShader), 0, 0, 0, NULL, "How the pixels are enlarged, on both screens. Sharp: every pixel the same size." },
 	{ "lcd_strength", "Pattern strength", SF_INT, OFFB(lcdStrength), NULL, 0, 0, 100, 5, "%", "How dark the grid, scanlines, LCD and CRT patterns are." },
@@ -524,8 +526,27 @@ static const char* face_default(const Config* c, int i) {
 	return own[i];
 }
 
+void config_overlay_list(bool loose, int n, const char folders[][64]) {
+	static char values[OVERLAYS][72];
+	nOverlay = 4;
+	if (loose) chOverlay[nOverlay++] = (SettingChoice) { "own", N_("My own"), 0 };
+	for (int i = 0; i < n && nOverlay < OVERLAYS - 1; ++i, ++nOverlay) {
+		snprintf(values[nOverlay], sizeof(values[0]), "own/%s", folders[i]);
+		chOverlay[nOverlay] = (SettingChoice) { values[nOverlay], values[nOverlay] + 4, 0 };
+	}
+	chOverlay[nOverlay++] = (SettingChoice) { "off", "Off", 0 };
+}
+static int choices_n(const Setting* s) { return s->field == SF_OVERLAY ? nOverlay : s->nChoices; }
+
 int config_setting_index(const Config* c, const Setting* s) {
 	const char* p = (const char*) c + s->off;
+	if (s->field == SF_OVERLAY) {
+		/* (not chosen yet, or "snesds", 0.2.0-test1's: the light one of the look) */
+		if (!*p || !strcmp(p, "auto") || !strcmp(p, "snesds")) return strcmp(c->look, "colors") ? 0 : 2;
+		for (int i = 0; i < nOverlay; ++i)
+			if (!strcmp(p, chOverlay[i].value)) return i;
+		return -1;
+	}
 	if (s->field == SF_FF) {
 		if (!c->fastForward) return 0;
 		return c->ffSpeed <= 0 ? 5 : c->ffSpeed < 2 ? 1 : c->ffSpeed > 5 ? 5 : c->ffSpeed - 1;
@@ -557,6 +578,9 @@ void config_setting_text(const Config* c, const Setting* s, char* out, size_t n)
 			snprintf(out, n, "%.*s (%s)", (int) (len - nl), label, tr("machine translated"));
 		else
 			snprintf(out, n, "%s", label);
+	} else if (s->field == SF_OVERLAY) { /* (a file or folder that's gone) */
+		const char* v = (const char*) c + s->off;
+		snprintf(out, n, "%s", !strcmp(v, "own") ? "My own" : !strncmp(v, "own/", 4) ? v + 4 : v);
 	} else if (s->field == SF_INT) {
 		snprintf(out, n, "%d%s", *(const int*) ((const char*) c + s->off), s->unit ? s->unit : "");
 	} else {
@@ -569,7 +593,7 @@ static void setting_set_index(Config* c, const Setting* s, int i) {
 	const SettingChoice* ch = &s->choices[i];
 	if (s->field == SF_BOOL) *(bool*) p = ch->ival != 0;
 	else if (s->field == SF_INT) *(int*) p = ch->ival;
-	else if (s->field == SF_STR) snprintf(p, s->size, "%s", ch->value);
+	else if (s->field == SF_STR || s->field == SF_OVERLAY) snprintf(p, s->size, "%s", ch->value);
 	else if (s->field == SF_FF) {
 		c->fastForward = i != 0;
 		if (i) c->ffSpeed = i == 5 ? 0 : i + 1;
@@ -596,26 +620,27 @@ bool config_setting_step(Config* c, const Setting* s, int dir) {
 			if (dir < 0 && s->choices[s->nChoices - 1 - k].ival < v) { to = s->nChoices - 1 - k; break; }
 		}
 	} else {
-		to = i < 0 ? 0 : (i + dir + s->nChoices) % s->nChoices;
+		to = i < 0 ? 0 : (i + dir + choices_n(s)) % choices_n(s);
 	}
 	if (to == i) return false;
 	setting_set_index(c, s, to);
 	return true;
 }
 
-int config_setting_lines(const Config* c, const Setting* s, char lines[2][2][24]) {
-	snprintf(lines[0][0], 24, "%s", s->key);
+int config_setting_lines(const Config* c, const Setting* s, char lines[2][2][SETTING_TEXT]) {
+	snprintf(lines[0][0], SETTING_TEXT, "%s", s->key);
 	if (s->field == SF_FF) {
 		int i = config_setting_index(c, s);
-		snprintf(lines[0][1], 24, "%d", i != 0);
-		snprintf(lines[1][0], 24, "ff_speed");
-		if (c->ffSpeed <= 0) snprintf(lines[1][1], 24, "max");
-		else snprintf(lines[1][1], 24, "%d", c->ffSpeed);
+		snprintf(lines[0][1], SETTING_TEXT, "%d", i != 0);
+		snprintf(lines[1][0], SETTING_TEXT, "ff_speed");
+		if (c->ffSpeed <= 0) snprintf(lines[1][1], SETTING_TEXT, "max");
+		else snprintf(lines[1][1], SETTING_TEXT, "%d", c->ffSpeed);
 		return 2;
 	}
 	int i = config_setting_index(c, s);
-	if (i >= 0) snprintf(lines[0][1], 24, "%s", s->choices[i].value);
-	else snprintf(lines[0][1], 24, "%d", *(const int*) ((const char*) c + s->off));
+	if (s->field == SF_OVERLAY) snprintf(lines[0][1], SETTING_TEXT, "%s", (const char*) c + s->off);
+	else if (i >= 0) snprintf(lines[0][1], SETTING_TEXT, "%s", s->choices[i].value);
+	else snprintf(lines[0][1], SETTING_TEXT, "%d", *(const int*) ((const char*) c + s->off));
 	return 1;
 }
 

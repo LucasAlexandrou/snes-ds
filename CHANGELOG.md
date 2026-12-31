@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 (not out yet)
+
+- Overlays around the picture where it leaves room (Square pixels, Whole number): SNES DS's own, in either look, or your
+  PNG files, for every game or one. Display > Overlay and Overlay on. See [docs/OVERLAYS.md](docs/OVERLAYS.md).
+
 ## 0.1.0 (2026-12-31)
 
 The first public release. Test versions before it were numbered up to 0.3.1-dev; this is newer than all of them, and

@@ -123,7 +123,7 @@ data = open(f"{D}/a/overlays/top.png", "rb").read()
 open(f"{D}/a/overlays/top-square.png", "wb").write(data[:len(data) // 2])
 _, b = run(S, *OWN)
 check("cut short", b is not None and b.at(630, 300) == BLUE)
-open(f"{D}/a/overlays/top-square.png", "wb").write(data[:16] + struct.pack(">II", 30000, 30000) + data[24:])
+open(f"{D}/a/overlays/top-square.png", "wb").write(data[:16] + struct.pack(">II", 8000, 8000) + data[24:])
 log, b = run(S, *OWN)
 check("far too large: left out", b.at(3, 3) == BLUE and "left out" in log)
 open(f"{D}/a/overlays/top-square.png", "wb").close()
@@ -160,7 +160,6 @@ else:
 print("-- in the menu")
 clear()
 png("top", RED)
-rows = "HOME R DOWN DOWN DOWN".split()  # Look, Picture size, Map size, Overlay
 t, out = 700, []
 
 
@@ -176,16 +175,16 @@ def shot(n):
     t += 8
 
 
-for b in "HOME R DOWN DOWN DOWN".split():
+for b in "HOME R DOWN DOWN".split():  # (Picture size, Map size, Overlay)
     press(b)
-shot("m0"), press("RIGHT"), shot("m1"), press("RIGHT"), shot("m2"), press("RIGHT"), press("DOWN"), press("LEFT"), shot("m3"), press("RIGHT")
-press("UP"), press("UP"), press("UP"), press("LEFT"), press("DOWN"), press("DOWN"), shot("m4")
+shot("m0"), press("RIGHT"), shot("m1"), press("RIGHT"), shot("m2"), press("RIGHT"), press("DOWN"), press("LEFT"), shot("m3"), press("UP"), press("X")
 log, _ = run(S, *SQ, script="\n".join(out), n="none")
-px = [Bmp(f"{D}/m{i}.bmp").at(3, 3) for i in range(5)]
+px = [Bmp(f"{D}/m{i}.bmp").at(3, 3) for i in range(4)]
 print("   ", *[l for l in log.splitlines() if l.startswith("setting:")], sep="\n    ")
 check("SNES DS, My own, Off, seen at once", px[:3] == [BODY["purple"], RED, (0, 0, 0)])
 check("Overlay on: Bottom screen, seen at once", px[3] == (0, 0, 0))
-check("kept for this game", "overlay" in open(f"{D}/st/{g}.cfg").read())
+kv = open(f"{D}/st/{g}.cfg").read()
+check("kept for this game", "overlay_screens = bottom" in kv)
 shutil.rmtree(D + "/st")
 print("-- Take screenshot")
 t, out = 700, []

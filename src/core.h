@@ -83,6 +83,9 @@ const uint32_t* core_split_frame(Core* c);
 
 /* draw only the sprites whose tile number (0-$1FF) is lo-hi; hi 0: all */
 void core_keep_sprites(Core* c, int lo, int hi);
+/* and of those only the ones whose attribute byte (vhoopppN) & mask is attr;
+ * mask 0: all */
+void core_keep_sprite_attr(Core* c, uint8_t mask, uint8_t attr);
 
 /* save states in memory; size from core_state_size */
 size_t core_state_size(Core* c);

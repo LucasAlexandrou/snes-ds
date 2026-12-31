@@ -47,9 +47,16 @@ static void grab(Core* c, const MapSpec* m, uint32_t* out) {
 		return;
 	}
 	int z = m->zoom < 1 ? 1 : m->zoom;
+	int cx = m->cutX - (m->cutLessX ? core_peek(c, m->cutLessX) : 0);
+	int cy = m->cutY - (m->cutLessY ? core_peek(c, m->cutLessY) : 0);
+	/* (a value from memory: never outside the picture) */
+	if (cx < 0) cx = 0;
+	if (cy < 0) cy = 0;
+	if (cx > CORE_W - m->cutW) cx = CORE_W - m->cutW;
+	if (cy > CORE_H - m->cutH) cy = CORE_H - m->cutH;
 	memset(out, 0, sizeof(uint32_t) * CORE_W * CORE_H);
 	for (int y = 0; y < m->cutH * z && m->atY + y < CORE_H; y++) {
-		const uint32_t* row = f + (m->cutY + y / z) * CORE_W + m->cutX;
+		const uint32_t* row = f + (cy + y / z) * CORE_W + cx;
 		for (int x = 0; x < m->cutW * z && m->atX + x < CORE_W; x++) {
 			uint32_t p = row[x / z];
 			if (!m->onlyLayers || p >> 24) out[(m->atY + y) * CORE_W + m->atX + x] = p & 0xFFFFFF;
@@ -92,8 +99,10 @@ static MapResult capture_one(Core* hidden, const MapSpec* m, const uint8_t* stat
 	core_split_layers(hidden, 0, 0, 240);
 	if (m->onlyLayers) core_split_layers(hidden, m->onlyLayers, 0, CORE_H);
 	core_keep_sprites(hidden, m->spriteLo, m->spriteHi);
+	core_keep_sprite_attr(hidden, m->spriteMask, m->spriteAttr);
 	/* nothing to look at until the map is up: those frames aren't drawn */
 	core_set_render(hidden, false);
+	for (int i = 0; i < 2 && m->poke[i].addr; i++) core_poke(hidden, m->poke[i].addr, m->poke[i].val);
 	run_steps(hidden, m->open);
 	bool opened = run_until(hidden, m->shown, m->openWithin) >= 0;
 	core_set_render(hidden, true);

@@ -1155,6 +1155,7 @@ static void ppu_evaluateSprites(Ppu* ppu, int line) {
       bool hFlipped = ppu->oam[index + 1] & 0x4000;
       int tile9 = ppu->oam[index + 1] & 0x1ff; // snes-dual
       bool skip = ppu->objKeep && (tile9 < ppu->objKeepLo || tile9 > ppu->objKeepHi);
+      if(((ppu->oam[index + 1] >> 8) & ppu->objKeepMask) != ppu->objKeepAttr) skip = true; // snes-dual
       if(ppu->oam[index + 1] & 0x8000) row = spriteSize - 1 - row;
       // fetch all tiles in x-range
       for(int col = 0; col < spriteSize; col += 8) {

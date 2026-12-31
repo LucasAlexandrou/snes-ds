@@ -175,6 +175,11 @@ void core_keep_sprites(Core* c, int lo, int hi) {
 	p->objKeepHi = (uint16_t)hi;
 }
 
+void core_keep_sprite_attr(Core* c, uint8_t mask, uint8_t attr) {
+	c->snes->ppu->objKeepMask = mask;
+	c->snes->ppu->objKeepAttr = attr;
+}
+
 const uint32_t* core_split_frame(Core* c) { return c->split; }
 
 size_t core_state_size(Core* c) { return (size_t)snes_saveState(c->snes, NULL); }

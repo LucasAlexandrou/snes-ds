@@ -13,6 +13,8 @@ extern const Profile game_super_mario_world_2_yoshis_island;
 extern const Profile game_cybernator;
 extern const Profile game_illusion_of_gaia;
 extern const Profile game_incantation;
+extern const Profile game_metal_warriors;
+extern const Profile game_secret_of_evermore;
 
 const Profile* const games[] = {
 	&game_zelda_alttp,
@@ -23,5 +25,7 @@ const Profile* const games[] = {
 	&game_cybernator,
 	&game_illusion_of_gaia,
 	&game_incantation,
+	&game_metal_warriors,
+	&game_secret_of_evermore,
 	NULL,
 };

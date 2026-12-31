@@ -1,0 +1,28 @@
+# Metal Warriors: from power-on through the title and the briefing to mission 1, in control.
+# Leaves in OUTDIR:
+#   play     the start of mission 1
+wait 900
+tap START
+wait 120
+tap START
+wait 120
+tap START
+wait 200
+tap START
+wait 200
+both 60 title empty
+expect 0x36 00
+tap START
+wait 140
+tap START
+wait 1500
+both 60 briefing empty
+tap START
+wait 300
+tap START
+wait 900
+both 100 play full
+expect 0x36 7E
+expect 0x2A 00
+save play
+map start ok

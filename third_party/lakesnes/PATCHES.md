@@ -17,7 +17,7 @@ aarch64.
 - `skipRender`: lines are not drawn, but sprites are still evaluated, because the game can read the time/range-over
   flags. Used by the hidden map core while the map is opening.
 
-- `ppu.h`, `ppu.c` (snes-dual): `objKeep`, draw only the sprites with some tile numbers (still evaluated as before).
+- `ppu.h`, `ppu.c` (snes-dual): `objKeep`, draw only the sprites with some tile numbers or attributes (still evaluated as before).
   Used by the hidden core for a map whose marker is a sprite among others. Off for the game.
 
 ## Speed (about 3.7x on the emulation of A Link to the Past, with the render thread)

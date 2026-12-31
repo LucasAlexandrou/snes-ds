@@ -1,0 +1,388 @@
+# Metal Warriors: the map further on, paused, and in another part of the mission
+load play
+hold RIGHT 200
+map bridge ok
+both 100 bridge full
+expect 0x2A 00        # the game itself was never paused
+tap START
+wait 60
+expect 0x2A 01
+map paused not_live
+both 60 paused full
+tap START
+wait 60
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+hold RIGHT 20
+hold RIGHT+Y 20
+hold Y 10
+hold RIGHT+B+Y 40
+hold RIGHT 20
+hold UP+Y 10
+map inside ok
+both 100 inside full
+# every mission up to the seventh: "mission complete" is set, Start goes through what's between
+poke 0x1FB3 1
+wait 100
+poke 0x1FB3 1
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 700
+hold RIGHT 60
+wait 400
+map mission2 ok
+both 60 mission2 full
+poke 0x1FB3 1
+wait 100
+poke 0x1FB3 1
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 700
+hold RIGHT 60
+wait 400
+map mission3 ok
+both 60 mission3 full
+poke 0x1FB3 1
+wait 100
+poke 0x1FB3 1
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 700
+hold RIGHT 60
+wait 400
+map mission4 ok
+both 60 mission4 full
+poke 0x1FB3 1
+wait 100
+poke 0x1FB3 1
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 700
+hold RIGHT 60
+wait 400
+map mission5 ok
+both 60 mission5 full
+poke 0x1FB3 1
+wait 100
+poke 0x1FB3 1
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 700
+hold RIGHT 60
+wait 400
+map mission6 ok
+both 60 mission6 full
+poke 0x1FB3 1
+wait 100
+poke 0x1FB3 1
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 250
+tap START
+wait 700
+hold RIGHT 60
+wait 400
+map mission7 ok
+both 60 mission7 full

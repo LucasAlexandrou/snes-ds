@@ -1,0 +1,832 @@
+# Secret of Evermore: the status page in a fight, in the forest, for the dog, and with the ring
+# left on another icon; the game's own menu isn't touched
+load lab
+hold UP 100
+hold RIGHT 40
+hold DOWN 30
+hold RIGHT 120
+tap B                 # the bazooka
+wait 90
+tap B
+wait 70
+tap B
+wait 70
+tap B
+wait 70
+tap B
+wait 70
+tap B
+wait 70
+wait 500
+both 100 fight full
+# the guards have one health left, the boy all of his
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+poke 0x4EB3 0x1E
+poke 0x3FB9 1
+poke 0x3F2B 1
+poke 0x3E9D 1
+poke 0x3E0F 1
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+hold RIGHT 25
+tap B
+wait 90
+hold DOWN 12
+tap B
+wait 90
+hold LEFT 25
+tap B
+wait 90
+hold UP 12
+tap B
+wait 90
+expect 0x4EB3 1E
+save forest
+both 100 forest full
+map boy ok
+tap SELECT            # play the dog
+wait 30
+both 100 dog full
+tap Y                 # the ring, left on its second icon
+wait 60
+expect 0x377 02
+map ring not_live
+both 30 ring full
+tap LEFT
+wait 60
+expect 0x836 01
+tap Y
+wait 60
+both 100 dog2 full
+expect 0x836 01       # the game's own cursor stays where the player left it
+map dog3 ok

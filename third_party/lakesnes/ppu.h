@@ -140,6 +140,8 @@ struct Ppu {
   // are drawn, when objKeep is set; not part of save states
   bool objKeep;
   uint16_t objKeepLo, objKeepHi;
+  // and only sprites whose attributes (oam's 4th byte) & objKeepMask are objKeepAttr
+  uint8_t objKeepMask, objKeepAttr;
   // snes-ds: everything above is what drawing a line needs (copied for the
   // render thread); everything below is that drawing's own work
   uint8_t snapEnd;

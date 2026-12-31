@@ -55,6 +55,9 @@ typedef struct {
 
 typedef struct MapSpec {
 	bool enabled;
+	/* bytes set in the hidden copy first, never in the game itself: a menu
+	 * that remembers where its cursor was, put back at its start (addr 0 ends) */
+	struct { uint32_t addr; uint8_t val; } poke[2];
 	Step open[STEPS];          /* opens the map from normal play */
 	MemProbe open2If[PROBES];  /* then, when these match... */
 	int open2Delay;            /* ...after this many frames... */
@@ -82,9 +85,15 @@ typedef struct MapSpec {
 	 * (0: the whole picture) */
 	uint8_t onlyLayers;        /* LAYER_* */
 	int spriteLo, spriteHi;    /* and only sprites with these tile numbers (hi 0: all) */
+	/* and only sprites whose attributes (the high byte: vhoopppN) match
+	 * (mask 0: all) */
+	uint8_t spriteMask, spriteAttr;
 	/* the part to show, and where it goes on the second screen, `zoom` times
 	 * its size, on black (cutW 0: the picture as it is) */
 	int cutX, cutY, cutW, cutH;
+	/* addresses of bytes taken off cutX and cutY, for a map that sits a few
+	 * pixels off depending on where the game has scrolled to (0: none) */
+	uint32_t cutLessX, cutLessY;
 	int atX, atY, zoom;
 	/* the capture didn't work: keep the last picture as it is, not dimmed
 	 * (for a map that opens only at some moments, not in some places) */
@@ -115,6 +124,9 @@ typedef struct {
 	 * nothing of the game under it, so the game fills its screen instead of
 	 * leaving that strip black (0, 0: all of them) */
 	int gameShowY0, gameShowY1;
+	/* the game is on its title or between missions: no map there, so the
+	 * second screen goes back to the title (none: never) */
+	MemProbe home[PROBES];
 	/* after power-on, the sound stays off for this many frames: for a game
 	 * that makes a noise while it starts up, before anything is shown
 	 * (0: none) */

@@ -187,7 +187,15 @@ no_hud:
 		s->haveHud = s->haveMap = false;
 		s->roomChanged = true;
 	}
-	if (s->worker && s->p->idleAfter && s->noHud >= s->p->idleAfter) {
+	bool home = s->p && s->p->home[0].addr && probes_match(game, s->p->home);
+	if (home) {
+		s->haveMap = false;
+		s->roomChanged = true;
+	}
+	if (s->worker && home) {
+		MapResult late; /* one that was still running */
+		mapworker_poll(s->worker, &late, s->map);
+	} else if (s->worker && s->p->idleAfter && s->noHud >= s->p->idleAfter) {
 		MapResult late; /* one that was still running */
 		mapworker_poll(s->worker, &late, s->map);
 	} else if (s->worker) {

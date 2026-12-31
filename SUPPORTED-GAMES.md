@@ -15,7 +15,7 @@ CRC32. **Any other version of these games plays on one screen.**
 | [Super Mario World](games/super_mario_world/README.md) | USA, v1.0<br>`B19ED489` | The world map, showing where you entered the level, under the lives, time, coins and score | Not tested here | Support comes from SNES-DS. The item in reserve stays on the game's screen |
 | [Super Mario World 2: Yoshi's Island](games/super_mario_world_2_yoshis_island/README.md) | USA, Rev 1 (v1.1)<br>`CF98DDAA` | In a level: the pause screen, kept up to date, with stars, red coins, flowers, points, lives, coins and items | Not tested here | Support comes from SNES-DS. Uses the Super FX 2 chip, is heavy to emulate and may slow down |
 | [Super Metroid](games/super_metroid/README.md) | Japan and USA (the same game), v1.0<br>`D63ED5F8` | The map of the area you're in, under the energy, ammo and minimap | On a PC only | Where the game can't be paused, such as in elevators, the last map stays, dimmed |
-| [Super Star Wars](games/super_star_wars/README.md) | USA<br>`ACBCAE7C` | In a stage: the character, lives, health, score, time and weapon | On a PC only | The game has no map to show. SSWNOTE |
+| [Super Star Wars](games/super_star_wars/README.md) | USA<br>`ACBCAE7C` | In a stage: the character, lives, health, score, time and weapon | On a PC only | The game has no map to show. Only the first stage was checked. The landspeeder and X-wing stages may differ |
 | [Super Turrican](games/super_turrican/README.md) | USA<br>`3A7E8215` | In a stage: score, time, energy, special weapon, lives and power lines | On a PC only | The game has no map to show |
 
 Each game's own page (the links in the table) has its SHA-1 and the technical details. A `.sfc`, `.smc` or `.zip` works.

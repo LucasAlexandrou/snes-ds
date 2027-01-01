@@ -89,6 +89,7 @@ static void own_state_paths(GamePaths* o, const char* dir, const char* base) {
 	snprintf(o->quick, sizeof(o->quick), "%s/%s.quick.state", dir, base);
 	for (int i = 0; i < 10; ++i) snprintf(o->slot[i], sizeof(o->slot[i]), "%s/%s.slot%d.state", dir, base, i);
 	snprintf(o->autoState, sizeof(o->autoState), "%s/%s.auto.state", dir, base);
+	snprintf(o->before, sizeof(o->before), "%s/%s.before.state", dir, base);
 }
 
 void game_thumb_path(const Config* cfg, const char* rom, char* out, size_t n) {

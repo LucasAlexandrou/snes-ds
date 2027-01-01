@@ -15,6 +15,7 @@ typedef struct {
 	char quick[1024];     /* the quick bar's save state (and HOME + R1 / L1) */
 	char slot[10][1024];  /* the pause menu's save states, slots 0 to 9 */
 	char autoState[1024]; /* written on exit, loaded on launch */
+	char before[1024];    /* the one kept when the game was started over */
 	char thumb[1024];     /* last game frame, for the library */
 	char settings[1024];  /* this game's own settings, over the others: <state_dir>/<game>.cfg */
 } GamePaths;

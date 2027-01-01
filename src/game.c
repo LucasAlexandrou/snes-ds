@@ -17,6 +17,8 @@
 #include "record.h"
 #include "screen2.h"
 #include "sound.h"
+#include "statepage.h"
+#include "statepic.h"
 #include "textfont.h"
 #include "trace.h"
 #include "ui.h"
@@ -240,39 +242,6 @@ static bool confirm_item(int item) {
 }
 static bool menuOpen;
 static bool pacedFallback; /* Match display rate fell back to the game's rate (pacing_update) */
-
-/* The pause menu's save slot (0-9): Save and Load use it.
- * At start, the slot saved to last (or 1). */
-static int stateSlot;
-static void slot_pick_newest(void) {
-	time_t best = 0;
-	stateSlot = 1;
-	for (int i = 0; i < 10; ++i) {
-		struct stat st;
-		if (stat(gp.slot[i], &st) == 0 && st.st_mtime > best) best = st.st_mtime, stateSlot = i;
-	}
-}
-/* "Slot 3: Oct 31, 1:45 PM" (when it was saved), or "Slot 3: Empty" */
-static const char* slot_label(void) {
-	static char buf[80];
-	struct stat st;
-	if (stat(gp.slot[stateSlot], &st) != 0) {
-		snprintf(buf, sizeof(buf), tr("Slot %d: Empty"), stateSlot);
-		return buf;
-	}
-	struct tm t, now;
-	time_t n = time(NULL);
-	localtime_r(&st.st_mtime, &t);
-	localtime_r(&n, &now);
-	static const char* const mon[12] = { N_("Jan"), N_("Feb"), N_("Mar"), N_("Apr"), N_("May"), N_("Jun"), N_("Jul"), N_("Aug"), N_("Sep"), N_("Oct"), N_("Nov"), N_("Dec")};
-	if (t.tm_year != now.tm_year) snprintf(buf, sizeof(buf), tr("Slot %d: %s %d, %d"), stateSlot, tr(mon[t.tm_mon]), t.tm_mday, t.tm_year + 1900);
-	else snprintf(buf, sizeof(buf), tr("Slot %d: %s %d, %d:%02d %s"), stateSlot, tr(mon[t.tm_mon]), t.tm_mday, (t.tm_hour + 11) % 12 + 1, t.tm_min, t.tm_hour < 12 ? tr("AM"): tr("PM"));
-	return buf;
-}
-static void slot_step(int d) {
-	stateSlot = (stateSlot + d + 10) % 10;
-	look_message("");
-}
 
 /* "Achievements" (RetroAchievements signed in): the list from ra.c */
 static bool achOpen;
@@ -570,7 +539,7 @@ static void draw_menu_rows(int scr) {
 	char val[80];
 	for (int i = 0; i < list.n; ++i) {
 		const MenuRow* r = &rows[i];
-		bool sel = i == list.sel, armed = r->item == armedItem;
+		const bool armed = r->item == armedItem;
 		LookRow o = { 0 };
 		const char* lost = cfg->autoSave ? N_("Your place is saved") : N_("Unsaved progress is lost");
 		switch (r->item) {
@@ -587,10 +556,7 @@ static void draw_menu_rows(int scr) {
 		case M_RESUME: o.label = N_("Resume"), o.action = "Play"; break;
 		case M_SAVE:
 		case M_LOAD:
-			o.label = r->item == M_SAVE ? "Save" : "Load", o.arrows = true;
-			snprintf(val, sizeof(val), tr("Slot %d"), stateSlot);
-			o.value = sel ? slot_label() : val;
-			if (r->item == M_SAVE || file_exists(gp.slot[stateSlot])) o.action = o.label;
+			o.label = r->item == M_SAVE ? "Save" : "Load", o.action = N_("Open");
 			break;
 		case M_ACH: o.label = "Achievements", o.action = N_("Open"); break;
 		case M_RESTART: o.label = armed ? N_("Restart?") : N_("Restart"), o.value = armed ? N_("Unsaved progress is lost") : NULL, o.action = armed ? N_("Yes") : N_("Restart"); break;
@@ -616,6 +582,10 @@ static void draw_pause_top(int o) {
 	const char* key = !achOpen && r->item == M_SETTING ? r->key : "";
 	bool display = !achOpen && curTab == TB_DISPLAY;
 	bool second = display && (!strncmp(key, "map", 3) || !strcmp(key, "logo_background") || !strcmp(key, "backdrop") || (!strcmp(key, "swap") && o != game_screen()));
+	if (statepage_now() != SP_CLOSED) {
+		statepage_draw_top(o);
+		return;
+	}
 	draw_picture(o, second);
 	float w = look_w(o), h = look_h(o), y = h;
 	if (!display) {
@@ -661,6 +631,10 @@ static SDL_Rect ach_area(int scr) {
 static void draw_menu(void) {
 	int scr = ui_touch_screen();
 	if (nScreens > 1) draw_pause_top(ui_other_screen());
+	if (statepage_now() != SP_CLOSED) {
+		statepage_draw(scr);
+		return;
+	}
 	look_body(scr);
 	if (achOpen) {
 		look_header(scr, "Achievements", NULL);
@@ -695,17 +669,38 @@ static void save_thumb(void) {
 	SDL_SaveBMP(s, gp.thumb);
 	SDL_FreeSurface(s);
 }
-/* with the RetroAchievements progress beside it (<state>.ra) */
+/* a state from before there were pictures gets one when it's loaded: the game's
+ * first picture then, and the second screen's once it's there */
+static struct {
+	char state[1024];
+	int age, y0, y1; /* age: frames, -1: none wanted */
+	uint32_t game[SNES_W * SNES_H];
+} picDue = { .age = -1 };
+static void pic_due_tick(void) {
+	if (picDue.age < 0) return;
+	if (!picDue.age++) {
+		picDue.y0 = shown.y0, picDue.y1 = shown.y1;
+		memcpy(picDue.game, shown.game, sizeof(picDue.game));
+	}
+	if (shown.empty && picDue.age < 180) return;
+	statepic_write(picDue.state, picDue.game, picDue.y0, picDue.y1, shown.second, true);
+	picDue.age = -1;
+}
+/* with the RetroAchievements progress beside it (<state>.ra), and its picture */
 static bool state_save(const char* path) {
+	statepic_finish();
+	picDue.age = -1;
 	bool ok = emu_state_save(&emu, path);
 	if (ok) record_text("# state saved");
 	if (ok) ra_state_saved(path);
+	if (ok && shown.have) statepic_write(path, shown.game, shown.y0, shown.y1, shown.second, false);
 	else fprintf(stderr, "save state: couldn't write %s\n", path);
 	return ok;
 }
 static int stateResult; /* the last load's STATE_* */
 static bool state_load(const char* path) {
 	record_last();
+	picDue.age = -1;
 	stateResult = emu_state_load(&emu, path);
 	static const char* const words[] = { "loaded", "no file", "another game's", "from an older version", "can't be read" };
 	fprintf(stderr, "load state: %s: %s\n", path, words[stateResult]);
@@ -716,6 +711,8 @@ static bool state_load(const char* path) {
 	emu_rewind_clear();
 	aheadReady = false; /* (a frame emulated before the load) */
 	sinceReset = 1u << 30;
+	snprintf(picDue.state, sizeof(picDue.state), "%s", path);
+	picDue.age = 0;
 	return true;
 }
 /* why it failed */
@@ -733,14 +730,33 @@ static bool quick_load(void) {
 	ui_osd("%s", tr(ok ? N_("State loaded.") : load_failed()));
 	return ok;
 }
+/* the game began anew (or from a newer battery save) with an auto save there */
+static bool startedOver;
 static void auto_save(void) {
 	if (!cfg->autoSave) return;
+	if (startedOver && file_exists(gp.autoState)) {
+		/* the place from before is kept, with what's beside it: on the Load page */
+		static const char* const with[] = { "", ".png", ".ra" };
+		statepic_finish();
+		for (int i = 0; i < 3; ++i) {
+			char from[1040], to[1040];
+			snprintf(from, sizeof(from), "%s%s", gp.autoState, with[i]);
+			snprintf(to, sizeof(to), "%s%s", gp.before, with[i]);
+			if (rename(from, to) && i) remove(to); /* (not the one before's) */
+		}
+		fprintf(stderr, "the game was started over: the place from before is kept in %s\n", gp.before);
+	}
+	startedOver = false;
 	bool ok = state_save(gp.autoState);
 	if (ok) save_thumb();
+	statepic_finish(); /* (the app may end any moment now) */
 	fprintf(stderr, ok ? "resume point saved: %s\n" : "resume point not saved: %s\n", gp.autoState);
 }
 static void restart_game(void) {
 	fprintf(stderr, "game restarted\n");
+	if (sinceReset > 20 * 60) auto_save(); /* where it was: kept from the next auto save on */
+	startedOver = true;
+	picDue.age = -1;
 	record_jump(REC_RESTARTED);
 	record_last();
 	emu_reset(&emu);
@@ -908,6 +924,7 @@ static void rebuild_textures(void) {
 	free_textures();
 	overlay_forget();
 	logo_load();
+	statepage_forget();
 	ui_textures_reset();
 	if (shown.have) upload();
 }
@@ -1219,7 +1236,6 @@ static bool activate(int item, enum GameExit* exitTo) {
 		return false;
 	}
 	armedItem = -1;
-	char m[100];
 	switch (item) {
 	case M_RESUME:
 		menuOpen = false;
@@ -1234,25 +1250,10 @@ static bool activate(int item, enum GameExit* exitTo) {
 		achPressed = false;
 		break;
 	case M_SAVE:
-		if (state_save(gp.slot[stateSlot])) {
-			snprintf(m, sizeof(m), tr("State saved to slot %d"), stateSlot);
-			ui_osd("%s", m);
-			menuOpen = false;
-		} else {
-			look_message(tr("Save failed"));
-		}
+		statepage_open(SP_SAVE, &gp);
 		break;
 	case M_LOAD:
-		if (!file_exists(gp.slot[stateSlot])) {
-			snprintf(m, sizeof(m), tr("Nothing saved in slot %d yet"), stateSlot);
-			look_message(m);
-		} else if (state_load(gp.slot[stateSlot])) {
-			snprintf(m, sizeof(m), tr("Slot %d loaded"), stateSlot);
-			ui_osd("%s", m);
-			menuOpen = false;
-		} else {
-			look_message(tr(load_failed()));
-		}
+		statepage_open(SP_LOAD, &gp);
 		break;
 	case M_RESTART:
 		restart_game();
@@ -1269,13 +1270,34 @@ static bool activate(int item, enum GameExit* exitTo) {
 	return false;
 }
 
+/* a state chosen on the Save or Load page */
+static void state_chosen(const char* path, const char* label) {
+	if (!path) return;
+	char name[80];
+	snprintf(name, sizeof(name), "%s", label);
+	if (statepage_now() == SP_SAVE) {
+		if (!state_save(path)) {
+			look_message(tr("Save failed"));
+			return;
+		}
+		ui_osd("Saved: %s", name);
+	} else {
+		statepic_finish();
+		if (!state_load(path)) {
+			look_message(tr(load_failed()));
+			return;
+		}
+		ui_osd("Loaded: %s", name);
+	}
+	menuOpen = false;
+}
+
 /* row i chosen (A, a tap) or stepped (dir: left or right) */
 static bool row_press(int i, int dir, enum GameExit* exitTo) {
 	const MenuRow r = rows[i];
 	if (r.item == M_SCOPE) set_scope(!scopeAll);
 	else if (r.item == M_SETTING) row_change(r.key, dir ? dir : 1);
 	else if (!dir) return activate(r.item, exitTo);
-	else if (r.item == M_SAVE || r.item == M_LOAD) slot_step(dir);
 	return false;
 }
 
@@ -1432,7 +1454,6 @@ static void menu_rows(bool fromLibrary) {
 	}
 	scopeAll = false;
 	set_tab(TB_GAME);
-	slot_pick_newest();
 }
 
 /* the quick bar's button bb pressed; true: the app closes */
@@ -1516,6 +1537,11 @@ static bool play_touch(const Pointer* p) {
 /* A touch in the pause menu. true: the session ends (*exitTo set). */
 static bool menu_touch(const Pointer* p, enum GameExit* exitTo) {
 	if (p->screen != ui_touch_screen() || look_bar_touch(p)) return false;
+	if (statepage_now() != SP_CLOSED) {
+		const char *label, *path = statepage_touch(p, &label);
+		state_chosen(path, label);
+		return false;
+	}
 	if (achOpen) {
 		if (p->kind == 1) {
 			achPressed = true;
@@ -1539,7 +1565,7 @@ static bool menu_touch(const Pointer* p, enum GameExit* exitTo) {
 	if (i < 0) return false;
 	/* what a tap changes or writes over is selected first */
 	const enum MenuItem it = rows[i].item;
-	if (!list.onSelected && (it == M_SETTING || it == M_SAVE || it == M_LOAD)) return false;
+	if (!list.onSelected && it == M_SETTING) return false;
 	return row_press(i, side, exitTo);
 }
 
@@ -1547,6 +1573,15 @@ static bool menu_touch(const Pointer* p, enum GameExit* exitTo) {
 static bool menu_buttons(bool justOpened, enum GameExit* exitTo) {
 	static int held[4];
 	int scr = ui_touch_screen();
+	if (statepage_now() != SP_CLOSED) {
+		if (btn_pressed(B_START)) {
+			menuOpen = false;
+			return false;
+		}
+		const char *label, *path = statepage_buttons(&label);
+		state_chosen(path, label);
+		return false;
+	}
 	if (achOpen) {
 		for (int k = 0; k < 2; ++k)
 			if (key_repeat(&held[k], btnNow[k ? B_DOWN : B_UP])) ra_list_scroll(scr, (k ? 1 : -1) * ra_list_step(scr));
@@ -1639,6 +1674,8 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			if (emu_save_differs(&emu)) {
 				fprintf(stderr, "the battery save is newer than the resume point: started from the save\n");
 				emu_save_keep(&emu);
+				sinceReset = 0;
+				picDue.age = -1;
 				screen2_reset(s2);
 				ra_reset();
 				ui_osd("Newer save found: started from it.");
@@ -1649,6 +1686,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	} else {
 		ui_osd("Tap the screen or press HOME for the menu");
 	}
+	startedOver = sinceReset < 1u << 30 && file_exists(gp.autoState);
 	recording_start();
 	if (cfg->barPinned) barOpen = true, barSince = SDL_GetTicks();
 	bool sound = sound_open(cfg->audioLatency);
@@ -1672,6 +1710,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	double ffRate = 1.5, ffAt = 0;
 	int ffRan = 0;
 	Uint32 lastLoop = 0;
+	int loops = 0; /* the first few */
 	fprintf(stderr, "game loaded in %.0f ms\n", (next - t0) * 1000);
 	health_start();
 
@@ -1696,6 +1735,8 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 		if (!ui_events()) break;
 		ui_tick();
 		ui_read_buttons();
+		/* the press that started the game isn't one in it, until it's let go */
+		if (loops < 10 && ++loops) suppress_held();
 		const char* ld = ui_script_load();
 		if (ld && !state_load(ld)) fprintf(stderr, "could not load %s\n", ld);
 
@@ -1800,6 +1841,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 		if (wasMenu && !menuOpen) {
 			menu_cost(-1);
 			close_ach();
+			statepage_close();
 			suppress_held();
 			if (cfg->barPinned) barOpen = true, barSince = SDL_GetTicks();
 			sound_pause(false);
@@ -1915,6 +1957,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 		++frameNo;
 		double emu1 = now_s();
 		take_pictures();
+		pic_due_tick();
 		const double copied = (now_s() - emu1) * 1000;
 		hl.copy += copied, hl.copyMax = SDL_max(hl.copyMax, copied);
 		/* frame buffer: the next frame starts now; this one is drawn from its copy */

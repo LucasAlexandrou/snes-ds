@@ -199,7 +199,7 @@ void look_row(int scr, const LookList* l, int i, const LookRow* row) {
 		ui_fill(scr, (SDL_Rect) { 0, r.y + r.h - h, r.w, h }, i == l->pinned - 1 ? p->header : p->sep);
 	}
 	SDL_Color ink = sel ? p->selText : p->text, soft = sel ? p->selText : p->dim;
-	float left = 28, right = w - (look ? 26 : 24);
+	float left = 28 + row->indent, right = w - (look ? 26 : 24);
 	if (sel) arrowL = arrowR = (SDL_Rect) { 0, 0, 0, 0 };
 	if (sel && row->action) {
 		float aw = SDL_min(look_text_w(scr, TF_SEMI, 24, row->action), 190);

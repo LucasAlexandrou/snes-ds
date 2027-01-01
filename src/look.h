@@ -51,6 +51,7 @@ typedef struct {
 	const char* action;
 	const char* tag;
 	bool arrows, star, raw;
+	float indent; /* the label starts that much further right (a picture is there) */
 } LookRow;
 
 /* A list of rows on the screen, between the header and the button bar. The

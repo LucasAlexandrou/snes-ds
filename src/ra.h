@@ -3,16 +3,16 @@
 /* RetroAchievements, casual (softcore) mode, through rcheevos' rc_client.
  *
  * The account is ROCKNIX's (EmulationStation's RetroAchievements settings,
- * global.retroachievements.* in system.cfg) unless snes-dual.cfg names one; on
+ * global.retroachievements.* in system.cfg) unless snes-ds.cfg names one; on
  * Android, the one signed in in the game list's Settings (ra_sign_in), kept
  * as a token in <state_dir>/ra/login.cfg. Server requests run in a
  * background thread (the system's curl; Android: Java's HttpURLConnection);
  * their results are handed to rc_client on the main thread. Unlocks and the
  * game's progress show as popups on the second screen.
  *
- * Built where SNESDUAL_RA is defined; elsewhere these are no-ops. */
-#if !defined(SNESDUAL_RA_H)
-#define SNESDUAL_RA_H
+ * Built where SNESDS_RA is defined; elsewhere these are no-ops. */
+#if !defined(SNESDS_RA_H)
+#define SNESDS_RA_H
 
 #include "config.h"
 #include "emu.h"
@@ -26,7 +26,7 @@ enum { RA_ACCOUNT_NONE, RA_ACCOUNT_BUSY, RA_ACCOUNT_OK, RA_ACCOUNT_FAILED, RA_AC
 
 /* Whether the pause menu offers Hardcore. RetroAchievements hasn't approved SNES DS for hardcore, so the
  * owner's rule (Nov 22, 2026) is: hidden until and unless they do. Set to 1 when they do (while 0, the item
- * still shows for a player who has ra_hardcore = 1 in snes-dual.cfg, to try it and to switch it off). */
+ * still shows for a player who has ra_hardcore = 1 in snes-ds.cfg, to try it and to switch it off). */
 #define RA_HARDCORE_MENU 0
 static inline bool ra_hardcore_menu(bool pref) { return RA_HARDCORE_MENU || pref; }
 

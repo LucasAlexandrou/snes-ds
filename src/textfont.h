@@ -3,8 +3,8 @@
 /* UI text in Barlow Semi Condensed (TrueType, via stb_truetype): measuring and
  * rasterizing UTF-8 strings, from it and, for what it lacks, fallback faces. ui.c turns
  * the results into textures. */
-#ifndef SNESDUAL_TEXTFONT_H
-#define SNESDUAL_TEXTFONT_H
+#ifndef SNESDS_TEXTFONT_H
+#define SNESDS_TEXTFONT_H
 
 #include <stdbool.h>
 #include <stdint.h>

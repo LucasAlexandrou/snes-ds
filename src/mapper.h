@@ -8,8 +8,8 @@
  * <state_dir>/controllers.txt (with a comment naming the device and the
  * system), and written to the log so it can be built into
  * dist/gamecontrollerdb.txt for everyone with that device. */
-#ifndef SNESDUAL_MAPPER_H
-#define SNESDUAL_MAPPER_H
+#ifndef SNESDS_MAPPER_H
+#define SNESDS_MAPPER_H
 
 #include "config.h"
 

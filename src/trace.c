@@ -79,7 +79,7 @@ void trace_init(void) {
 	ProcStat s;
 	if (read_stat("/proc/self/stat", &s)) procStartMs = (double) s.start * 1000.0 / (double) clkTck;
 	else procStartMs = boot_ms();
-	const char* e = getenv("SNESDUAL_TRACE");
+	const char* e = getenv("SNESDS_TRACE");
 	traceOn = e && atoi(e) != 0;
 }
 
@@ -337,7 +337,7 @@ static int cmp_desc(const void* a, const void* b) {
 
 static void* sampler_main(void* arg) {
 	(void) arg;
-	trace_thread("snesdual-trace");
+	trace_thread("snesds-trace");
 	setpriority(PRIO_PROCESS, (id_t) syscall(SYS_gettid), 10);
 	const int ncpu = online_cpus();
 	CpuTimes prevCpu[CPUS_MAX + 1];

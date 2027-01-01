@@ -182,7 +182,7 @@ static void next_login(void) {
 		loginInteractive = false; /* the Settings screen shows lastError */
 		return;
 	}
-	note("Sign-in failed", raCfg->raUser[0] ? "Check ra_username and ra_password in snes-dual.cfg" : "Check the account in the system's settings");
+	note("Sign-in failed", raCfg->raUser[0] ? "Check ra_username and ra_password in snes-ds.cfg" : "Check the account in the system's settings");
 }
 
 static void start_login(void) {
@@ -398,15 +398,15 @@ static bool client_setup(void) {
 	mkdirs(badges);
 	client = rc_client_create(read_memory, server_call);
 	if (!client) return false;
-	rc_client_enable_logging(client, getenv("SNESDUAL_DEBUG") ? RC_CLIENT_LOG_LEVEL_VERBOSE : RC_CLIENT_LOG_LEVEL_WARN, log_message);
+	rc_client_enable_logging(client, getenv("SNESDS_DEBUG") ? RC_CLIENT_LOG_LEVEL_VERBOSE : RC_CLIENT_LOG_LEVEL_WARN, log_message);
 	rc_client_set_event_handler(client, on_event);
 	rc_client_set_hardcore_enabled(client, 0); /* on from ra_start_mode, before a game starts */
 	apply_host();
 	/* who we are, honestly: our own name and version, then rc_client's clause */
 	char clause[64] = "", ver[32];
 	rc_client_get_user_agent_clause(client, clause, sizeof(clause));
-	numeric_version(SNESDUAL_VERSION, ver, sizeof(ver));
-	snprintf(userAgent, sizeof(userAgent), "SNESDSDual/%s (Linux) %s", ver, clause);
+	numeric_version(SNESDS_VERSION, ver, sizeof(ver));
+	snprintf(userAgent, sizeof(userAgent), "SNESDS/%s (Linux) %s", ver, clause);
 	fprintf(stderr, "ra: user agent %s\n", userAgent);
 	return true;
 }

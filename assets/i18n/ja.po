@@ -15,9 +15,9 @@ msgstr " ms"
 msgid " s"
 msgstr " s"
 
-msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
-msgstr[0] "%d 個のキーを設定しました。SNES DS のステートセーブと同じ場所の keys.txt に保存されています。snes-dual.log にも記録されているので、送ってもらえればこの端末用に SNES DS に組み込めます。"
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-ds.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "%d 個のキーを設定しました。SNES DS のステートセーブと同じ場所の keys.txt に保存されています。snes-ds.log にも記録されているので、送ってもらえればこの端末用に SNES DS に組み込めます。"
 
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr "戻るを押すと、ここまで設定したキーを保存して終了します"
@@ -45,8 +45,8 @@ msgstr[0] "%d 個のゲームを検出"
 msgid "%d of %d"
 msgstr "%d / %d"
 
-msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgstr "%2$d 個中 %1$d 個を %3$s に設定しました。SNES DS のステートの隣にある controllers.txt に保存されています。その行は snes-dual.log にもあります。この端末用に SNES DS へ組み込むため、送ってください。"
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgstr "%2$d 個中 %1$d 個を %3$s に設定しました。SNES DS のステートの隣にある controllers.txt に保存されています。その行は snes-ds.log にもあります。この端末用に SNES DS へ組み込むため、送ってください。"
 
 msgid "%s"
 msgstr "%s"
@@ -186,8 +186,8 @@ msgstr "キャンセル"
 msgid "Centered"
 msgstr "中央"
 
-msgid "Check ra_username and ra_password in snes-dual.cfg"
-msgstr "snes-dual.cfg の ra_username と ra_password を確認してください"
+msgid "Check ra_username and ra_password in snes-ds.cfg"
+msgstr "snes-ds.cfg の ra_username と ra_password を確認してください"
 
 msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
 msgstr "選択したフォルダは SNES DS 自身のフォルダ内にあるため、ファイルは移動していません: %s"
@@ -1230,8 +1230,8 @@ msgstr "作成"
 msgid "Make the report"
 msgstr "レポートを作成"
 
-msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
-msgstr "最近のログ、設定、バージョン、機種の情報を1つのファイルにまとめ、SDカードのsnes-dual/reportsに保存します。何も送信されません。ゲームの画像を加えるには、そのゲームのポーズメニューから作成してください。"
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-ds/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "最近のログ、設定、バージョン、機種の情報を1つのファイルにまとめ、SDカードのsnes-ds/reportsに保存します。何も送信されません。ゲームの画像を加えるには、そのゲームのポーズメニューから作成してください。"
 
 msgid "Never in it: the game itself, or your RetroAchievements name and password."
 msgstr "ゲーム本体と、RetroAchievementsの名前やパスワードは含まれません。"
@@ -1242,8 +1242,8 @@ msgstr "ここにはまだ何も保存されていません。"
 msgid "Nothing saved yet."
 msgstr "まだ何も保存されていません。"
 
-msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
-msgstr "SDカードのsnes-dual/reportsに保存されます。何も送信されません。誰に渡すかはあなたが決めます。"
+msgid "It's kept on the SD card, in snes-ds/reports. Nothing is sent: you decide who gets it."
+msgstr "SDカードのsnes-ds/reportsに保存されます。何も送信されません。誰に渡すかはあなたが決めます。"
 
 msgid "Quick save"
 msgstr "クイックセーブ"
@@ -1286,3 +1286,34 @@ msgstr "そのステートは古いSNES DSのものです。"
 
 msgid "Newer save found: started from it."
 msgstr "新しいセーブデータが見つかったので、そこから始めました。"
+
+msgid "Your files are still in the old folder"
+msgstr "ファイルはまだ古いフォルダーにあります"
+
+msgid "Another program's files"
+msgstr "別のプログラムのファイル"
+
+msgid "SNES DS has a new folder"
+msgstr "SNES DSのフォルダーが新しくなりました"
+
+msgid "Your save states, settings and pictures are now in snes-ds. They were copied and checked."
+msgstr "ステートセーブ、設定、画像はsnes-dsに移りました。コピーして確認済みです。"
+
+msgid "The old folder, snes-dual in roms/ports, isn't used any more. You can delete it, or keep it as a backup."
+msgstr "roms/portsの古いフォルダーsnes-dualはもう使われません。削除しても、バックアップとして残してもかまいません。"
+
+msgid "The folder had files of another program called SNES-DS. They're kept in snes-ds/other-snes-ds."
+msgstr "フォルダーにSNES-DSという別のプログラムのファイルがありました。snes-ds/other-snes-dsに保管しています。"
+
+#, c-format
+msgid "The SD card is too full to copy them. Free %d MB, then start SNES DS again."
+msgstr "SDカードの空きが足りずコピーできません。%d MB空けてから、SNES DSをもう一度起動してください。"
+
+msgid "They couldn't be copied. SNES DS tries again the next time it starts."
+msgstr "コピーできませんでした。次にSNES DSを起動したときにもう一度試します。"
+
+msgid "Nothing is lost: until then SNES DS uses the old folder. Don't delete snes-dual."
+msgstr "何も失われていません。それまでSNES DSは古いフォルダーを使います。snes-dualを削除しないでください。"
+
+msgid "Continue"
+msgstr "続ける"

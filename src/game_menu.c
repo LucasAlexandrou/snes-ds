@@ -235,7 +235,7 @@ void prefs_save(Config* c) {
 		{ "quick_bar_pinned", c->barPinned ? "1" : "0" },
 		{ "shader_last", shaderNames[c->shaderLast > SH_SHARP && c->shaderLast < SH_COUNT ? c->shaderLast : SH_GRID] },
 	};
-	config_kv_update(prefs, "# written by snes-dual's menus; overrides snes-dual.cfg", 2, kv);
+	config_kv_update(prefs, "# written by snes-ds's menus; overrides snes-ds.cfg", 2, kv);
 }
 
 void swap_screens(void) {
@@ -285,7 +285,7 @@ void open_menu(void) {
  * states/<game>.cfg over it for this one. uniCfg holds the settings for all
  * games while the game runs (cfg has this game's put over them). */
 static const char* const gameHeader = "# this game's own settings: they win over the ones for all games";
-static const char* const prefsHeader = "# written by snes-dual's menus; overrides snes-dual.cfg";
+static const char* const prefsHeader = "# written by snes-ds's menus; overrides snes-ds.cfg";
 
 void game_keys_reload(void) {
 	nGameKeys = config_kv_keys(gp.settings, 48, gameKeys);

@@ -22,7 +22,7 @@
 
 #include <stdarg.h>
 
-#define GOV_STATE "/tmp/snes-dual-governors.state"
+#define GOV_STATE "/tmp/snes-ds-governors.state"
 #define GOV_MAX 16
 
 static struct {
@@ -31,9 +31,9 @@ static struct {
 } changed[GOV_MAX];
 static int nChanged;
 
-/* (testing: SNESDUAL_SYSFS, a folder standing in for /sys) */
+/* (testing: SNESDS_SYSFS, a folder standing in for /sys) */
 static const char* sysfs(void) {
-	const char* r = getenv("SNESDUAL_SYSFS");
+	const char* r = getenv("SNESDS_SYSFS");
 	return r && r[0] ? r : "/sys";
 }
 

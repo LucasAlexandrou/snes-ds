@@ -2,8 +2,8 @@
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 /* Diagnostic timeline and system sampler (GammaOS performance).
  *
- * What it gives a log (Android: snes-dual.log and logcat tag GBADS; elsewhere
- * stderr, with SNESDUAL_TRACE=1):
+ * What it gives a log (Android: snes-ds.log and logcat tag GBADS; elsewhere
+ * stderr, with SNESDS_TRACE=1):
  *   - trace(): a line stamped "[+12345.6]", the milliseconds since the
  *     process started (the same clock as the Java side's launch.log
  *     stamps, so the two files line up);
@@ -16,9 +16,9 @@
  *     device lets an app read. What isn't readable is said once, at start.
  *
  * Android: in -dev builds on unless SNES DS/trace-off exists; in releases off
- * unless SNES DS/trace-on exists. Elsewhere: SNESDUAL_TRACE=1. */
-#ifndef SNESDUAL_TRACE_H
-#define SNESDUAL_TRACE_H
+ * unless SNES DS/trace-on exists. Elsewhere: SNESDS_TRACE=1. */
+#ifndef SNESDS_TRACE_H
+#define SNESDS_TRACE_H
 #include <stdbool.h>
 
 #if defined(__linux__)

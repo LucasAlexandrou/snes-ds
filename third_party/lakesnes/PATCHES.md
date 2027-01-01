@@ -17,9 +17,9 @@ aarch64.
 - `skipRender`: lines are not drawn, but sprites are still evaluated, because the game can read the time/range-over
   flags. Used by the hidden map core while the map is opening.
 
-- `ppu.h`, `ppu.c` (snes-dual): `objSplit`, only the first sprites with some attributes go to the split picture, from a
+- `ppu.h`, `ppu.c` (snes-ds): `objSplit`, only the first sprites with some attributes go to the split picture, from a
   line buffer of their own.
-- `ppu.h`, `ppu.c` (snes-dual): `objKeep`, draw only the sprites with some tile numbers or attributes (still evaluated as before).
+- `ppu.h`, `ppu.c` (snes-ds): `objKeep`, draw only the sprites with some tile numbers or attributes (still evaluated as before).
   Used by the hidden core for a map whose marker is a sprite among others. Off for the game.
 
 ## Speed (about 3.7x on the emulation of A Link to the Past, with the render thread)
@@ -80,7 +80,7 @@ Only a cartridge of the new type 4 has one, so for every other game nothing runs
   `STOP` flushes the pixel cache.
 - `src/core.c` (outside the core) reads the title of a type 4 cartridge from the LoROM header.
 
-## Sound ports (snes-dual)
+## Sound ports (snes-ds)
 
 - `apu.c`, `snes.c`: the sound CPU runs whole instructions, so it can be a few cycles ahead when the CPU reads
   `$2140-$2143`; a value it wrote in those cycles is now seen only once the CPU gets there (`apu_portRead`). Before,
@@ -100,7 +100,7 @@ holds must raise `stateVersion`**, so that older states are refused instead of l
 The Super FX's registers, caches and timing are saved after the cartridge's RAM, only in a type 4 cartridge's states:
 there were none of those before, and every other game's states hold the same as before, so `stateVersion` stays 2.
 
-## Fades (snes-dual)
+## Fades (snes-ds)
 
 - `ppu.c`, `ppu.h`: each line's brightness is noted as it's run (`lineLight`), and the split picture can be drawn at full
   brightness while the screen's own is turned down (`splitLit`). Neither changes the game's picture or a save state.

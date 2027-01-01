@@ -164,11 +164,11 @@ bool report_make(const Config* cfg, const char* game, const char* about, const R
 	}
 	platform_device(device, sizeof(device));
 	char text[2400];
-	snprintf(text, sizeof(text), "SNES DS %s\ndevice: %s\nmade: %s\n%s%s%s%s", SNESDUAL_VERSION, device, stamp, game ? "game: " : "", game ? game : "", game ? "\n" : "", about ? about : "");
+	snprintf(text, sizeof(text), "SNES DS %s\ndevice: %s\nmade: %s\n%s%s%s%s", SNESDS_VERSION, device, stamp, game ? "game: " : "", game ? game : "", game ? "\n" : "", about ? about : "");
 	char* clean = report_clean(text, secrets);
 	bool ok = clean && add(z, "about.txt", clean, strlen(clean));
 	free(clean);
-	static const char* const own[][2] = { { "logs/snes-dual.log", "snes-dual.log" }, { "logs/snes-dual.old.log", "snes-dual.old.log" }, { "logs/snes-dual.old2.log", "snes-dual.old2.log" }, { "settings/snes-dual.cfg", "snes-dual.cfg" } };
+	static const char* const own[][2] = { { "logs/snes-ds.log", "snes-ds.log" }, { "logs/snes-ds.old.log", "snes-ds.old.log" }, { "logs/snes-ds.old2.log", "snes-ds.old2.log" }, { "settings/snes-ds.cfg", "snes-ds.cfg" } };
 	for (int i = 0; i < 4 && ok; i++) {
 		char from[1400];
 		snprintf(from, sizeof(from), "%s/%s", cfg->appDir, own[i][1]);

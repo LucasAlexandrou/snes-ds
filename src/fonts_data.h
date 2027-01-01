@@ -1,8 +1,8 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 /* The UI fonts, embedded (tools/embed_fonts.py). */
-#ifndef SNESDUAL_FONTS_DATA_H
-#define SNESDUAL_FONTS_DATA_H
+#ifndef SNESDS_FONTS_DATA_H
+#define SNESDS_FONTS_DATA_H
 
 #include <stddef.h>
 

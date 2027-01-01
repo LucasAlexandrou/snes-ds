@@ -285,7 +285,7 @@ void ppu_runLine(Ppu* ppu, int line) {
   // called for lines 1-224/239
   // evaluate sprites
   memset(ppu->objPixelBuffer, 0, sizeof(ppu->objPixelBuffer));
-  ppu->objSplitHas = false; // snes-dual
+  ppu->objSplitHas = false; // snes-ds
   if(line < 240) ppu->lineLight[line] = ppu->forcedBlank ? 0 : ppu->brightness;
   if(!ppu->forcedBlank) ppu_evaluateSprites(ppu, line - 1);
   // actual line
@@ -367,7 +367,7 @@ static void* ppu_threadMain(void* arg) {
     }
     pthread_mutex_lock(&a->lock);
     atomic_store(&a->sleeping, true);
-    atomic_thread_fence(memory_order_seq_cst); // snes-dual: see ppu_queueLine
+    atomic_thread_fence(memory_order_seq_cst); // snes-ds: see ppu_queueLine
     while(atomic_load(&a->tail) == atomic_load(&a->head) && !atomic_load(&a->quit)) {
       pthread_cond_wait(&a->wake, &a->lock);
     }
@@ -385,7 +385,7 @@ static void ppu_queueLine(Ppu* ppu, int line) {
   memcpy(a->snaps[head % PPU_QUEUE], ppu, PPU_SNAP_SIZE);
   a->lines[head % PPU_QUEUE] = line;
   atomic_store(&a->head, head + 1);
-  // snes-dual: C orders the two already, but qemu's aarch64 doesn't keep it
+  // snes-ds: C orders the two already, but qemu's aarch64 doesn't keep it
   // without a fence, and the wake-up is lost: the game hangs in ppu_sync
   atomic_thread_fence(memory_order_seq_cst);
   if(atomic_load(&a->sleeping)) {
@@ -511,8 +511,8 @@ static void ppu_composeScreen(Ppu* ppu, bool sub, uint8_t hide, uint8_t* lay, ui
   }
 }
 
-// snes-dual: a sprite pixel of the split picture
-// snes-dual: 5-bit colours at full brightness
+// snes-ds: a sprite pixel of the split picture
+// snes-ds: 5-bit colours at full brightness
 #define PPU_FULL4(c) PPU_FULL(c), PPU_FULL((c) + 1), PPU_FULL((c) + 2), PPU_FULL((c) + 3)
 #define PPU_FULL(c) (((c) << 3) | ((c) >> 2))
 static const uint8_t ppu_fullLine[32] = {
@@ -529,7 +529,7 @@ static uint32_t ppu_splitObjColor(Ppu* ppu, int x) {
 // snes-ds: ppu_handlePixel for a whole (non hi-res, not blanked) line
 static void ppu_composeLineFast(Ppu* ppu, int y) {
   uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
-  bool objs = ppu->objSplitCount && (split & 0x10); // snes-dual: some of the sprites only
+  bool objs = ppu->objSplitCount && (split & 0x10); // snes-ds: some of the sprites only
   uint8_t rest = objs ? split & 0x0f : split;
   uint8_t mLay[256], mR[256], mG[256], mB[256];
   uint8_t sLay[256], sR[256], sG[256], sB[256];
@@ -821,7 +821,7 @@ static void ppu_handlePixel(Ppu* ppu, int x, int y) {
   int b = 0, b2 = 0;
   // snes-ds: the split picture first, then the main one without its layers
   uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
-  bool objs = ppu->objSplitCount && (split & 0x10); // snes-dual: some of the sprites only
+  bool objs = ppu->objSplitCount && (split & 0x10); // snes-ds: some of the sprites only
   uint8_t rest = objs ? split & 0x0f : split;
   if(split && y >= 1) {
     uint32_t px = 0;
@@ -1186,10 +1186,10 @@ static void ppu_evaluateSprites(Ppu* ppu, int line) {
       int tile = ppu->oam[index + 1] & 0xff;
       int palette = (ppu->oam[index + 1] & 0xe00) >> 9;
       bool hFlipped = ppu->oam[index + 1] & 0x4000;
-      int tile9 = ppu->oam[index + 1] & 0x1ff; // snes-dual
+      int tile9 = ppu->oam[index + 1] & 0x1ff; // snes-ds
       bool skip = ppu->objKeep && (tile9 < ppu->objKeepLo || tile9 > ppu->objKeepHi);
-      if(((ppu->oam[index + 1] >> 8) & ppu->objKeepMask) != ppu->objKeepAttr) skip = true; // snes-dual
-      // snes-dual: one for the split picture?
+      if(((ppu->oam[index + 1] >> 8) & ppu->objKeepMask) != ppu->objKeepAttr) skip = true; // snes-ds
+      // snes-ds: one for the split picture?
       bool toSplit = ppu->objSplitCount && line + 1 < 240 && (ppu->splitMask[line + 1] & 0x10) && (index >> 1) < ppu->objSplitCount &&
         ((ppu->oam[index + 1] >> 8) & ppu->objSplitMask) == ppu->objSplitAttr;
       if(toSplit && !ppu->objSplitHas) {

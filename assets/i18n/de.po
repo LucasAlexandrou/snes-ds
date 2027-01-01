@@ -14,10 +14,10 @@ msgstr " ms"
 msgid " s"
 msgstr " s"
 
-msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
-msgstr[0] "%d Taste belegt, gespeichert in keys.txt neben den Speicherständen von SNES DS. Sie steht auch in snes-dual.log: Schick sie ein, damit sie für dieses Gerät in SNES DS eingebaut wird."
-msgstr[1] "%d Tasten belegt, gespeichert in keys.txt neben den Speicherständen von SNES DS. Sie stehen auch in snes-dual.log: Schick sie ein, damit sie für dieses Gerät in SNES DS eingebaut werden."
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-ds.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "%d Taste belegt, gespeichert in keys.txt neben den Speicherständen von SNES DS. Sie steht auch in snes-ds.log: Schick sie ein, damit sie für dieses Gerät in SNES DS eingebaut wird."
+msgstr[1] "%d Tasten belegt, gespeichert in keys.txt neben den Speicherständen von SNES DS. Sie stehen auch in snes-ds.log: Schick sie ein, damit sie für dieses Gerät in SNES DS eingebaut werden."
 
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr "Drücke Zurück, um abzuschließen; die bisher belegten Tasten bleiben erhalten"
@@ -47,8 +47,8 @@ msgstr[1] "%d Spiele gefunden"
 msgid "%d of %d"
 msgstr "%d von %d"
 
-msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgstr "%d von %d für %s festgelegt, gespeichert in controllers.txt neben den Spielständen von SNES DS. Die Zeile steht auch in snes-dual.log: Schick sie ein, damit sie für dieses Gerät in SNES DS aufgenommen wird."
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgstr "%d von %d für %s festgelegt, gespeichert in controllers.txt neben den Spielständen von SNES DS. Die Zeile steht auch in snes-ds.log: Schick sie ein, damit sie für dieses Gerät in SNES DS aufgenommen wird."
 
 msgid "%s"
 msgstr "%s"
@@ -188,8 +188,8 @@ msgstr "Abbrechen"
 msgid "Centered"
 msgstr "Zentriert"
 
-msgid "Check ra_username and ra_password in snes-dual.cfg"
-msgstr "Prüfe ra_username und ra_password in snes-dual.cfg"
+msgid "Check ra_username and ra_password in snes-ds.cfg"
+msgstr "Prüfe ra_username und ra_password in snes-ds.cfg"
 
 msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
 msgstr "Der gewählte Ordner liegt im eigenen Ordner von SNES DS, Dateien nicht verschoben: %s"
@@ -1232,8 +1232,8 @@ msgstr "Erstellen"
 msgid "Make the report"
 msgstr "Bericht erstellen"
 
-msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
-msgstr "Erstellt eine Datei mit den letzten Protokollen, den Einstellungen, der Version und dem Gerät, auf der SD-Karte in snes-dual/reports. Nichts wird gesendet. Für Bilder eines Spiels erstelle den Bericht im Pausenmenü des Spiels."
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-ds/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "Erstellt eine Datei mit den letzten Protokollen, den Einstellungen, der Version und dem Gerät, auf der SD-Karte in snes-ds/reports. Nichts wird gesendet. Für Bilder eines Spiels erstelle den Bericht im Pausenmenü des Spiels."
 
 msgid "Never in it: the game itself, or your RetroAchievements name and password."
 msgstr "Nie enthalten: das Spiel selbst und dein RetroAchievements-Name und -Passwort."
@@ -1244,8 +1244,8 @@ msgstr "Hier ist noch nichts gespeichert."
 msgid "Nothing saved yet."
 msgstr "Noch nichts gespeichert."
 
-msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
-msgstr "Er bleibt auf der SD-Karte, in snes-dual/reports. Nichts wird gesendet: Du entscheidest, wer ihn bekommt."
+msgid "It's kept on the SD card, in snes-ds/reports. Nothing is sent: you decide who gets it."
+msgstr "Er bleibt auf der SD-Karte, in snes-ds/reports. Nichts wird gesendet: Du entscheidest, wer ihn bekommt."
 
 msgid "Quick save"
 msgstr "Schnellspeicherung"
@@ -1288,3 +1288,34 @@ msgstr "Dieser Speicherstand ist von einem älteren SNES DS."
 
 msgid "Newer save found: started from it."
 msgstr "Neuerer Spielstand gefunden: von dort gestartet."
+
+msgid "Your files are still in the old folder"
+msgstr "Deine Dateien sind noch im alten Ordner"
+
+msgid "Another program's files"
+msgstr "Dateien eines anderen Programms"
+
+msgid "SNES DS has a new folder"
+msgstr "SNES DS hat einen neuen Ordner"
+
+msgid "Your save states, settings and pictures are now in snes-ds. They were copied and checked."
+msgstr "Deine Speicherstände, Einstellungen und Bilder sind jetzt in snes-ds. Sie wurden kopiert und geprüft."
+
+msgid "The old folder, snes-dual in roms/ports, isn't used any more. You can delete it, or keep it as a backup."
+msgstr "Der alte Ordner, snes-dual in roms/ports, wird nicht mehr benutzt. Du kannst ihn löschen oder als Sicherung behalten."
+
+msgid "The folder had files of another program called SNES-DS. They're kept in snes-ds/other-snes-ds."
+msgstr "Im Ordner waren Dateien eines anderen Programms namens SNES-DS. Sie liegen jetzt in snes-ds/other-snes-ds."
+
+#, c-format
+msgid "The SD card is too full to copy them. Free %d MB, then start SNES DS again."
+msgstr "Die SD-Karte ist zu voll, um sie zu kopieren. Mach %d MB frei und starte SNES DS dann neu."
+
+msgid "They couldn't be copied. SNES DS tries again the next time it starts."
+msgstr "Sie konnten nicht kopiert werden. SNES DS versucht es beim nächsten Start wieder."
+
+msgid "Nothing is lost: until then SNES DS uses the old folder. Don't delete snes-dual."
+msgstr "Nichts ist verloren: Bis dahin benutzt SNES DS den alten Ordner. Lösche snes-dual nicht."
+
+msgid "Continue"
+msgstr "Weiter"

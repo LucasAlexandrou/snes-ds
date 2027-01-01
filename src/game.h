@@ -1,7 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
-#ifndef SNESDUAL_GAME_H
-#define SNESDUAL_GAME_H
+#ifndef SNESDS_GAME_H
+#define SNESDS_GAME_H
 
 #include "config.h"
 

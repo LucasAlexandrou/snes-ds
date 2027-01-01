@@ -1,5 +1,5 @@
 /* BananaOS's SNES list switched on and off, over every kind of systems.conf: off must give back exactly what was there.
- * test_banana ROOT (an empty folder), run with SNESDUAL_BANANA_ROOT=ROOT and SNESDUAL_HOME=/x/it's here */
+ * test_banana ROOT (an empty folder), run with SNESDS_BANANA_ROOT=ROOT and SNESDS_HOME=/x/it's here */
 #include "../src/esinteg.h"
 #include <stdio.h>
 #include <stdlib.h>
@@ -14,6 +14,16 @@ static void put(const char* p, const char* t) {
 	FILE* h = fopen(f, "wb");
 	fputs(t, h);
 	fclose(h);
+}
+/* t as 0.2.0 wrote it: its marks, its folder */
+static char* as_020(const char* t) {
+	char* o = calloc(1, strlen(t) * 2 + 1);
+	while (*t) {
+		if (!strncmp(t, "# snes-ds", 9)) strcat(o, "# snes-dual"), t += 9;
+		else if (!strncmp(t, "it'\\''s here", 12)) strcat(o, "snes-dual"), t += 12;
+		else strncat(o, t++, 1);
+	}
+	return o;
 }
 static char* get(const char* p) {
 	static char b[1 << 16];
@@ -46,12 +56,20 @@ int main(int argc, char** argv) {
 		banana_integration_refresh();
 		bool same = !strcmp(first, get(CARD) ? get(CARD) : "");
 		if (argc > 2) printf("---- system %d, card %d\n%s", s, c, first);
+		/* switched on by 0.2.0, in its folder: taken over as it would be written now; switched off from there too */
+		char* was = as_020(first);
+		put(CARD, was);
+		bool over = banana_integration_on();
+		banana_integration_refresh();
+		over &= strcmp(was, first) && !strcmp(first, get(CARD) ? get(CARD) : "");
+		if (c & 1) put(CARD, was);
+		free(was);
 		bool off = banana_integration_set(false, msg, sizeof(msg)) && !banana_integration_on();
 		char* z = get(CARD);
 		bool back = card[c] ? z && !strncmp(z, card[c], strlen(card[c])) && (!z[strlen(card[c])] || !strcmp(z + strlen(card[c]), "\n")) : !z; /* (a last line's missing end may have come) */
-		if (!on || !same || !off || !back) {
+		if (!on || !same || !over || !off || !back) {
 			++bad;
-			printf("system %d, card %d: on %d, refresh same %d, off %d, given back %d\n--\n%s--\n", s, c, on, same, off, back, z ? z : "(none)\n");
+			printf("system %d, card %d: on %d, refresh same %d, 0.2.0's taken over %d, off %d, given back %d\n--\n%s--\n", s, c, on, same, over, off, back, z ? z : "(none)\n");
 		}
 		free(first);
 	}

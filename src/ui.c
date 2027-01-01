@@ -62,7 +62,7 @@ uint64_t osdUntil;
 static bool create_view(View* v, int display, const char* title, bool fullscreen, int ww, int wh) {
 	Uint32 flags = SDL_WINDOW_RESIZABLE | SDL_WINDOW_ALLOW_HIGHDPI;
 	if (fullscreen) flags |= SDL_WINDOW_FULLSCREEN_DESKTOP;
-	if (getenv("SNESDUAL_WINDOW")) sscanf(getenv("SNESDUAL_WINDOW"), "%dx%d", &ww, &wh);
+	if (getenv("SNESDS_WINDOW")) sscanf(getenv("SNESDS_WINDOW"), "%dx%d", &ww, &wh);
 	v->win = SDL_CreateWindow(title, SDL_WINDOWPOS_CENTERED_DISPLAY(display), SDL_WINDOWPOS_CENTERED_DISPLAY(display),
 	                          ww, wh, flags);
 	if (!v->win) {
@@ -101,7 +101,7 @@ static bool create_view(View* v, int display, const char* title, bool fullscreen
 bool ui_init(Config* c, bool wantDual) {
 	double tUi = trace_ms();
 	uiCfg = c;
-	debug = getenv("SNESDUAL_DEBUG") != NULL;
+	debug = getenv("SNESDS_DEBUG") != NULL;
 	SDL_SetHint(SDL_HINT_APP_NAME, "SNES DS");
 	SDL_SetHint(SDL_HINT_RENDER_SCALE_QUALITY, "nearest");
 	/* SDL drops controller events while the window isn't focused. Under sway
@@ -109,7 +109,7 @@ bool ui_init(Config* c, bool wantDual) {
 	 * never get focus, and a tap doesn't give it any: keep the buttons
 	 * coming regardless. The environment variable still overrides this. */
 	SDL_SetHint(SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS, "1");
-	setenv("SDL_VIDEO_WAYLAND_WMCLASS", "snes-dual", 0);
+	setenv("SDL_VIDEO_WAYLAND_WMCLASS", "snes-ds", 0);
 	/* (the web build's sound too: web/sdl_audio_web.c, pulled by the page) */
 	const Uint32 audioInit = SDL_INIT_AUDIO;
 	if (SDL_Init(SDL_INIT_VIDEO | audioInit | SDL_INIT_GAMECONTROLLER | SDL_INIT_EVENTS) != 0) {
@@ -137,8 +137,8 @@ bool ui_init(Config* c, bool wantDual) {
 	bool dual = !strcmp(uiCfg->layout, "dual") ||
 	            (wantDual && !strcmp(uiCfg->layout, "auto") && displays >= 2 && !underSway);
 	bool fullscreen = strcmp(driver, "offscreen") && strcmp(driver, "dummy") && strcmp(driver, "x11") &&
-	                  strcmp(driver, "windows") && strcmp(driver, "cocoa") && !getenv("SNESDUAL_WINDOWED");
-	const bool two = getenv("SNESDUAL_TWO_WINDOWS") != NULL; /* (tests: a window per screen, as on BananaOS, on one display) */
+	                  strcmp(driver, "windows") && strcmp(driver, "cocoa") && !getenv("SNESDS_WINDOWED");
+	const bool two = getenv("SNESDS_TWO_WINDOWS") != NULL; /* (tests: a window per screen, as on BananaOS, on one display) */
 	if (two) dual = true, displays = 2, fullscreen = false;
 	fprintf(stderr, "video driver %s, %d display(s)%s -> %s\n", driver, displays, underSway ? ", sway" : "",
 	        dual && displays >= 2 ? "two windows" : "one window");
@@ -434,10 +434,10 @@ static void layout_screens(void) {
 	int w, h;
 	SDL_GetRendererOutputSize(views[0].ren, &w, &h);
 	/* tests: two screens of other sizes stacked in the window (the top one
-	 * first), as on devices whose screens differ: SNESDUAL_SCREENS=1920x1080,1240x1080
-	 * (with SNESDUAL_WINDOW the larger width x the heights together) */
+	 * first), as on devices whose screens differ: SNESDS_SCREENS=1920x1080,1240x1080
+	 * (with SNESDS_WINDOW the larger width x the heights together) */
 	int tw0, th0, tw1, th1;
-	if (getenv("SNESDUAL_SCREENS") && sscanf(getenv("SNESDUAL_SCREENS"), "%dx%d,%dx%d", &tw0, &th0, &tw1, &th1) == 4) {
+	if (getenv("SNESDS_SCREENS") && sscanf(getenv("SNESDS_SCREENS"), "%dx%d,%dx%d", &tw0, &th0, &tw1, &th1) == 4) {
 		nScreens = 2;
 		screens[0] = (Screen) { 0, { (w - tw0) / 2, 0, tw0, th0 } };
 		screens[1] = (Screen) { 0, { (w - tw1) / 2, th0, tw1, th1 } };

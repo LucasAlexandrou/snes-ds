@@ -136,13 +136,13 @@ struct Ppu {
   // snes-ds: per-line layers drawn into splitBuffer (ARGB, alpha 0 where
   // none of them has a pixel) instead of the picture
   uint8_t splitMask[240];
-  // snes-dual: only sprites with these tile numbers (0-1FF, objKeepLo-objKeepHi)
+  // snes-ds: only sprites with these tile numbers (0-1FF, objKeepLo-objKeepHi)
   // are drawn, when objKeep is set; not part of save states
   bool objKeep;
   uint16_t objKeepLo, objKeepHi;
   // and only sprites whose attributes (oam's 4th byte) & objKeepMask are objKeepAttr
   uint8_t objKeepMask, objKeepAttr;
-  // snes-dual: on the lines whose splitMask has sprites, only the first
+  // snes-ds: on the lines whose splitMask has sprites, only the first
   // objSplitCount ones (0: all) whose attributes & objSplitMask are
   // objSplitAttr go to splitBuffer, over its other layers; the rest stay in
   // the picture. Those have a line buffer of their own, so nothing behind
@@ -150,7 +150,7 @@ struct Ppu {
   uint8_t objSplitCount, objSplitMask, objSplitAttr;
   bool objSplitHas; // the line has some
   uint8_t objSplitPixel[256];
-  bool splitLit; // snes-dual: splitBuffer is drawn at full brightness, whatever the register says
+  bool splitLit; // snes-ds: splitBuffer is drawn at full brightness, whatever the register says
   // snes-ds: everything above is what drawing a line needs (copied for the
   // render thread); everything below is that drawing's own work
   uint8_t snapEnd;
@@ -165,7 +165,7 @@ struct Ppu {
   bool winLine[6][256];            // ppu_getWindowState(layer, x)
   uint8_t brightLine[32];          // 5-bit colour -> 8-bit at this line's brightness
   struct PpuAsync* async;          // snes-ds: the render thread, when on
-  uint8_t lineLight[240];          // snes-dual: each line's brightness, 0-15 (0 too: the screen off); not part of save states
+  uint8_t lineLight[240];          // snes-ds: each line's brightness, 0-15 (0 too: the screen off); not part of save states
 };
 
 enum { ppu_pixelOutputFormatXBGR = 0, ppu_pixelOutputFormatBGRX = 1 };

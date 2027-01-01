@@ -39,8 +39,8 @@ class Bmp:
 def run(size, *args, r=rom, script=None, n="s", state=None):
     w, h = size
     open(D + "/s.txt", "w").write((script or f"900 SHOT:{D}/{n}.bmp") + "\n920 QUIT\n")
-    env = dict(os.environ, SDL_VIDEODRIVER="offscreen", SDL_AUDIODRIVER="dummy", SNESDUAL_AUDIO_SAMPLES="480", SNESDUAL_WINDOW=f"{w}x{h * 2}", SNESDUAL_LANG_ASK="0", SNESDUAL_NOPACE="1")
-    p = subprocess.run([os.path.abspath("build/linux/snes-dual"), f"--state-dir={D}/st", f"--save-dir={D}/st", f"--screenshot-dir={D}/shots", f"--asset_dir={D}/a", "--rom-dir=" + D,
+    env = dict(os.environ, SDL_VIDEODRIVER="offscreen", SDL_AUDIODRIVER="dummy", SNESDS_AUDIO_SAMPLES="480", SNESDS_WINDOW=f"{w}x{h * 2}", SNESDS_LANG_ASK="0", SNESDS_NOPACE="1")
+    p = subprocess.run([os.path.abspath("build/linux/snes-ds"), f"--state-dir={D}/st", f"--save-dir={D}/st", f"--screenshot-dir={D}/shots", f"--asset_dir={D}/a", "--rom-dir=" + D,
                         "--quick_bar_hint=0", "--auto_load=0", "--save_on_quit=0", f"--input-script={D}/s.txt"] + ([f"--load-state={state}"] if state else []) + list(args) + [r], env=env, capture_output=True, text=True, errors="replace")
     if p.returncode:
         check("ends well " + " ".join(args), False)

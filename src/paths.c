@@ -244,7 +244,7 @@ static bool inside(const char* path, const char* dir) {
 
 static bool can_write(const char* dir) {
 	char test[1100];
-	snprintf(test, sizeof(test), "%s/.snes-dual-write-test", dir);
+	snprintf(test, sizeof(test), "%s/.snes-ds-write-test", dir);
 	FILE* f = fopen(test, "w");
 	if (!f) return false;
 	bool ok = fclose(f) == 0;

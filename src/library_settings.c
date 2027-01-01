@@ -22,7 +22,7 @@ static const struct {
 	{ "@hotkeys", N_("Hotkeys"), N_("Sets the shortcuts: the hotkey button held with another.") },
 	{ "@banana", N_("Start from BananaOS's list"), N_("Games with a second screen start in SNES DS when picked in BananaOS's own Super Nintendo list. "
 	                                                   "All others keep starting in its usual emulator. Restart BananaOS after switching this.") },
-	{ "@report", N_("Bug report"), N_("Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu.") },
+	{ "@report", N_("Bug report"), N_("Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-ds/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu.") },
 	{ "@reset", N_("Reset settings"), N_("Puts every setting back to how it started. The games' own settings, saves and states stay.") },
 	{ "@delete", N_("Delete games' own settings"), N_("What was changed for one game only is forgotten, for every game. Saves and states stay.") },
 	{ "@version", N_("Version"), N_("A SNES emulator for handhelds with two screens. Free software under the GNU GPL, version 3: the source code is free to use, study, share and change.") },
@@ -72,7 +72,7 @@ void page_open(int page) {
 	if (page == SP_SYSTEM) {
 		page_add("language");
 		if (platform_list_present()) page_add("@banana");
-#ifdef SNESDUAL_RECORDER
+#ifdef SNESDS_RECORDER
 		page_add("record_play");
 #endif
 		page_add("@report"), page_add("@reset"), page_add("@delete");
@@ -122,7 +122,7 @@ void draw_settings(const Config* cfg, int scr) {
 			} else if (row_acts(id)) {
 				r.action = !strcmp(id, "@report") ? N_("Make") : N_("Open");
 			} else {
-				r.value = !strcmp(id, "@version") ? SNESDUAL_VERSION : !strcmp(id, "@gbads") ? "GBA DS" : !strcmp(id, "@snesds") ? "SNES-DS" : !strcmp(id, "@core") ? "LakeSnes"
+				r.value = !strcmp(id, "@version") ? SNESDS_VERSION : !strcmp(id, "@gbads") ? "GBA DS" : !strcmp(id, "@snesds") ? "SNES-DS" : !strcmp(id, "@core") ? "LakeSnes"
 				          : !strcmp(id, "@ra") ? "rcheevos" : !strcmp(id, "@shader") ? "Sharp-Shimmerless" : "Barlow";
 			}
 		}
@@ -190,7 +190,7 @@ static void setting_changed(Config* cfg, const Setting* st) {
 	char path[1100];
 	mkdirs(cfg->stateDir);
 	snprintf(path, sizeof(path), "%s/prefs.cfg", cfg->stateDir);
-	config_kv_update(path, "# written by snes-dual's menus; overrides snes-dual.cfg", n, kv);
+	config_kv_update(path, "# written by snes-ds's menus; overrides snes-ds.cfg", n, kv);
 	if (!strcmp(st->key, "performance")) clocks_set(cfg->perfMax);
 	if (!strcmp(st->key, "language")) i18n_set(cfg->language), ui_language_changed();
 	if (!strcmp(st->key, "look")) look_set(cfg->look);

@@ -1,7 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0. After GBA DS 2.0's record.c (github.com/kyannon/gba-ds). */
 #include "record.h"
 
-#ifdef SNESDUAL_RECORDER
+#ifdef SNESDS_RECORDER
 #include <dirent.h>
 #include <errno.h>
 #include <fcntl.h>
@@ -85,14 +85,14 @@ static void fail_as(const char* why) {
 
 static bool room_left(const char* dir) {
 	struct statvfs v;
-	const char* min = getenv("SNESDUAL_RECORD_FREE_MB"); /* (tests) */
+	const char* min = getenv("SNESDS_RECORD_FREE_MB"); /* (tests) */
 	return statvfs(dir, &v) != 0 || (unsigned long long) v.f_bavail * v.f_frsize >= (min ? strtoull(min, NULL, 10) << 20 : FREE_MIN);
 }
 
 /* tests: a card this slow, in KB a second */
 static void slow_card(size_t n) {
 	static int kbs = -1;
-	if (kbs < 0) kbs = getenv("SNESDUAL_RECORD_SLOW") ? atoi(getenv("SNESDUAL_RECORD_SLOW")) : 0;
+	if (kbs < 0) kbs = getenv("SNESDS_RECORD_SLOW") ? atoi(getenv("SNESDS_RECORD_SLOW")) : 0;
 	if (kbs > 0) usleep((useconds_t) (n * 1000 / (size_t) kbs));
 }
 
@@ -296,7 +296,7 @@ void record_cost(double* ms, double* worst) {
 }
 
 static unsigned folder_max_kb(void) {
-	const char* e = getenv("SNESDUAL_RECORD_MAX_KB"); /* (tests) */
+	const char* e = getenv("SNESDS_RECORD_MAX_KB"); /* (tests) */
 	return e ? (unsigned) strtoul(e, NULL, 10) : FOLDER_MAX_KB;
 }
 

@@ -114,7 +114,7 @@ bool platform_joins_panels(void) {
  * its file: never on a command line, never logged, never written anywhere by
  * us. RetroAchievements' own token is kept in memory only. */
 bool platform_account(char* user, size_t userSize, char* pass, size_t passSize) {
-	const char* root = getenv("SNESDUAL_BANANA_ROOT"); /* (tests) */
+	const char* root = getenv("SNESDS_BANANA_ROOT"); /* (tests) */
 	char path[600], line[600];
 	snprintf(path, sizeof(path), "%s/data/banana/accounts.conf", root ? root : "");
 	FILE* f = fopen(path, "r");

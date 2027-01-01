@@ -52,7 +52,7 @@ void reportpage_draw_top(int scr) {
 	if (wants.recording) lines[n++] = N_("The recording: every button you pressed in this session, and the game's memory with your saved game.");
 	if (wants.saves) lines[n++] = N_("Your saved game, and a save state of where you are now.");
 	lines[n++] = N_("Never in it: the game itself, or your RetroAchievements name and password.");
-	lines[n++] = N_("It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it.");
+	lines[n++] = N_("It's kept on the SD card, in snes-ds/reports. Nothing is sent: you decide who gets it.");
 	float y = LOOK_HEAD + 22;
 	for (int i = 0; i < n; ++i) y = look_wrap(scr, TF_BODY, x, y, room, 22, lines[i], p->text, true) + 13;
 }

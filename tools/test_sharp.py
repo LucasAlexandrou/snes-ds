@@ -22,8 +22,8 @@ for size in ("640x960", "1024x1536"):
                 out += [f"{t} SWIPE:0.5,0.99,0.5,0.8", f"{t + 30} -"]
                 t += 40
             open(D + "/s.txt", "w").write("\n".join(out + [f"{t} QUIT"]) + "\n")
-            env = dict(os.environ, SDL_VIDEODRIVER="offscreen", SDL_AUDIODRIVER="dummy", SNESDUAL_AUDIO_SAMPLES="480", SNESDUAL_WINDOW=size, SNESDUAL_LANG_ASK="0")
-            p = subprocess.run([os.path.abspath("build/linux/snes-dual"), f"--state-dir={D}/st", f"--save-dir={D}/st", "--rom-dir=" + os.path.dirname(rom), "--look=" + look,
+            env = dict(os.environ, SDL_VIDEODRIVER="offscreen", SDL_AUDIODRIVER="dummy", SNESDS_AUDIO_SAMPLES="480", SNESDS_WINDOW=size, SNESDS_LANG_ASK="0")
+            p = subprocess.run([os.path.abspath("build/linux/snes-ds"), f"--state-dir={D}/st", f"--save-dir={D}/st", "--rom-dir=" + os.path.dirname(rom), "--look=" + look,
                                 f"--input-script={D}/s.txt"] + args, env=env, capture_output=True, text=True, errors="replace")
             lines = sorted({l for l in p.stderr.splitlines() if l.startswith("stretched")})
             ok = not p.returncode and not lines and "renderer: " in p.stderr

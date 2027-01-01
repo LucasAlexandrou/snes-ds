@@ -88,7 +88,7 @@ bool sound_open(int latencyMs) {
 	want.format = AUDIO_S16SYS;
 	want.channels = 2;
 	/* (tests: a whole number of ms, which SDL's dummy device needs to keep time) */
-	want.samples = getenv("SNESDUAL_AUDIO_SAMPLES") ? (Uint16) atoi(getenv("SNESDUAL_AUDIO_SAMPLES")) : 512;
+	want.samples = getenv("SNESDS_AUDIO_SAMPLES") ? (Uint16) atoi(getenv("SNESDS_AUDIO_SAMPLES")) : 512;
 	want.callback = callback;
 	s.dev = SDL_OpenAudioDevice(NULL, 0, &want, &have, 0);
 	if (!s.dev) {

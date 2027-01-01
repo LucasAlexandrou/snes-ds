@@ -361,12 +361,12 @@ bool config_set(Config* c, const char* key, const char* val) {
 
 void config_usage(const char* argv0) {
 	fprintf(stderr,
-	        "SNES DS " SNESDUAL_VERSION "\n"
+	        "SNES DS " SNESDS_VERSION "\n"
 	        "usage: %s [options] [game.sfc]\n"
 	        "\n"
 	        "Without a game, opens the game library (games found in --rom-dir).\n"
 	        "\n"
-	        "Options (also accepted as key=value lines in snes-dual.cfg):\n"
+	        "Options (also accepted as key=value lines in snes-ds.cfg):\n"
 	        "  --rom-dir=DIR[:DIR]    library folders (/data/roms/snes)\n"
 	        "  --screenshot-dir=DIR   where Take Screenshot saves (/storage/roms/screenshots)\n"
 	        "  --layout=auto|span-h|span-v|dual|single   screen arrangement (auto)\n"
@@ -389,7 +389,7 @@ void config_usage(const char* argv0) {
 	        "  --rewind-button=BUTTON, --fast-forward-button=BUTTON   held to rewind / fast-forward\n"
 	        "                         (l2, r2), on its own or with the hotkey button, or none\n"
 	        "  --menu-combo=select+start|none   buttons that open the menu together (none)\n"
-	        "  --home-button=N        raw joystick button that acts as HOME (see SNESDUAL_DEBUG=1 log)\n"
+	        "  --home-button=N        raw joystick button that acts as HOME (see SNESDS_DEBUG=1 log)\n"
 	        "  --no-auto-resume       don't save on exit / resume on launch\n"
 	        "  --no-save-on-quit      don't save a resume point on quitting (--no-auto-load: don't load it)\n"
 	        "  --show-fps\n"
@@ -508,7 +508,7 @@ static const Setting settingsTable[] = {
 	{ "map", "Second screen", SF_BOOL, OFFB(map), ARR(chOnOff), 0, 0, 0, NULL, "Off: every game plays like an ordinary SNES game." },
 	{ "backdrop", "Stage behind the HUD", SF_BOOL, OFFB(backdrop), ARR(chOnOff), 0, 0, 0, NULL, "A darkened picture of the stage, in games that only show a HUD." },
 	{ "logo_background", "Empty screen", SF_BOOL, OFFB(logoBlack), ARR(chLogoBg), 0, 0, 0, NULL, "Behind the game's logo when the second screen has nothing to show." },
-#ifdef SNESDUAL_RECORDER
+#ifdef SNESDS_RECORDER
 	{ "record_play", RECORD_LABEL, SF_BOOL, OFFB(recordPlay), ARR(chOnOff), 0, 0, 0, NULL, RECORD_NOTE },
 #endif
 	{ "map_interval", "Map refresh", SF_INT, OFFB(mapInterval), ARR(chInterval), 0, 0, 0, NULL, "Shorter can make the sound crackle on a slow device." },
@@ -624,7 +624,7 @@ bool config_setting_step(Config* c, const Setting* s, int dir) {
 	}
 	int i = config_setting_index(c, s), to;
 	if (i < 0 && s->field == SF_INT) {
-		/* a number snes-dual.cfg gave that isn't on the list: the next one up or down */
+		/* a number snes-ds.cfg gave that isn't on the list: the next one up or down */
 		int v = *(const int*) ((const char*) c + s->off);
 		to = dir > 0 ? 0 : s->nChoices - 1;
 		for (int k = 0; k < s->nChoices; ++k) {

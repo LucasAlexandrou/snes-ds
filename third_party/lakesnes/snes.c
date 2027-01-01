@@ -305,7 +305,7 @@ uint8_t snes_readBBus(Snes* snes, uint8_t adr) {
   }
   if(adr < 0x80) {
     snes_catchupApu(snes); // catch up the apu before reading
-    return apu_portRead(snes->apu, adr & 0x3, -snes->apuCatchupCycles); // snes-dual
+    return apu_portRead(snes->apu, adr & 0x3, -snes->apuCatchupCycles); // snes-ds
   }
   if(adr == 0x80) {
     uint8_t ret = snes->ram[snes->ramAdr++];

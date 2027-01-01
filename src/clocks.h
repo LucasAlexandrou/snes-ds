@@ -2,8 +2,8 @@
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 /* The Performance setting (Linux): the CPU, memory and GPU clock governors
  * held at "performance" while SNES DS runs, or left to the system. */
-#ifndef SNESDUAL_CLOCKS_H
-#define SNESDUAL_CLOCKS_H
+#ifndef SNESDS_CLOCKS_H
+#define SNESDS_CLOCKS_H
 #include <stdbool.h>
 
 #if defined(__linux__)

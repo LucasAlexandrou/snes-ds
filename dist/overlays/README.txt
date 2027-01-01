@@ -18,5 +18,5 @@ For several overlays, make a folder here for each and put its pictures inside:
 pictures in this folder are "My own" there.
 
 A screen without a picture of its own gets the SNES DS one. A picture that
-can't be read is named in snes-dual.log. This folder is yours: an update only
+can't be read is named in snes-ds.log. This folder is yours: an update only
 replaces this README and the templates.

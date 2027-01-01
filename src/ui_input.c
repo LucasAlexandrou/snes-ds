@@ -72,7 +72,7 @@ void ui_load_script(const char* path) {
 	script_virtual_pad();
 }
 
-/* SNESDUAL_DRAW_SHOTS_ONLY (tools/regress.py): nothing needs drawing this
+/* SNESDS_DRAW_SHOTS_ONLY (tools/regress.py): nothing needs drawing this
  * frame, as an input script runs with no screenshot due and no touch,
  * swipe, load or joystick line within 30 ticks (the quick bar's layout and
  * hit areas are worked out as it's drawn). The game, map and HUD
@@ -82,7 +82,7 @@ bool ui_scripted(void) { return scriptLen > 0; }
 
 bool ui_script_quiet(void) {
 	static int on = -1;
-	if (on < 0) on = getenv("SNESDUAL_DRAW_SHOTS_ONLY") != NULL;
+	if (on < 0) on = getenv("SNESDS_DRAW_SHOTS_ONLY") != NULL;
 	if (!on || !scriptLen || pendingShot[0] || swipeStep >= 0 || scriptTapUp >= 0) return false;
 	for (int i = 0; i < scriptLen; ++i) {
 		if (!script[i].action[0] || !strncmp(script[i].action, "SHOT:", 5) || !strcmp(script[i].action, "QUIT")) continue;
@@ -269,7 +269,7 @@ static void key_bind(const char* name, int sc) {
 
 /* Devices whose keypad has keys built in, used while there's no keys.txt
  * (Map Buttons writes one, which then wins): by Android's ro.product.model
- * (SNESDUAL_KEYS_MODEL stands in for it in tests). The D-pad's arrows are the
+ * (SNESDS_KEYS_MODEL stands in for it in tests). The D-pad's arrows are the
  * built-in keys already. */
 static const struct {
 	const char* model;
@@ -282,7 +282,7 @@ static const struct {
 
 static void device_keys(void) {
 	char model[96] = "";
-	if (getenv("SNESDUAL_KEYS_MODEL")) snprintf(model, sizeof(model), "%s", getenv("SNESDUAL_KEYS_MODEL"));
+	if (getenv("SNESDS_KEYS_MODEL")) snprintf(model, sizeof(model), "%s", getenv("SNESDS_KEYS_MODEL"));
 	for (size_t d = 0; model[0] && d < SDL_arraysize(deviceKeys); ++d) {
 		if (SDL_strcasecmp(model, deviceKeys[d].model)) continue;
 		const char* p = deviceKeys[d].keys;
@@ -370,7 +370,7 @@ static void script_joy(const char* a) {
 
 /* A controller that folds over the bottom of a phone held upright (8BitDo's
  * FlipPad): with pad_cover = auto, the screens are kept above it
- * while one is plugged in. Known by its name; SNESDUAL_TEST_PAD names a pretend
+ * while one is plugged in. Known by its name; SNESDS_TEST_PAD names a pretend
  * one (tests). */
 bool flipPadIn;
 
@@ -384,7 +384,7 @@ static bool flip_pad_name(const char* name) {
 }
 
 static void check_flip_pad(void) {
-	bool in = flip_pad_name(getenv("SNESDUAL_TEST_PAD"));
+	bool in = flip_pad_name(getenv("SNESDS_TEST_PAD"));
 	for (int i = 0; i < SDL_NumJoysticks() && !in; ++i) in = flip_pad_name(SDL_JoystickNameForIndex(i));
 	if (in == flipPadIn) return;
 	flipPadIn = in;
@@ -567,14 +567,14 @@ static void evdev_touch_poll(void) {
 }
 
 /* SNES DS's own volume, where the system leaves the volume keys to the
- * program running (launch.sh sets SNESDUAL_VOLUME to the file that keeps it:
+ * program running (launch.sh sets SNESDS_VOLUME to the file that keeps it:
  * the RG DS Plus's Stock Linux OS, whose ports play straight to the sound card).
  * The keys come as key events, from their input device, or as raw joystick
- * buttons (SNESDUAL_VOLUME_BUTTONS=up,down). */
+ * buttons (SNESDS_VOLUME_BUTTONS=up,down). */
 static int softVolume = -1; /* 0-100; -1: not read yet */
 
 static const char* volume_file(void) {
-	return getenv("SNESDUAL_VOLUME");
+	return getenv("SNESDS_VOLUME");
 }
 
 int ui_volume(void) {
@@ -607,7 +607,7 @@ static void volume_button(int button) {
 	static int vb[2] = { -2, -2 };
 	if (vb[0] == -2) {
 		vb[0] = vb[1] = -1;
-		const char* e = getenv("SNESDUAL_VOLUME_BUTTONS");
+		const char* e = getenv("SNESDS_VOLUME_BUTTONS");
 		if (e) sscanf(e, "%d,%d", &vb[0], &vb[1]);
 	}
 	if (button >= 0 && button == vb[0]) volume_key(true);

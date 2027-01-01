@@ -15,7 +15,7 @@ extern const char* const shaderNames[SH_COUNT]; /* the config file's names: shar
 #define FF_SPEED_MIN 2
 #define FF_SPEED_MAX 5
 /* Hotkeys: the hotkey button held with an action's button does the action
- * (game.c). snes-dual.cfg: hotkey_<name> = a button (a, b, x, y, l, r, l2, r2,
+ * (game.c). snes-ds.cfg: hotkey_<name> = a button (a, b, x, y, l, r, l2, r2,
  * select, start, l3, up, down, left, right) or none. HK_REWIND_TOGGLE and
  * HK_FF_TOGGLE turn rewinding / fast-forwarding on until pressed again
  * (no button at first). */
@@ -29,7 +29,7 @@ extern const char* const holdNames[HOLD_COUNT]; /* rewind_button, fast_forward_b
 
 typedef struct Config {
 	char layout[16];   /* auto | span-h | span-v | dual | single */
-	bool oneScreen;    /* Settings > Screens > Layout: One screen: layout single from the next start, whatever the command line or snes-dual.cfg say (main.c) */
+	bool oneScreen;    /* Settings > Screens > Layout: One screen: layout single from the next start, whatever the command line or snes-ds.cfg say (main.c) */
 	bool swap;         /* map on the first (left/top) screen instead of the second */
 	char scale[16];    /* game: fill (4:3) | square (8:7) | integer | stretch */
 	char mapScale[16]; /* second screen: the same */
@@ -68,7 +68,7 @@ typedef struct Config {
 	char saveDir[512]; /* battery saves; default: next to the ROM */
 	char saveExt[8];   /* their extension: sav, or srm (RetroArch's: BananaOS's GBA saves, shared) */
 	char saveFrom[512]; /* where SNES DS kept them before (<game>.sav), carried over: BananaOS */
-	char appDir[1024]; /* the program's folder: its log and snes-dual.cfg (not a setting) */
+	char appDir[1024]; /* the program's folder: its log and snes-ds.cfg (not a setting) */
 	char stateDir[512]; /* save states, thumbnails, prefs; default: <app>/states */
 	char romDir[1024]; /* library folders, ':'-separated */
 	char screenshotDir[512]; /* "Take Screenshot" saves here */
@@ -130,12 +130,12 @@ void config_defaults(Config* c);
 /* ---- the settings the menus offer: the game list's Settings
  * (for all games) and, later, the pause menu (this game or all) show the same
  * rows, from this table. A setting is a bool, an int or a string in Config
- * with a list of choices (each with the text snes-dual.cfg uses), or a number
+ * with a list of choices (each with the text snes-ds.cfg uses), or a number
  * in a range; fast forward is two keys in one row. */
 enum { SF_BOOL, SF_INT, SF_STR, SF_FF, SF_OVERLAY };
 #define SETTING_TEXT 80 /* a setting's value as the files have it, at most */
 typedef struct {
-	const char* value; /* as snes-dual.cfg writes it */
+	const char* value; /* as snes-ds.cfg writes it */
 	const char* label; /* as the menu says it */
 	int ival;          /* SF_BOOL / SF_INT: the field's value for it */
 } SettingChoice;
@@ -163,7 +163,7 @@ int config_setting_index(const Config* c, const Setting* s);
 void config_setting_text(const Config* c, const Setting* s, char* out, size_t n);
 /* step by dir (+1 / -1), round at the ends; false if nothing changed */
 bool config_setting_step(Config* c, const Setting* s, int dir);
-/* the lines snes-dual.cfg would hold for the setting's value: [n][2] key, value; returns n */
+/* the lines snes-ds.cfg would hold for the setting's value: [n][2] key, value; returns n */
 /* Display > Overlay's choices: SNES DS's four, then the player's, as found (overlay.c): loose files
  * in overlays/ and the folders there */
 void config_overlay_list(bool loose, int n, const char folders[][64]);
@@ -185,7 +185,7 @@ int config_load_game_file(Config* c, const char* path);
 bool config_key_per_game(const char* key);
 /* Parses --key=value / --flag arguments and an optional ROM path. Returns false on error. */
 bool config_parse_args(Config* c, int argc, char** argv);
-/* One snes-dual.cfg option by its name (the bench's per-job options); false if there's no such option. */
+/* One snes-ds.cfg option by its name (the bench's per-job options); false if there's no such option. */
 bool config_set(Config* c, const char* key, const char* val);
 void config_usage(const char* argv0);
 

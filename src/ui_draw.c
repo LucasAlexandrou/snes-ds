@@ -71,7 +71,7 @@ void ui_sync_view(int view) {
 double ui_display_hz(int view) {
 	static double cached = -1;
 	if (view < 0 || view >= nViews || !views[view].win) return 0;
-	if (getenv("SNESDUAL_DISPLAY_HZ")) return atof(getenv("SNESDUAL_DISPLAY_HZ")); /* testing */
+	if (getenv("SNESDS_DISPLAY_HZ")) return atof(getenv("SNESDS_DISPLAY_HZ")); /* testing */
 	double hz = 0;
 	if (cached >= 0) return cached;
 	if (getenv("SWAYSOCK")) {
@@ -112,18 +112,18 @@ void ui_brightness(int top, int bottom) {
 	brightPct[1] = SDL_clamp(bottom, 20, 100);
 }
 
-/* tests: told each scripted screenshot's name as it's taken (SNESDUAL_MODULE_TRACE) */
+/* tests: told each scripted screenshot's name as it's taken (SNESDS_MODULE_TRACE) */
 static void (*shotHook)(const char* name);
 
 void ui_on_shot(void (*fn)(const char* name)) { shotHook = fn; }
 
 void ui_present(void) {
 	{
-		/* testing: SNESDUAL_TEST_PRESENT_STALL=MS,EVERY holds every
+		/* testing: SNESDS_TEST_PRESENT_STALL=MS,EVERY holds every
 		 * EVERY-th present up for MS ms, as one player's system did */
 		static int stallMs = -1, stallEvery, presents;
 		if (stallMs < 0) {
-			const char* e = getenv("SNESDUAL_TEST_PRESENT_STALL");
+			const char* e = getenv("SNESDS_TEST_PRESENT_STALL");
 			stallMs = 0;
 			if (e && sscanf(e, "%d,%d", &stallMs, &stallEvery) != 2) stallMs = 0;
 		}
@@ -505,9 +505,9 @@ SDL_Surface* ui_resample(const SDL_Surface* s, int w, int h) {
 }
 
 /* A screen of two lines on every screen (a start-up that would otherwise look
- * like a hang); not in the regression tests (SNESDUAL_SYNC). */
+ * like a hang); not in the regression tests (SNESDS_SYNC). */
 void ui_notice(const char* title, const char* line) {
-	if (getenv("SNESDUAL_SYNC") && atoi(getenv("SNESDUAL_SYNC"))) return;
+	if (getenv("SNESDS_SYNC") && atoi(getenv("SNESDS_SYNC"))) return;
 	ui_events(); /* (keeps the system from thinking the app has hung) */
 	ui_clear();
 	for (int scr = 0; scr < nScreens; ++scr) {

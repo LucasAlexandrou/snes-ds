@@ -1,6 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 #include "library_int.h"
+#include "oldfolder.h"
 
 /* -------------------------------------------------------------- the top screen */
 
@@ -373,9 +374,9 @@ static void draw_list(Config* cfg, int scr) {
  * The top screen says "Language" in every language; the touch screen lists
  * Automatic (with the system's language), English and every catalogue by its
  * own name. language_asked = 1 in prefs.cfg once one is chosen.
- * SNESDUAL_LANG_ASK=0 / 1 in the environment decides it for a test. */
+ * SNESDS_LANG_ASK=0 / 1 in the environment decides it for a test. */
 bool library_language_ask_built(void) {
-	const char* env = getenv("SNESDUAL_LANG_ASK");
+	const char* env = getenv("SNESDS_LANG_ASK");
 	return !(env && env[0] == '0');
 }
 
@@ -507,9 +508,65 @@ void library_language_ask(Config* cfg) {
 	mkdirs(cfg->stateDir);
 	snprintf(path, sizeof(path), "%s/prefs.cfg", cfg->stateDir);
 	const char* kv[2][2] = { { "language", cfg->language }, { "language_asked", "1" } };
-	config_kv_update(path, "# written by snes-dual's menus; overrides snes-dual.cfg", 2, kv);
+	config_kv_update(path, "# written by snes-ds's menus; overrides snes-ds.cfg", 2, kv);
 	fprintf(stderr, "language: kept %s (%s)\n", cfg->language, i18n_code());
 	/* the press that kept it shouldn't do anything after */
+	ui_read_buttons();
+	ui_read_buttons();
+}
+
+/* Once, after an update from the folder snes-dual; at every start while its files can't be brought over (oldfolder.h). */
+static void moved_draw(int scr, int news, int mb) {
+	const LookPal* p = look_pal();
+	const float w = look_w(scr) - 52;
+	const bool bad = news == OLD_TELL_NO_ROOM || news == OLD_TELL_FAILED;
+	char room[300];
+	look_body(scr);
+	look_header(scr, bad ? N_("Your files are still in the old folder") : news == OLD_TELL_OTHER ? N_("Another program's files") : N_("SNES DS has a new folder"), NULL);
+	float y = LOOK_HEAD + 26;
+	if (news == OLD_TELL_MOVED || news == OLD_TELL_BOTH) {
+		y = look_wrap(scr, TF_BODY, 26, y, w, 24, N_("Your save states, settings and pictures are now in snes-ds. They were copied and checked."), p->text, true) + 14;
+		y = look_wrap(scr, TF_BODY, 26, y, w, 24, N_("The old folder, snes-dual in roms/ports, isn't used any more. You can delete it, or keep it as a backup."), p->text, true) + 14;
+	}
+	if (news == OLD_TELL_OTHER || news == OLD_TELL_BOTH)
+		y = look_wrap(scr, TF_BODY, 26, y, w, 24, N_("The folder had files of another program called SNES-DS. They're kept in snes-ds/other-snes-ds."), p->text, true) + 14;
+	if (bad) {
+		if (news == OLD_TELL_NO_ROOM) snprintf(room, sizeof(room), tr("The SD card is too full to copy them. Free %d MB, then start SNES DS again."), mb);
+		else snprintf(room, sizeof(room), "%s", tr("They couldn't be copied. SNES DS tries again the next time it starts."));
+		y = look_wrap(scr, TF_BODY, 26, y, w, 24, room, p->text, true) + 14;
+		look_wrap(scr, TF_BODY, 26, y, w, 24, N_("Nothing is lost: until then SNES DS uses the old folder. Don't delete snes-dual."), p->text, true);
+	}
+	static const LookHint h[] = { { LG_A, N_("Continue") } };
+	look_bar(scr, h, 1, NULL);
+}
+static void moved_page(Config* cfg) {
+	static bool shown;
+	int mb, news = shown ? OLD_TELL_NOTHING : old_folder_news(cfg->appDir, &mb);
+	shown = true;
+	if (news == OLD_TELL_NOTHING) return;
+	enum UiFace faceWas = ui_face_now();
+	ui_face(UI_FACE_MENU);
+	bool on = true, released = false;
+	while (on) {
+		if (!ui_events()) break;
+		ui_tick();
+		ui_read_buttons();
+		const int scr = ui_touch_screen();
+		Pointer pt;
+		while (ui_next_pointer(&pt))
+			if (pt.screen == scr && pt.kind == 1 && released) on = false;
+		bool any = false;
+		for (int b = 0; b < B_COUNT; ++b) any |= btnNow[b];
+		if (released && (btn_pressed(B_A) || btn_pressed(B_START))) on = false;
+		released |= !any;
+		ui_clear();
+		if (ui_other_screen() != scr) look_body(ui_other_screen()), look_header(ui_other_screen(), "SNES DS", NULL);
+		moved_draw(scr, news, mb);
+		ui_present();
+		SDL_Delay(15);
+	}
+	ui_face(faceWas);
+	if (!on) old_folder_told(cfg->appDir);
 	ui_read_buttons();
 	ui_read_buttons();
 }
@@ -528,6 +585,7 @@ bool library_run(Config* cfg, char* outPath, size_t outSize) {
 	double tLib = trace_ms();
 	trace("library: opening the game list");
 	if (!cfg->languageAsked) library_language_ask(cfg); /* (a first install) */
+	moved_page(cfg);
 	storage_check(cfg);
 	sortMode = !strcmp(cfg->librarySort, "recent") ? 1 : 0;
 

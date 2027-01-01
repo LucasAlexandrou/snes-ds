@@ -159,7 +159,7 @@ static CodeCache* code_cache_find(const char* path) {
 	return NULL;
 }
 
-#define CACHE_HEAD "# snes-dual " SNESDUAL_VERSION "\n"
+#define CACHE_HEAD "# snes-ds " SNESDS_VERSION "\n"
 
 static bool code_cache_read(const char* path) {
 	FILE* f = fopen(path, "r");
@@ -401,7 +401,7 @@ static void scan_dir(Config* cfg, const char* d, int depth) {
 }
 
 static void scan_progress(void) {
-	if (getenv("SNESDUAL_SYNC") && atoi(getenv("SNESDUAL_SYNC"))) return; /* (tests: exact frames) */
+	if (getenv("SNESDS_SYNC") && atoi(getenv("SNESDS_SYNC"))) return; /* (tests: exact frames) */
 	Uint32 now = SDL_GetTicks();
 	if (now - scanStart < 300 || now - scanDrawn < 100) return;
 	scanDrawn = now;

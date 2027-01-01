@@ -37,8 +37,8 @@ msgstr[1] ""
 
 #: src/mapper.c:394
 #, c-format
-msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-ds.log too: send them in to have them built into SNES DS for this device."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -49,7 +49,7 @@ msgstr ""
 
 #: src/mapper.c:436
 #, c-format
-msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."
 msgstr ""
 
 #: src/game.c:206
@@ -214,7 +214,7 @@ msgstr ""
 msgid "A SNES emulator for handhelds with two screens. Free software under the GNU GPL, version 3: the source code is free to use, study, share and change."
 msgstr ""
 
-#: src/library.c:336
+#: src/library.c:337
 msgid "A to Z"
 msgstr ""
 
@@ -226,7 +226,7 @@ msgstr ""
 msgid "ACHIEVEMENT UNLOCKED"
 msgstr ""
 
-#: src/game_menu.c:201 src/game_menu.c:117 src/library.c:144 src/library_settings.c:32
+#: src/game_menu.c:201 src/game_menu.c:117 src/library.c:145 src/library_settings.c:32
 msgid "Achievements"
 msgstr ""
 
@@ -249,6 +249,10 @@ msgstr ""
 
 #: src/statepage.c:45
 msgid "AM"
+msgstr ""
+
+#: src/library.c:525
+msgid "Another program's files"
 msgstr ""
 
 #: src/game_menu.c:103
@@ -279,7 +283,7 @@ msgstr ""
 msgid "Auto-load"
 msgstr ""
 
-#: src/config.c:428 src/config.c:432 src/config.c:449 src/library.c:436
+#: src/config.c:428 src/config.c:432 src/config.c:449 src/library.c:437
 msgid "Automatic"
 msgstr ""
 
@@ -312,7 +316,7 @@ msgstr ""
 msgid "Back to game"
 msgstr ""
 
-#: src/esinteg.c:202
+#: src/esinteg.c:225
 msgid "BananaOS's list of systems couldn't be read."
 msgstr ""
 
@@ -369,7 +373,7 @@ msgstr ""
 msgid "Can't rewind further"
 msgstr ""
 
-#: src/library.c:301
+#: src/library.c:302
 msgid "Can't save files here: no states or screenshots"
 msgstr ""
 
@@ -399,18 +403,18 @@ msgid "Changes are saved for all games, this one too. Other games keep the value
 msgstr ""
 
 #: src/ra.c:185
-msgid "Check ra_username and ra_password in snes-dual.cfg"
+msgid "Check ra_username and ra_password in snes-ds.cfg"
 msgstr ""
 
 #: src/ra.c:185
 msgid "Check the account in the system's settings"
 msgstr ""
 
-#: src/game_menu.c:213 src/library.c:436 src/library.c:445 src/library_settings.c:136 ...
+#: src/game_menu.c:213 src/library.c:437 src/library.c:446 src/library_settings.c:136 ...
 msgid "Choose"
 msgstr ""
 
-#: src/library.c:426
+#: src/library.c:427
 msgid "Choose the language for SNES DS's menus."
 msgstr ""
 
@@ -452,7 +456,11 @@ msgstr ""
 msgid "Closing a game saves where you are."
 msgstr ""
 
-#: src/library.c:109
+#: src/library.c:539
+msgid "Continue"
+msgstr ""
+
+#: src/library.c:110
 msgid "Continues your game"
 msgstr ""
 
@@ -464,7 +472,7 @@ msgstr ""
 msgid "Controls"
 msgstr ""
 
-#: src/esinteg.c:287
+#: src/esinteg.c:310
 #, c-format
 msgid "Couldn't change %s."
 msgstr ""
@@ -490,7 +498,7 @@ msgstr ""
 msgid "Couldn't save"
 msgstr ""
 
-#: src/esinteg.c:253
+#: src/esinteg.c:276
 #, c-format
 msgid "Couldn't write %s."
 msgstr ""
@@ -568,7 +576,7 @@ msgstr ""
 msgid "Empty screen"
 msgstr ""
 
-#: src/config.c:449 src/library.c:436
+#: src/config.c:449 src/library.c:437
 msgid "English"
 msgstr ""
 
@@ -596,7 +604,7 @@ msgstr ""
 msgid "Every second"
 msgstr ""
 
-#: src/library.c:346 src/library.c:354 src/library.c:363
+#: src/library.c:347 src/library.c:355 src/library.c:364
 msgid "Exit"
 msgstr ""
 
@@ -628,7 +636,7 @@ msgstr ""
 msgid "Fast, 20 a second"
 msgstr ""
 
-#: src/library.c:354 src/library.c:363
+#: src/library.c:355 src/library.c:364
 msgid "Favorite"
 msgstr ""
 
@@ -777,7 +785,7 @@ msgid "In a game, hold the hotkey button and press another"
 msgstr ""
 
 #: src/reportpage.c:55
-msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgid "It's kept on the SD card, in snes-ds/reports. Nothing is sent: you decide who gets it."
 msgstr ""
 
 #: src/statepage.c:43
@@ -809,7 +817,7 @@ msgstr ""
 msgid "L button"
 msgstr ""
 
-#: src/config.c:457 src/library.c:406 src/library.c:432
+#: src/config.c:457 src/library.c:407 src/library.c:433
 msgid "Language"
 msgstr ""
 
@@ -915,7 +923,7 @@ msgid "Make the report"
 msgstr ""
 
 #: src/library_settings.c:25
-msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-ds/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
 msgstr ""
 
 #: games/metal_warriors/profile.c
@@ -978,7 +986,7 @@ msgstr ""
 msgid "Menu opens with"
 msgstr ""
 
-#: src/game_menu.c:213 src/hotkeys.c:148 src/library.c:445 src/library_settings.c:96 ...
+#: src/game_menu.c:213 src/hotkeys.c:148 src/library.c:446 src/library_settings.c:96 ...
 msgid "Move"
 msgstr ""
 
@@ -1027,20 +1035,24 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: src/library.c:109
+#: src/library.c:110
 msgid "None yet"
 msgstr ""
 
-#: src/library.c:101
+#: src/library.c:102
 msgid "Not for this game"
 msgstr ""
 
-#: src/library.c:177
+#: src/library.c:178
 msgid "Not played yet: its picture comes here after the first time."
 msgstr ""
 
 #: src/config.c:441
 msgid "Nothing"
+msgstr ""
+
+#: src/library.c:537
+msgid "Nothing is lost: until then SNES DS uses the old folder. Don't delete snes-dual."
 msgstr ""
 
 #: src/statepage.c:155
@@ -1063,7 +1075,7 @@ msgstr ""
 msgid "Oct"
 msgstr ""
 
-#: src/config.c:418 src/config.c:432 src/config.c:444 src/library.c:144 ...
+#: src/config.c:418 src/config.c:432 src/config.c:444 src/library.c:145 ...
 msgid "Off"
 msgstr ""
 
@@ -1075,7 +1087,7 @@ msgstr ""
 msgid "Off while a patch is on"
 msgstr ""
 
-#: src/esinteg.c:286
+#: src/esinteg.c:309
 msgid "Off. Restart BananaOS (Settings > System) for its menu to use it."
 msgstr ""
 
@@ -1091,11 +1103,11 @@ msgstr ""
 msgid "Offline"
 msgstr ""
 
-#: src/config.c:418 src/config.c:432 src/library.c:144 src/library_settings.c:118 ...
+#: src/config.c:418 src/config.c:432 src/library.c:145 src/library_settings.c:118 ...
 msgid "On"
 msgstr ""
 
-#: src/esinteg.c:252
+#: src/esinteg.c:275
 msgid "On. Restart BananaOS (Settings > System) for its menu to use it."
 msgstr ""
 
@@ -1175,7 +1187,7 @@ msgstr ""
 msgid "Plain"
 msgstr ""
 
-#: src/game_menu.c:112 src/library.c:352 src/library.c:363
+#: src/game_menu.c:112 src/library.c:353 src/library.c:364
 msgid "Play"
 msgstr ""
 
@@ -1301,7 +1313,7 @@ msgstr ""
 msgid "Rank %u of %u · your score %s · best %s"
 msgstr ""
 
-#: src/library.c:336
+#: src/library.c:337
 msgid "Recently played"
 msgstr ""
 
@@ -1398,7 +1410,7 @@ msgstr ""
 msgid "Same as all games"
 msgstr ""
 
-#: src/game_menu.c:115 src/library.c:144 src/statepage.c:108 src/statepage.c:122 ...
+#: src/game_menu.c:115 src/library.c:145 src/statepage.c:108 src/statepage.c:122 ...
 msgid "Save"
 msgstr ""
 
@@ -1452,7 +1464,7 @@ msgstr ""
 msgid "Scroll"
 msgstr ""
 
-#: src/config.c:508 src/library.c:144
+#: src/config.c:508 src/library.c:145
 msgid "Second screen"
 msgstr ""
 
@@ -1493,11 +1505,11 @@ msgstr ""
 msgid "Sets which of this device's buttons does what."
 msgstr ""
 
-#: src/hotkeys.c:156 src/library.c:346 src/library.c:354 src/library.c:363 ...
+#: src/hotkeys.c:156 src/library.c:347 src/library.c:355 src/library.c:364 ...
 msgid "Settings"
 msgstr ""
 
-#: src/library.c:344
+#: src/library.c:345
 msgid "Settings > Games > Games shown lists them all."
 msgstr ""
 
@@ -1576,8 +1588,12 @@ msgstr ""
 msgid "SNES core"
 msgstr ""
 
-#: src/hotkeys.c:156 src/library.c:337 src/library.c:404 src/library_settings.c:172 ...
+#: src/hotkeys.c:156 src/library.c:338 src/library.c:405 src/library.c:563 ...
 msgid "SNES DS"
+msgstr ""
+
+#: src/library.c:525
+msgid "SNES DS has a new folder"
 msgstr ""
 
 #: src/library_settings.c:29
@@ -1593,7 +1609,7 @@ msgstr ""
 msgid "Some files couldn't be moved, they're still in %s"
 msgstr ""
 
-#: src/library.c:354 src/library.c:363
+#: src/library.c:355 src/library.c:364
 msgid "Sort"
 msgstr ""
 
@@ -1669,7 +1685,7 @@ msgstr ""
 msgid "System"
 msgstr ""
 
-#: src/library.c:439
+#: src/library.c:440
 #, c-format
 msgid "System: %s"
 msgstr ""
@@ -1743,11 +1759,15 @@ msgstr ""
 msgid "the button that opens SNES DS's menu (Home, Menu or Function)"
 msgstr ""
 
+#: src/library.c:532
+msgid "The folder had files of another program called SNES-DS. They're kept in snes-ds/other-snes-ds."
+msgstr ""
+
 #: src/library_settings.c:20
 msgid "The game's folder and file name at the bottom of the top screen, on the game list and in the pause menu, in four sizes."
 msgstr ""
 
-#: src/library.c:109
+#: src/library.c:110
 msgid "The game's own save"
 msgstr ""
 
@@ -1780,6 +1800,10 @@ msgstr ""
 msgid "The menus' look, the size of the pictures, shaders, the two screens and the map."
 msgstr ""
 
+#: src/library.c:529
+msgid "The old folder, snes-dual in roms/ports, isn't used any more. You can delete it, or keep it as a backup."
+msgstr ""
+
 #: src/game_menu.c:176 src/library_settings.c:162
 msgid "The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size."
 msgstr ""
@@ -1798,6 +1822,11 @@ msgstr ""
 
 #: src/mapper.c:34
 msgid "the right shoulder button"
+msgstr ""
+
+#: src/library.c:534
+#, c-format
+msgid "The SD card is too full to copy them. Free %d MB, then start SNES DS again."
 msgstr ""
 
 #: src/mapper.c:35
@@ -1828,6 +1857,10 @@ msgstr ""
 msgid "The way a game's map and HUD get to the second screen, and most games' support, come from SNES-DS by lunasvalle02-design, a project of its own. Licence: GPL-3.0 or later."
 msgstr ""
 
+#: src/library.c:535
+msgid "They couldn't be copied. SNES DS tries again the next time it starts."
+msgstr ""
+
 #: src/game_menu.c:103 src/game_menu.c:109
 msgid "This game"
 msgstr ""
@@ -1840,7 +1873,7 @@ msgstr ""
 msgid "This game has no achievements yet"
 msgstr ""
 
-#: src/library.c:105
+#: src/library.c:106
 msgid "This game plays on one screen, as on a SNES."
 msgstr ""
 
@@ -2041,16 +2074,24 @@ msgstr ""
 msgid "Y button (left)"
 msgstr ""
 
-#: src/game_menu.c:118 src/game_menu.c:119 src/game_menu.c:122 src/library.c:101 ...
+#: src/game_menu.c:118 src/game_menu.c:119 src/game_menu.c:122 src/library.c:102 ...
 msgid "Yes"
 msgstr ""
 
-#: src/library.c:427
+#: src/library.c:428
 msgid "You can change it later in Settings > System."
+msgstr ""
+
+#: src/library.c:525
+msgid "Your files are still in the old folder"
 msgstr ""
 
 #: src/game_menu.c:100
 msgid "Your place is saved"
+msgstr ""
+
+#: src/library.c:528
+msgid "Your save states, settings and pictures are now in snes-ds. They were copied and checked."
 msgstr ""
 
 #: src/reportpage.c:53

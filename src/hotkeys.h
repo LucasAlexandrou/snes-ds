@@ -1,15 +1,15 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 /* Hotkeys: the hotkey button (HOME, SELECT, START, L3 or R3) held with an
- * action's button does the action in a game (game.c). Set in snes-dual.cfg
+ * action's button does the action in a game (game.c). Set in snes-ds.cfg
  * (hotkey, hotkey_quit ...) or with Settings > Hotkeys (hotkeys_run), which
- * keeps its choices in <state_dir>/hotkeys.cfg, read after snes-dual.cfg. */
-#ifndef SNESDUAL_HOTKEYS_H
-#define SNESDUAL_HOTKEYS_H
+ * keeps its choices in <state_dir>/hotkeys.cfg, read after snes-ds.cfg. */
+#ifndef SNESDS_HOTKEYS_H
+#define SNESDS_HOTKEYS_H
 
 #include "config.h"
 
-/* snes-dual.cfg's name for a button (B_*: "a", "start", "l3", "r3" ...) */
+/* snes-ds.cfg's name for a button (B_*: "a", "start", "l3", "r3" ...) */
 extern const char* const hotkeyBtnNames[];
 /* The hotkey button and each action's button (B_*, or -1 for none), as the
  * game uses them: unknown names are none, HOME and the hotkey button itself

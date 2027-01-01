@@ -1,7 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from SNES-DS (github.com/lunasvalle02-design/SNES-DS). */
 /* Map capture: a hidden second core gets a copy of the game, opens the
- * game's own map there and records it (like snes-dual' mapcap.c). The player's
+ * game's own map there and records it (like snes-ds's mapcap.c). The player's
  * game never sees any of it. */
 #ifndef SNESDS_MAPCAP_H
 #define SNESDS_MAPCAP_H

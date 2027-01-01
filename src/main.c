@@ -15,6 +15,7 @@
 #include "game.h"
 #include "library.h"
 #include "logo.h"
+#include "oldfolder.h"
 #include "paths.h"
 #include "look.h"
 #include "ui.h"
@@ -56,9 +57,10 @@ static void on_crash(int sig) {
 
 int main(int argc, char** argv) {
 	trace_init(); /* the clock for every "[+ms]" line (trace.h) */
+	bool folderOnly = false;
 	for (int i = 1; i < argc; ++i) {
 		if (!strcmp(argv[i], "--version")) {
-			printf("SNES DS %s\n", SNESDUAL_VERSION);
+			printf("SNES DS %s\n", SNESDS_VERSION);
 			return 0;
 		}
 		/* --supported ROM: exit 0 if there is second-screen support for the game (a
@@ -72,9 +74,11 @@ int main(int argc, char** argv) {
 			return r == 2 ? 0 : r == 1 ? 1 : 2;
 		}
 		/* --pick ROM: for BananaOS's systems.conf (esinteg.c) */
+		/* --folder: the old folder's files brought over (oldfolder.h), and the settings file printed (launch.sh) */
+		if (!strcmp(argv[i], "--folder")) folderOnly = true;
 		if (!strcmp(argv[i], "--pick") && i + 1 < argc) return platform_list_pick(argv[i + 1]);
 	}
-	fprintf(stderr, "SNES DS %s\n", SNESDUAL_VERSION);
+	if (!folderOnly) fprintf(stderr, "SNES DS %s\n", SNESDS_VERSION);
 	trace_thread("snes-game"); /* (SDL's main thread: the game loop) */
 	trace("main: native code started (the process is %.0f ms old)", trace_ms());
 	trace_start();
@@ -89,29 +93,40 @@ int main(int argc, char** argv) {
 		exe[n] = 0;
 		snprintf(exeDir, sizeof(exeDir), "%s", dirname(exe));
 	}
-	/* SNESDUAL_HOME: the app's folder when the executable runs from a copy
+	/* SNESDS_HOME: the app's folder when the executable runs from a copy
 	 * elsewhere (launch.sh, where the card won't run programs) */
-	const char* homeOverride = getenv("SNESDUAL_HOME");
+	const char* homeOverride = getenv("SNESDS_HOME");
 	if (homeOverride && homeOverride[0]) snprintf(exeDir, sizeof(exeDir), "%s", homeOverride);
 
 	snprintf(cfg.appDir, sizeof(cfg.appDir), "%s", exeDir);
 
-	/* defaults < snes-dual.cfg < states/prefs.cfg (choices made in the menu),
+	/* home: this folder, or the one of 0.2.0 and before while its files can't be brought over */
+	char home[1024];
+	const char* configOverride = getenv("SNESDS_CONFIG"); /* (tests: this one file) */
+	if (configOverride) snprintf(home, sizeof(home), "%s", exeDir);
+	else old_folder_move(exeDir, home, sizeof(home));
+	if (folderOnly) {
+		printf("%s/%s\n", home, old_folder_cfg(exeDir, home));
+		return 0;
+	}
+
+	/* defaults < snes-ds.cfg < states/prefs.cfg (choices made in the menu),
 	 * library.cfg and hotkeys.cfg (the game list's Settings) < command line */
 	char path[1100];
-	const char* configOverride = getenv("SNESDUAL_CONFIG"); /* (tests: this one file) */
 	if (configOverride) {
 		config_load_file(&cfg, configOverride);
 	} else {
-		snprintf(path, sizeof(path), "%s/snes-dual.cfg", exeDir);
+		snprintf(path, sizeof(path), "%s/%s", home, old_folder_cfg(exeDir, home));
 		config_load_file(&cfg, path);
 		if (getenv("HOME")) {
-			snprintf(path, sizeof(path), "%s/.config/snes-dual/snes-dual.cfg", getenv("HOME"));
+			snprintf(path, sizeof(path), "%s/.config/snes-dual/snes-dual.cfg", getenv("HOME")); /* (up to 0.2.0) */
+			config_load_file(&cfg, path);
+			snprintf(path, sizeof(path), "%s/.config/snes-ds/snes-ds.cfg", getenv("HOME"));
 			config_load_file(&cfg, path);
 		}
 		/* data-folder.cfg: data_dir, where SNES DS keeps its own files (in a
 		 * file of its own, which neither the zip nor an update has) */
-		snprintf(path, sizeof(path), "%s/data-folder.cfg", exeDir);
+		snprintf(path, sizeof(path), "%s/data-folder.cfg", home);
 		config_load_file(&cfg, path);
 	}
 	if (!config_parse_args(&cfg, argc, argv)) {
@@ -121,10 +136,10 @@ int main(int argc, char** argv) {
 	/* SNES DS's data folder (states/, logos/, screenshots/): the
 	 * app's folder, or data_dir, moved there when that changes (paths.c) */
 	char dataDir[480];
-	snprintf(dataDir, sizeof(dataDir), "%s", exeDir);
-	snprintf(path, sizeof(path), "%s/data-folder.cfg", exeDir);
-	data_dir_setup(exeDir, configOverride ? NULL : path, cfg.dataDir, false, dataDir, sizeof(dataDir));
-	if (strcmp(dataDir, exeDir) || data_dir_note()[0])
+	snprintf(dataDir, sizeof(dataDir), "%s", home);
+	snprintf(path, sizeof(path), "%s/data-folder.cfg", home);
+	data_dir_setup(home, configOverride ? NULL : path, cfg.dataDir, false, dataDir, sizeof(dataDir));
+	if (strcmp(dataDir, home) || data_dir_note()[0])
 		fprintf(stderr, "data folder: %s%s%s\n", dataDir, data_dir_note()[0] ? " - " : "", data_dir_note());
 	if (!cfg.assetDir[0]) snprintf(cfg.assetDir, sizeof(cfg.assetDir), "%s", dataDir);
 	if (!cfg.stateDir[0]) snprintf(cfg.stateDir, sizeof(cfg.stateDir), "%s/states", dataDir);
@@ -159,7 +174,7 @@ int main(int argc, char** argv) {
 		cfg.languageAsked = false;
 		snprintf(path, sizeof(path), "%s/prefs.cfg", cfg.stateDir);
 		const char* kv[1][2] = { { "language_asked", "0" } };
-		config_kv_update(path, "# written by snes-dual's menus; overrides snes-dual.cfg", 1, kv);
+		config_kv_update(path, "# written by snes-ds's menus; overrides snes-ds.cfg", 1, kv);
 		fprintf(stderr, "first install: the language will be asked\n");
 	} else if (!cfg.languageAsked && !library_language_ask_built()) {
 		cfg.languageAsked = true; /* (pending from a build that asks, now run by one that doesn't) */

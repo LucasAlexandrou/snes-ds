@@ -18,15 +18,15 @@
 
 #define SYSTEM_CONF "/etc/banana/systems.conf"
 #define CARD_CONF "/data/banana/systems.conf"
-#define BLOCK_START "# snes-dual: "
-#define BLOCK_END "# snes-dual: end"
-#define WAS "# snes-dual was: "
-#define ADDED "# snes-dual made this section\n"
-#define MADE "# snes-dual made this file\n"
+#define BLOCK_START "# snes-ds: "
+#define BLOCK_END "# snes-ds: end"
+#define WAS "# snes-ds was: "
+#define ADDED "# snes-ds made this section\n"
+#define MADE "# snes-ds made this file\n"
 
 /* (tests: a folder standing in for the root) */
 static const char* in_root(const char* path, char* buf, size_t n) {
-	const char* root = getenv("SNESDUAL_BANANA_ROOT");
+	const char* root = getenv("SNESDS_BANANA_ROOT");
 	snprintf(buf, n, "%s%s", root ? root : "", path);
 	return buf;
 }
@@ -45,6 +45,28 @@ static char* read_text(const char* path) {
 	return b;
 }
 
+/* The card's list, with the marks of 0.2.0 and before ("# snes-dual: ") as they are now. */
+static char* read_card(bool* renamed) {
+	static const char was[] = "# snes-dual", now[] = "# snes-ds";
+	char* t = read_text(CARD_CONF);
+	if (renamed) *renamed = false;
+	if (!t) return NULL;
+	char* out = t;
+	for (const char* p = t; *p;) {
+		const char* nl = strchr(p, '\n');
+		size_t n = nl ? (size_t) (nl + 1 - p) : strlen(p);
+		if (!strncmp(p, was, sizeof(was) - 1) && (p[sizeof(was) - 1] == ':' || p[sizeof(was) - 1] == ' ')) {
+			memcpy(out, now, sizeof(now) - 1), out += sizeof(now) - 1;
+			p += sizeof(was) - 1, n -= sizeof(was) - 1;
+			if (renamed) *renamed = true;
+		}
+		memmove(out, p, n);
+		out += n, p += n;
+	}
+	*out = 0;
+	return t;
+}
+
 static bool write_text(const char* path, const char* text) {
 	char full[700];
 	return file_write_atomic(in_root(path, full, sizeof(full)), text, strlen(text));
@@ -52,7 +74,7 @@ static bool write_text(const char* path, const char* text) {
 
 /* This program's own folder. */
 static bool app_dir(char* out, size_t n) {
-	const char* home = getenv("SNESDUAL_HOME"); /* (run from a copy: launch.sh) */
+	const char* home = getenv("SNESDS_HOME"); /* (run from a copy: launch.sh) */
 	if (home && home[0]) {
 		snprintf(out, n, "%s", home);
 		return true;
@@ -119,7 +141,7 @@ bool banana_present(void) {
 }
 
 bool banana_integration_on(void) {
-	char* t = read_text(CARD_CONF);
+	char* t = read_card(NULL);
 	bool on = t && strstr(t, BLOCK_END) != NULL;
 	free(t);
 	return on;
@@ -184,14 +206,15 @@ static bool block_text(const char* sys, const char* card, char* out, size_t n) {
 	}
 	other[o] = 0;
 	snprintf(out, n, BLOCK_START "games with a second screen start in SNES DS (its Settings > System switches this off)\n"
-	                 "# snes-dual orig: %.*s\n"
+	                 "# snes-ds orig: %.*s\n"
 	                 "run = if [ -f %s ]; then bash %s %%ROM%%; else %s; fi\n" BLOCK_END "\n", vn, v, q, q, other);
 	return true;
 }
 
 static bool turn_on(char* msg, size_t msgSize) {
 	char* sys = read_text(SYSTEM_CONF);
-	char* was = read_text(CARD_CONF);
+	bool renamed;
+	char* was = read_card(&renamed);
 	char* card = was ? without_block(was) : NULL;
 	char full[700];
 	struct stat st;
@@ -243,7 +266,7 @@ static bool turn_on(char* msg, size_t msgSize) {
 		}
 		snprintf(out + o, cap - o, "%s", rest);
 	}
-	if (was && !strcmp(was, out)) {
+	if (was && !renamed && !strcmp(was, out)) {
 		ok = true;
 	} else {
 		ok = write_text(CARD_CONF, out);
@@ -260,7 +283,7 @@ done:
 }
 
 static bool turn_off(char* msg, size_t msgSize) {
-	char* t = read_text(CARD_CONF);
+	char* t = read_card(NULL);
 	bool ok = true;
 	if (t && strstr(t, BLOCK_END)) {
 		char* out = without_block(t);

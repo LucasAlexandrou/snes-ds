@@ -4,8 +4,8 @@
  * own way is behind this file, so that another system (Android, say) is another
  * platform.c. What's the same on any Linux handheld (SDL's windows, the clock
  * governors, trace.c's figures) is not. */
-#ifndef SNESDUAL_PLATFORM_H
-#define SNESDUAL_PLATFORM_H
+#ifndef SNESDS_PLATFORM_H
+#define SNESDS_PLATFORM_H
 
 #include <stdbool.h>
 #include <stddef.h>

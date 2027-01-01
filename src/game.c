@@ -349,14 +349,14 @@ void record_setting(const Setting* st) {
 }
 
 static void recording_start(void) {
-	const char* env = getenv("SNESDUAL_RECORD");
+	const char* env = getenv("SNESDS_RECORD");
 	if (env && env[0] ? env[0] != '1' : !gameCfg->recordPlay) return;
 	char dir[600], info[500], day[32];
 	time_t now = time(NULL);
 	struct tm tm;
 	strftime(day, sizeof(day), "%Y-%m-%d %H:%M", localtime_r(&now, &tm));
 	snprintf(dir, sizeof(dir), "%s/recordings", gameCfg->assetDir);
-	snprintf(info, sizeof(info), "version: %s\ngame: %s\nrom crc32: %s\nhz: %d\nscreens: %d\nstarted: %s\n", SNESDUAL_VERSION, core_title(emu.core), emu.code, emu.pal ? 50 : 60, nScreens, day);
+	snprintf(info, sizeof(info), "version: %s\ngame: %s\nrom crc32: %s\nhz: %d\nscreens: %d\nstarted: %s\n", SNESDS_VERSION, core_title(emu.core), emu.code, emu.pal ? 50 : 60, nScreens, day);
 	if (!record_start(emu.core, dir, gp.base, info)) return;
 	for (size_t i = 0; i < sizeof(recorded) / sizeof(*recorded); ++i) {
 		const Setting* st = config_setting(recorded[i]);
@@ -541,7 +541,7 @@ static bool session_open(const char* rom, bool fromLibrary) {
 	memset(&L, 0, sizeof(L));
 	L.fromLibrary = fromLibrary;
 	double t0 = now_s();
-	debug = getenv("SNESDUAL_DEBUG") != NULL;
+	debug = getenv("SNESDS_DEBUG") != NULL;
 	romPath = rom;
 	game_paths(gameCfg, rom, &gp);
 	ui_brightness(gameCfg->brightTop, gameCfg->brightBottom);
@@ -626,7 +626,7 @@ static bool session_open(const char* rom, bool fromLibrary) {
 	L.modBtn = hkMod;
 	L.modIsGame = L.modBtn == B_SELECT || L.modBtn == B_START;
 	L.comboHold = -1;
-	L.noPace = getenv("SNESDUAL_NOPACE") != NULL;
+	L.noPace = getenv("SNESDS_NOPACE") != NULL;
 	L.exitTo = GAME_QUIT_APP;
 	L.ffRate = 1.5;
 	L.next = L.fpsT0 = now_s();

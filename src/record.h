@@ -1,5 +1,5 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0. After GBA DS 2.0's record.h (github.com/kyannon/gba-ds). */
-/* A play session recorded, in test builds only (a VERSION with -test or -dev: build.py sets SNESDUAL_RECORDER):
+/* A play session recorded, in test builds only (a VERSION with -test or -dev: build.py sets SNESDS_RECORDER):
  * every frame's buttons, so the session can be played again exactly on a PC (the harness's --replay, tools/replay.c).
  * One file a session, recordings/GAME-DATE.snrec in the data folder.
  *
@@ -10,8 +10,8 @@
  *
  * The game's thread only adds to memory; a thread of its own compresses and writes. Nothing in a recording says
  * whose it is: no account, no folder. It does hold the game's memory and its battery save. */
-#ifndef SNESDUAL_RECORD_H
-#define SNESDUAL_RECORD_H
+#ifndef SNESDS_RECORD_H
+#define SNESDS_RECORD_H
 
 #include <stdbool.h>
 #include <stddef.h>
@@ -56,7 +56,7 @@ typedef struct {
 	uint32_t what, a, b, zero;
 } RecEvent;
 
-#ifdef SNESDUAL_RECORDER
+#ifdef SNESDS_RECORDER
 /* A session starts. dir: the recordings folder; base: the game's file name; info: the INFO chunk's lines. */
 bool record_start(Core* core, const char* dir, const char* base, const char* info);
 /* before each of the game's frames, on the thread that runs it */

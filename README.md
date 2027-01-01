@@ -100,23 +100,23 @@ extra chip in the cartridge mostly don't work, except the Super FX.
 
 1. Download `snes-ds-v0.2.0-bananaos-aarch64.zip` from the
    [releases page](https://github.com/LucasAlexandrou/snes-ds/releases/latest).
-2. Unzip it into the `roms/ports` folder of your SD card. `SNES DS Dual.sh` and the folder `snes-dual` should both be
+2. Unzip it into the `roms/ports` folder of your SD card. `SNES DS.sh` and the folder `snes-ds` should both be
    directly inside `ports`.
 3. Put your own games (`.sfc`, `.smc` or `.zip`) in `roms/snes`.
-4. On the device, start **SNES DS Dual** from Ports.
+4. On the device, start **SNES DS** from Ports.
 
 In a game, press **HOME** for the menu, or swipe up on the bottom screen.
 
-The app's folder is called `snes-dual`, so it can sit next to the older SNES-DS without the two mixing.
+The app's folder is called `snes-ds`, so it can sit next to the older SNES-DS without the two mixing.
 
-**Update:** unzip the new version over the old one. Your settings and save states are in `snes-dual/states` and stay.
+**Update:** unzip the new version over the old one. Your settings and save states are in `snes-ds/states` and stay.
 Test versions numbered up to 0.3.1-dev are older than 0.1.0: only the numbering started again.
 
 **Your saves:** the app uses BananaOS's own battery saves in `/data/saves/snes`, so you can carry on in either emulator.
-Before it writes to one for the first time, it keeps a copy in `snes-dual/states/save-backups`.
+Before it writes to one for the first time, it keeps a copy in `snes-ds/states/save-backups`.
 
-**Remove:** if you switched on starting from BananaOS's list, switch that off first. Then delete `SNES DS Dual.sh` and the
-folder `snes-dual`.
+**Remove:** if you switched on starting from BananaOS's list, switch that off first. Then delete `SNES DS.sh` and the
+folder `snes-ds`.
 
 ### Start games from BananaOS's Super Nintendo list
 
@@ -138,7 +138,7 @@ approved this app for hardcore.
 - The first start of a shader can take a moment.
 
 If something goes wrong, [open an issue](https://github.com/LucasAlexandrou/snes-ds/issues) and attach
-`snes-dual/snes-dual.log` (the last start; `snes-dual.old.log` is the one before, then `old2.log` to `old9.log`).
+`snes-ds/snes-ds.log` (the last start; `snes-ds.old.log` is the one before, then `old2.log` to `old9.log`).
 Please don't attach games.
 
 ## Build it yourself

@@ -67,7 +67,7 @@ void clock_text(char* out, size_t n) {
 	struct tm tm;
 	out[0] = 0;
 	if (localtime_r(&now, &tm)) snprintf(out, n, "%02d:%02d", tm.tm_hour, tm.tm_min);
-	if (getenv("SNESDUAL_CLOCK")) snprintf(out, n, "%.5s", getenv("SNESDUAL_CLOCK")); /* (tests: the same picture each run) */
+	if (getenv("SNESDS_CLOCK")) snprintf(out, n, "%.5s", getenv("SNESDS_CLOCK")); /* (tests: the same picture each run) */
 }
 
 void draw_bar(void) {

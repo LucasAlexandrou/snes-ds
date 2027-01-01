@@ -2,16 +2,16 @@
 # SNES DS on BananaOS (github.com/JorreFog/BananaLinux).
 #   launch.sh                     the game list
 #   launch.sh /path/Game.sfc      straight into one game
-#   (any --option=value of snes-dual.cfg can be added)
-# What it prints goes to snes-dual.log beside this script, through a pipe, so
+#   (any --option=value of snes-ds.cfg can be added)
+# What it prints goes to snes-ds.log beside this script, through a pipe, so
 # the game never waits for the card to take a log line.
 . /etc/profile >/dev/null 2>&1
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
-LOG="$DIR/snes-dual.log"
+LOG="$DIR/snes-ds.log"
 # The 9 runs before it are kept: old.log the last one, then old2.log to old9.log.
 # Each moves up one, as far as the first number that's free.
-old() { [ "$1" = 1 ] && O="$DIR/snes-dual.old.log" || O="$DIR/snes-dual.old$1.log"; }
+old() { [ "$1" = 1 ] && O="$DIR/snes-ds.old.log" || O="$DIR/snes-ds.old$1.log"; }
 if [ -f "$LOG" ]; then
 	n=1
 	while old $n; [ $n -lt 9 ] && [ -f "$O" ]; do n=$((n + 1)); done
@@ -26,14 +26,17 @@ cd "$DIR" || exit 1
 
 . "$DIR/runnable.sh"
 if [ -z "$APP" ]; then
-	echo "snes-dual won't run here: $("$DIR/snes-dual" --version 2>&1 | head -n 1)" >> "$LOG"
+	echo "snes-ds won't run here: $("$DIR/snes-ds" --version 2>&1 | head -n 1)" >> "$LOG"
 	exit 1
 fi
 [ -n "$APP_NOTE" ] && echo "$APP_NOTE" >> "$LOG"
 
-cfgval() { sed -n "s/^$1 *= *//p" "$DIR/snes-dual.cfg" 2>/dev/null | tail -n 1; }
-# Settings > Screens > Layout: One screen (the app's prefs.cfg wins over snes-dual.cfg)
-one=$(cat "$DIR/snes-dual.cfg" "$DIR/states/prefs.cfg" 2>/dev/null | sed -n 's/^one_screen *= *//p' | tail -n 1)
+# the files of 0.2.0 and before come over from the folder snes-dual first (src/oldfolder.h); this is the settings file then
+CFG=$("$APP" --folder 2>>"$LOG")
+[ -n "$CFG" ] || CFG="$DIR/snes-ds.cfg"
+cfgval() { sed -n "s/^$1 *= *//p" "$CFG" 2>/dev/null | tail -n 1; }
+# Settings > Screens > Layout: One screen (the app's prefs.cfg wins over snes-ds.cfg)
+one=$(cat "$CFG" "${CFG%/*}/states/prefs.cfg" 2>/dev/null | sed -n 's/^one_screen *= *//p' | tail -n 1)
 
 # BananaOS's menu starts it with HOME=/, which can't be written: the graphics
 # driver keeps its compiled shaders here instead (a quicker start the next time)

@@ -24,7 +24,7 @@ void game_paths(const Config* cfg, const char* rom, GamePaths* out);
 bool file_exists(const char* path);
 void mkdirs(const char* path);
 
-/* key = value files (snes-dual.cfg's form): one key's value (the last line
+/* key = value files (snes-ds.cfg's form): one key's value (the last line
  * with it), and setting one key, the file's other lines kept (header: the
  * first line of a new file) */
 bool kv_get(const char* file, const char* key, char* out, size_t n);

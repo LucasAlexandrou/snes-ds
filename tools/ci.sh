@@ -40,12 +40,13 @@ grep -ho 'SDL_[A-Za-z]*Audio[A-Za-z]*(\|SDL_GetError(' src/sound.c | sort -u | s
 cc tools/test_sound.c src/sound.c $T/nosdl.c -o $T/sound; $T/sound
 cc tools/test_i18n.c src/i18n.c src/textfont.c src/fonts_data.c -o $T/i18n; $T/i18n
 cc tools/test_banana.c src/{esinteg,fileutil,i18n,i18n_data,profiles,romfile,core}.c third_party/lakesnes/*.c games/*.c games/*/*.c third_party/zip/zip.c -o $T/banana
-rm -rf "$T/root"; mkdir "$T/root"; SNESDUAL_BANANA_ROOT="$PWD/$T/root" SNESDUAL_HOME="/x/it's here" $T/banana "$PWD/$T/root"
+rm -rf "$T/root"; mkdir "$T/root"; SNESDS_BANANA_ROOT="$PWD/$T/root" SNESDS_HOME="/x/it's here" $T/banana "$PWD/$T/root"
+cc tools/test_oldfolder.c -o $T/oldfolder; rm -rf "$T/it's a card"; mkdir "$T/it's a card"; $T/oldfolder "$T/it's a card"
 cc tools/test_rules.c src/{core,profiles}.c third_party/lakesnes/*.c games/*.c games/*/*.c -o $T/rules; $T/rules
 cc tools/test_fade.c src/fade.c -o $T/fade; $T/fade
 printf '#include "ra.h"\n#include "platform.h"\nvoid ra_secrets(const char** o, int n) { o[0] = 0; } void platform_device(char* o, size_t n) { *o = 0; } const char* tr(const char* s) { return s; }\n' > $T/nora.c
-cc -DSNESDUAL_VERSION='""' tools/test_report.c src/{report,paths,fileutil}.c $T/nora.c third_party/zip/zip.c -o $T/report; $T/report
+cc -DSNESDS_VERSION='""' tools/test_report.c src/{report,paths,fileutil}.c $T/nora.c third_party/zip/zip.c -o $T/report; $T/report
 echo "== the zip"
 python3 tools/package.py
 (cd build && sha256sum snes-ds-v*-bananaos-aarch64.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)
-sha256sum build/arm/snes-dual
+sha256sum build/arm/snes-ds

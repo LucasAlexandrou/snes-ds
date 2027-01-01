@@ -30,7 +30,7 @@ In pixels. The game's screen and the second screen have the same room at the sam
 
 ## Your own
 
-Pictures go in the `overlays` folder, inside `snes-dual` where SNES DS is installed. Each is drawn over the whole screen, so make it the screen's size (another size is stretched to fit) and see-through where the game's picture shows. The `templates` folder there has one ready for each screen and size.
+Pictures go in the `overlays` folder, inside `snes-ds` where SNES DS is installed. Each is drawn over the whole screen, so make it the screen's size (another size is stretched to fit) and see-through where the game's picture shows. The `templates` folder there has one ready for each screen and size.
 
 Files right in `overlays` are one overlay, called **My own** in the menu. For more, make a folder for each: `overlays/My bezel/top-square.png` is part of the one the menu calls **My bezel**. The names inside a folder are the same as outside it. A folder without PNG files isn't listed, and a folder's name can have up to 63 letters.
 
@@ -47,7 +47,7 @@ SNES DS uses the first of these it finds for the top screen. For the bottom one,
 - The sizes are `fill`, `square`, `whole` and `stretch`.
 - What you draw over the picture's area is drawn over the game, too: rounded corners, say. A file without a size in its name is also used with Fill, where its sides would cover the game.
 - While Super Metroid's picture is the larger one, pictures for every game stay off it.
-- With no file that works, the screen gets the light SNES DS overlay of the look you use. The log, `snes-dual.log`, says which file was used and why one wasn't.
+- With no file that works, the screen gets the light SNES DS overlay of the look you use. The log, `snes-ds.log`, says which file was used and why one wasn't.
 - Files are read when a game starts and whenever **Overlay** is changed.
 
 **Example:** the RG DS, a frame around every game with Square pixels.

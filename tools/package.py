@@ -3,8 +3,8 @@
 import os, zipfile
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 v = open("VERSION").read().strip()
-D = "snes-dual/"
-files = {"SNES DS Dual.sh": "dist/SNES DS Dual.sh", D + "README.txt": "dist/README.txt", D + "snes-dual": "build/arm/snes-dual"}
+D = "snes-ds/"
+files = {"SNES DS.sh": "dist/SNES DS.sh", D + "README.txt": "dist/README.txt", D + "snes-ds": "build/arm/snes-ds"}
 for f in ("launch.sh", "runnable.sh", "banana-pick.sh", "banana-play.sh", "gamecontrollerdb.txt"):
     files[D + f] = "dist/" + f
 for f in ["README.txt"] + [f"templates/{m}-{s}.png" for m in ("square", "whole") for s in ("640x480", "1024x768")]:
@@ -20,8 +20,8 @@ bad = [n for n in files if n.lower().endswith((".snrec", ".sfc", ".smc", ".zip",
 if bad:
     raise SystemExit(f"not for a zip: {bad}")
 test = "-test" in v or "-dev" in v
-if (b"SNDSREC1" in open("build/arm/snes-dual", "rb").read()) != test:
-    raise SystemExit(f"build/arm/snes-dual isn't a build of {v}: it " + ("has no recorder" if test else "records play, which only a test version may"))
+if (b"SNDSREC1" in open("build/arm/snes-ds", "rb").read()) != test:
+    raise SystemExit(f"build/arm/snes-ds isn't a build of {v}: it " + ("has no recorder" if test else "records play, which only a test version may"))
 out = f"build/snes-ds-v{v}-bananaos-aarch64.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for name, src in files.items():
@@ -31,7 +31,7 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         i = zipfile.ZipInfo(name, (2026, 12, 31, 0, 0, 0))
         i.compress_type = zipfile.ZIP_DEFLATED
         i.create_system = 3
-        i.external_attr = (0o100755 if name.endswith((".sh", "/snes-dual")) else 0o100644) << 16
+        i.external_attr = (0o100755 if name.endswith((".sh", "/snes-ds")) else 0o100644) << 16
         z.writestr(i, data)
 print(out, os.path.getsize(out))
 import hashlib

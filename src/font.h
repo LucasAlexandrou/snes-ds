@@ -1,8 +1,8 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 /* Tiny 5x7 bitmap font for on-screen messages. */
-#ifndef SNESDUAL_FONT_H
-#define SNESDUAL_FONT_H
+#ifndef SNESDS_FONT_H
+#define SNESDS_FONT_H
 
 #include <stdint.h>
 

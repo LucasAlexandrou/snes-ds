@@ -30,7 +30,7 @@ struct Apu {
   uint32_t cycles;
   uint8_t inPorts[6]; // includes 2 bytes of ram
   uint8_t outPorts[4];
-  // snes-dual: what each port held before its last write, and the cycle of that
+  // snes-ds: what each port held before its last write, and the cycle of that
   // write (not part of save states)
   uint8_t outBefore[4];
   uint32_t outCycle[4];

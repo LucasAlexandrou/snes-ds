@@ -381,7 +381,7 @@ void mapper_run(const Config* cfg) {
 					time_t t = time(NULL);
 					char date[16];
 					strftime(date, sizeof(date), "%Y-%m-%d", localtime(&t));
-					snprintf(comment, sizeof(comment), "Keys on %s; SNES DS %s button mapper, %s", device, SNESDUAL_VERSION, date);
+					snprintf(comment, sizeof(comment), "Keys on %s; SNES DS %s button mapper, %s", device, SNESDS_VERSION, date);
 					ui_key_file(path, sizeof(path));
 					v.saved = save_keys(path, comment, bind, N_STEPS);
 					ui_load_keys();
@@ -392,9 +392,9 @@ void mapper_run(const Config* cfg) {
 					if (v.saved) {
 						snprintf(v.doneText, sizeof(v.doneText),
 						         trn("%d key set, kept in keys.txt beside SNES DS's save states. "
-						             "It's in snes-dual.log too: send it in to have it built into SNES DS for this device.",
+						             "It's in snes-ds.log too: send it in to have it built into SNES DS for this device.",
 						             "%d keys set, kept in keys.txt beside SNES DS's save states. "
-						             "They're in snes-dual.log too: send them in to have them built into SNES DS for this device.", n),
+						             "They're in snes-ds.log too: send them in to have them built into SNES DS for this device.", n),
 						         n);
 					} else {
 						snprintf(v.doneText, sizeof(v.doneText), tr("Set for now, but %s couldn't be written."), path);
@@ -424,7 +424,7 @@ void mapper_run(const Config* cfg) {
 				time_t t = time(NULL);
 				char date[16];
 				strftime(date, sizeof(date), "%Y-%m-%d", localtime(&t));
-				snprintf(comment, sizeof(comment), "%s on %s; SNES DS %s button mapper, %s", name, device, SNESDUAL_VERSION, date);
+				snprintf(comment, sizeof(comment), "%s on %s; SNES DS %s button mapper, %s", name, device, SNESDS_VERSION, date);
 				ui_mapping_file(path, sizeof(path));
 				if (SDL_GameControllerAddMapping(line) < 0) fprintf(stderr, "button mapper: SDL refused the mapping: %s\n", SDL_GetError());
 				ui_mapped_by_user(guid);
@@ -434,7 +434,7 @@ void mapper_run(const Config* cfg) {
 				if (v.saved) {
 					snprintf(v.doneText, sizeof(v.doneText),
 					         tr("%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. "
-					         "The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."),
+					         "The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."),
 					         n, N_STEPS, name);
 				} else {
 					snprintf(v.doneText, sizeof(v.doneText), tr("Set for now, but %s couldn't be written."), path);

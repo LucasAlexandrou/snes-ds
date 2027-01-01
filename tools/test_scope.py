@@ -38,8 +38,8 @@ def run(r, *steps):
             t += 7
     out.append(f"{t + 10} QUIT")
     open(D + "/s.txt", "w").write("\n".join(out) + "\n")
-    env = dict(os.environ, SDL_VIDEODRIVER="offscreen", SDL_AUDIODRIVER="dummy", SNESDUAL_AUDIO_SAMPLES="480", SNESDUAL_WINDOW="640x960", SNESDUAL_LANG_ASK="0", SNESDUAL_NOPACE="1")
-    p = subprocess.run([os.path.abspath("build/linux/snes-dual"), f"--state-dir={D}/st", f"--save-dir={D}/st", "--rom-dir=" + D, "--quick_bar_hint=0",
+    env = dict(os.environ, SDL_VIDEODRIVER="offscreen", SDL_AUDIODRIVER="dummy", SNESDS_AUDIO_SAMPLES="480", SNESDS_WINDOW="640x960", SNESDS_LANG_ASK="0", SNESDS_NOPACE="1")
+    p = subprocess.run([os.path.abspath("build/linux/snes-ds"), f"--state-dir={D}/st", f"--save-dir={D}/st", "--rom-dir=" + D, "--quick_bar_hint=0",
                         f"--input-script={D}/s.txt", r], env=env, capture_output=True, text=True, errors="replace")
     check("ends well", p.returncode == 0)
     return p.stderr

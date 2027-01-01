@@ -15,9 +15,9 @@ msgstr " ms"
 msgid " s"
 msgstr " s"
 
-msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
-msgstr[0] "키 %d개를 지정했습니다. SNES DS 상태 저장 파일 옆의 keys.txt에 저장됩니다. snes-dual.log에도 기록되니, 보내 주시면 이 기기용으로 SNES DS에 넣을 수 있습니다."
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-ds.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "키 %d개를 지정했습니다. SNES DS 상태 저장 파일 옆의 keys.txt에 저장됩니다. snes-ds.log에도 기록되니, 보내 주시면 이 기기용으로 SNES DS에 넣을 수 있습니다."
 
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr "뒤로를 누르면 지금까지 지정한 키를 저장하고 끝냅니다"
@@ -45,8 +45,8 @@ msgstr[0] "게임 %d개 발견"
 msgid "%d of %d"
 msgstr "%d / %d"
 
-msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgstr "%3$s에 %2$d개 중 %1$d개를 설정했습니다. SNES DS 상태 파일 옆의 controllers.txt에 저장됩니다. 해당 줄은 snes-dual.log에도 있으니, 이 기기용으로 SNES DS에 반영할 수 있게 보내 주세요."
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgstr "%3$s에 %2$d개 중 %1$d개를 설정했습니다. SNES DS 상태 파일 옆의 controllers.txt에 저장됩니다. 해당 줄은 snes-ds.log에도 있으니, 이 기기용으로 SNES DS에 반영할 수 있게 보내 주세요."
 
 msgid "%s"
 msgstr "%s"
@@ -186,8 +186,8 @@ msgstr "취소"
 msgid "Centered"
 msgstr "가운데"
 
-msgid "Check ra_username and ra_password in snes-dual.cfg"
-msgstr "snes-dual.cfg의 ra_username과 ra_password를 확인하세요"
+msgid "Check ra_username and ra_password in snes-ds.cfg"
+msgstr "snes-ds.cfg의 ra_username과 ra_password를 확인하세요"
 
 msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
 msgstr "선택한 폴더가 SNES DS 자체 폴더 안에 있어 파일을 옮기지 않았습니다: %s"
@@ -1230,8 +1230,8 @@ msgstr "만들기"
 msgid "Make the report"
 msgstr "보고서 만들기"
 
-msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
-msgstr "최근 로그, 설정, 버전, 기기 정보를 파일 하나로 만들어 SD 카드의 snes-dual/reports에 저장합니다. 아무것도 전송되지 않습니다. 게임 화면을 넣으려면 그 게임의 일시정지 메뉴에서 만드세요."
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-ds/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "최근 로그, 설정, 버전, 기기 정보를 파일 하나로 만들어 SD 카드의 snes-ds/reports에 저장합니다. 아무것도 전송되지 않습니다. 게임 화면을 넣으려면 그 게임의 일시정지 메뉴에서 만드세요."
 
 msgid "Never in it: the game itself, or your RetroAchievements name and password."
 msgstr "게임 자체와 RetroAchievements 이름, 비밀번호는 절대 들어가지 않습니다."
@@ -1242,8 +1242,8 @@ msgstr "여기에는 아직 저장된 것이 없습니다."
 msgid "Nothing saved yet."
 msgstr "아직 저장된 것이 없습니다."
 
-msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
-msgstr "SD 카드의 snes-dual/reports에 저장됩니다. 아무것도 전송되지 않으며, 누구에게 줄지는 직접 정합니다."
+msgid "It's kept on the SD card, in snes-ds/reports. Nothing is sent: you decide who gets it."
+msgstr "SD 카드의 snes-ds/reports에 저장됩니다. 아무것도 전송되지 않으며, 누구에게 줄지는 직접 정합니다."
 
 msgid "Quick save"
 msgstr "빠른 저장"
@@ -1286,3 +1286,34 @@ msgstr "그 상태 저장은 이전 SNES DS의 것입니다."
 
 msgid "Newer save found: started from it."
 msgstr "더 새로운 세이브를 찾아 거기서 시작했습니다."
+
+msgid "Your files are still in the old folder"
+msgstr "파일이 아직 이전 폴더에 있습니다"
+
+msgid "Another program's files"
+msgstr "다른 프로그램의 파일"
+
+msgid "SNES DS has a new folder"
+msgstr "SNES DS의 폴더가 바뀌었습니다"
+
+msgid "Your save states, settings and pictures are now in snes-ds. They were copied and checked."
+msgstr "상태 저장, 설정, 그림이 이제 snes-ds에 있습니다. 복사하고 확인했습니다."
+
+msgid "The old folder, snes-dual in roms/ports, isn't used any more. You can delete it, or keep it as a backup."
+msgstr "roms/ports의 이전 폴더 snes-dual은 더 이상 쓰이지 않습니다. 삭제하거나 백업으로 남겨 두어도 됩니다."
+
+msgid "The folder had files of another program called SNES-DS. They're kept in snes-ds/other-snes-ds."
+msgstr "폴더에 SNES-DS라는 다른 프로그램의 파일이 있었습니다. snes-ds/other-snes-ds에 보관되어 있습니다."
+
+#, c-format
+msgid "The SD card is too full to copy them. Free %d MB, then start SNES DS again."
+msgstr "SD 카드 공간이 부족해 복사할 수 없습니다. %d MB를 비운 뒤 SNES DS를 다시 시작하세요."
+
+msgid "They couldn't be copied. SNES DS tries again the next time it starts."
+msgstr "복사하지 못했습니다. 다음에 SNES DS를 시작할 때 다시 시도합니다."
+
+msgid "Nothing is lost: until then SNES DS uses the old folder. Don't delete snes-dual."
+msgstr "잃어버린 것은 없습니다. 그때까지 SNES DS는 이전 폴더를 사용합니다. snes-dual을 삭제하지 마세요."
+
+msgid "Continue"
+msgstr "계속"

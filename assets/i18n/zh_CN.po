@@ -15,9 +15,9 @@ msgstr " 毫秒"
 msgid " s"
 msgstr " 秒"
 
-msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
-msgstr[0] "已设置 %d 个按键，保存在 SNES DS 即时存档旁的 keys.txt 中。snes-dual.log 里也有记录：发给我们即可为此设备内置到 SNES DS 中。"
+msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-ds.log too: send them in to have them built into SNES DS for this device."
+msgstr[0] "已设置 %d 个按键，保存在 SNES DS 即时存档旁的 keys.txt 中。snes-ds.log 里也有记录：发给我们即可为此设备内置到 SNES DS 中。"
 
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr "按返回键结束，保留已设置的按键"
@@ -45,8 +45,8 @@ msgstr[0] "找到 %d 个游戏"
 msgid "%d of %d"
 msgstr "第 %d / %d 个"
 
-msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
-msgstr "%d/%d 个按键设置好了（%s），保存在 SNES DS 即时存档旁边的 controllers.txt 里。snes-dual.log 里也有对应的行：把它发过来，就能为这台设备把它内置到 SNES DS 里。"
+msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."
+msgstr "%d/%d 个按键设置好了（%s），保存在 SNES DS 即时存档旁边的 controllers.txt 里。snes-ds.log 里也有对应的行：把它发过来，就能为这台设备把它内置到 SNES DS 里。"
 
 msgid "%s"
 msgstr "%s"
@@ -186,8 +186,8 @@ msgstr "取消"
 msgid "Centered"
 msgstr "居中"
 
-msgid "Check ra_username and ra_password in snes-dual.cfg"
-msgstr "检查 snes-dual.cfg 里的 ra_username 和 ra_password"
+msgid "Check ra_username and ra_password in snes-ds.cfg"
+msgstr "检查 snes-ds.cfg 里的 ra_username 和 ra_password"
 
 msgid "Chosen folder is inside SNES DS's own, files not moved: %s"
 msgstr "所选文件夹在 SNES DS 自己的文件夹里面，文件未移动：%s"
@@ -1230,8 +1230,8 @@ msgstr "生成"
 msgid "Make the report"
 msgstr "生成报告"
 
-msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
-msgstr "将最近的日志、设置、版本和设备信息合成一个文件，保存在 SD 卡的 snes-dual/reports 中。不会发送任何内容。要加入游戏画面，请在该游戏的暂停菜单中生成。"
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-ds/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "将最近的日志、设置、版本和设备信息合成一个文件，保存在 SD 卡的 snes-ds/reports 中。不会发送任何内容。要加入游戏画面，请在该游戏的暂停菜单中生成。"
 
 msgid "Never in it: the game itself, or your RetroAchievements name and password."
 msgstr "绝不包含：游戏本身，以及你的 RetroAchievements 名称和密码。"
@@ -1242,8 +1242,8 @@ msgstr "这里还没有存档。"
 msgid "Nothing saved yet."
 msgstr "还没有任何存档。"
 
-msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
-msgstr "保存在 SD 卡的 snes-dual/reports 中。不会发送任何内容：给谁由你决定。"
+msgid "It's kept on the SD card, in snes-ds/reports. Nothing is sent: you decide who gets it."
+msgstr "保存在 SD 卡的 snes-ds/reports 中。不会发送任何内容：给谁由你决定。"
 
 msgid "Quick save"
 msgstr "快速存档"
@@ -1286,3 +1286,34 @@ msgstr "该即时存档来自旧版 SNES DS。"
 
 msgid "Newer save found: started from it."
 msgstr "找到更新的存档：已从那里开始。"
+
+msgid "Your files are still in the old folder"
+msgstr "你的文件还在旧文件夹里"
+
+msgid "Another program's files"
+msgstr "另一个程序的文件"
+
+msgid "SNES DS has a new folder"
+msgstr "SNES DS 换了新文件夹"
+
+msgid "Your save states, settings and pictures are now in snes-ds. They were copied and checked."
+msgstr "你的即时存档、设置和图片现在在 snes-ds 里，已复制并检查过。"
+
+msgid "The old folder, snes-dual in roms/ports, isn't used any more. You can delete it, or keep it as a backup."
+msgstr "roms/ports 里的旧文件夹 snes-dual 不再使用。你可以删除它，也可以留作备份。"
+
+msgid "The folder had files of another program called SNES-DS. They're kept in snes-ds/other-snes-ds."
+msgstr "文件夹里有另一个名为 SNES-DS 的程序的文件，它们保存在 snes-ds/other-snes-ds 里。"
+
+#, c-format
+msgid "The SD card is too full to copy them. Free %d MB, then start SNES DS again."
+msgstr "SD 卡空间不足，无法复制。请腾出 %d MB，然后重新启动 SNES DS。"
+
+msgid "They couldn't be copied. SNES DS tries again the next time it starts."
+msgstr "无法复制。SNES DS 下次启动时会再试一次。"
+
+msgid "Nothing is lost: until then SNES DS uses the old folder. Don't delete snes-dual."
+msgstr "没有丢失任何东西：在此之前 SNES DS 使用旧文件夹。请不要删除 snes-dual。"
+
+msgid "Continue"
+msgstr "继续"

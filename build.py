@@ -45,10 +45,10 @@ libs += [f for f in glob.glob("third_party/rcheevos/src/**/*.c", recursive=True)
 # the same order on every system, so the program comes out the same
 own, libs = (sorted(x.replace("\\", "/") for x in l) for l in (own, libs))
 inc = ["src", "third_party/lakesnes", "third_party/zip", "third_party/libwebp", "third_party/rcheevos/include", "third_party/rcheevos/src", sdl + "/include/SDL2"]
-base = [a.zig, "cc", *flags, "-std=gnu11", a.O, "-g1", "-ffile-prefix-map=" + R + "=.", "-fno-sanitize=undefined", "-ffunction-sections", "-fdata-sections", "-D_GNU_SOURCE", "-D_REENTRANT", "-DRC_DISABLE_LUA", "-DSNESDUAL_RA"]
+base = [a.zig, "cc", *flags, "-std=gnu11", a.O, "-g1", "-ffile-prefix-map=" + R + "=.", "-fno-sanitize=undefined", "-ffunction-sections", "-fdata-sections", "-D_GNU_SOURCE", "-D_REENTRANT", "-DRC_DISABLE_LUA", "-DSNESDS_RA"]
 if "-test" in version or "-dev" in version:
-    base.append("-DSNESDUAL_RECORDER") # src/record.h: never in a release
-base += ['-DSNESDUAL_VERSION="%s"' % version] + ["-I" + i for i in inc]
+    base.append("-DSNESDS_RECORDER") # src/record.h: never in a release
+base += ['-DSNESDS_VERSION="%s"' % version] + ["-I" + i for i in inc]
 warn = ["-Wall", "-Wextra", "-Wno-unused-parameter", "-Wno-missing-field-initializers", "-Wno-sign-compare", "-Wno-format-truncation", "-Wno-unknown-warning-option"]
 stamp = hashlib.sha1(" ".join(base + warn).encode()).hexdigest()
 
@@ -82,7 +82,7 @@ with cf.ThreadPoolExecutor(max(2, (os.cpu_count() or 4))) as ex:
             print(err.strip())
 if bad:
     sys.exit("%d file(s) failed" % bad)
-app = out + "/snes-dual"
+app = out + "/snes-ds"
 link = [a.zig, "cc", *flags, "-o", app, *objs, "-L" + sdl + "/lib", "-lSDL2", "-lpthread", "-lm", "-ldl", "-Wl,--gc-sections"]
 if a.target == "arm":
     link.append("-s")

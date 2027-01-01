@@ -73,7 +73,7 @@ void apu_handleState(Apu* apu, StateHandler* sh) {
   dsp_handleState(apu->dsp, sh);
 }
 
-// snes-dual: a port as the cpu sees it. The spc runs whole opcodes, so it can be
+// snes-ds: a port as the cpu sees it. The spc runs whole opcodes, so it can be
 // some cycles ahead of the cpu; what it wrote in those isn't there yet. Without
 // this, the cpu can answer an acknowledge before the spc has read the byte it
 // is for (Illusion of Gaia's sound upload lost bytes, and then hung).

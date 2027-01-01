@@ -447,9 +447,6 @@ msgstr "Niente"
 msgid "Nothing mapped"
 msgstr "Niente assegnato"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "Ancora niente salvato nello slot %d"
-
 msgid "Nov"
 msgstr "nov"
 
@@ -672,12 +669,6 @@ msgstr "Accesso non riuscito"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "Saltato tra %d s se non si preme nulla"
 
-msgid "Slot %d loaded"
-msgstr "Slot %d caricato"
-
-msgid "Slot %d: Empty"
-msgstr "Slot %d: vuoto"
-
 msgid "Slow, 10 a second"
 msgstr "Lenta (10 al secondo)"
 
@@ -704,9 +695,6 @@ msgstr "Avviare un gioco riprende da dove l'avevi chiuso."
 
 msgid "State loaded."
 msgstr "Stato caricato."
-
-msgid "State saved to slot %d"
-msgstr "Stato salvato nello slot %d"
 
 msgid "State saved."
 msgstr "Stato salvato."
@@ -1208,3 +1196,96 @@ msgstr "Mappa"
 
 msgid "Status"
 msgstr "Stato"
+
+msgid "%s %d, %d"
+msgstr "%2$d %1$s %3$d"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%2$d %1$s, %3$d:%4$02d %5$s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "Un'immagine scurita del livello, nei giochi che mostrano solo un HUD."
+
+msgid "Add my saved game"
+msgstr "Aggiungi la mia partita"
+
+msgid "Add this session's recording"
+msgstr "Aggiungi la registrazione di questa sessione"
+
+msgid "Before starting over"
+msgstr "Prima di ricominciare"
+
+msgid "Bug report"
+msgstr "Segnalazione di errore"
+
+msgid "Empty"
+msgstr "Vuoto"
+
+msgid "Last time"
+msgstr "L'ultima volta"
+
+msgid "Loaded: %s"
+msgstr "Caricato: %s"
+
+msgid "Make"
+msgstr "Crea"
+
+msgid "Make the report"
+msgstr "Crea la segnalazione"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "Crea un file con gli ultimi log, le impostazioni, la versione e il dispositivo, sulla scheda SD in snes-dual/reports. Non viene inviato nulla. Per aggiungere immagini di un gioco, creala dal menu di pausa di quel gioco."
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "Mai inclusi: il gioco stesso, né il tuo nome e la password di RetroAchievements."
+
+msgid "Nothing is saved here yet."
+msgstr "Qui non c'è ancora nulla di salvato."
+
+msgid "Nothing saved yet."
+msgstr "Ancora nulla di salvato."
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "Resta sulla scheda SD, in snes-dual/reports. Non viene inviato nulla: decidi tu chi la riceve."
+
+msgid "Quick save"
+msgstr "Salvataggio rapido"
+
+msgid "Report made: %s"
+msgstr "Segnalazione creata: %s"
+
+msgid "Saved: %s"
+msgstr "Salvato: %s"
+
+msgid "Stage behind the HUD"
+msgstr "Livello dietro l'HUD"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "Gli ultimi log, le tue impostazioni, un'immagine dei due schermi, la versione di SNES DS e il dispositivo."
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "La registrazione: ogni pulsante premuto in questa sessione, e la memoria del gioco con la tua partita."
+
+msgid "The report couldn't be written."
+msgstr "Impossibile scrivere la segnalazione."
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "Questo non ha un'immagine: lo ha salvato un SNES DS precedente. Ne avrà una quando lo carichi."
+
+msgid "What's in the file"
+msgstr "Cosa c'è nel file"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "La tua partita salvata e uno stato del punto in cui sei ora."
+
+msgid "That state can't be read."
+msgstr "Questo stato non si può leggere."
+
+msgid "That state is another version of the game's."
+msgstr "Questo stato è di un'altra versione del gioco."
+
+msgid "That state is from an older SNES DS."
+msgstr "Questo stato è di un SNES DS precedente."
+
+msgid "Newer save found: started from it."
+msgstr "Trovata una partita più recente: si parte da quella."

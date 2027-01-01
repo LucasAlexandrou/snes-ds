@@ -382,6 +382,20 @@ bool record_start(Core* core, const char* dir, const char* base, const char* inf
 	return true;
 }
 
+const char* record_file(void) {
+	static char path[1600];
+	if (!record_on()) return NULL;
+	record_last();
+	flush();
+	struct timespec until;
+	clock_gettime(CLOCK_REALTIME, &until);
+	until.tv_sec += STOP_MS / 1000;
+	pthread_mutex_lock(&rec.lock);
+	while ((rec.first || rec.busy) && pthread_cond_timedwait(&rec.idle, &rec.lock, &until) == 0) {}
+	pthread_mutex_unlock(&rec.lock);
+	snprintf(path, sizeof(path), "%s/%s", rec.dir, rec.name);
+	return path;
+}
 void record_stop(void) {
 	if (!rec.on) return;
 	if (!rec.failed) {

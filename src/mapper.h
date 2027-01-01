@@ -14,5 +14,6 @@
 #include "config.h"
 
 void mapper_run(const Config* cfg);
+void mapper_device(char* out, size_t n); /* the device and its system, for logs */
 
 #endif

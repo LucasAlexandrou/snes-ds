@@ -67,6 +67,8 @@ void record_text(const char* fmt, ...) __attribute__((format(printf, 1, 2)));
 void record_last(void);         /* before a jump, or the end: a checksum of what came of the buttons until now */
 void record_flush(void);        /* what there is goes to the writer now (the game is paused) */
 void record_stop(void);
+/* this session's file so far, all of it written; NULL: none */
+const char* record_file(void);
 /* its cost to the game since the last call: ms in all, the worst frame's */
 void record_cost(double* ms, double* worst);
 bool record_on(void);
@@ -79,6 +81,7 @@ static inline void record_text(const char* f, ...) { (void) f; }
 static inline void record_last(void) {}
 static inline void record_flush(void) {}
 static inline void record_stop(void) {}
+static inline const char* record_file(void) { return NULL; }
 static inline void record_cost(double* m, double* w) { *m = *w = 0; }
 static inline bool record_on(void) { return false; }
 #endif

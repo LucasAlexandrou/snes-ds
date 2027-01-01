@@ -11,6 +11,9 @@
   States from 0.1.0 and 0.2.0 work as before and get their picture when they're loaded.
 - Starting a game over (Restart, or with Load on start off) keeps the place from before: Load > Before starting over.
 - The button that starts a game isn't a press in it until it's let go.
+- Bug report, in the pause menu (and Settings > System): one file with the last logs, the settings, a picture of both
+  screens, the version and the device, in `snes-dual/reports`. Your saved game and the session's recording only if you
+  add them; never the game or your RetroAchievements account. Nothing is sent.
 - Test versions record play sessions (`snes-dual/recordings`): the buttons, now and then the game's state, and what the
   second screen did, to play them again on a PC. Never in a release. See [docs/TESTING.md](docs/TESTING.md).
 - Every map and menu is known by its picture before it's shown, so another screen can't get through: new for A Link to

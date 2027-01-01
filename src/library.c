@@ -16,6 +16,7 @@
 #include "romfile.h"
 #include "mapper.h"
 #include "ra.h"
+#include "report.h"
 #include "clocks.h"
 #include "game.h"
 
@@ -874,6 +875,7 @@ static const struct {
 	{ "@hotkeys", N_("Hotkeys"), N_("Sets the shortcuts: the hotkey button held with another.") },
 	{ "@banana", N_("Start from BananaOS's list"), N_("Games with a second screen start in SNES DS when picked in BananaOS's own Super Nintendo list. "
 	                                                   "All others keep starting in its usual emulator. Restart BananaOS after switching this.") },
+	{ "@report", N_("Bug report"), N_("Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu.") },
 	{ "@reset", N_("Reset settings"), N_("Puts every setting back to how it started. The games' own settings, saves and states stay.") },
 	{ "@delete", N_("Delete games' own settings"), N_("What was changed for one game only is forgotten, for every game. Saves and states stay.") },
 	{ "@version", N_("Version"), N_("A SNES emulator for handhelds with two screens. Free software under the GNU GPL, version 3: the source code is free to use, study, share and change.") },
@@ -924,7 +926,7 @@ static void page_open(int page) {
 #ifdef SNESDUAL_RECORDER
 		page_add("record_play");
 #endif
-		page_add("@reset"), page_add("@delete");
+		page_add("@report"), page_add("@reset"), page_add("@delete");
 		return;
 	}
 	const char* const* keys = page == SP_GAMES ? gamesPage : page == SP_ABOUT ? aboutPage
@@ -933,7 +935,7 @@ static void page_open(int page) {
 	if (page == SP_DISPLAY) page_add("one_screen");
 }
 
-static bool row_acts(const char* id) { return !strcmp(id, "@map") || !strcmp(id, "@hotkeys") || !strcmp(id, "@reset") || !strcmp(id, "@delete"); }
+static bool row_acts(const char* id) { return !strcmp(id, "@map") || !strcmp(id, "@hotkeys") || !strcmp(id, "@report") || !strcmp(id, "@reset") || !strcmp(id, "@delete"); }
 
 static void draw_settings(const Config* cfg, int scr) {
 	look_body(scr);
@@ -969,7 +971,7 @@ static void draw_settings(const Config* cfg, int scr) {
 				r.action = armed ? N_("Yes") : !strcmp(id, "@reset") ? "Reset" : N_("Delete");
 				if (armed) r.value = N_("Are you sure?");
 			} else if (row_acts(id)) {
-				r.action = N_("Open");
+				r.action = !strcmp(id, "@report") ? N_("Make") : N_("Open");
 			} else {
 				r.value = !strcmp(id, "@version") ? SNESDUAL_VERSION : !strcmp(id, "@gbads") ? "GBA DS" : !strcmp(id, "@snesds") ? "SNES-DS" : !strcmp(id, "@core") ? "LakeSnes"
 				          : !strcmp(id, "@ra") ? "rcheevos" : !strcmp(id, "@shader") ? "Sharp-Shimmerless" : "Barlow";
@@ -982,7 +984,7 @@ static void draw_settings(const Config* cfg, int scr) {
 		static const LookHint h[] = { { LG_PAD, N_("Move") }, { LG_B, "Back" } };
 		look_bar(scr, h, 2, msg);
 	} else if (row_acts(setIds[setList.sel])) {
-		LookHint h[] = { { LG_PAD, N_("Move") }, { LG_A, N_("Select") }, { LG_B, setArmed >= 0 ? "Cancel" : "Back" } };
+		LookHint h[] = { { LG_PAD, N_("Move") }, { LG_A, N_("Choose") }, { LG_B, setArmed >= 0 ? "Cancel" : "Back" } };
 		look_bar(scr, h, 3, msg);
 	} else {
 		static const LookHint h[] = { { LG_PAD, N_("Move and change") }, { LG_B, "Back" } };
@@ -1125,6 +1127,11 @@ static void settings_press(Config* cfg, int i, int dir) {
 		mapper_run(cfg);
 	} else if (!strcmp(id, "@hotkeys")) {
 		hotkeys_run(cfg);
+	} else if (!strcmp(id, "@report")) {
+		char out[200], msg[300];
+		if (report_make(cfg, NULL, NULL, NULL, 0, out, sizeof(out))) snprintf(msg, sizeof(msg), tr("Report made: %s"), out);
+		else snprintf(msg, sizeof(msg), "%s", tr("The report couldn't be written."));
+		look_message(msg);
 	} else if (!strcmp(id, "@reset") || !strcmp(id, "@delete")) {
 		if (setArmed != i) {
 			setArmed = i;

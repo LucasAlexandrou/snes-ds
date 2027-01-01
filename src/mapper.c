@@ -140,7 +140,7 @@ static void read_line(const char* path, const char* key, char* out, size_t n) {
 }
 
 /* The device and system, for the mapping's comment. */
-static void describe_device(char* out, size_t n) {
+void mapper_device(char* out, size_t n) {
 	char model[128] = "", os[128] = "";
 #if defined(__linux__)
 	FILE* f = fopen("/proc/device-tree/model", "r");
@@ -422,7 +422,7 @@ void mapper_run(const Config* cfg) {
 				for (int i = 0; i < N_STEPS; ++i) n += bind[i][0] != 0;
 				if (keys && n) {
 					char device[300], comment[400], path[600];
-					describe_device(device, sizeof(device));
+					mapper_device(device, sizeof(device));
 					time_t t = time(NULL);
 					char date[16];
 					strftime(date, sizeof(date), "%Y-%m-%d", localtime(&t));
@@ -465,7 +465,7 @@ void mapper_run(const Config* cfg) {
 				}
 				snprintf(line + len, sizeof(line) - len, "platform:%s,", SDL_GetPlatform());
 				char device[300], comment[400], path[600];
-				describe_device(device, sizeof(device));
+				mapper_device(device, sizeof(device));
 				time_t t = time(NULL);
 				char date[16];
 				strftime(date, sizeof(date), "%Y-%m-%d", localtime(&t));

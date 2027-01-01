@@ -447,9 +447,6 @@ msgstr "Rien"
 msgid "Nothing mapped"
 msgstr "Rien d'assigné"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "Rien de sauvegardé dans l'emplacement %d pour l'instant"
-
 msgid "Nov"
 msgstr "nov."
 
@@ -672,12 +669,6 @@ msgstr "Échec de la connexion"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "Ignoré dans %d s si rien n'est pressé"
 
-msgid "Slot %d loaded"
-msgstr "Emplacement %d chargé"
-
-msgid "Slot %d: Empty"
-msgstr "Emplacement %d : vide"
-
 msgid "Slow, 10 a second"
 msgstr "Lente (10 par seconde)"
 
@@ -704,9 +695,6 @@ msgstr "Lancer un jeu reprend là où vous l'aviez fermé."
 
 msgid "State loaded."
 msgstr "État chargé."
-
-msgid "State saved to slot %d"
-msgstr "État sauvegardé dans l'emplacement %d"
 
 msgid "State saved."
 msgstr "État sauvegardé."
@@ -1208,3 +1196,96 @@ msgstr "Carte"
 
 msgid "Status"
 msgstr "Statut"
+
+msgid "%s %d, %d"
+msgstr "%2$d %1$s %3$d"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%2$d %1$s, %3$d:%4$02d %5$s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "Une image assombrie du niveau, dans les jeux qui n'affichent qu'un HUD."
+
+msgid "Add my saved game"
+msgstr "Ajouter ma partie"
+
+msgid "Add this session's recording"
+msgstr "Ajouter l'enregistrement de cette session"
+
+msgid "Before starting over"
+msgstr "Avant de recommencer"
+
+msgid "Bug report"
+msgstr "Rapport de bug"
+
+msgid "Empty"
+msgstr "Vide"
+
+msgid "Last time"
+msgstr "La dernière fois"
+
+msgid "Loaded: %s"
+msgstr "Chargé : %s"
+
+msgid "Make"
+msgstr "Créer"
+
+msgid "Make the report"
+msgstr "Créer le rapport"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "Crée un fichier avec les derniers journaux, les réglages, la version et l'appareil, sur la carte SD, dans snes-dual/reports. Rien n'est envoyé. Pour ajouter des images d'un jeu, créez-le depuis le menu pause de ce jeu."
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "Jamais dedans : le jeu lui-même, ni votre nom et mot de passe RetroAchievements."
+
+msgid "Nothing is saved here yet."
+msgstr "Rien n'est encore sauvegardé ici."
+
+msgid "Nothing saved yet."
+msgstr "Rien n'est encore sauvegardé."
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "Il reste sur la carte SD, dans snes-dual/reports. Rien n'est envoyé : vous décidez qui le reçoit."
+
+msgid "Quick save"
+msgstr "Sauvegarde rapide"
+
+msgid "Report made: %s"
+msgstr "Rapport créé : %s"
+
+msgid "Saved: %s"
+msgstr "Sauvegardé : %s"
+
+msgid "Stage behind the HUD"
+msgstr "Niveau derrière le HUD"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "Les derniers journaux, vos réglages, une image des deux écrans, la version de SNES DS et l'appareil."
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "L'enregistrement : chaque bouton pressé pendant cette session, et la mémoire du jeu avec votre partie."
+
+msgid "The report couldn't be written."
+msgstr "Le rapport n'a pas pu être écrit."
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "Celui-ci n'a pas d'image : un ancien SNES DS l'a sauvegardé. Il en aura une quand vous le chargerez."
+
+msgid "What's in the file"
+msgstr "Ce que contient le fichier"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "Votre partie sauvegardée, et un état de l'endroit où vous êtes."
+
+msgid "That state can't be read."
+msgstr "Cet état est illisible."
+
+msgid "That state is another version of the game's."
+msgstr "Cet état vient d'une autre version du jeu."
+
+msgid "That state is from an older SNES DS."
+msgstr "Cet état vient d'un ancien SNES DS."
+
+msgid "Newer save found: started from it."
+msgstr "Partie plus récente trouvée : le jeu part de celle-ci."

@@ -15,6 +15,8 @@
 #include "profiles.h"
 #include "ra.h"
 #include "record.h"
+#include "report.h"
+#include "reportpage.h"
 #include "screen2.h"
 #include "sound.h"
 #include "statepage.h"
@@ -192,7 +194,7 @@ static double fps, speedPct;
  * and Speed the settings (config.c config_page), under a first row that says
  * which games a change is for: this one (states/<game>.cfg) or all of them
  * (states/prefs.cfg). */
-enum MenuItem { M_SETTING, M_SCOPE, M_RESUME, M_SAVE, M_LOAD, M_ACH, M_RESTART, M_LIBRARY, M_SHOT, M_EXIT };
+enum MenuItem { M_SETTING, M_SCOPE, M_RESUME, M_SAVE, M_LOAD, M_ACH, M_RESTART, M_LIBRARY, M_SHOT, M_REPORT, M_EXIT };
 enum { TB_GAME, TB_DISPLAY, TB_CONTROLS, TB_SPEED, TB_COUNT };
 static const char* const tabNames[TB_COUNT] = { N_("Game"), N_("Display"), N_("Controls"), N_("Speed") };
 #define MENU_ROWS 24
@@ -562,6 +564,7 @@ static void draw_menu_rows(int scr) {
 		case M_RESTART: o.label = armed ? N_("Restart?") : N_("Restart"), o.value = armed ? N_("Unsaved progress is lost") : NULL, o.action = armed ? N_("Yes") : N_("Restart"); break;
 		case M_LIBRARY: o.label = armed ? N_("Quit?") : N_("Quit game"), o.value = armed ? lost : NULL, o.action = armed ? N_("Yes") : "Quit"; break;
 		case M_SHOT: o.label = N_("Take screenshot"), o.action = N_("Take"); break;
+		case M_REPORT: o.label = N_("Bug report"), o.action = N_("Open"); break;
 		case M_EXIT: o.label = armed ? N_("Close?") : N_("Close SNES DS"), o.value = armed ? lost : NULL, o.action = armed ? N_("Yes") : N_("Close"); break;
 		}
 		look_row(scr, &list, i, &o);
@@ -584,6 +587,10 @@ static void draw_pause_top(int o) {
 	bool second = display && (!strncmp(key, "map", 3) || !strcmp(key, "logo_background") || !strcmp(key, "backdrop") || (!strcmp(key, "swap") && o != game_screen()));
 	if (statepage_now() != SP_CLOSED) {
 		statepage_draw_top(o);
+		return;
+	}
+	if (reportpage_now()) {
+		reportpage_draw_top(o);
 		return;
 	}
 	draw_picture(o, second);
@@ -635,6 +642,10 @@ static void draw_menu(void) {
 		statepage_draw(scr);
 		return;
 	}
+	if (reportpage_now()) {
+		reportpage_draw(scr);
+		return;
+	}
 	look_body(scr);
 	if (achOpen) {
 		look_header(scr, "Achievements", NULL);
@@ -649,7 +660,7 @@ static void draw_menu(void) {
 	draw_menu_rows(scr);
 	const MenuRow* r = &rows[list.sel];
 	if (curTab == TB_GAME) {
-		LookHint h[] = { { LG_PAD, N_("Move") }, { LG_A, N_("Select") }, { LG_B, armedItem >= 0 ? "Cancel" : N_("Back to game") }, { LG_LR, N_("Tabs") } };
+		LookHint h[] = { { LG_PAD, N_("Move") }, { LG_A, N_("Choose") }, { LG_B, armedItem >= 0 ? "Cancel" : N_("Back to game") }, { LG_LR, N_("Tabs") } };
 		look_bar(scr, h, 4, look_message_now());
 	} else if (!scopeAll && r->item == M_SETTING && game_has(config_setting(r->key))) {
 		static const LookHint h[] = { { LG_PAD, N_("Change") }, { LG_X, N_("Same as all games") }, { LG_B, N_("Back to game") }, { LG_LR, N_("Tabs") } };
@@ -955,11 +966,13 @@ static void hotkeys_setup(void) {
 }
 
 static bool shotPending; /* Take Screenshot: capture the next frame drawn */
+static bool reportPending; /* the bug report: made with the next frame's picture */
+static ReportWants reportWants;
 
 /* Messages ("State saved."...): bottom left of the touchscreen */
 static void draw_osd(void) {
 	const char* osd = ui_osd_text();
-	if (!osd || menuOpen || shotPending || barShown > 0) return; /* (the quick bar shows it) */
+	if (!osd || menuOpen || shotPending || reportPending || barShown > 0) return; /* (the quick bar shows it) */
 	int s = ui_touch_screen();
 	look_sign(s, 16, look_h(s) - 16, osd, false, TF_SEMI, 22);
 }
@@ -1260,6 +1273,9 @@ static bool activate(int item, enum GameExit* exitTo) {
 		menuOpen = false;
 		ui_osd("Game restarted");
 		break;
+	case M_REPORT:
+		reportpage_open(record_on());
+		break;
 	case M_LIBRARY:
 		*exitTo = GAME_TO_LIBRARY;
 		return true;
@@ -1301,6 +1317,32 @@ static bool row_press(int i, int dir, enum GameExit* exitTo) {
 	return false;
 }
 
+static void make_report(void) {
+	char shot[1100], state[1100], recording[1700], out[400], about[300];
+	ahead_sync(); /* (the core is read) */
+	snprintf(shot, sizeof(shot), "%s/reports", cfg->assetDir);
+	mkdirs(shot);
+	snprintf(shot, sizeof(shot), "%s/reports/screens.tmp.png", cfg->assetDir);
+	snprintf(state, sizeof(state), "%s/reports/place.tmp.state", cfg->assetDir);
+	ReportFile f[6];
+	int n = 0;
+	if (ui_screenshot_stacked(shot)) f[n++] = (ReportFile) { "screens.png", shot, false };
+	f[n++] = (ReportFile) { "settings/this-game.cfg", gp.settings, true };
+	const char* rec = reportWants.recording ? record_file() : NULL;
+	if (rec) snprintf(recording, sizeof(recording), "%s", rec), f[n++] = (ReportFile) { "recording.snrec", recording, false };
+	if (reportWants.saves) {
+		emu_save_flush(&emu);
+		f[n++] = (ReportFile) { "save/battery.srm", gp.sav, false };
+		if (emu_state_save(&emu, state)) f[n++] = (ReportFile) { "save/place.state", state, false };
+	}
+	snprintf(about, sizeof(about), "rom crc32: %s\nsecond screen: %s\nframes played: %llu\nscreens: %d\nrecording: %s\nsaved game: %s\n", emu.code, prof ? prof->id : "none for this game",
+	         (unsigned long long) frameNo, nScreens, rec ? "yes" : "no", reportWants.saves ? "yes" : "no");
+	const bool ok = report_make(cfg, gp.base, about, f, n, out, sizeof(out));
+	remove(shot);
+	remove(state);
+	if (ok) ui_osd_long("Report made: %s", out);
+	else ui_osd("The report couldn't be written.");
+}
 static void take_screenshot(void) {
 	char dir[600], path[1400];
 	snprintf(dir, sizeof(dir), "%s", cfg->screenshotDir);
@@ -1445,6 +1487,7 @@ static void menu_rows(bool fromLibrary) {
 	add_row(TB_GAME, M_RESTART, NULL);
 	add_row(TB_GAME, fromLibrary ? M_LIBRARY : M_EXIT, NULL);
 	add_row(TB_GAME, M_SHOT, NULL);
+	add_row(TB_GAME, M_REPORT, NULL);
 	if (fromLibrary) add_row(TB_GAME, M_EXIT, NULL);
 	static const int page[TB_COUNT] = { -1, CP_DISPLAY, CP_CONTROLS, CP_SPEED };
 	for (int t = TB_DISPLAY; t < TB_COUNT; ++t) {
@@ -1542,6 +1585,10 @@ static bool menu_touch(const Pointer* p, enum GameExit* exitTo) {
 		state_chosen(path, label);
 		return false;
 	}
+	if (reportpage_now()) {
+		if (reportpage_touch(p, &reportWants)) reportPending = true, menuOpen = false;
+		return false;
+	}
 	if (achOpen) {
 		if (p->kind == 1) {
 			achPressed = true;
@@ -1573,6 +1620,11 @@ static bool menu_touch(const Pointer* p, enum GameExit* exitTo) {
 static bool menu_buttons(bool justOpened, enum GameExit* exitTo) {
 	static int held[4];
 	int scr = ui_touch_screen();
+	if (reportpage_now()) {
+		if (reportpage_buttons(&reportWants)) reportPending = true, menuOpen = false;
+		if (btn_pressed(B_START)) menuOpen = false;
+		return false;
+	}
 	if (statepage_now() != SP_CLOSED) {
 		if (btn_pressed(B_START)) {
 			menuOpen = false;
@@ -1842,6 +1894,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			menu_cost(-1);
 			close_ach();
 			statepage_close();
+			reportpage_close();
 			suppress_held();
 			if (cfg->barPinned) barOpen = true, barSince = SDL_GetTicks();
 			sound_pause(false);
@@ -1972,7 +2025,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			/* the second screen is left as it is while nothing on it changes */
 			const char* osd = ui_osd_text();
 			static bool overlayWas;
-			bool overlay = osd || barOpen || barShown > 0 || rewindBox || ffBox || ra_showing() || hintState != 2 || shotPending;
+			bool overlay = osd || barOpen || barShown > 0 || rewindBox || ffBox || ra_showing() || hintState != 2 || shotPending || reportPending;
 			bool hold = other >= 0 && !shown.secondNew && !redrawSecond && !overlay && !overlayWas;
 			/* (two frames drawn after a change: both of the window's buffers) */
 			static int settle;
@@ -1986,6 +2039,10 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			if (shotPending) {
 				shotPending = false;
 				take_screenshot();
+			}
+			if (reportPending) {
+				reportPending = false;
+				make_report();
 			}
 			if (!hold || other < 0) {
 				ra_draw(nScreens > 1 ? 1 - gs : 0); /* after the screenshot: not in it */

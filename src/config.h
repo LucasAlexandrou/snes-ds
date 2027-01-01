@@ -68,6 +68,7 @@ typedef struct Config {
 	char saveDir[512]; /* battery saves; default: next to the ROM */
 	char saveExt[8];   /* their extension: sav, or srm (RetroArch's: BananaOS's GBA saves, shared) */
 	char saveFrom[512]; /* where SNES DS kept them before (<game>.sav), carried over: BananaOS */
+	char appDir[1024]; /* the program's folder: its log and snes-dual.cfg (not a setting) */
 	char stateDir[512]; /* save states, thumbnails, prefs; default: <app>/states */
 	char romDir[1024]; /* library folders, ':'-separated */
 	char screenshotDir[512]; /* "Take Screenshot" saves here */

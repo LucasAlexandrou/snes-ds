@@ -444,9 +444,6 @@ msgstr "없음"
 msgid "Nothing mapped"
 msgstr "할당된 것 없음"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "슬롯 %d에 아직 저장된 것이 없습니다"
-
 msgid "Nov"
 msgstr "11월"
 
@@ -669,12 +666,6 @@ msgstr "로그인 실패"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "아무것도 누르지 않으면 %d초 후 건너뜁니다"
 
-msgid "Slot %d loaded"
-msgstr "슬롯 %d 불러옴"
-
-msgid "Slot %d: Empty"
-msgstr "슬롯 %d: 비어 있음"
-
 msgid "Slow, 10 a second"
 msgstr "느림 (초당 10회)"
 
@@ -701,9 +692,6 @@ msgstr "게임을 시작하면 닫았던 곳에서 이어집니다."
 
 msgid "State loaded."
 msgstr "상태를 불러왔습니다."
-
-msgid "State saved to slot %d"
-msgstr "슬롯 %d에 상태를 저장했습니다"
 
 msgid "State saved."
 msgstr "상태를 저장했습니다."
@@ -1205,3 +1193,96 @@ msgstr "지도"
 
 msgid "Status"
 msgstr "상태"
+
+msgid "%s %d, %d"
+msgstr "%s %d일, %d년"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%s %d일 %d:%02d %s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "HUD만 표시하는 게임에서 스테이지 그림을 어둡게 보여 줍니다."
+
+msgid "Add my saved game"
+msgstr "내 세이브 추가"
+
+msgid "Add this session's recording"
+msgstr "이번 플레이 기록 추가"
+
+msgid "Before starting over"
+msgstr "새로 시작하기 전"
+
+msgid "Bug report"
+msgstr "버그 보고서"
+
+msgid "Empty"
+msgstr "비어 있음"
+
+msgid "Last time"
+msgstr "지난번"
+
+msgid "Loaded: %s"
+msgstr "불러옴: %s"
+
+msgid "Make"
+msgstr "만들기"
+
+msgid "Make the report"
+msgstr "보고서 만들기"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "최근 로그, 설정, 버전, 기기 정보를 파일 하나로 만들어 SD 카드의 snes-dual/reports에 저장합니다. 아무것도 전송되지 않습니다. 게임 화면을 넣으려면 그 게임의 일시정지 메뉴에서 만드세요."
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "게임 자체와 RetroAchievements 이름, 비밀번호는 절대 들어가지 않습니다."
+
+msgid "Nothing is saved here yet."
+msgstr "여기에는 아직 저장된 것이 없습니다."
+
+msgid "Nothing saved yet."
+msgstr "아직 저장된 것이 없습니다."
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "SD 카드의 snes-dual/reports에 저장됩니다. 아무것도 전송되지 않으며, 누구에게 줄지는 직접 정합니다."
+
+msgid "Quick save"
+msgstr "빠른 저장"
+
+msgid "Report made: %s"
+msgstr "보고서를 만들었습니다: %s"
+
+msgid "Saved: %s"
+msgstr "저장됨: %s"
+
+msgid "Stage behind the HUD"
+msgstr "HUD 뒤에 스테이지"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "최근 로그, 설정, 두 화면의 그림, SNES DS 버전과 기기."
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "기록: 이번에 누른 모든 버튼과, 세이브가 포함된 게임 메모리."
+
+msgid "The report couldn't be written."
+msgstr "보고서를 쓸 수 없습니다."
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "그림이 없습니다. 이전 SNES DS에서 저장한 것입니다. 불러오면 그림이 생깁니다."
+
+msgid "What's in the file"
+msgstr "파일에 들어 있는 것"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "세이브와 지금 위치의 상태 저장."
+
+msgid "That state can't be read."
+msgstr "그 상태 저장을 읽을 수 없습니다."
+
+msgid "That state is another version of the game's."
+msgstr "그 상태 저장은 다른 버전의 게임 것입니다."
+
+msgid "That state is from an older SNES DS."
+msgstr "그 상태 저장은 이전 SNES DS의 것입니다."
+
+msgid "Newer save found: started from it."
+msgstr "더 새로운 세이브를 찾아 거기서 시작했습니다."

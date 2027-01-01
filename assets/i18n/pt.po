@@ -447,9 +447,6 @@ msgstr "Nada"
 msgid "Nothing mapped"
 msgstr "Nada mapeado"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "Nada salvo no slot %d ainda"
-
 msgid "Nov"
 msgstr "nov"
 
@@ -672,12 +669,6 @@ msgstr "Falha ao entrar"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "Pulado em %d s se nada for pressionado"
 
-msgid "Slot %d loaded"
-msgstr "Slot %d carregado"
-
-msgid "Slot %d: Empty"
-msgstr "Slot %d: vazio"
-
 msgid "Slow, 10 a second"
 msgstr "Lenta (10 por segundo)"
 
@@ -704,9 +695,6 @@ msgstr "Iniciar um jogo continua de onde você o fechou."
 
 msgid "State loaded."
 msgstr "Estado carregado."
-
-msgid "State saved to slot %d"
-msgstr "Estado salvo no slot %d"
 
 msgid "State saved."
 msgstr "Estado salvo."
@@ -1208,3 +1196,96 @@ msgstr "Mapa"
 
 msgid "Status"
 msgstr "Estado"
+
+msgid "%s %d, %d"
+msgstr "%2$d %1$s %3$d"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%2$d %1$s, %3$d:%4$02d %5$s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "Uma imagem escurecida da fase, nos jogos que só mostram um HUD."
+
+msgid "Add my saved game"
+msgstr "Adicionar meu jogo salvo"
+
+msgid "Add this session's recording"
+msgstr "Adicionar a gravação desta sessão"
+
+msgid "Before starting over"
+msgstr "Antes de recomeçar"
+
+msgid "Bug report"
+msgstr "Relatório de erro"
+
+msgid "Empty"
+msgstr "Vazio"
+
+msgid "Last time"
+msgstr "Última vez"
+
+msgid "Loaded: %s"
+msgstr "Carregado: %s"
+
+msgid "Make"
+msgstr "Criar"
+
+msgid "Make the report"
+msgstr "Criar o relatório"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "Cria um arquivo com os últimos registros, as configurações, a versão e o aparelho, no cartão SD, em snes-dual/reports. Nada é enviado. Para incluir imagens de um jogo, crie-o no menu de pausa desse jogo."
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "Nunca incluído: o jogo em si, nem seu nome e senha do RetroAchievements."
+
+msgid "Nothing is saved here yet."
+msgstr "Ainda não há nada salvo aqui."
+
+msgid "Nothing saved yet."
+msgstr "Ainda não há nada salvo."
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "Fica no cartão SD, em snes-dual/reports. Nada é enviado: você decide quem o recebe."
+
+msgid "Quick save"
+msgstr "Salvamento rápido"
+
+msgid "Report made: %s"
+msgstr "Relatório criado: %s"
+
+msgid "Saved: %s"
+msgstr "Salvo: %s"
+
+msgid "Stage behind the HUD"
+msgstr "Fase atrás do HUD"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "Os últimos registros, suas configurações, uma imagem das duas telas, a versão do SNES DS e o aparelho."
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "A gravação: cada botão que você apertou nesta sessão, e a memória do jogo com seu jogo salvo."
+
+msgid "The report couldn't be written."
+msgstr "Não foi possível gravar o relatório."
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "Este não tem imagem: foi salvo por um SNES DS mais antigo. Ele ganha uma quando você o carregar."
+
+msgid "What's in the file"
+msgstr "O que há no arquivo"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "Seu jogo salvo e um estado de onde você está agora."
+
+msgid "That state can't be read."
+msgstr "Não é possível ler esse estado."
+
+msgid "That state is another version of the game's."
+msgstr "Esse estado é de outra versão do jogo."
+
+msgid "That state is from an older SNES DS."
+msgstr "Esse estado é de um SNES DS mais antigo."
+
+msgid "Newer save found: started from it."
+msgstr "Jogo salvo mais recente encontrado: começou a partir dele."

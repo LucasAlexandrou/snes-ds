@@ -94,6 +94,8 @@ int main(int argc, char** argv) {
 	const char* homeOverride = getenv("SNESDUAL_HOME");
 	if (homeOverride && homeOverride[0]) snprintf(exeDir, sizeof(exeDir), "%s", homeOverride);
 
+	snprintf(cfg.appDir, sizeof(cfg.appDir), "%s", exeDir);
+
 	/* defaults < snes-dual.cfg < states/prefs.cfg (choices made in the menu),
 	 * library.cfg and hotkeys.cfg (the game list's Settings) < command line */
 	char path[1100];

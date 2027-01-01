@@ -1411,6 +1411,14 @@ void ra_sign_in(const char* user, const char* password) {
 	next_login();
 }
 
+void ra_secrets(const char** out, int room) {
+	const rc_client_user_t* u = client ? rc_client_get_user_info(client) : NULL;
+	const char* const all[] = { raUser, raPass, sysToken, savedToken, savedUser, u ? u->username : NULL, u ? u->display_name : NULL, u ? u->token : NULL, cfg ? cfg->raUser : NULL, cfg ? cfg->raPassword : NULL };
+	int n = 0;
+	for (size_t i = 0; i < sizeof(all) / sizeof(*all) && n < room - 1; ++i)
+		if (all[i] && all[i][0]) out[n++] = all[i];
+	out[n] = NULL;
+}
 void ra_sign_out(void) {
 	if (!cfg || loginState == LOGIN_BUSY) return;
 	if (client && loginState == LOGIN_OK) rc_client_logout(client);

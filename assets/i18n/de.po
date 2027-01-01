@@ -443,9 +443,6 @@ msgstr "Nichts"
 msgid "Nothing mapped"
 msgstr "Nichts zugewiesen"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "In Platz %d ist noch nichts gespeichert"
-
 msgid "Nov"
 msgstr "Nov"
 
@@ -668,12 +665,6 @@ msgstr "Anmeldung fehlgeschlagen"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "Wird in %d s übersprungen, wenn nichts gedrückt wird"
 
-msgid "Slot %d loaded"
-msgstr "Platz %d geladen"
-
-msgid "Slot %d: Empty"
-msgstr "Platz %d: Leer"
-
 msgid "Slow, 10 a second"
 msgstr "Langsam (10 pro Sekunde)"
 
@@ -700,9 +691,6 @@ msgstr "Beim Start eines Spiels geht es dort weiter, wo du es beendet hast."
 
 msgid "State loaded."
 msgstr "Spielstand geladen."
-
-msgid "State saved to slot %d"
-msgstr "Spielstand in Platz %d gespeichert"
 
 msgid "State saved."
 msgstr "Spielstand gespeichert."
@@ -1207,3 +1195,96 @@ msgstr "Karte"
 
 msgid "Status"
 msgstr "Status"
+
+msgid "%s %d, %d"
+msgstr "%2$d. %1$s %3$d"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%2$d. %1$s, %3$d:%4$02d %5$s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "Ein abgedunkeltes Bild des Levels, in Spielen, die nur ein HUD zeigen."
+
+msgid "Add my saved game"
+msgstr "Meinen Spielstand hinzufügen"
+
+msgid "Add this session's recording"
+msgstr "Aufnahme dieser Sitzung hinzufügen"
+
+msgid "Before starting over"
+msgstr "Vor dem Neustart"
+
+msgid "Bug report"
+msgstr "Fehlerbericht"
+
+msgid "Empty"
+msgstr "Leer"
+
+msgid "Last time"
+msgstr "Letztes Mal"
+
+msgid "Loaded: %s"
+msgstr "Geladen: %s"
+
+msgid "Make"
+msgstr "Erstellen"
+
+msgid "Make the report"
+msgstr "Bericht erstellen"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "Erstellt eine Datei mit den letzten Protokollen, den Einstellungen, der Version und dem Gerät, auf der SD-Karte in snes-dual/reports. Nichts wird gesendet. Für Bilder eines Spiels erstelle den Bericht im Pausenmenü des Spiels."
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "Nie enthalten: das Spiel selbst und dein RetroAchievements-Name und -Passwort."
+
+msgid "Nothing is saved here yet."
+msgstr "Hier ist noch nichts gespeichert."
+
+msgid "Nothing saved yet."
+msgstr "Noch nichts gespeichert."
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "Er bleibt auf der SD-Karte, in snes-dual/reports. Nichts wird gesendet: Du entscheidest, wer ihn bekommt."
+
+msgid "Quick save"
+msgstr "Schnellspeicherung"
+
+msgid "Report made: %s"
+msgstr "Bericht erstellt: %s"
+
+msgid "Saved: %s"
+msgstr "Gespeichert: %s"
+
+msgid "Stage behind the HUD"
+msgstr "Level hinter dem HUD"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "Die letzten Protokolle, deine Einstellungen, ein Bild beider Bildschirme, die Version von SNES DS und das Gerät."
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "Die Aufnahme: jede Taste, die du in dieser Sitzung gedrückt hast, und der Speicher des Spiels mit deinem Spielstand."
+
+msgid "The report couldn't be written."
+msgstr "Der Bericht konnte nicht geschrieben werden."
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "Dieser hat kein Bild: Ein älteres SNES DS hat ihn gespeichert. Er bekommt eins, wenn du ihn lädst."
+
+msgid "What's in the file"
+msgstr "Was in der Datei ist"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "Dein Spielstand und ein Speicherstand von der Stelle, an der du gerade bist."
+
+msgid "That state can't be read."
+msgstr "Dieser Speicherstand kann nicht gelesen werden."
+
+msgid "That state is another version of the game's."
+msgstr "Dieser Speicherstand gehört zu einer anderen Version des Spiels."
+
+msgid "That state is from an older SNES DS."
+msgstr "Dieser Speicherstand ist von einem älteren SNES DS."
+
+msgid "Newer save found: started from it."
+msgstr "Neuerer Spielstand gefunden: von dort gestartet."

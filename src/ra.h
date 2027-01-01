@@ -76,5 +76,7 @@ void ra_list_set_scroll(int screen, int y);
 int ra_account(char* user, size_t userSize, char* msg, size_t msgSize);
 void ra_sign_in(const char* user, const char* password);
 void ra_sign_out(void);
+/* what a bug report must not hold (the account's name, password, tokens), a NULL after the last */
+void ra_secrets(const char** out, int room);
 
 #endif

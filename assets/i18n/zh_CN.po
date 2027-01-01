@@ -441,9 +441,6 @@ msgstr "无"
 msgid "Nothing mapped"
 msgstr "没有映射任何按键"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "%d 号状态还没有存档"
-
 msgid "Nov"
 msgstr "11月"
 
@@ -666,12 +663,6 @@ msgstr "登录失败"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "%d 秒内没有按键就跳过"
 
-msgid "Slot %d loaded"
-msgstr "已读取 %d 号状态"
-
-msgid "Slot %d: Empty"
-msgstr "存档位 %d：空"
-
 msgid "Slow, 10 a second"
 msgstr "慢（每秒 10 次）"
 
@@ -698,9 +689,6 @@ msgstr "启动游戏时从上次关闭的地方继续。"
 
 msgid "State loaded."
 msgstr "状态已读取。"
-
-msgid "State saved to slot %d"
-msgstr "已保存到 %d 号状态"
 
 msgid "State saved."
 msgstr "状态已保存。"
@@ -1205,3 +1193,96 @@ msgstr "地图"
 
 msgid "Status"
 msgstr "状态"
+
+msgid "%s %d, %d"
+msgstr "%s%d日，%d年"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%s%d日 %d:%02d %s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "在只显示 HUD 的游戏中，显示变暗的关卡画面。"
+
+msgid "Add my saved game"
+msgstr "加入我的存档"
+
+msgid "Add this session's recording"
+msgstr "加入本次游玩的录制"
+
+msgid "Before starting over"
+msgstr "重新开始之前"
+
+msgid "Bug report"
+msgstr "错误报告"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Last time"
+msgstr "上次"
+
+msgid "Loaded: %s"
+msgstr "已读取：%s"
+
+msgid "Make"
+msgstr "生成"
+
+msgid "Make the report"
+msgstr "生成报告"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "将最近的日志、设置、版本和设备信息合成一个文件，保存在 SD 卡的 snes-dual/reports 中。不会发送任何内容。要加入游戏画面，请在该游戏的暂停菜单中生成。"
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "绝不包含：游戏本身，以及你的 RetroAchievements 名称和密码。"
+
+msgid "Nothing is saved here yet."
+msgstr "这里还没有存档。"
+
+msgid "Nothing saved yet."
+msgstr "还没有任何存档。"
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "保存在 SD 卡的 snes-dual/reports 中。不会发送任何内容：给谁由你决定。"
+
+msgid "Quick save"
+msgstr "快速存档"
+
+msgid "Report made: %s"
+msgstr "报告已生成：%s"
+
+msgid "Saved: %s"
+msgstr "已保存：%s"
+
+msgid "Stage behind the HUD"
+msgstr "HUD 后的关卡画面"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "最近的日志、你的设置、两个屏幕的画面、SNES DS 的版本和设备。"
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "录制：本次游玩中你按下的每个按键，以及包含存档的游戏内存。"
+
+msgid "The report couldn't be written."
+msgstr "无法写入报告。"
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "没有画面：由旧版 SNES DS 保存。读取后就会有画面。"
+
+msgid "What's in the file"
+msgstr "文件中的内容"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "你的存档，以及当前位置的即时存档。"
+
+msgid "That state can't be read."
+msgstr "无法读取该即时存档。"
+
+msgid "That state is another version of the game's."
+msgstr "该即时存档属于此游戏的另一个版本。"
+
+msgid "That state is from an older SNES DS."
+msgstr "该即时存档来自旧版 SNES DS。"
+
+msgid "Newer save found: started from it."
+msgstr "找到更新的存档：已从那里开始。"

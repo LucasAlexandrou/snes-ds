@@ -444,9 +444,6 @@ msgstr "なし"
 msgid "Nothing mapped"
 msgstr "未割り当て"
 
-msgid "Nothing saved in slot %d yet"
-msgstr "スロット %d にはまだ何もセーブされていません"
-
 msgid "Nov"
 msgstr "11月"
 
@@ -669,12 +666,6 @@ msgstr "サインインに失敗しました"
 msgid "Skipped in %d s if nothing is pressed"
 msgstr "何も押さなければ %d 秒後にスキップします"
 
-msgid "Slot %d loaded"
-msgstr "スロット %d をロードしました"
-
-msgid "Slot %d: Empty"
-msgstr "スロット %d: 空"
-
 msgid "Slow, 10 a second"
 msgstr "遅い (毎秒 10 回)"
 
@@ -701,9 +692,6 @@ msgstr "ゲームを起動すると、前回閉じた場所から再開します
 
 msgid "State loaded."
 msgstr "ステートをロードしました。"
-
-msgid "State saved to slot %d"
-msgstr "ステートをスロット %d にセーブしました"
 
 msgid "State saved."
 msgstr "ステートをセーブしました。"
@@ -1205,3 +1193,96 @@ msgstr "マップ"
 
 msgid "Status"
 msgstr "ステータス"
+
+msgid "%s %d, %d"
+msgstr "%s%d日、%d年"
+
+msgid "%s %d, %d:%02d %s"
+msgstr "%s%d日 %d:%02d %s"
+
+msgid "A darkened picture of the stage, in games that only show a HUD."
+msgstr "HUDだけを表示するゲームで、ステージの画像を暗くして表示します。"
+
+msgid "Add my saved game"
+msgstr "セーブデータを追加"
+
+msgid "Add this session's recording"
+msgstr "今回のプレイ記録を追加"
+
+msgid "Before starting over"
+msgstr "最初からやり直す前"
+
+msgid "Bug report"
+msgstr "不具合レポート"
+
+msgid "Empty"
+msgstr "空き"
+
+msgid "Last time"
+msgstr "前回"
+
+msgid "Loaded: %s"
+msgstr "ロードしました：%s"
+
+msgid "Make"
+msgstr "作成"
+
+msgid "Make the report"
+msgstr "レポートを作成"
+
+msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
+msgstr "最近のログ、設定、バージョン、機種の情報を1つのファイルにまとめ、SDカードのsnes-dual/reportsに保存します。何も送信されません。ゲームの画像を加えるには、そのゲームのポーズメニューから作成してください。"
+
+msgid "Never in it: the game itself, or your RetroAchievements name and password."
+msgstr "ゲーム本体と、RetroAchievementsの名前やパスワードは含まれません。"
+
+msgid "Nothing is saved here yet."
+msgstr "ここにはまだ何も保存されていません。"
+
+msgid "Nothing saved yet."
+msgstr "まだ何も保存されていません。"
+
+msgid "It's kept on the SD card, in snes-dual/reports. Nothing is sent: you decide who gets it."
+msgstr "SDカードのsnes-dual/reportsに保存されます。何も送信されません。誰に渡すかはあなたが決めます。"
+
+msgid "Quick save"
+msgstr "クイックセーブ"
+
+msgid "Report made: %s"
+msgstr "レポートを作成しました：%s"
+
+msgid "Saved: %s"
+msgstr "保存しました：%s"
+
+msgid "Stage behind the HUD"
+msgstr "HUDの背景にステージ"
+
+msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
+msgstr "最近のログ、設定、両画面の画像、SNES DSのバージョン、機種。"
+
+msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
+msgstr "プレイ記録：今回押したすべてのボタンと、セーブデータを含むゲームのメモリ。"
+
+msgid "The report couldn't be written."
+msgstr "レポートを書き込めませんでした。"
+
+msgid "This one has no picture: an older SNES DS saved it. It gets one when you load it."
+msgstr "画像がありません。古いSNES DSで保存されたものです。ロードすると画像が付きます。"
+
+msgid "What's in the file"
+msgstr "ファイルの内容"
+
+msgid "Your saved game, and a save state of where you are now."
+msgstr "セーブデータと、今いる場所のステートセーブ。"
+
+msgid "That state can't be read."
+msgstr "そのステートは読み込めません。"
+
+msgid "That state is another version of the game's."
+msgstr "そのステートは別バージョンのゲームのものです。"
+
+msgid "That state is from an older SNES DS."
+msgstr "そのステートは古いSNES DSのものです。"
+
+msgid "Newer save found: started from it."
+msgstr "新しいセーブデータが見つかったので、そこから始めました。"

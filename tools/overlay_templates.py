@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """dist/overlays/templates: a gray PNG for each screen and picture size that leaves room, see-through where the picture goes.
-python tools/overlay_templates.py [--table]: the same sums as src/ui.c's fit_rect_at."""
+python tools/overlay_templates.py [--table]: the same sums as src/ui_draw.c's fit_rect_at."""
 import math, os, struct, sys, zlib
 
 SCREENS = {"RG DS": (640, 480), "RG DS Plus": (1024, 768)}

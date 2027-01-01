@@ -37,7 +37,7 @@ DRAW_CALLS = {
     "ui_osd": [0], "ui_osd_long": [0],        # formats: translated before the arguments go in
     "ui_notice": [0, 1],
     "look_text": [6], "look_wrap": [6], "look_header": [1, 2], "look_text_w": [3], "look_notice": [1, 2], "look_sign": [3],  # look.c
-    "note": [0, 1],                                                       # ra.c
+    "note": [0, 1],                                                       # ra_show.c
 }
 # macro -> (number of context literals, number of message literals)
 MACROS = {"tr": (0, 1), "trc": (1, 1), "trn": (0, 2), "trnc": (1, 2), "N_": (0, 1), "NC_": (1, 1)}
@@ -271,7 +271,7 @@ def extract_source(name, text, msgs):
             nctx, nmsg = MACROS[fn]
             lits = [only_literal(a) for a in args[:nctx + nmsg]]
             if len(lits) < nctx + nmsg or any(v is None for v in lits):
-                # a call with a variable (tr(text) in ui.c) is a lookup, not a string to extract
+                # a call with a variable (tr(text) in ui_text.c) is a lookup, not a string to extract
                 if any('"' in a for a in args[:nctx + nmsg]):
                     print("warning: %s:%d: %s() needs literal strings" % (ref, line_of(s, m.start()), fn), file=sys.stderr)
                 continue

@@ -16,43 +16,43 @@ msgstr ""
 msgid "\"Swipe up for quick menu\" at a game's start."
 msgstr ""
 
-#: src/mapper.c:109
+#: src/mapper.c:110
 #, c-format
 msgid "%ca%d"
 msgstr ""
 
-#: src/library.c:465
+#: src/library_scan.c:411
 #, c-format
 msgid "%d file checked"
 msgid_plural "%d files checked"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/library.c:466
+#: src/library_scan.c:412
 #, c-format
 msgid "%d game found"
 msgid_plural "%d games found"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/mapper.c:439
+#: src/mapper.c:394
 #, c-format
 msgid "%d key set, kept in keys.txt beside SNES DS's save states. It's in snes-dual.log too: send it in to have it built into SNES DS for this device."
 msgid_plural "%d keys set, kept in keys.txt beside SNES DS's save states. They're in snes-dual.log too: send them in to have them built into SNES DS for this device."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/mapper.c:269
+#: src/mapper.c:224
 #, c-format
 msgid "%d of %d"
 msgstr ""
 
-#: src/mapper.c:481
+#: src/mapper.c:436
 #, c-format
 msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-dual.log too: send it in to have it built into SNES DS for this device."
 msgstr ""
 
-#: src/game.c:741
+#: src/game.c:206
 #, c-format
 msgid "%s"
 msgstr ""
@@ -92,7 +92,7 @@ msgstr ""
 msgid "%s was %s's: that has no button now"
 msgstr ""
 
-#: src/library.c:467
+#: src/library_scan.c:413
 #, c-format
 msgid "%s, %s"
 msgstr ""
@@ -102,27 +102,27 @@ msgstr ""
 msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
 msgstr ""
 
-#: src/game.c:1864
+#: src/game.c:744
 #, c-format
 msgid "%s: %s"
 msgstr ""
 
-#: src/ra.c:1144
+#: src/ra.c:229
 #, c-format
 msgid "%u of %u achievements unlocked"
 msgstr ""
 
-#: src/ra.c:1718
+#: src/ra_show.c:343
 #, c-format
 msgid "%u of %u unlocked · %u of %u points · casual"
 msgstr ""
 
-#: src/ra.c:1717
+#: src/ra_show.c:342
 #, c-format
 msgid "%u of %u unlocked · %u of %u points · hardcore"
 msgstr ""
 
-#: src/game.c:611
+#: src/game_menu.c:161
 msgid "00:00"
 msgstr ""
 
@@ -134,7 +134,7 @@ msgstr ""
 msgid "10 s"
 msgstr ""
 
-#: src/game.c:616
+#: src/game_menu.c:166
 msgid "100%"
 msgstr ""
 
@@ -206,27 +206,27 @@ msgstr ""
 msgid "A darkened picture of the stage, in games that only show a HUD."
 msgstr ""
 
-#: src/game.c:1693
+#: src/game.c:573
 msgid "A few seconds"
 msgstr ""
 
-#: src/library.c:881
+#: src/library_settings.c:28
 msgid "A SNES emulator for handhelds with two screens. Free software under the GNU GPL, version 3: the source code is free to use, study, share and change."
 msgstr ""
 
-#: src/library.c:821
+#: src/library.c:336
 msgid "A to Z"
 msgstr ""
 
-#: src/library.c:868
+#: src/library_settings.c:15
 msgid "About SNES DS"
 msgstr ""
 
-#: src/ra.c:1207
+#: src/ra.c:292
 msgid "ACHIEVEMENT UNLOCKED"
 msgstr ""
 
-#: src/game.c:651 src/game.c:563 src/library.c:633 src/library.c:885
+#: src/game_menu.c:201 src/game_menu.c:117 src/library.c:144 src/library_settings.c:32
 msgid "Achievements"
 msgstr ""
 
@@ -238,12 +238,12 @@ msgstr ""
 msgid "Add this session's recording"
 msgstr ""
 
-#: src/ra.c:1142 src/ra.c:1215
+#: src/ra.c:227 src/ra.c:300
 #, c-format
 msgid "All %u achievements unlocked"
 msgstr ""
 
-#: src/config.c:419 src/game.c:549
+#: src/config.c:419 src/game_menu.c:103
 msgid "All games"
 msgstr ""
 
@@ -251,7 +251,7 @@ msgstr ""
 msgid "AM"
 msgstr ""
 
-#: src/game.c:549
+#: src/game_menu.c:103
 msgid "Applies to"
 msgstr ""
 
@@ -259,7 +259,7 @@ msgstr ""
 msgid "Apr"
 msgstr ""
 
-#: src/library.c:972
+#: src/library_settings.c:121
 msgid "Are you sure?"
 msgstr ""
 
@@ -279,7 +279,7 @@ msgstr ""
 msgid "Auto-load"
 msgstr ""
 
-#: src/config.c:428 src/config.c:432 src/config.c:449 src/library.c:1263
+#: src/config.c:428 src/config.c:432 src/config.c:449 src/library.c:436
 msgid "Automatic"
 msgstr ""
 
@@ -295,11 +295,11 @@ msgstr ""
 msgid "B button (bottom)"
 msgstr ""
 
-#: src/game.c:653 src/library.c:947 src/library.c:984 src/library.c:987 ...
+#: src/game_menu.c:203 src/library_settings.c:96 src/library_settings.c:133 src/library_settings.c:136 ...
 msgid "Back"
 msgstr ""
 
-#: src/ra.c:1274
+#: src/ra.c:359
 msgid "Back online"
 msgstr ""
 
@@ -308,7 +308,7 @@ msgstr ""
 msgid "Back to %s and the buttons it started with"
 msgstr ""
 
-#: src/game.c:663 src/game.c:666 src/game.c:669
+#: src/game_menu.c:213 src/game_menu.c:216 src/game_menu.c:219
 msgid "Back to game"
 msgstr ""
 
@@ -316,7 +316,7 @@ msgstr ""
 msgid "BananaOS's list of systems couldn't be read."
 msgstr ""
 
-#: src/library.c:887
+#: src/library_settings.c:34
 msgid "Barlow by Jeremy Tribby, Jost by indestructible type and Noto by Google. Licence: SIL Open Font License."
 msgstr ""
 
@@ -348,15 +348,15 @@ msgstr ""
 msgid "Bottom screen"
 msgstr ""
 
-#: src/game.c:567 src/library.c:878 src/reportpage.c:30
+#: src/game_menu.c:121 src/library_settings.c:25 src/reportpage.c:30
 msgid "Bug report"
 msgstr ""
 
-#: src/mapper.c:263
+#: src/mapper.c:218
 msgid "Buttons mapped"
 msgstr ""
 
-#: src/library.c:885
+#: src/library_settings.c:32
 msgid "By rcheevos, from the RetroAchievements team. Licence: MIT."
 msgstr ""
 
@@ -365,11 +365,11 @@ msgstr ""
 msgid "Can't reach SNES DS's folder, using %s for now: %s"
 msgstr ""
 
-#: src/game.c:462
+#: src/game_bar.c:177
 msgid "Can't rewind further"
 msgstr ""
 
-#: src/library.c:786
+#: src/library.c:301
 msgid "Can't save files here: no states or screenshots"
 msgstr ""
 
@@ -378,7 +378,7 @@ msgstr ""
 msgid "Can't save in the chosen folder, files not moved: %s"
 msgstr ""
 
-#: src/game.c:663 src/library.c:987
+#: src/game_menu.c:213 src/library_settings.c:136
 msgid "Cancel"
 msgstr ""
 
@@ -386,31 +386,31 @@ msgstr ""
 msgid "Centered"
 msgstr ""
 
-#: src/game.c:666
+#: src/game_menu.c:216
 msgid "Change"
 msgstr ""
 
-#: src/game.c:535
+#: src/game_menu.c:89
 msgid "Changes are for this game only. All the others stay as they are."
 msgstr ""
 
-#: src/game.c:534
+#: src/game_menu.c:88
 msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
 msgstr ""
 
-#: src/ra.c:1100
+#: src/ra.c:185
 msgid "Check ra_username and ra_password in snes-dual.cfg"
 msgstr ""
 
-#: src/ra.c:1100
+#: src/ra.c:185
 msgid "Check the account in the system's settings"
 msgstr ""
 
-#: src/game.c:663 src/library.c:987 src/library.c:1263 src/library.c:1272 ...
+#: src/game_menu.c:213 src/library.c:436 src/library.c:445 src/library_settings.c:136 ...
 msgid "Choose"
 msgstr ""
 
-#: src/library.c:1253
+#: src/library.c:426
 msgid "Choose the language for SNES DS's menus."
 msgstr ""
 
@@ -424,7 +424,7 @@ msgstr ""
 msgid "Chosen folder not found, files not moved: %s"
 msgstr ""
 
-#: src/game.c:388 src/game.c:568
+#: src/game_bar.c:103 src/game_menu.c:122
 msgid "Close"
 msgstr ""
 
@@ -436,11 +436,11 @@ msgstr ""
 msgid "Close game"
 msgstr ""
 
-#: src/game.c:568
+#: src/game_menu.c:122
 msgid "Close SNES DS"
 msgstr ""
 
-#: src/game.c:568
+#: src/game_menu.c:122
 msgid "Close?"
 msgstr ""
 
@@ -452,7 +452,7 @@ msgstr ""
 msgid "Closing a game saves where you are."
 msgstr ""
 
-#: src/library.c:598
+#: src/library.c:109
 msgid "Continues your game"
 msgstr ""
 
@@ -460,7 +460,7 @@ msgstr ""
 msgid "Controller over screen"
 msgstr ""
 
-#: src/game.c:199 src/library.c:865
+#: src/game_menu.c:6 src/library_settings.c:12
 msgid "Controls"
 msgstr ""
 
@@ -469,15 +469,15 @@ msgstr ""
 msgid "Couldn't change %s."
 msgstr ""
 
-#: src/ra.c:1073
+#: src/ra.c:158
 msgid "Couldn't connect"
 msgstr ""
 
-#: src/ra.c:1160
+#: src/ra.c:245
 msgid "Couldn't load the achievements"
 msgstr ""
 
-#: src/game.c:1670 src/game.c:1679
+#: src/game.c:550 src/game.c:559
 msgid "Couldn't load the game"
 msgstr ""
 
@@ -486,7 +486,7 @@ msgstr ""
 msgid "Couldn't move SNES DS's files, they stay in %s"
 msgstr ""
 
-#: src/mapper.c:263
+#: src/mapper.c:218
 msgid "Couldn't save"
 msgstr ""
 
@@ -531,32 +531,32 @@ msgstr ""
 msgid "Dec"
 msgstr ""
 
-#: src/library.c:971
+#: src/library_settings.c:120
 msgid "Delete"
 msgstr ""
 
-#: src/library.c:880
+#: src/library_settings.c:27
 msgid "Delete games' own settings"
 msgstr ""
 
-#: src/library.c:1148
+#: src/library_settings.c:297
 #, c-format
 msgid "Deleted the settings of %d games."
 msgstr ""
 
-#: src/library.c:1148
+#: src/library_settings.c:297
 msgid "Deleted the settings of 1 game."
 msgstr ""
 
-#: src/game.c:199 src/library.c:864
+#: src/game_menu.c:6 src/library_settings.c:11
 msgid "Display"
 msgstr ""
 
-#: src/hotkeys.c:148 src/mapper.c:265
+#: src/hotkeys.c:148 src/mapper.c:220
 msgid "Done"
 msgstr ""
 
-#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:25
+#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:26
 msgid "Down"
 msgstr ""
 
@@ -568,7 +568,7 @@ msgstr ""
 msgid "Empty screen"
 msgstr ""
 
-#: src/config.c:449 src/library.c:1263
+#: src/config.c:449 src/library.c:436
 msgid "English"
 msgstr ""
 
@@ -588,7 +588,7 @@ msgstr ""
 msgid "Every 3 s"
 msgstr ""
 
-#: src/mapper.c:452
+#: src/mapper.c:407
 msgid "Every button was skipped, so nothing changed."
 msgstr ""
 
@@ -596,7 +596,7 @@ msgstr ""
 msgid "Every second"
 msgstr ""
 
-#: src/library.c:831 src/library.c:839 src/library.c:848
+#: src/library.c:346 src/library.c:354 src/library.c:363
 msgid "Exit"
 msgstr ""
 
@@ -608,7 +608,7 @@ msgstr ""
 msgid "Fast forward (hold)"
 msgstr ""
 
-#: src/game.c:1855
+#: src/game.c:735
 msgid "Fast forward is off in the settings."
 msgstr ""
 
@@ -616,11 +616,11 @@ msgstr ""
 msgid "Fast forward on/off"
 msgstr ""
 
-#: src/library.c:866
+#: src/library_settings.c:13
 msgid "Fast forward, rewind, and what keeps the picture and the sound smooth."
 msgstr ""
 
-#: src/game.c:467
+#: src/game_bar.c:182
 msgid "Fast forwarding..."
 msgstr ""
 
@@ -628,7 +628,7 @@ msgstr ""
 msgid "Fast, 20 a second"
 msgstr ""
 
-#: src/library.c:839 src/library.c:848
+#: src/library.c:354 src/library.c:363
 msgid "Favorite"
 msgstr ""
 
@@ -664,7 +664,7 @@ msgstr ""
 msgid "Frames a second above the game, all the time."
 msgstr ""
 
-#: src/game.c:199
+#: src/game_menu.c:6
 msgid "Game"
 msgstr ""
 
@@ -672,7 +672,7 @@ msgstr ""
 msgid "Game below"
 msgstr ""
 
-#: src/ra.c:1216
+#: src/ra.c:301
 msgid "GAME COMPLETED"
 msgstr ""
 
@@ -692,11 +692,11 @@ msgstr ""
 msgid "Game only"
 msgstr ""
 
-#: src/game.c:1274
+#: src/game_menu.c:451
 msgid "Game restarted"
 msgstr ""
 
-#: src/library.c:863
+#: src/library_settings.c:10
 msgid "Games"
 msgstr ""
 
@@ -704,7 +704,7 @@ msgstr ""
 msgid "Games shown"
 msgstr ""
 
-#: src/library.c:876
+#: src/library_settings.c:23
 msgid "Games with a second screen start in SNES DS when picked in BananaOS's own Super Nintendo list. All others keep starting in its usual emulator. Restart BananaOS after switching this."
 msgstr ""
 
@@ -724,7 +724,7 @@ msgstr ""
 msgid "Hold R2 to play faster."
 msgstr ""
 
-#: src/mapper.c:38
+#: src/mapper.c:39
 msgid "Home"
 msgstr ""
 
@@ -736,7 +736,7 @@ msgstr ""
 msgid "Hotkey button"
 msgstr ""
 
-#: src/hotkeys.c:132 src/library.c:875
+#: src/hotkeys.c:132 src/library_settings.c:22
 msgid "Hotkeys"
 msgstr ""
 
@@ -744,7 +744,7 @@ msgstr ""
 msgid "How dark the grid, scanlines, LCD and CRT patterns are."
 msgstr ""
 
-#: src/library.c:1007
+#: src/library_settings.c:156
 msgid "How dark the grid, scanlines, LCD and CRT patterns are. The other shaders have no pattern."
 msgstr ""
 
@@ -809,7 +809,7 @@ msgstr ""
 msgid "L button"
 msgstr ""
 
-#: src/config.c:457 src/library.c:1233 src/library.c:1259
+#: src/config.c:457 src/library.c:406 src/library.c:432
 msgid "Language"
 msgstr ""
 
@@ -829,23 +829,23 @@ msgstr ""
 msgid "LCD subpixels"
 msgstr ""
 
-#: src/ra.c:1237
+#: src/ra.c:322
 msgid "LEADERBOARD ATTEMPT FAILED"
 msgstr ""
 
-#: src/ra.c:1234
+#: src/ra.c:319
 msgid "LEADERBOARD ATTEMPT STARTED"
 msgstr ""
 
-#: src/ra.c:1252
+#: src/ra.c:337
 msgid "LEADERBOARD RANK"
 msgstr ""
 
-#: src/ra.c:1243
+#: src/ra.c:328
 msgid "LEADERBOARD SUBMITTED"
 msgstr ""
 
-#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:26
+#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:27
 msgid "Left"
 msgstr ""
 
@@ -853,36 +853,36 @@ msgstr ""
 msgid "Left stick as D-pad"
 msgstr ""
 
-#: src/mapper.c:42
+#: src/mapper.c:43
 msgid "Left stick: left"
 msgstr ""
 
-#: src/mapper.c:41
+#: src/mapper.c:42
 msgid "Left stick: up"
 msgstr ""
 
-#: src/library.c:887
+#: src/library_settings.c:34
 msgid "Lettering"
 msgstr ""
 
-#: src/game.c:561 src/statepage.c:108 src/statepage.c:122 src/statepage.c:137
+#: src/game_menu.c:115 src/statepage.c:108 src/statepage.c:122 src/statepage.c:137
 msgid "Load"
 msgstr ""
 
-#: src/game.c:1306
+#: src/game_menu.c:483
 #, c-format
 msgid "Loaded: %s"
 msgstr ""
 
-#: src/game.c:1693
+#: src/game.c:573
 msgid "Loading achievements..."
 msgstr ""
 
-#: src/library.c:468
+#: src/library_scan.c:414
 msgid "Loading games..."
 msgstr ""
 
-#: src/ra.c:1505 src/ra.c:1706
+#: src/ra.c:572 src/ra_show.c:331
 msgid "Loading the achievements..."
 msgstr ""
 
@@ -902,11 +902,11 @@ msgstr ""
 msgid "machine translated"
 msgstr ""
 
-#: src/library.c:882
+#: src/library_settings.c:29
 msgid "Made from"
 msgstr ""
 
-#: src/library.c:974 src/reportpage.c:34
+#: src/library_settings.c:123 src/reportpage.c:34
 msgid "Make"
 msgstr ""
 
@@ -914,7 +914,7 @@ msgstr ""
 msgid "Make the report"
 msgstr ""
 
-#: src/library.c:878
+#: src/library_settings.c:25
 msgid "Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu."
 msgstr ""
 
@@ -922,7 +922,7 @@ msgstr ""
 msgid "Map"
 msgstr ""
 
-#: src/library.c:874 src/mapper.c:262 src/mapper.c:270
+#: src/library_settings.c:21 src/mapper.c:217 src/mapper.c:225
 msgid "Map buttons"
 msgstr ""
 
@@ -970,7 +970,7 @@ msgstr ""
 msgid "Medium, 15 a second"
 msgstr ""
 
-#: src/game.c:388
+#: src/game_bar.c:103
 msgid "Menu"
 msgstr ""
 
@@ -978,11 +978,11 @@ msgstr ""
 msgid "Menu opens with"
 msgstr ""
 
-#: src/game.c:663 src/hotkeys.c:148 src/library.c:947 src/library.c:984 ...
+#: src/game_menu.c:213 src/hotkeys.c:148 src/library.c:445 src/library_settings.c:96 ...
 msgid "Move"
 msgstr ""
 
-#: src/game.c:669 src/library.c:990 src/reportpage.c:40
+#: src/game_menu.c:219 src/library_settings.c:139 src/reportpage.c:40
 msgid "Move and change"
 msgstr ""
 
@@ -1006,16 +1006,16 @@ msgstr ""
 msgid "Never in it: the game itself, or your RetroAchievements name and password."
 msgstr ""
 
-#: src/game.c:1733
+#: src/game.c:613
 msgid "Newer save found: started from it."
 msgstr ""
 
-#: src/ra.c:1157
+#: src/ra.c:242
 #, c-format
 msgid "No achievements for this ROM (MD5 %s)"
 msgstr ""
 
-#: src/library.c:1148
+#: src/library_settings.c:297
 msgid "No game has settings of its own."
 msgstr ""
 
@@ -1027,15 +1027,15 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: src/library.c:598
+#: src/library.c:109
 msgid "None yet"
 msgstr ""
 
-#: src/library.c:592
+#: src/library.c:101
 msgid "Not for this game"
 msgstr ""
 
-#: src/library.c:666
+#: src/library.c:177
 msgid "Not played yet: its picture comes here after the first time."
 msgstr ""
 
@@ -1047,11 +1047,11 @@ msgstr ""
 msgid "Nothing is saved here yet."
 msgstr ""
 
-#: src/mapper.c:263
+#: src/mapper.c:218
 msgid "Nothing mapped"
 msgstr ""
 
-#: src/game.c:731 src/statepage.c:136
+#: src/game.c:194 src/statepage.c:136
 msgid "Nothing saved yet."
 msgstr ""
 
@@ -1063,7 +1063,7 @@ msgstr ""
 msgid "Oct"
 msgstr ""
 
-#: src/config.c:418 src/config.c:432 src/config.c:444 src/library.c:633 ...
+#: src/config.c:418 src/config.c:432 src/config.c:444 src/library.c:144 ...
 msgid "Off"
 msgstr ""
 
@@ -1071,7 +1071,7 @@ msgstr ""
 msgid "off"
 msgstr ""
 
-#: src/ra.c:1543
+#: src/ra.c:610
 msgid "Off while a patch is on"
 msgstr ""
 
@@ -1087,11 +1087,11 @@ msgstr ""
 msgid "Off: the left stick does nothing in games."
 msgstr ""
 
-#: src/ra.c:1271
+#: src/ra.c:356
 msgid "Offline"
 msgstr ""
 
-#: src/config.c:418 src/config.c:432 src/library.c:633 src/library.c:969 ...
+#: src/config.c:418 src/config.c:432 src/library.c:144 src/library_settings.c:118 ...
 msgid "On"
 msgstr ""
 
@@ -1115,7 +1115,7 @@ msgstr ""
 msgid "Only when your two screens differ in shape. Experimental."
 msgstr ""
 
-#: src/game.c:561 src/game.c:563 src/game.c:567 src/library.c:945 ...
+#: src/game_menu.c:115 src/game_menu.c:117 src/game_menu.c:121 src/library_settings.c:94 ...
 msgid "Open"
 msgstr ""
 
@@ -1131,7 +1131,7 @@ msgstr ""
 msgid "Overlay on"
 msgstr ""
 
-#: src/game.c:653
+#: src/game_menu.c:203
 msgid "Page"
 msgstr ""
 
@@ -1143,7 +1143,7 @@ msgstr ""
 msgid "Pause screen, live"
 msgstr ""
 
-#: src/game.c:608
+#: src/game_menu.c:158
 msgid "Paused"
 msgstr ""
 
@@ -1159,15 +1159,15 @@ msgstr ""
 msgid "Pictures in the middle of their screens, or close together."
 msgstr ""
 
-#: src/game.c:387
+#: src/game_bar.c:102
 msgid "Pin"
 msgstr ""
 
-#: src/game.c:387
+#: src/game_bar.c:102
 msgid "Pinned"
 msgstr ""
 
-#: src/game.c:1566
+#: src/game_bar.c:266
 msgid "Pinned: the bar stays up."
 msgstr ""
 
@@ -1175,11 +1175,11 @@ msgstr ""
 msgid "Plain"
 msgstr ""
 
-#: src/game.c:558 src/library.c:837 src/library.c:848
+#: src/game_menu.c:112 src/library.c:352 src/library.c:363
 msgid "Play"
 msgstr ""
 
-#: src/ra.c:1073
+#: src/ra.c:158
 msgid "Playing without achievements this time"
 msgstr ""
 
@@ -1187,15 +1187,15 @@ msgstr ""
 msgid "PM"
 msgstr ""
 
-#: src/ra.c:1774
+#: src/ra_show.c:399
 msgid "point"
 msgstr ""
 
-#: src/ra.c:1774
+#: src/ra_show.c:399
 msgid "points"
 msgstr ""
 
-#: src/mapper.c:272
+#: src/mapper.c:227
 #, c-format
 msgid "Press %s"
 msgstr ""
@@ -1204,7 +1204,7 @@ msgstr ""
 msgid "Press a button"
 msgstr ""
 
-#: src/mapper.c:276
+#: src/mapper.c:231
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr ""
 
@@ -1212,11 +1212,11 @@ msgstr ""
 msgid "Press once to start, again to stop"
 msgstr ""
 
-#: src/mapper.c:39
+#: src/mapper.c:40
 msgid "press the left stick in"
 msgstr ""
 
-#: src/mapper.c:40
+#: src/mapper.c:41
 msgid "press the right stick in"
 msgstr ""
 
@@ -1232,23 +1232,23 @@ msgstr ""
 msgid "Purple light"
 msgstr ""
 
-#: src/mapper.c:42
+#: src/mapper.c:43
 msgid "push the left stick left"
 msgstr ""
 
-#: src/mapper.c:41
+#: src/mapper.c:42
 msgid "push the left stick up"
 msgstr ""
 
-#: src/mapper.c:375
+#: src/mapper.c:330
 msgid "Push the stick: buttons don't count for this one."
 msgstr ""
 
-#: src/mapper.c:364
+#: src/mapper.c:319
 msgid "Push the stick: keys don't count for this one."
 msgstr ""
 
-#: src/library.c:879
+#: src/library_settings.c:26
 msgid "Puts every setting back to how it started. The games' own settings, saves and states stay."
 msgstr ""
 
@@ -1268,15 +1268,15 @@ msgstr ""
 msgid "Quick save state"
 msgstr ""
 
-#: src/game.c:565
+#: src/game_menu.c:119
 msgid "Quit"
 msgstr ""
 
-#: src/game.c:565
+#: src/game_menu.c:119
 msgid "Quit game"
 msgstr ""
 
-#: src/game.c:565
+#: src/game_menu.c:119
 msgid "Quit?"
 msgstr ""
 
@@ -1296,16 +1296,16 @@ msgstr ""
 msgid "Raise it if the sound crackles."
 msgstr ""
 
-#: src/ra.c:1250
+#: src/ra.c:335
 #, c-format
 msgid "Rank %u of %u · your score %s · best %s"
 msgstr ""
 
-#: src/library.c:821
+#: src/library.c:336
 msgid "Recently played"
 msgstr ""
 
-#: src/game.c:1343 src/library.c:1132
+#: src/game.c:390 src/library_settings.c:281
 #, c-format
 msgid "Report made: %s"
 msgstr ""
@@ -1318,43 +1318,43 @@ msgstr ""
 msgid "Reset hotkeys"
 msgstr ""
 
-#: src/library.c:879
+#: src/library_settings.c:26
 msgid "Reset settings"
 msgstr ""
 
-#: src/game.c:564
+#: src/game_menu.c:118
 msgid "Restart"
 msgstr ""
 
-#: src/game.c:564
+#: src/game_menu.c:118
 msgid "Restart?"
 msgstr ""
 
-#: src/game.c:558
+#: src/game_menu.c:112
 msgid "Resume"
 msgstr ""
 
-#: src/game.c:1735
+#: src/game.c:615
 msgid "Resumed. Tap or HOME for the menu"
 msgstr ""
 
-#: src/ra.c:1398
+#: src/ra.c:464
 msgid "RetroAchievements couldn't start"
 msgstr ""
 
-#: src/ra.c:1543
+#: src/ra.c:610
 msgid "RetroAchievements doesn't allow patched games"
 msgstr ""
 
-#: src/ra.c:1706
+#: src/ra_show.c:331
 msgid "RetroAchievements is off"
 msgstr ""
 
-#: src/ra.c:1146
+#: src/ra.c:231
 msgid "RETROACHIEVEMENTS · CASUAL"
 msgstr ""
 
-#: src/ra.c:1146
+#: src/ra.c:231
 msgid "RETROACHIEVEMENTS · HARDCORE"
 msgstr ""
 
@@ -1370,7 +1370,7 @@ msgstr ""
 msgid "Rewind and speed signs"
 msgstr ""
 
-#: src/game.c:1851
+#: src/game.c:731
 msgid "Rewind is off in the settings."
 msgstr ""
 
@@ -1382,11 +1382,11 @@ msgstr ""
 msgid "Rewind on/off"
 msgstr ""
 
-#: src/game.c:450 src/game.c:462
+#: src/game_bar.c:165 src/game_bar.c:177
 msgid "Rewinding..."
 msgstr ""
 
-#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:27
+#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:28
 msgid "Right"
 msgstr ""
 
@@ -1394,19 +1394,19 @@ msgstr ""
 msgid "Run at the display's rate: no small regular stutter."
 msgstr ""
 
-#: src/game.c:666
+#: src/game_menu.c:216
 msgid "Same as all games"
 msgstr ""
 
-#: src/game.c:561 src/library.c:633 src/statepage.c:108 src/statepage.c:122 ...
+#: src/game_menu.c:115 src/library.c:144 src/statepage.c:108 src/statepage.c:122 ...
 msgid "Save"
 msgstr ""
 
-#: src/game.c:1296
+#: src/game_menu.c:473
 msgid "Save failed"
 msgstr ""
 
-#: src/game.c:737
+#: src/game.c:201
 msgid "Save failed."
 msgstr ""
 
@@ -1414,16 +1414,16 @@ msgstr ""
 msgid "Save on quit"
 msgstr ""
 
-#: src/game.c:1299
+#: src/game_menu.c:476
 #, c-format
 msgid "Saved: %s"
 msgstr ""
 
-#: src/library.c:886
+#: src/library_settings.c:33
 msgid "Scaling"
 msgstr ""
 
-#: src/ra.c:1242
+#: src/ra.c:327
 #, c-format
 msgid "Score: %s"
 msgstr ""
@@ -1440,19 +1440,19 @@ msgstr ""
 msgid "Screens"
 msgstr ""
 
-#: src/game.c:1362
+#: src/game_draw.c:232
 msgid "Screenshot failed"
 msgstr ""
 
-#: src/game.c:1362
+#: src/game_draw.c:232
 msgid "Screenshot saved"
 msgstr ""
 
-#: src/game.c:653
+#: src/game_menu.c:203
 msgid "Scroll"
 msgstr ""
 
-#: src/config.c:508 src/library.c:633
+#: src/config.c:508 src/library.c:144
 msgid "Second screen"
 msgstr ""
 
@@ -1460,7 +1460,7 @@ msgstr ""
 msgid "Second screen size"
 msgstr ""
 
-#: src/library.c:883
+#: src/library_settings.c:30
 msgid "Second screens"
 msgstr ""
 
@@ -1480,32 +1480,32 @@ msgstr ""
 msgid "Set"
 msgstr ""
 
-#: src/mapper.c:445 src/mapper.c:485
+#: src/mapper.c:400 src/mapper.c:440
 #, c-format
 msgid "Set for now, but %s couldn't be written."
 msgstr ""
 
-#: src/library.c:875
+#: src/library_settings.c:22
 msgid "Sets the shortcuts: the hotkey button held with another."
 msgstr ""
 
-#: src/library.c:874 src/mapper.c:259
+#: src/library_settings.c:21 src/mapper.c:214
 msgid "Sets which of this device's buttons does what."
 msgstr ""
 
-#: src/hotkeys.c:156 src/library.c:944 src/library.c:1023 src/library.c:831 ...
+#: src/hotkeys.c:156 src/library.c:346 src/library.c:354 src/library.c:363 ...
 msgid "Settings"
 msgstr ""
 
-#: src/library.c:829
+#: src/library.c:344
 msgid "Settings > Games > Games shown lists them all."
 msgstr ""
 
-#: src/library.c:1143
+#: src/library_settings.c:292
 msgid "Settings are back to their defaults."
 msgstr ""
 
-#: src/config.c:470 src/game.c:1864
+#: src/config.c:470 src/game.c:744
 msgid "Shader"
 msgstr ""
 
@@ -1521,7 +1521,7 @@ msgstr ""
 msgid "Sharp + scanlines"
 msgstr ""
 
-#: src/library.c:886
+#: src/library_settings.c:33
 msgid "Sharp-Shimmerless by Woohyun Kang. Licence: CC0."
 msgstr ""
 
@@ -1533,7 +1533,7 @@ msgstr ""
 msgid "Show FPS"
 msgstr ""
 
-#: src/library.c:873
+#: src/library_settings.c:20
 msgid "Show ROM path"
 msgstr ""
 
@@ -1541,16 +1541,16 @@ msgstr ""
 msgid "Side by side"
 msgstr ""
 
-#: src/ra.c:1100
+#: src/ra.c:185
 msgid "Sign-in failed"
 msgstr ""
 
-#: src/library.c:966
+#: src/library_settings.c:115
 #, c-format
 msgid "Size %d"
 msgstr ""
 
-#: src/mapper.c:279
+#: src/mapper.c:234
 #, c-format
 msgid "Skipped in %d s if nothing is pressed"
 msgstr ""
@@ -1572,15 +1572,15 @@ msgstr ""
 msgid "Smoother, one frame more input delay."
 msgstr ""
 
-#: src/library.c:884
+#: src/library_settings.c:31
 msgid "SNES core"
 msgstr ""
 
-#: src/hotkeys.c:156 src/library.c:822 src/library.c:1023 src/library.c:1231 ...
+#: src/hotkeys.c:156 src/library.c:337 src/library.c:404 src/library_settings.c:172 ...
 msgid "SNES DS"
 msgstr ""
 
-#: src/library.c:882
+#: src/library_settings.c:29
 msgid "SNES DS is made from GBA DS by kyannon and contributors: its settings, achievements, BananaOS support and much more. Licence: GPL-3.0."
 msgstr ""
 
@@ -1593,7 +1593,7 @@ msgstr ""
 msgid "Some files couldn't be moved, they're still in %s"
 msgstr ""
 
-#: src/library.c:839 src/library.c:848
+#: src/library.c:354 src/library.c:363
 msgid "Sort"
 msgstr ""
 
@@ -1601,11 +1601,11 @@ msgstr ""
 msgid "Sound delay"
 msgstr ""
 
-#: src/game.c:199
+#: src/game_menu.c:6
 msgid "Speed"
 msgstr ""
 
-#: src/library.c:866
+#: src/library_settings.c:13
 msgid "Speed and sound"
 msgstr ""
 
@@ -1629,7 +1629,7 @@ msgstr ""
 msgid "Start"
 msgstr ""
 
-#: src/library.c:876
+#: src/library_settings.c:23
 msgid "Start from BananaOS's list"
 msgstr ""
 
@@ -1637,11 +1637,11 @@ msgstr ""
 msgid "Starting a game picks up where you closed it."
 msgstr ""
 
-#: src/game.c:741
+#: src/game.c:206
 msgid "State loaded."
 msgstr ""
 
-#: src/game.c:737
+#: src/game.c:201
 msgid "State saved."
 msgstr ""
 
@@ -1661,20 +1661,20 @@ msgstr ""
 msgid "Swapping the screens doesn't move it."
 msgstr ""
 
-#: src/game.c:430
+#: src/game_bar.c:145
 msgid "Swipe up for quick menu"
 msgstr ""
 
-#: src/library.c:867
+#: src/library_settings.c:14
 msgid "System"
 msgstr ""
 
-#: src/library.c:1266
+#: src/library.c:439
 #, c-format
 msgid "System: %s"
 msgstr ""
 
-#: src/game.c:663 src/game.c:666 src/game.c:669
+#: src/game_menu.c:213 src/game_menu.c:216 src/game_menu.c:219
 msgid "Tabs"
 msgstr ""
 
@@ -1682,23 +1682,23 @@ msgstr ""
 msgid "Tags in a ROM's file name, like (USA) or (En,Fr,De)."
 msgstr ""
 
-#: src/game.c:566
+#: src/game_menu.c:120
 msgid "Take"
 msgstr ""
 
-#: src/game.c:566
+#: src/game_menu.c:120
 msgid "Take screenshot"
 msgstr ""
 
-#: src/game.c:399
+#: src/game_bar.c:114
 msgid "Tap again"
 msgstr ""
 
-#: src/game.c:1514
+#: src/game_bar.c:214
 msgid "Tap again to close SNES DS."
 msgstr ""
 
-#: src/game.c:1739
+#: src/game.c:619
 msgid "Tap the screen or press HOME for the menu"
 msgstr ""
 
@@ -1706,28 +1706,28 @@ msgstr ""
 msgid "Tap to set none"
 msgstr ""
 
-#: src/mapper.c:278
+#: src/mapper.c:233
 msgid "Tap to skip a button this device doesn't have"
 msgstr ""
 
-#: src/mapper.c:383
+#: src/mapper.c:338
 #, c-format
 msgid "That one is already %s. Press another, or tap to skip."
 msgstr ""
 
-#: src/game.c:734
+#: src/game.c:197
 msgid "That state can't be read."
 msgstr ""
 
-#: src/game.c:732
+#: src/game.c:195
 msgid "That state is another version of the game's."
 msgstr ""
 
-#: src/game.c:733
+#: src/game.c:196
 msgid "That state is from an older SNES DS."
 msgstr ""
 
-#: src/mapper.c:360
+#: src/mapper.c:315
 msgid "That's a keyboard key, and this is setting a controller's buttons. Tap to skip."
 msgstr ""
 
@@ -1735,19 +1735,19 @@ msgstr ""
 msgid "That's the hotkey button: press another"
 msgstr ""
 
-#: src/mapper.c:29
+#: src/mapper.c:30
 msgid "the bottom face button"
 msgstr ""
 
-#: src/mapper.c:38
+#: src/mapper.c:39
 msgid "the button that opens SNES DS's menu (Home, Menu or Function)"
 msgstr ""
 
-#: src/library.c:873
+#: src/library_settings.c:20
 msgid "The game's folder and file name at the bottom of the top screen, on the game list and in the pause menu, in four sizes."
 msgstr ""
 
-#: src/library.c:598
+#: src/library.c:109
 msgid "The game's own save"
 msgstr ""
 
@@ -1756,7 +1756,7 @@ msgstr ""
 msgid "The hotkey button can be %s, Select, Start, L3 or R3"
 msgstr ""
 
-#: src/library.c:867
+#: src/library_settings.c:14
 msgid "The language, BananaOS's game list, and starting over."
 msgstr ""
 
@@ -1764,11 +1764,11 @@ msgstr ""
 msgid "The last logs, your settings, a picture of both screens, the version of SNES DS and the device."
 msgstr ""
 
-#: src/mapper.c:31
+#: src/mapper.c:32
 msgid "the left face button"
 msgstr ""
 
-#: src/mapper.c:32
+#: src/mapper.c:33
 msgid "the left shoulder button"
 msgstr ""
 
@@ -1776,11 +1776,11 @@ msgstr ""
 msgid "The menus' colors, after the two SNES consoles. For all games."
 msgstr ""
 
-#: src/library.c:864
+#: src/library_settings.c:11
 msgid "The menus' look, the size of the pictures, shaders, the two screens and the map."
 msgstr ""
 
-#: src/game.c:626 src/library.c:1013
+#: src/game_menu.c:176 src/library_settings.c:162
 msgid "The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size."
 msgstr ""
 
@@ -1788,23 +1788,23 @@ msgstr ""
 msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
 msgstr ""
 
-#: src/game.c:1344 src/library.c:1133
+#: src/game.c:391 src/library_settings.c:282
 msgid "The report couldn't be written."
 msgstr ""
 
-#: src/mapper.c:28
+#: src/mapper.c:29
 msgid "the right face button"
 msgstr ""
 
-#: src/mapper.c:33
+#: src/mapper.c:34
 msgid "the right shoulder button"
 msgstr ""
 
-#: src/mapper.c:34
+#: src/mapper.c:35
 msgid "the second left shoulder button"
 msgstr ""
 
-#: src/mapper.c:35
+#: src/mapper.c:36
 msgid "the second right shoulder button"
 msgstr ""
 
@@ -1812,35 +1812,35 @@ msgstr ""
 msgid "The sign on the second screen while rewinding or fast-forwarding."
 msgstr ""
 
-#: src/library.c:884
+#: src/library_settings.c:31
 msgid "The SNES itself is emulated by LakeSnes, by angelo_wf and contributors. Licence: MIT."
 msgstr ""
 
-#: src/mapper.c:30
+#: src/mapper.c:31
 msgid "the top face button"
 msgstr ""
 
-#: src/library.c:868
+#: src/library_settings.c:15
 msgid "The version, and whose work it is made from."
 msgstr ""
 
-#: src/library.c:883
+#: src/library_settings.c:30
 msgid "The way a game's map and HUD get to the second screen, and most games' support, come from SNES-DS by lunasvalle02-design, a project of its own. Licence: GPL-3.0 or later."
 msgstr ""
 
-#: src/game.c:549 src/game.c:555
+#: src/game_menu.c:103 src/game_menu.c:109
 msgid "This game"
 msgstr ""
 
-#: src/game.c:555
+#: src/game_menu.c:109
 msgid "This game differs"
 msgstr ""
 
-#: src/ra.c:1140 src/ra.c:1714
+#: src/ra.c:225 src/ra_show.c:339
 msgid "This game has no achievements yet"
 msgstr ""
 
-#: src/library.c:595
+#: src/library.c:105
 msgid "This game plays on one screen, as on a SNES."
 msgstr ""
 
@@ -1888,31 +1888,31 @@ msgstr ""
 msgid "Turn second screen"
 msgstr ""
 
-#: src/ra.c:1158
+#: src/ra.c:243
 msgid "Unknown version of this game"
 msgstr ""
 
-#: src/ra.c:1774
+#: src/ra_show.c:399
 msgid "Unlocked"
 msgstr ""
 
-#: src/ra.c:1274
+#: src/ra.c:359
 msgid "Unlocks sent"
 msgstr ""
 
-#: src/ra.c:1271
+#: src/ra.c:356
 msgid "Unlocks will be sent when the connection is back"
 msgstr ""
 
-#: src/game.c:1566
+#: src/game_bar.c:266
 msgid "Unpinned: the bar hides after 5 seconds."
 msgstr ""
 
-#: src/game.c:546 src/game.c:564
+#: src/game_menu.c:100 src/game_menu.c:118
 msgid "Unsaved progress is lost"
 msgstr ""
 
-#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:24
+#: src/config.c:440 src/hotkeys.c:20 src/mapper.c:25
 msgid "Up"
 msgstr ""
 
@@ -1920,11 +1920,11 @@ msgstr ""
 msgid "Up to the system"
 msgstr ""
 
-#: src/library.c:881
+#: src/library_settings.c:28
 msgid "Version"
 msgstr ""
 
-#: src/ui.c:1201
+#: src/ui_input.c:603
 #, c-format
 msgid "Volume %d%%"
 msgstr ""
@@ -1945,7 +1945,7 @@ msgstr ""
 msgid "What D-pad up gives the game."
 msgstr ""
 
-#: src/library.c:865
+#: src/library_settings.c:12
 msgid "What each button does, the hotkeys and the left stick."
 msgstr ""
 
@@ -1981,7 +1981,7 @@ msgstr ""
 msgid "What the top face button gives the game."
 msgstr ""
 
-#: src/library.c:880
+#: src/library_settings.c:27
 msgid "What was changed for one game only is forgotten, for every game. Saves and states stay."
 msgstr ""
 
@@ -1989,7 +1989,7 @@ msgstr ""
 msgid "What's in the file"
 msgstr ""
 
-#: src/library.c:863
+#: src/library_settings.c:10
 msgid "Which games are listed and how, and what happens when one starts and ends."
 msgstr ""
 
@@ -2041,15 +2041,15 @@ msgstr ""
 msgid "Y button (left)"
 msgstr ""
 
-#: src/game.c:564 src/game.c:565 src/game.c:568 src/library.c:592 ...
+#: src/game_menu.c:118 src/game_menu.c:119 src/game_menu.c:122 src/library.c:101 ...
 msgid "Yes"
 msgstr ""
 
-#: src/library.c:1254
+#: src/library.c:427
 msgid "You can change it later in Settings > System."
 msgstr ""
 
-#: src/game.c:546
+#: src/game_menu.c:100
 msgid "Your place is saved"
 msgstr ""
 

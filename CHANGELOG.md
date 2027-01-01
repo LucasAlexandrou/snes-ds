@@ -20,6 +20,9 @@
   the Past, Super Metroid, Cybernator and Illusion of Gaia. Not checked for Super Mario World and Yoshi's Island (no ROM
   to take it from); they work as before.
 - Super Star Wars' and Incantation's HUD rules look at a second place in memory too.
+- Japanese, Korean and Chinese menus: letters that were missing or came from another font are there now.
+- For developers: `tools/newgame.py` drafts a new game's support, the game lists are made from `games/<id>/game.json`,
+  and the biggest source files are in smaller ones, with what BananaOS does its own way behind `src/platform.h`.
 - For developers: profiles' rules can say any of, not, from-to and or; the tests run side by side, take recorded
   sessions, and can run only what a change touches.
 - The log says what the second screen costs: making its picture, copying and drawing it, and the copies for map captures.

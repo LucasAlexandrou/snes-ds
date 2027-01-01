@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I18N = os.path.join(ROOT, "assets", "i18n")
 FONTS = os.path.join(ROOT, "assets", "fonts")
 
-# The menus' own characters: ASCII, the arrows and quotes ui.c and the menus
+# The menus' own characters: ASCII, the arrows and quotes ui_text.c and the menus
 # draw, and Chinese punctuation.
 BASE = "".join(chr(c) for c in range(0x20, 0x7F))
 BASE += "…–—‘’“”•·‹›«»°±×÷≤≥→←↑↓"

@@ -52,7 +52,7 @@ msgstr ""
 msgid "%d of %d set for %s, kept in controllers.txt beside SNES DS's save states. The line for it is in snes-ds.log too: send it in to have it built into SNES DS for this device."
 msgstr ""
 
-#: src/game.c:206
+#: src/game.c:218
 #, c-format
 msgid "%s"
 msgstr ""
@@ -102,12 +102,12 @@ msgstr ""
 msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
 msgstr ""
 
-#: src/game.c:744
+#: src/game.c:756
 #, c-format
 msgid "%s: %s"
 msgstr ""
 
-#: src/ra.c:229
+#: src/ra.c:222
 #, c-format
 msgid "%u of %u achievements unlocked"
 msgstr ""
@@ -206,7 +206,7 @@ msgstr ""
 msgid "A darkened picture of the stage, in games that only show a HUD."
 msgstr ""
 
-#: src/game.c:573
+#: src/game.c:585
 msgid "A few seconds"
 msgstr ""
 
@@ -222,7 +222,7 @@ msgstr ""
 msgid "About SNES DS"
 msgstr ""
 
-#: src/ra.c:292
+#: src/ra.c:290
 msgid "ACHIEVEMENT UNLOCKED"
 msgstr ""
 
@@ -238,7 +238,7 @@ msgstr ""
 msgid "Add this session's recording"
 msgstr ""
 
-#: src/ra.c:227 src/ra.c:300
+#: src/ra.c:220 src/ra.c:298
 #, c-format
 msgid "All %u achievements unlocked"
 msgstr ""
@@ -303,7 +303,7 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
-#: src/ra.c:359
+#: src/ra.c:357
 msgid "Back online"
 msgstr ""
 
@@ -369,7 +369,7 @@ msgstr ""
 msgid "Can't reach SNES DS's folder, using %s for now: %s"
 msgstr ""
 
-#: src/game_bar.c:177
+#: src/game_bar.c:183
 msgid "Can't rewind further"
 msgstr ""
 
@@ -402,11 +402,11 @@ msgstr ""
 msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
 msgstr ""
 
-#: src/ra.c:185
+#: src/ra.c:196
 msgid "Check ra_username and ra_password in snes-ds.cfg"
 msgstr ""
 
-#: src/ra.c:185
+#: src/ra.c:196
 msgid "Check the account in the system's settings"
 msgstr ""
 
@@ -477,15 +477,15 @@ msgstr ""
 msgid "Couldn't change %s."
 msgstr ""
 
-#: src/ra.c:158
+#: src/ra.c:169
 msgid "Couldn't connect"
 msgstr ""
 
-#: src/ra.c:245
+#: src/ra.c:238
 msgid "Couldn't load the achievements"
 msgstr ""
 
-#: src/game.c:550 src/game.c:559
+#: src/game.c:562 src/game.c:571
 msgid "Couldn't load the game"
 msgstr ""
 
@@ -616,7 +616,7 @@ msgstr ""
 msgid "Fast forward (hold)"
 msgstr ""
 
-#: src/game.c:735
+#: src/game.c:747
 msgid "Fast forward is off in the settings."
 msgstr ""
 
@@ -628,7 +628,7 @@ msgstr ""
 msgid "Fast forward, rewind, and what keeps the picture and the sound smooth."
 msgstr ""
 
-#: src/game_bar.c:182
+#: src/game_bar.c:188
 msgid "Fast forwarding..."
 msgstr ""
 
@@ -680,7 +680,7 @@ msgstr ""
 msgid "Game below"
 msgstr ""
 
-#: src/ra.c:301
+#: src/ra.c:299
 msgid "GAME COMPLETED"
 msgstr ""
 
@@ -837,19 +837,19 @@ msgstr ""
 msgid "LCD subpixels"
 msgstr ""
 
-#: src/ra.c:322
+#: src/ra.c:320
 msgid "LEADERBOARD ATTEMPT FAILED"
 msgstr ""
 
-#: src/ra.c:319
+#: src/ra.c:317
 msgid "LEADERBOARD ATTEMPT STARTED"
 msgstr ""
 
-#: src/ra.c:337
+#: src/ra.c:335
 msgid "LEADERBOARD RANK"
 msgstr ""
 
-#: src/ra.c:328
+#: src/ra.c:326
 msgid "LEADERBOARD SUBMITTED"
 msgstr ""
 
@@ -882,7 +882,7 @@ msgstr ""
 msgid "Loaded: %s"
 msgstr ""
 
-#: src/game.c:573
+#: src/game.c:585
 msgid "Loading achievements..."
 msgstr ""
 
@@ -1014,11 +1014,11 @@ msgstr ""
 msgid "Never in it: the game itself, or your RetroAchievements name and password."
 msgstr ""
 
-#: src/game.c:613
+#: src/game.c:625
 msgid "Newer save found: started from it."
 msgstr ""
 
-#: src/ra.c:242
+#: src/ra.c:235
 #, c-format
 msgid "No achievements for this ROM (MD5 %s)"
 msgstr ""
@@ -1063,7 +1063,7 @@ msgstr ""
 msgid "Nothing mapped"
 msgstr ""
 
-#: src/game.c:194 src/statepage.c:136
+#: src/game.c:206 src/statepage.c:136
 msgid "Nothing saved yet."
 msgstr ""
 
@@ -1099,7 +1099,7 @@ msgstr ""
 msgid "Off: the left stick does nothing in games."
 msgstr ""
 
-#: src/ra.c:356
+#: src/ra.c:354
 msgid "Offline"
 msgstr ""
 
@@ -1179,7 +1179,7 @@ msgstr ""
 msgid "Pinned"
 msgstr ""
 
-#: src/game_bar.c:266
+#: src/game_bar.c:272
 msgid "Pinned: the bar stays up."
 msgstr ""
 
@@ -1191,7 +1191,7 @@ msgstr ""
 msgid "Play"
 msgstr ""
 
-#: src/ra.c:158
+#: src/ra.c:169
 msgid "Playing without achievements this time"
 msgstr ""
 
@@ -1308,7 +1308,7 @@ msgstr ""
 msgid "Raise it if the sound crackles."
 msgstr ""
 
-#: src/ra.c:335
+#: src/ra.c:333
 #, c-format
 msgid "Rank %u of %u · your score %s · best %s"
 msgstr ""
@@ -1317,7 +1317,7 @@ msgstr ""
 msgid "Recently played"
 msgstr ""
 
-#: src/game.c:390 src/library_settings.c:281
+#: src/game.c:402 src/library_settings.c:281
 #, c-format
 msgid "Report made: %s"
 msgstr ""
@@ -1346,11 +1346,11 @@ msgstr ""
 msgid "Resume"
 msgstr ""
 
-#: src/game.c:615
+#: src/game.c:627
 msgid "Resumed. Tap or HOME for the menu"
 msgstr ""
 
-#: src/ra.c:464
+#: src/ra.c:462
 msgid "RetroAchievements couldn't start"
 msgstr ""
 
@@ -1362,11 +1362,11 @@ msgstr ""
 msgid "RetroAchievements is off"
 msgstr ""
 
-#: src/ra.c:231
+#: src/ra.c:224
 msgid "RETROACHIEVEMENTS · CASUAL"
 msgstr ""
 
-#: src/ra.c:231
+#: src/ra.c:224
 msgid "RETROACHIEVEMENTS · HARDCORE"
 msgstr ""
 
@@ -1382,7 +1382,7 @@ msgstr ""
 msgid "Rewind and speed signs"
 msgstr ""
 
-#: src/game.c:731
+#: src/game.c:743
 msgid "Rewind is off in the settings."
 msgstr ""
 
@@ -1394,7 +1394,7 @@ msgstr ""
 msgid "Rewind on/off"
 msgstr ""
 
-#: src/game_bar.c:165 src/game_bar.c:177
+#: src/game_bar.c:168 src/game_bar.c:183
 msgid "Rewinding..."
 msgstr ""
 
@@ -1418,7 +1418,7 @@ msgstr ""
 msgid "Save failed"
 msgstr ""
 
-#: src/game.c:201
+#: src/game.c:213
 msgid "Save failed."
 msgstr ""
 
@@ -1435,7 +1435,7 @@ msgstr ""
 msgid "Scaling"
 msgstr ""
 
-#: src/ra.c:327
+#: src/ra.c:325
 #, c-format
 msgid "Score: %s"
 msgstr ""
@@ -1517,7 +1517,7 @@ msgstr ""
 msgid "Settings are back to their defaults."
 msgstr ""
 
-#: src/config.c:470 src/game.c:744
+#: src/config.c:470 src/game.c:756
 msgid "Shader"
 msgstr ""
 
@@ -1553,7 +1553,7 @@ msgstr ""
 msgid "Side by side"
 msgstr ""
 
-#: src/ra.c:185
+#: src/ra.c:196
 msgid "Sign-in failed"
 msgstr ""
 
@@ -1653,11 +1653,11 @@ msgstr ""
 msgid "Starting a game picks up where you closed it."
 msgstr ""
 
-#: src/game.c:206
+#: src/game.c:218
 msgid "State loaded."
 msgstr ""
 
-#: src/game.c:201
+#: src/game.c:213
 msgid "State saved."
 msgstr ""
 
@@ -1677,7 +1677,7 @@ msgstr ""
 msgid "Swapping the screens doesn't move it."
 msgstr ""
 
-#: src/game_bar.c:145
+#: src/game_bar.c:148
 msgid "Swipe up for quick menu"
 msgstr ""
 
@@ -1710,11 +1710,11 @@ msgstr ""
 msgid "Tap again"
 msgstr ""
 
-#: src/game_bar.c:214
+#: src/game_bar.c:220
 msgid "Tap again to close SNES DS."
 msgstr ""
 
-#: src/game.c:619
+#: src/game.c:631
 msgid "Tap the screen or press HOME for the menu"
 msgstr ""
 
@@ -1731,15 +1731,15 @@ msgstr ""
 msgid "That one is already %s. Press another, or tap to skip."
 msgstr ""
 
-#: src/game.c:197
+#: src/game.c:209
 msgid "That state can't be read."
 msgstr ""
 
-#: src/game.c:195
+#: src/game.c:207
 msgid "That state is another version of the game's."
 msgstr ""
 
-#: src/game.c:196
+#: src/game.c:208
 msgid "That state is from an older SNES DS."
 msgstr ""
 
@@ -1812,7 +1812,7 @@ msgstr ""
 msgid "The recording: every button you pressed in this session, and the game's memory with your saved game."
 msgstr ""
 
-#: src/game.c:391 src/library_settings.c:282
+#: src/game.c:403 src/library_settings.c:282
 msgid "The report couldn't be written."
 msgstr ""
 
@@ -1869,7 +1869,7 @@ msgstr ""
 msgid "This game differs"
 msgstr ""
 
-#: src/ra.c:225 src/ra_show.c:339
+#: src/ra.c:218 src/ra_show.c:339
 msgid "This game has no achievements yet"
 msgstr ""
 
@@ -1921,7 +1921,7 @@ msgstr ""
 msgid "Turn second screen"
 msgstr ""
 
-#: src/ra.c:243
+#: src/ra.c:236
 msgid "Unknown version of this game"
 msgstr ""
 
@@ -1929,15 +1929,15 @@ msgstr ""
 msgid "Unlocked"
 msgstr ""
 
-#: src/ra.c:359
+#: src/ra.c:357
 msgid "Unlocks sent"
 msgstr ""
 
-#: src/ra.c:356
+#: src/ra.c:354
 msgid "Unlocks will be sent when the connection is back"
 msgstr ""
 
-#: src/game_bar.c:266
+#: src/game_bar.c:272
 msgid "Unpinned: the bar hides after 5 seconds."
 msgstr ""
 

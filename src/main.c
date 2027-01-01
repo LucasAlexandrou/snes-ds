@@ -11,7 +11,7 @@
  *   ui.c       windows, screens, touch and buttons, drawing; shade.c scaling
  */
 #include "config.h"
-#include "esinteg.h"
+#include "platform.h"
 #include "game.h"
 #include "library.h"
 #include "logo.h"
@@ -72,7 +72,7 @@ int main(int argc, char** argv) {
 			return r == 2 ? 0 : r == 1 ? 1 : 2;
 		}
 		/* --pick ROM: for BananaOS's systems.conf (esinteg.c) */
-		if (!strcmp(argv[i], "--pick") && i + 1 < argc) return banana_pick(argv[i + 1]);
+		if (!strcmp(argv[i], "--pick") && i + 1 < argc) return platform_list_pick(argv[i + 1]);
 	}
 	fprintf(stderr, "SNES DS %s\n", SNESDUAL_VERSION);
 	trace_thread("snes-game"); /* (SDL's main thread: the game loop) */
@@ -166,7 +166,7 @@ int main(int argc, char** argv) {
 	}
 	tMain = trace_since("main: settings loaded", tMain);
 	/* keep BananaOS's list current, if SNES DS is in it */
-	banana_integration_refresh();
+	platform_list_refresh();
 	tMain = trace_since("main: frontend integration checked", tMain);
 
 #if defined(__linux__) && defined(__GLIBC__)

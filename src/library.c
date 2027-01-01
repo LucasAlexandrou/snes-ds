@@ -1,500 +1,6 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
-#include "library.h"
-#include "logo.h"
-#include "trace.h"
-#include "paths.h"
-#include "profiles.h"
-#include "i18n.h"
-#include "look.h"
-#include "overlay.h"
-#include "ui.h"
-#include "emu.h"
-#include "esinteg.h"
-#include "hotkeys.h"
-#include "fileutil.h"
-#include "romfile.h"
-#include "mapper.h"
-#include "ra.h"
-#include "report.h"
-#include "clocks.h"
-#include "game.h"
-
-
-#include <ctype.h>
-#include <dirent.h>
-#include <pthread.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <unistd.h>
-#include <strings.h>
-#include <sys/stat.h>
-#include <time.h>
-#include <math.h>
-#include <sys/resource.h>
-#include <sys/syscall.h>
-
-typedef struct {
-	char path[1024];
-	char name[160];
-	char code[9]; /* the ROM's CRC32 in hex, or "--------": no profile's game (emu.h) */
-	bool supported;
-	bool fav;            /* a favorite: listed first, whatever the sort */
-	long long played;    /* when it was last started (seconds), 0: never */
-} GameEntry;
-
-static GameEntry* games;
-static int nGames, capGames;
-
-/* An array grown to hold n + 1 elements (doubling from `first`): the array,
- * or NULL (the old one, still there, left as it was) when there's no memory. */
-static void* grow(void* p, int* cap, int n, size_t elem, int first) {
-	if (n < *cap) return p;
-	int c = *cap ? *cap * 2 : first;
-	void* q = realloc(p, elem * (size_t) c);
-	if (q) *cap = c;
-	return q;
-}
-
-/* Favorites and when each game was last played, kept by ROM path in
- * <state_dir>/favorites.txt (one path a line) and played.txt ("seconds path"
- * a line). They stay when a game isn't listed for a while (Supported / All,
- * a folder that's away). The list's order: favorites first, then A to Z or
- * the most recently played first (the ones never played after them, A to Z),
- * by library_sort. */
-typedef struct {
-	char path[1024];
-	bool fav;
-	long long played;
-} Mark;
-static Mark* marks;
-static int nMarks, capMarks;
-static bool marksLoaded;
-static int sortMode; /* 0: A to Z, 1: recently played */
-
-static Mark* mark_find(const char* path, bool create) {
-	for (int i = 0; i < nMarks; ++i)
-		if (!strcmp(marks[i].path, path)) return &marks[i];
-	if (!create) return NULL;
-	Mark* grown = grow(marks, &capMarks, nMarks, sizeof(*marks), 64);
-	if (!grown) {
-		static Mark spare; /* (no memory: the mark isn't kept) */
-		memset(&spare, 0, sizeof(spare));
-		return &spare;
-	}
-	marks = grown;
-	Mark* m = &marks[nMarks++];
-	memset(m, 0, sizeof(*m));
-	snprintf(m->path, sizeof(m->path), "%s", path);
-	return m;
-}
-
-static void marks_load(const Config* cfg) {
-	if (marksLoaded) return;
-	marksLoaded = true;
-	char file[1100], line[1100];
-	snprintf(file, sizeof(file), "%s/favorites.txt", cfg->stateDir);
-	FILE* f = fopen(file, "r");
-	if (f) {
-		while (fgets(line, sizeof(line), f)) {
-			line[strcspn(line, "\r\n")] = 0;
-			if (line[0]) mark_find(line, true)->fav = true;
-		}
-		fclose(f);
-	}
-	snprintf(file, sizeof(file), "%s/played.txt", cfg->stateDir);
-	f = fopen(file, "r");
-	if (f) {
-		while (fgets(line, sizeof(line), f)) {
-			line[strcspn(line, "\r\n")] = 0;
-			char* sp = strchr(line, ' ');
-			if (!sp || !sp[1]) continue;
-			*sp = 0;
-			mark_find(sp + 1, true)->played = atoll(line);
-		}
-		fclose(f);
-	}
-}
-
-static void marks_save(const Config* cfg) {
-	char file[1100];
-	snprintf(file, sizeof(file), "%s/favorites.txt", cfg->stateDir);
-	FILE* f = atomic_open(file);
-	if (f) {
-		for (int i = 0; i < nMarks; ++i)
-			if (marks[i].fav) fprintf(f, "%s\n", marks[i].path);
-		atomic_close(f, file, true);
-	}
-	snprintf(file, sizeof(file), "%s/played.txt", cfg->stateDir);
-	f = atomic_open(file);
-	if (f) {
-		for (int i = 0; i < nMarks; ++i)
-			if (marks[i].played > 0) fprintf(f, "%lld %s\n", marks[i].played, marks[i].path);
-		atomic_close(f, file, true);
-	}
-}
-
-static int cmp_games(const void* a, const void* b) {
-	const GameEntry *x = a, *y = b;
-	if (x->fav != y->fav) return x->fav ? -1 : 1;
-	if (sortMode == 1 && x->played != y->played) return x->played > y->played ? -1 : 1;
-	int c = strcasecmp(x->name, y->name);
-	return c ? c : strcmp(x->path, y->path);
-}
-
-static void sort_games(const Config* cfg) {
-	marks_load(cfg);
-	for (int i = 0; i < nGames; ++i) {
-		const Mark* m = mark_find(games[i].path, false);
-		games[i].fav = m && m->fav;
-		games[i].played = m ? m->played : 0;
-	}
-	qsort(games, nGames, sizeof(*games), cmp_games);
-}
-
-/* The ROMs' profile codes (emu.h), remembered by path, size and date, in
- * <state_dir>/codes.cache: the app's version (another one may have more
- * profiles, so it looks again), then lines "size mtime code path". */
-typedef struct {
-	long long size, mtime;
-	char code[9];
-	char path[1024];
-	bool used;
-} CodeCache;
-static CodeCache* codeCache;
-static int nCodeCache, capCodeCache;
-static bool codeCacheDirty;
-static int* codeIndex; /* open addressing over codeCache by path: -1 empty */
-static int nCodeIndex;  /* (a power of two, at least twice nCodeCache) */
-
-static unsigned path_hash(const char* s) {
-	unsigned h = 2166136261u;
-	while (*s) h = (h ^ (unsigned char) *s++) * 16777619u;
-	return h;
-}
-
-static void code_index_put(int i) {
-	unsigned m = (unsigned) nCodeIndex - 1, k = path_hash(codeCache[i].path) & m;
-	while (codeIndex[k] >= 0) k = (k + 1) & m;
-	codeIndex[k] = i;
-}
-
-/* (no memory for it: not remembered, read again next time) */
-static void code_cache_add(const CodeCache* c) {
-	CodeCache* grown = grow(codeCache, &capCodeCache, nCodeCache, sizeof(*codeCache), 256);
-	if (!grown) return;
-	codeCache = grown;
-	if ((nCodeCache + 1) * 2 > nCodeIndex) {
-		/* (the index made again, twice as big, before anything is let go) */
-		int n = nCodeIndex ? nCodeIndex * 2 : 512;
-		while ((nCodeCache + 1) * 2 > n) n *= 2;
-		int* index = malloc(sizeof(*index) * (size_t) n);
-		if (!index) return;
-		free(codeIndex);
-		codeIndex = index, nCodeIndex = n;
-		codeCache[nCodeCache++] = *c;
-		for (int i = 0; i < nCodeIndex; ++i) codeIndex[i] = -1;
-		for (int i = 0; i < nCodeCache; ++i) code_index_put(i);
-	} else {
-		codeCache[nCodeCache++] = *c;
-		code_index_put(nCodeCache - 1);
-	}
-}
-
-static CodeCache* code_cache_find(const char* path) {
-	if (!nCodeIndex) return NULL;
-	unsigned m = (unsigned) nCodeIndex - 1;
-	for (unsigned k = path_hash(path) & m; codeIndex[k] >= 0; k = (k + 1) & m) {
-		if (!strcmp(codeCache[codeIndex[k]].path, path)) return &codeCache[codeIndex[k]];
-	}
-	return NULL;
-}
-
-#define CACHE_HEAD "# snes-dual " SNESDUAL_VERSION "\n"
-static bool code_cache_read(const char* path) {
-	FILE* f = fopen(path, "r");
-	if (!f) return false;
-	char line[1200];
-	if (!fgets(line, sizeof(line), f) || strcmp(line, CACHE_HEAD)) {
-		fclose(f);
-		return false;
-	}
-	while (fgets(line, sizeof(line), f)) {
-		CodeCache c = { 0 };
-		int off = 0;
-		if (sscanf(line, "%lld %lld %8s %n", &c.size, &c.mtime, c.code, &off) < 3 || !off) continue;
-		line[strcspn(line, "\n")] = 0;
-		snprintf(c.path, sizeof(c.path), "%s", line + off);
-		if (!code_cache_find(c.path)) code_cache_add(&c);
-	}
-	fclose(f);
-	return true;
-}
-
-static void code_cache_load(const Config* cfg) {
-	free(codeCache);
-	free(codeIndex);
-	codeCache = NULL;
-	codeIndex = NULL;
-	nCodeCache = capCodeCache = nCodeIndex = 0;
-	codeCacheDirty = false;
-	char path[1100];
-	snprintf(path, sizeof(path), "%s/codes.cache", cfg->stateDir);
-	code_cache_read(path);
-}
-
-static void code_cache_save(const Config* cfg) {
-	bool unused = false;
-	for (int i = 0; i < nCodeCache; ++i) unused |= !codeCache[i].used;
-	if (!codeCacheDirty && !unused) return;
-	char path[1100];
-	snprintf(path, sizeof(path), "%s/codes.cache", cfg->stateDir);
-	FILE* f = fopen(path, "w");
-	if (!f) return;
-	fputs(CACHE_HEAD, f);
-	for (int i = 0; i < nCodeCache; ++i) {
-		if (codeCache[i].used) fprintf(f, "%lld %lld %s %s\n", codeCache[i].size, codeCache[i].mtime, codeCache[i].code, codeCache[i].path);
-	}
-	fclose(f);
-}
-
-static bool game_code(const char* path, const struct stat* st, char code[9]) {
-	CodeCache* c = code_cache_find(path);
-	if (c && c->size == (long long) st->st_size && c->mtime == (long long) st->st_mtime) {
-		c->used = true;
-		memcpy(code, c->code, sizeof(c->code));
-		return true;
-	}
-	if (!emu_rom_file_code(path, code)) {
-		fprintf(stderr, "library: no SNES ROM in %s\n", path);
-		return false;
-	}
-	if (c) { /* (the file changed) */
-		c->size = st->st_size, c->mtime = st->st_mtime, c->used = true;
-		memcpy(c->code, code, sizeof(c->code));
-	} else {
-		CodeCache n = { st->st_size, st->st_mtime, "", "", true };
-		memcpy(n.code, code, sizeof(n.code));
-		snprintf(n.path, sizeof(n.path), "%s", path);
-		code_cache_add(&n);
-	}
-	codeCacheDirty = true;
-	return true;
-}
-
-static const Profile* game_profile(const char* code) {
-	return strcmp(code, NO_CODE) ? profile_find_crc((uint32_t) strtoul(code, NULL, 16)) : NULL;
-}
-
-/* Folders read in this scan, by identity: the same folder can be listed
- * twice under different names (Android's shared storage ignores case, so
- * ROMs/gba is ROMs/GBA; a symlink; a repeated rom_dir entry). With their
- * times, and the rom_dir folders that couldn't be read: back from a game,
- * the list is kept as it is when none of them changed. */
-#define SCANNED_MAX 256
-static struct {
-	dev_t dev;
-	ino_t ino;
-	long long mtime, mtimeNs; /* (-1: wasn't there) */
-	char path[1024];
-} seenDirs[SCANNED_MAX];
-static int nSeenDirs;
-static bool seenOverflow; /* (more folders than that: always scanned again) */
-
-static void dir_time(const struct stat* st, long long* s, long long* ns) {
-	*s = (long long) st->st_mtime;
-#if defined(__linux__)
-	*ns = (long long) st->st_mtim.tv_nsec;
-#else
-	*ns = 0;
-#endif
-}
-
-static void dir_note(const char* d, const struct stat* st) {
-	if (nSeenDirs >= SCANNED_MAX) {
-		seenOverflow = true;
-		return;
-	}
-	seenDirs[nSeenDirs].dev = st ? st->st_dev : 0;
-	seenDirs[nSeenDirs].ino = st ? st->st_ino : 0;
-	if (st) dir_time(st, &seenDirs[nSeenDirs].mtime, &seenDirs[nSeenDirs].mtimeNs);
-	else seenDirs[nSeenDirs].mtime = seenDirs[nSeenDirs].mtimeNs = -1;
-	snprintf(seenDirs[nSeenDirs].path, sizeof(seenDirs[0].path), "%s", d);
-	++nSeenDirs;
-}
-
-static bool dir_seen(const char* d, const struct stat* st) {
-	for (int i = 0; i < nSeenDirs; ++i) {
-		if (seenDirs[i].mtime < 0) continue;
-		/* (a system that gives folders no inode numbers, as the 3DS's SD card: by name) */
-		if (!st->st_ino ? !strcmp(seenDirs[i].path, d) : seenDirs[i].dev == st->st_dev && seenDirs[i].ino == st->st_ino) return true;
-	}
-	return false;
-}
-
-/* What the last full scan listed with (anything else: scan again) */
-static bool scanned;
-static char scannedRomDir[sizeof(((Config*) 0)->romDir)];
-static bool scannedShowAll, scannedNameTags;
-
-/* Has anything the list was made from changed since the last scan? */
-static bool library_changed(const Config* cfg) {
-	if (!scanned || seenOverflow || strcmp(scannedRomDir, cfg->romDir) || scannedShowAll != cfg->showAll ||
-	    scannedNameTags != cfg->nameTags)
-		return true;
-	for (int i = 0; i < nSeenDirs; ++i) {
-		struct stat st;
-		bool there = stat(seenDirs[i].path, &st) == 0 && S_ISDIR(st.st_mode);
-		if (!there || seenDirs[i].mtime < 0) {
-			if (there != (seenDirs[i].mtime >= 0)) return true;
-			continue;
-		}
-		long long t, ns;
-		dir_time(&st, &t, &ns);
-		if (st.st_dev != seenDirs[i].dev || st.st_ino != seenDirs[i].ino || t != seenDirs[i].mtime || ns != seenDirs[i].mtimeNs)
-			return true;
-	}
-	return false;
-}
-
-/* A slow scan (a big library, a slow card) shows that it's under way
- * instead of a black screen: from 0.3 s in, ten times a second. */
-static Uint32 scanStart, scanDrawn;
-static int scanFiles;
-static void scan_progress(void);
-
-/* Drops the tags from a file name, "(USA)", "(En,Fr,De)", "[!]" and the
- * like (name_tags = 1 keeps them): the flag tells regional copies apart.
- * A name that is nothing but tags is left as it is. */
-static void strip_tags(char* name) {
-	char out[sizeof(((GameEntry*) 0)->name)];
-	size_t n = 0;
-	int depth = 0;
-	for (const char* p = name; *p && n + 1 < sizeof(out); ++p) {
-		if (*p == '(' || *p == '[') ++depth;
-		else if ((*p == ')' || *p == ']') && depth) --depth;
-		else if (!depth) out[n++] = *p;
-	}
-	out[n] = 0;
-	/* collapse the spaces the tags leave behind */
-	char* o = out;
-	for (char* q = out; *q; ++q) {
-		if (*q == ' ' && (o == out || o[-1] == ' ')) continue;
-		*o++ = *q;
-	}
-	while (o > out && (o[-1] == ' ' || o[-1] == '-')) --o;
-	*o = 0;
-	if (out[0]) strcpy(name, out);
-}
-
-
-
-static void scan_dir(Config* cfg, const char* d, int depth) {
-	struct stat ds;
-	if (stat(d, &ds) != 0 || !S_ISDIR(ds.st_mode)) {
-		if (depth == 0) {
-			fprintf(stderr, "library: cannot open %s\n", d);
-			dir_note(d, NULL); /* (listed if it turns up) */
-		}
-		return;
-	}
-	if (dir_seen(d, &ds)) {
-		fprintf(stderr, "library: %s already listed\n", d);
-		return;
-	}
-	DIR* dir = opendir(d);
-	if (!dir) {
-		if (depth == 0) fprintf(stderr, "library: cannot open %s\n", d);
-		dir_note(d, NULL);
-		return;
-	}
-	dir_note(d, &ds);
-	struct dirent* de;
-	while ((de = readdir(dir))) {
-		if (de->d_name[0] == '.') continue;
-		++scanFiles;
-		scan_progress();
-		char full[1024];
-		snprintf(full, sizeof(full), "%s/%s", d, de->d_name);
-#ifdef DT_REG
-		/* (a file that isn't a ROM, a save or a picture: no need to look at it) */
-		if (de->d_type == DT_REG && !romfile_is_name(de->d_name)) continue;
-#endif
-		struct stat st;
-		if (stat(full, &st) != 0) continue;
-		if (S_ISDIR(st.st_mode)) {
-			if (depth < 3 && strcasecmp(de->d_name, "images") && strcasecmp(de->d_name, "videos") &&
-			    strcasecmp(de->d_name, "manuals")) {
-				scan_dir(cfg, full, depth + 1);
-			}
-			continue;
-		}
-		if (!romfile_is_name(de->d_name)) continue;
-		const char* ext = strrchr(de->d_name, '.');
-		GameEntry g;
-		memset(&g, 0, sizeof(g));
-		snprintf(g.path, sizeof(g.path), "%s", full);
-		if (!game_code(g.path, &st, g.code)) continue;
-		g.supported = game_profile(g.code) != NULL;
-		if (!g.supported && !cfg->showAll) continue;
-		int n = (int) (ext - de->d_name);
-		if (n >= (int) sizeof(g.name)) n = sizeof(g.name) - 1;
-		memcpy(g.name, de->d_name, n);
-		for (char* c = g.name; *c; ++c) {
-			if (*c == '_') *c = ' ';
-		}
-		if (!cfg->nameTags) strip_tags(g.name);
-		GameEntry* grown = grow(games, &capGames, nGames, sizeof(*games), 64);
-		if (!grown) continue; /* (no memory: not listed) */
-		games = grown;
-		games[nGames++] = g;
-	}
-	closedir(dir);
-}
-
-
-static void scan_progress(void) {
-	if (getenv("SNESDUAL_SYNC") && atoi(getenv("SNESDUAL_SYNC"))) return; /* (tests: exact frames) */
-	Uint32 now = SDL_GetTicks();
-	if (now - scanStart < 300 || now - scanDrawn < 100) return;
-	scanDrawn = now;
-	ui_events(); /* (keeps the system from thinking the app has hung) */
-	ui_clear();
-	char line[96], files[80], games[80]; /* (two counts, each with its own plural; the language's own joiner puts them together) */
-	snprintf(files, sizeof(files), trn("%d file checked", "%d files checked", scanFiles), scanFiles);
-	snprintf(games, sizeof(games), trn("%d game found", "%d games found", nGames), nGames);
-	snprintf(line, sizeof(line), tr("%s, %s"), files, games);
-	for (int scr = 0; scr < nScreens; ++scr) look_notice(scr, "Loading games...", line);
-	ui_present();
-}
-
-
-static void scan(Config* cfg) {
-	free(games);
-	games = NULL;
-	nGames = capGames = 0;
-	char dirs[1024];
-	snprintf(dirs, sizeof(dirs), "%s", cfg->romDir);
-	char* save;
-	nSeenDirs = 0;
-	seenOverflow = false;
-	scanStart = SDL_GetTicks();
-	scanDrawn = 0;
-	scanFiles = 0;
-	code_cache_load(cfg);
-	for (char* d = strtok_r(dirs, ":", &save); d; d = strtok_r(NULL, ":", &save)) {
-		scan_dir(cfg, d, 0);
-	}
-	code_cache_save(cfg);
-	sort_games(cfg);
-	scanned = true;
-	snprintf(scannedRomDir, sizeof(scannedRomDir), "%s", cfg->romDir);
-	scannedShowAll = cfg->showAll;
-	scannedNameTags = cfg->nameTags;
-	fprintf(stderr, "library: %d game(s), %d file(s) in %d folder(s), %llu ms\n", nGames, scanFiles, nSeenDirs,
-	        (unsigned long long) (SDL_GetTicks() - scanStart));
-}
+#include "library_int.h"
 
 /* -------------------------------------------------------------- the top screen */
 
@@ -516,7 +22,7 @@ static void load_thumbs(Config* cfg, int idx) {
 	free_thumbs();
 	if (idx < 0 || idx >= nGames) return;
 	GamePaths gp;
-	game_paths(cfg, games[idx].path, &gp);
+	game_paths(cfg, libGames[idx].path, &gp);
 	factState = file_exists(gp.autoState), factSave = file_exists(gp.sav);
 	SDL_Surface* s = SDL_LoadBMP(gp.thumb);
 	if (s) {
@@ -527,7 +33,7 @@ static void load_thumbs(Config* cfg, int idx) {
 		}
 		SDL_FreeSurface(s);
 	} else {
-		ui_load_logo(cfg, games[idx].path, games[idx].code, logoTex, &logoW, &logoH);
+		ui_load_logo(cfg, libGames[idx].path, libGames[idx].code, logoTex, &logoW, &logoH);
 	}
 }
 
@@ -535,10 +41,12 @@ static void load_thumbs(Config* cfg, int idx) {
  * band at the bottom of the top screen (the game list's, the pause menu's), up
  * to three lines, broken after a '/' where one is close enough. */
 #define PATH_LINES 3
+
 static float path_size(const Config* cfg) {
 	static const float size[5] = { 0, 15, 18, 22, 26 };
 	return size[SDL_clamp(cfg->romPath, 0, 4)];
 }
+
 /* the lines of path at this size on this screen (worked out when one of them changes) */
 static int path_lines(int scr, const char* path, float size, char out[PATH_LINES][400]) {
 	static char kept[1024], lines[PATH_LINES][400];
@@ -576,6 +84,7 @@ static int path_lines(int scr, const char* path, float size, char out[PATH_LINES
 	memcpy(out, lines, sizeof(lines));
 	return n;
 }
+
 float library_rom_path_band(const Config* cfg, int scr, const char* path, float y) {
 	float size = path_size(cfg);
 	if (size <= 0 || !path || !path[0]) return y;
@@ -591,9 +100,11 @@ float library_rom_path_band(const Config* cfg, int scr, const char* path, float 
 static const char* brief_of(const Profile* p) {
 	return !p ? N_("Not for this game") : p->brief ? p->brief : N_("Yes");
 }
+
 static const char* about_of(const Profile* p) {
 	return p ? p->about[!strcmp(i18n_code(), "es") ? LANG_ES : LANG_EN] : N_("This game plays on one screen, as on a SNES.");
 }
+
 static const char* save_of(const Config* cfg) {
 	return factState && cfg->autoLoad ? N_("Continues your game") : factSave ? N_("The game's own save") : N_("None yet");
 }
@@ -601,7 +112,7 @@ static const char* save_of(const Config* cfg) {
 static void draw_preview(Config* cfg, int scr, int sel) {
 	const LookPal* p = look_pal();
 	float w = look_w(scr), h = look_h(scr);
-	const GameEntry* g = sel >= 0 && sel < nGames ? &games[sel] : NULL;
+	const GameEntry* g = sel >= 0 && sel < nGames ? &libGames[sel] : NULL;
 	const Profile* prof = g ? game_profile(g->code) : NULL;
 	const char* title = !g ? "SNES DS" : prof ? prof->title : g->name;
 	if (g) load_thumbs(cfg, sel);
@@ -674,6 +185,7 @@ static LookList gameList;
 static int gridTop;      /* the grid's first row on screen */
 
 static int grid_rows(void) { return viewCols == 3 ? 4 : 3; }
+
 static bool tile_rect(int scr, int i, SDL_Rect* r) {
 	int row = i / viewCols - gridTop, col = i % viewCols, rows = grid_rows();
 	if (row < 0 || row >= rows) return false;
@@ -681,6 +193,7 @@ static bool tile_rect(int scr, int i, SDL_Rect* r) {
 	*r = look_rect(scr, 12 + col * (w + 10), LOOK_HEAD + 10 + row * (h + 10), w, h);
 	return true;
 }
+
 static int grid_most(void) { return SDL_max(0, (nGames + viewCols - 1) / viewCols - grid_rows()); }
 
 static void list_keep(int scr) {
@@ -690,6 +203,7 @@ static void list_keep(int scr) {
 	gridTop = SDL_clamp(gridTop, row - grid_rows() + 1, row);
 	gridTop = SDL_clamp(gridTop, 0, grid_most());
 }
+
 static void list_reset(int scr, int sel) {
 	memset(&gameList, 0, sizeof(gameList));
 	gameList.n = nGames, gameList.sel = sel;
@@ -723,12 +237,12 @@ static int tile_slot(int i) {
 	return s;
 }
 
-static void set_view(const Config* cfg) {
+void set_view(const Config* cfg) {
 	viewCols = !strcmp(cfg->libraryView, "grid3") ? 3 : !strcmp(cfg->libraryView, "grid") ? 2 : 1;
 }
 
 /* library.cfg: the game list's own settings. */
-static void save_library_cfg(const Config* cfg) {
+void save_library_cfg(const Config* cfg) {
 	char file[1100];
 	snprintf(file, sizeof(file), "%s/library.cfg", cfg->stateDir);
 	FILE* f = atomic_open(file);
@@ -741,12 +255,12 @@ static void save_library_cfg(const Config* cfg) {
 /* The list made again in its new order, the selection staying on its game. */
 static int resort(const Config* cfg, int sel) {
 	char keep[1024] = "";
-	if (sel >= 0 && sel < nGames) snprintf(keep, sizeof(keep), "%s", games[sel].path);
+	if (sel >= 0 && sel < nGames) snprintf(keep, sizeof(keep), "%s", libGames[sel].path);
 	sort_games(cfg);
 	free_tiles();
 	thumbFor = -2;
 	for (int i = 0; i < nGames; ++i)
-		if (!strcmp(games[i].path, keep)) return i;
+		if (!strcmp(libGames[i].path, keep)) return i;
 	return nGames ? 0 : -1;
 }
 
@@ -758,7 +272,7 @@ static int set_sort(Config* cfg, int mode, int sel) {
 }
 
 static int toggle_fav(const Config* cfg, int sel) {
-	Mark* m = mark_find(games[sel].path, true);
+	Mark* m = mark_find(libGames[sel].path, true);
 	m->fav = !m->fav;
 	marks_save(cfg);
 	return resort(cfg, sel);
@@ -768,6 +282,7 @@ static int toggle_fav(const Config* cfg, int sel) {
  * Checked once a run; when it can't, the game list's header says so
  * instead of everything failing quietly. */
 static char storageMsg[256];
+
 static void storage_check(const Config* cfg) {
 	static bool checked;
 	if (checked) return;
@@ -795,7 +310,7 @@ static void draw_tile(Config* cfg, int scr, int i, SDL_Rect t) {
 	if (!tileTried[s]) {
 		tileTried[s] = true;
 		tileGame[s] = i;
-		ui_load_logo(cfg, games[i].path, games[i].code, tileLogo[s], &tileLogoW[s], &tileLogoH[s]);
+		ui_load_logo(cfg, libGames[i].path, libGames[i].code, tileLogo[s], &tileLogoW[s], &tileLogoH[s]);
 	}
 	SDL_Rect in = { t.x + pad, t.y + pad, t.w - pad * 2, t.h - pad * 2 };
 	if (tileLogo[s][0] || tileLogo[s][1]) {
@@ -805,9 +320,9 @@ static void draw_tile(Config* cfg, int scr, int i, SDL_Rect t) {
 		SDL_Rect a = { in.x + (in.w - w) / 2, in.y + (in.h - h) / 2, w, h };
 		ui_image(scr, tileLogo[s], tileLogoW[s], tileLogoH[s], "stretch", &a);
 	} else {
-		ui_title_block(scr, in, games[i].name, look_px(scr, 17), ink);
+		ui_title_block(scr, in, libGames[i].name, look_px(scr, 17), ink);
 	}
-	if (games[i].fav) {
+	if (libGames[i].fav) {
 		int d = look_px(scr, 20), m = look_px(scr, 6);
 		ui_shape(scr, SHAPE_STAR, (SDL_Rect) { t.x + t.w - d - m, t.y + m, d, d }, ink, 0);
 	}
@@ -834,7 +349,7 @@ static void draw_list(Config* cfg, int scr) {
 	}
 	if (viewCols == 1) {
 		for (int i = gameList.top; i < nGames && i < gameList.top + look_vis(scr); ++i)
-			look_row(scr, &gameList, i, &(LookRow) { .label = games[i].name, .raw = true, .action = "Play", .star = games[i].fav });
+			look_row(scr, &gameList, i, &(LookRow) { .label = libGames[i].name, .raw = true, .action = "Play", .star = libGames[i].fav });
 		look_scrollbar(scr, &gameList);
 		static const LookHint h[] = { { LG_X, N_("Favorite") }, { LG_Y, N_("Sort") }, { LG_B, N_("Exit") }, { LG_START, "Settings" } };
 		look_bar(scr, h, 4, msg);
@@ -848,348 +363,6 @@ static void draw_list(Config* cfg, int scr) {
 		static const LookHint h[] = { { LG_A, "Play" }, { LG_X, N_("Favorite") }, { LG_Y, N_("Sort") }, { LG_B, N_("Exit") }, { LG_START, "Settings" } };
 		look_bar(scr, h, 5, msg);
 	}
-}
-
-/* ------------------------------------------------------------ settings
- * A page of categories, each a page of rows. Most rows are config.c's
- * settings, in the pause menu's order; a change is kept in states/prefs.cfg,
- * for all games (a game's own values are for the pause menu). The others
- * (their ids start with '@') are below. */
-enum { SP_HOME = -1, SP_GAMES, SP_DISPLAY, SP_CONTROLS, SP_SPEED, SP_SYSTEM, SP_ABOUT, SP_COUNT };
-static const struct {
-	const char* name;
-	const char* note;
-} setPages[SP_COUNT] = {
-	{ N_("Games"), N_("Which games are listed and how, and what happens when one starts and ends.") },
-	{ N_("Display"), N_("The menus' look, the size of the pictures, shaders, the two screens and the map.") },
-	{ N_("Controls"), N_("What each button does, the hotkeys and the left stick.") },
-	{ N_("Speed and sound"), N_("Fast forward, rewind, and what keeps the picture and the sound smooth.") },
-	{ N_("System"), N_("The language, BananaOS's game list, and starting over.") },
-	{ N_("About SNES DS"), N_("The version, and whose work it is made from.") },
-};
-static const struct {
-	const char *id, *label, *note;
-} ownRows[] = {
-	{ "@rompath", N_("Show ROM path"), N_("The game's folder and file name at the bottom of the top screen, on the game list and in the pause menu, in four sizes.") },
-	{ "@map", N_("Map buttons"), N_("Sets which of this device's buttons does what.") },
-	{ "@hotkeys", N_("Hotkeys"), N_("Sets the shortcuts: the hotkey button held with another.") },
-	{ "@banana", N_("Start from BananaOS's list"), N_("Games with a second screen start in SNES DS when picked in BananaOS's own Super Nintendo list. "
-	                                                   "All others keep starting in its usual emulator. Restart BananaOS after switching this.") },
-	{ "@report", N_("Bug report"), N_("Makes one file with the last logs, the settings, the version and the device, on the SD card in snes-dual/reports. Nothing is sent. To add pictures of a game, make it from that game's pause menu.") },
-	{ "@reset", N_("Reset settings"), N_("Puts every setting back to how it started. The games' own settings, saves and states stay.") },
-	{ "@delete", N_("Delete games' own settings"), N_("What was changed for one game only is forgotten, for every game. Saves and states stay.") },
-	{ "@version", N_("Version"), N_("A SNES emulator for handhelds with two screens. Free software under the GNU GPL, version 3: the source code is free to use, study, share and change.") },
-	{ "@gbads", N_("Made from"), N_("SNES DS is made from GBA DS by kyannon and contributors: its settings, achievements, BananaOS support and much more. Licence: GPL-3.0.") },
-	{ "@snesds", N_("Second screens"), N_("The way a game's map and HUD get to the second screen, and most games' support, come from SNES-DS by lunasvalle02-design, a project of its own. Licence: GPL-3.0 or later.") },
-	{ "@core", N_("SNES core"), N_("The SNES itself is emulated by LakeSnes, by angelo_wf and contributors. Licence: MIT.") },
-	{ "@ra", N_("Achievements"), N_("By rcheevos, from the RetroAchievements team. Licence: MIT.") },
-	{ "@shader", N_("Scaling"), N_("Sharp-Shimmerless by Woohyun Kang. Licence: CC0.") },
-	{ "@font", N_("Lettering"), N_("Barlow by Jeremy Tribby, Jost by indestructible type and Noto by Google. Licence: SIL Open Font License.") },
-};
-#define OWN_ROWS ((int) (sizeof(ownRows) / sizeof(*ownRows)))
-static int own_row(const char* id) {
-	for (int i = 0; i < OWN_ROWS; ++i)
-		if (!strcmp(ownRows[i].id, id)) return i;
-	return 0;
-}
-
-#define SET_ROWS 24
-static int setPage = SP_HOME;
-static LookList setList, setHomeList;
-static const char* setIds[SET_ROWS];
-static int setArmed = -1;  /* the row that asked "are you sure?" */
-static bool setRescan;     /* the games shown changed: list them again */
-
-static void page_add(const char* id) {
-	const char* k = id;
-	if (!strcmp(k, "performance") && !clocks_available()) return;
-	if ((!strcmp(k, "single_layout") || !strcmp(k, "single_size")) && !ui_one_display()) return;
-	if (!strcmp(k, "screen_match") && !ui_screens_differ()) return;
-	if (setPage == SP_SPEED && (!strcmp(k, "save_on_quit") || !strcmp(k, "auto_load"))) return; /* (under Games) */
-	if (setList.n < SET_ROWS) setIds[setList.n++] = id;
-}
-static void page_open(int page) {
-	static const char* const gamesPage[] = { "show_all", "library_view", "name_tags", "save_on_quit", "auto_load", "quick_bar_hint", "@rompath", NULL };
-	static const char* const aboutPage[] = { "@version", "@gbads", "@snesds", "@core", "@ra", "@shader", "@font", NULL };
-	setPage = page;
-	setArmed = -1;
-	look_message("");
-	memset(&setList, 0, sizeof(setList));
-	if (page == SP_HOME) {
-		setHomeList.n = SP_COUNT;
-		return;
-	}
-	if (page == SP_CONTROLS) page_add("@map"), page_add("@hotkeys");
-	if (page == SP_SYSTEM) {
-		page_add("language");
-		if (banana_present()) page_add("@banana");
-#ifdef SNESDUAL_RECORDER
-		page_add("record_play");
-#endif
-		page_add("@report"), page_add("@reset"), page_add("@delete");
-		return;
-	}
-	const char* const* keys = page == SP_GAMES ? gamesPage : page == SP_ABOUT ? aboutPage
-	                          : config_page(page == SP_DISPLAY ? CP_DISPLAY : page == SP_CONTROLS ? CP_CONTROLS : CP_SPEED);
-	for (; *keys; ++keys) page_add(*keys);
-	if (page == SP_DISPLAY) page_add("one_screen");
-}
-
-static bool row_acts(const char* id) { return !strcmp(id, "@map") || !strcmp(id, "@hotkeys") || !strcmp(id, "@report") || !strcmp(id, "@reset") || !strcmp(id, "@delete"); }
-
-static void draw_settings(const Config* cfg, int scr) {
-	look_body(scr);
-	const char* msg = look_message_now();
-	if (setPage == SP_HOME) {
-		look_header(scr, "Settings", NULL);
-		for (int i = 0; i < SP_COUNT; ++i) look_row(scr, &setHomeList, i, &(LookRow) { .label = setPages[i].name, .action = N_("Open") });
-		look_scrollbar(scr, &setHomeList);
-		static const LookHint h[] = { { LG_PAD, N_("Move") }, { LG_A, N_("Open") }, { LG_B, "Back" } };
-		look_bar(scr, h, 3, msg);
-		return;
-	}
-	look_header(scr, setPages[setPage].name, NULL);
-	if (setList.sel != setArmed) setArmed = -1; /* (moved off the row: no longer asked) */
-	for (int i = 0; i < setList.n; ++i) {
-		const char* id = setIds[i];
-		char val[80] = "";
-		LookRow r = { .value = val };
-		bool armed = setArmed == i;
-		if (id[0] != '@') {
-			const Setting* st = config_setting(id);
-			config_setting_text(cfg, st, val, sizeof(val));
-			r.label = st->label, r.arrows = true;
-		} else {
-			r.label = ownRows[own_row(id)].label;
-			if (!strcmp(id, "@rompath")) {
-				r.arrows = true;
-				if (cfg->romPath) snprintf(val, sizeof(val), tr("Size %d"), cfg->romPath);
-				else r.value = "Off";
-			} else if (!strcmp(id, "@banana")) {
-				r.value = banana_integration_on() ? "On" : "Off", r.arrows = true;
-			} else if (!strcmp(id, "@reset") || !strcmp(id, "@delete")) {
-				r.action = armed ? N_("Yes") : !strcmp(id, "@reset") ? "Reset" : N_("Delete");
-				if (armed) r.value = N_("Are you sure?");
-			} else if (row_acts(id)) {
-				r.action = !strcmp(id, "@report") ? N_("Make") : N_("Open");
-			} else {
-				r.value = !strcmp(id, "@version") ? SNESDUAL_VERSION : !strcmp(id, "@gbads") ? "GBA DS" : !strcmp(id, "@snesds") ? "SNES-DS" : !strcmp(id, "@core") ? "LakeSnes"
-				          : !strcmp(id, "@ra") ? "rcheevos" : !strcmp(id, "@shader") ? "Sharp-Shimmerless" : "Barlow";
-			}
-		}
-		look_row(scr, &setList, i, &r);
-	}
-	look_scrollbar(scr, &setList);
-	if (setPage == SP_ABOUT) {
-		static const LookHint h[] = { { LG_PAD, N_("Move") }, { LG_B, "Back" } };
-		look_bar(scr, h, 2, msg);
-	} else if (row_acts(setIds[setList.sel])) {
-		LookHint h[] = { { LG_PAD, N_("Move") }, { LG_A, N_("Choose") }, { LG_B, setArmed >= 0 ? "Cancel" : "Back" } };
-		look_bar(scr, h, 3, msg);
-	} else {
-		static const LookHint h[] = { { LG_PAD, N_("Move and change") }, { LG_B, "Back" } };
-		look_bar(scr, h, 2, msg);
-	}
-}
-
-/* the top screen meanwhile: the row in full, and what it does */
-static void draw_settings_top(const Config* cfg, int scr) {
-	const LookPal* p = look_pal();
-	float w = look_w(scr), h = look_h(scr);
-	const char *title, *note;
-	if (setPage == SP_HOME) {
-		title = setPages[setHomeList.sel].name, note = setPages[setHomeList.sel].note;
-	} else if (setIds[setList.sel][0] == '@') {
-		title = ownRows[own_row(setIds[setList.sel])].label, note = ownRows[own_row(setIds[setList.sel])].note;
-	} else {
-		const Setting* st = config_setting(setIds[setList.sel]);
-		title = st->label, note = st->note;
-		if (!strcmp(st->key, "lcd_strength")) note = N_("How dark the grid, scanlines, LCD and CRT patterns are. The other shaders have no pattern.");
-	}
-	if (setPage == SP_DISPLAY && !strncmp(setIds[setList.sel], "overlay", 7)) {
-		/* as a game would have it, the words where its picture goes */
-		SDL_Rect a = ui_image_rect(scr, SNES_W, SNES_H, cfg->scale);
-		if (strcmp(cfg->overlay, "off") && !overlay_room(scr, SNES_W, SNES_H, cfg->scale) && !overlay_own_file(scr, cfg->scale))
-			note = N_("The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size.");
-		ui_fill(scr, (SDL_Rect) { 0, 0, screens[scr].rect.w, screens[scr].rect.h }, (SDL_Color) { 0, 0, 0, 255 });
-		ui_fill(scr, a, p->bar);
-		overlay_draw(scr, SNES_W, SNES_H, cfg->scale);
-		float u = look_u(scr), x = a.x / u + 26, tw = a.w / u - 52;
-		look_text(scr, TF_BOLD, x, 116, 34, title, p->barText, -1, tw);
-		look_wrap(scr, TF_BODY, x, 150, tw, 26, note, p->barText, true);
-		return;
-	}
-	look_body(scr);
-	look_header(scr, "SNES DS", "Settings");
-	if (!look_colors()) ui_fill(scr, look_rect(scr, 0, h - 26, w, 27), p->sel);
-	look_text(scr, TF_BOLD, 26, 116, 34, title, p->text, -1, w - 52);
-	if (note) look_wrap(scr, TF_BODY, 26, 150, w - 52, 26, note, p->text, true);
-}
-
-/* a setting changed in the menu: kept in prefs.cfg (for all games) and put to use */
-static void setting_changed(Config* cfg, const Setting* st) {
-	char lines[2][2][SETTING_TEXT];
-	const char* kv[2][2];
-	int n = config_setting_lines(cfg, st, lines);
-	for (int i = 0; i < n; ++i) kv[i][0] = lines[i][0], kv[i][1] = lines[i][1];
-	fprintf(stderr, "setting: %s = %s (all games)\n", lines[0][0], lines[0][1]);
-	if (!strcmp(st->key, "library_view")) { /* (library.cfg's) */
-		set_view(cfg);
-		save_library_cfg(cfg);
-		return;
-	}
-	char path[1100];
-	mkdirs(cfg->stateDir);
-	snprintf(path, sizeof(path), "%s/prefs.cfg", cfg->stateDir);
-	config_kv_update(path, "# written by snes-dual's menus; overrides snes-dual.cfg", n, kv);
-	if (!strcmp(st->key, "performance")) clocks_set(cfg->perfMax);
-	if (!strcmp(st->key, "language")) i18n_set(cfg->language), ui_language_changed();
-	if (!strcmp(st->key, "look")) look_set(cfg->look);
-	if (!strcmp(st->key, "overlay")) overlay_forget();
-	if (!strncmp(st->key, "brightness_", 11)) ui_brightness(cfg->brightTop, cfg->brightBottom);
-	if (!strcmp(st->key, "show_all") || !strcmp(st->key, "name_tags")) setRescan = true;
-	if (!strcmp(st->key, "screen_match") || !strcmp(st->key, "screen_placement")) ui_layout_pictures();
-	if (!strcmp(st->key, "single_layout") || !strcmp(st->key, "single_size")) ui_layout();
-}
-
-static int reset_settings(Config* cfg) {
-	Config def;
-	config_defaults(&def);
-	const char* keys[200];
-	char names[200][40];
-	int n = 0;
-	for (int i = 0; i < config_setting_count() && n < 200; ++i) {
-		const Setting* st = config_setting_at(i);
-		config_setting_copy(cfg, &def, st);
-		snprintf(names[n], sizeof(names[n]), "%s", st->key);
-		keys[n] = names[n];
-		++n;
-	}
-	char path[1100];
-	snprintf(path, sizeof(path), "%s/prefs.cfg", cfg->stateDir);
-	config_kv_remove(path, n, keys);
-	look_set(cfg->look);
-	set_view(cfg);
-	save_library_cfg(cfg);
-	i18n_set(cfg->language);
-	ui_language_changed();
-	ui_brightness(cfg->brightTop, cfg->brightBottom);
-	clocks_set(cfg->perfMax);
-	ui_layout_pictures();
-	setRescan = true;
-	return n;
-}
-
-static int delete_game_settings(const Config* cfg) {
-	static const char* const keep[] = { "prefs.cfg", "library.cfg", "hotkeys.cfg" };
-	DIR* d = opendir(cfg->stateDir);
-	if (!d) return 0;
-	int n = 0;
-	struct dirent* e;
-	while ((e = readdir(d))) {
-		size_t len = strlen(e->d_name);
-		if (len < 5 || strcmp(e->d_name + len - 4, ".cfg")) continue;
-		bool kept = false;
-		for (size_t i = 0; i < sizeof(keep) / sizeof(*keep); ++i) kept |= !strcmp(e->d_name, keep[i]);
-		if (kept) continue;
-		char path[1400];
-		snprintf(path, sizeof(path), "%s/%s", cfg->stateDir, e->d_name);
-		if (remove(path) == 0) ++n;
-	}
-	closedir(d);
-	return n;
-}
-
-/* row i of the page chosen (dir 0: A or a tap) or stepped left or right */
-static void settings_press(Config* cfg, int i, int dir) {
-	if (setPage == SP_HOME) {
-		if (!dir) page_open(i);
-		return;
-	}
-	const char* id = setIds[i];
-	if (id[0] != '@') {
-		const Setting* st = config_setting(id);
-		if (config_setting_step(cfg, st, dir ? dir : 1)) setting_changed(cfg, st);
-		return;
-	}
-	look_message("");
-	if (!strcmp(id, "@rompath")) {
-		cfg->romPath = (SDL_clamp(cfg->romPath, 0, 4) + (dir < 0 ? 4 : 1)) % 5;
-		save_library_cfg(cfg);
-		fprintf(stderr, "library: ROM path %d\n", cfg->romPath);
-	} else if (!strcmp(id, "@banana")) {
-		char msg[240] = "";
-		banana_integration_set(!banana_integration_on(), msg, sizeof(msg));
-		if (msg[0]) look_message(msg);
-	} else if (dir) {
-		return; /* (the others are chosen with A) */
-	} else if (!strcmp(id, "@map")) {
-		mapper_run(cfg);
-	} else if (!strcmp(id, "@hotkeys")) {
-		hotkeys_run(cfg);
-	} else if (!strcmp(id, "@report")) {
-		char out[200], msg[300];
-		if (report_make(cfg, NULL, NULL, NULL, 0, out, sizeof(out))) snprintf(msg, sizeof(msg), tr("Report made: %s"), out);
-		else snprintf(msg, sizeof(msg), "%s", tr("The report couldn't be written."));
-		look_message(msg);
-	} else if (!strcmp(id, "@reset") || !strcmp(id, "@delete")) {
-		if (setArmed != i) {
-			setArmed = i;
-			return;
-		}
-		setArmed = -1;
-		if (!strcmp(id, "@reset")) {
-			int n = reset_settings(cfg);
-			look_message(tr("Settings are back to their defaults."));
-			fprintf(stderr, "settings: reset to defaults (%d settings)\n", n);
-		} else {
-			int n = delete_game_settings(cfg);
-			char msg[200];
-			snprintf(msg, sizeof(msg), n == 0 ? tr("No game has settings of its own."): n == 1 ? tr("Deleted the settings of 1 game."): tr("Deleted the settings of %d games."), n);
-			look_message(msg);
-			fprintf(stderr, "settings: deleted %d per-game settings files\n", n);
-		}
-	}
-}
-
-/* HOME held as the list opened (the close-game hotkey, HOME + B): letting go of it isn't a press
- * here, or it would quit SNES DS (or back out of a screen) the moment a game closed. */
-static bool homeCarried;
-static bool home_released(void) {
-	return btn_released(B_HOME) && !homeCarried;
-}
-
-/* a held direction repeats: true on the frame it goes down, then every 4th once held for 20 */
-static bool key_repeat(int b) {
-	static int frames[B_COUNT];
-	frames[b] = btnNow[b] ? frames[b] + 1 : 0;
-	return frames[b] == 1 || (frames[b] > 20 && frames[b] % 4 == 0);
-}
-
-/* one frame of input for Settings; false when it should close */
-static bool settings_input(Config* cfg, int scr) {
-	LookList* l = setPage == SP_HOME ? &setHomeList : &setList;
-	if (key_repeat(B_DOWN)) look_move(scr, l, 1);
-	if (key_repeat(B_UP)) look_move(scr, l, -1);
-	bool left = key_repeat(B_LEFT), right = key_repeat(B_RIGHT);
-	if (left || right) settings_press(cfg, l->sel, left ? -1 : 1);
-	else if (btn_pressed(B_A)) settings_press(cfg, l->sel, 0);
-	else if (btn_pressed(B_START) || btn_pressed(B_SELECT)) return false;
-	else if (btn_pressed(B_B) || home_released()) {
-		if (setPage == SP_HOME) return false;
-		if (setArmed >= 0) setArmed = -1;
-		else page_open(SP_HOME);
-	}
-	Pointer pt;
-	while (ui_next_pointer(&pt)) {
-		if (pt.screen != scr || look_bar_touch(&pt)) continue;
-		int side, i = look_list_touch(setPage == SP_HOME ? &setHomeList : &setList, &pt, &side);
-		if (i < 0) continue;
-		/* what a tap changes is selected first */
-		if (setPage != SP_HOME && !setList.onSelected && strcmp(setIds[i], "@map") && strcmp(setIds[i], "@hotkeys")) continue;
-		settings_press(cfg, i, side);
-	}
-	return true;
 }
 
 /* ---- the first-run language question ----
@@ -1341,7 +514,6 @@ void library_language_ask(Config* cfg) {
 	ui_read_buttons();
 }
 
-
 /* the games listed again (another folder, or which ones are shown) */
 static void list_again(Config* cfg) {
 	setRescan = false;
@@ -1383,12 +555,12 @@ bool library_run(Config* cfg, char* outPath, size_t outSize) {
 	/* the logos not made yet, one after the other while the list is up */
 	uint32_t logoGen = logo_generation();
 	for (int i = 0; i < nGames; ++i) {
-		if (games[i].supported) SDL_FreeSurface(ui_made_logo(cfg, games[i].path, games[i].code));
+		if (libGames[i].supported) SDL_FreeSurface(ui_made_logo(cfg, libGames[i].path, libGames[i].code));
 	}
 
 	int sel = nGames ? 0 : -1;
 	for (int i = 0; i < nGames; ++i) {
-		if (!strcmp(games[i].path, last)) sel = i;
+		if (!strcmp(libGames[i].path, last)) sel = i;
 	}
 	set_view(cfg);
 	ui_face(UI_FACE_LIST); /* (back from a game, as when the app started) */
@@ -1510,11 +682,11 @@ bool library_run(Config* cfg, char* outPath, size_t outSize) {
 		}
 		SDL_Delay(15);
 	}
-	trace("library: leaving the list (%s)", chosen >= 0 ? games[chosen].path : "quit");
+	trace("library: leaving the list (%s)", chosen >= 0 ? libGames[chosen].path : "quit");
 	free_thumbs();
 	free_tiles();
 	if (chosen < 0) return false;
-	snprintf(outPath, outSize, "%s", games[chosen].path);
+	snprintf(outPath, outSize, "%s", libGames[chosen].path);
 	/* (Recently played) */
 	mark_find(outPath, true)->played = (long long) time(NULL);
 	marks_save(cfg);

@@ -1,6 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 #include "mapper.h"
+#include "platform.h"
 #include "i18n.h"
 
 #include "look.h"
@@ -116,52 +117,6 @@ static void binding(const Step* st, const RawInput* r, char* out, size_t n) {
 		int v = r->value;
 		if (v == SDL_HAT_UP || v == SDL_HAT_DOWN || v == SDL_HAT_LEFT || v == SDL_HAT_RIGHT) snprintf(out, n, "h%d.%d", r->index, v);
 	}
-}
-
-static void read_line(const char* path, const char* key, char* out, size_t n) {
-	out[0] = 0;
-	FILE* f = fopen(path, "r");
-	if (!f) return;
-	char line[512];
-	size_t kl = strlen(key);
-	while (fgets(line, sizeof(line), f)) {
-		if (!strncmp(line, key, kl)) {
-			char* v = line + kl;
-			v[strcspn(v, "\r\n")] = 0;
-			if (*v == '"') {
-				++v;
-				v[strcspn(v, "\"")] = 0;
-			}
-			snprintf(out, n, "%s", v);
-			break;
-		}
-	}
-	fclose(f);
-}
-
-/* The device and system, for the mapping's comment. */
-void mapper_device(char* out, size_t n) {
-	char model[128] = "", os[128] = "";
-#if defined(__linux__)
-	FILE* f = fopen("/proc/device-tree/model", "r");
-	if (!f) f = fopen("/sys/devices/virtual/dmi/id/product_name", "r");
-	if (f) {
-		size_t k = fread(model, 1, sizeof(model) - 1, f);
-		model[k] = 0;
-		model[strcspn(model, "\r\n")] = 0;
-		fclose(f);
-	}
-	read_line("/etc/os-release", "PRETTY_NAME=", os, sizeof(os));
-#elif defined(__ANDROID__)
-	char maker[PROP_VALUE_MAX] = "", name[PROP_VALUE_MAX] = "", rel[PROP_VALUE_MAX] = "", build[PROP_VALUE_MAX] = "";
-	__system_property_get("ro.product.manufacturer", maker);
-	__system_property_get("ro.product.model", name);
-	__system_property_get("ro.build.version.release", rel);
-	__system_property_get("ro.build.display.id", build);
-	snprintf(model, sizeof(model), "%s%s%s", maker, maker[0] ? " " : "", name);
-	snprintf(os, sizeof(os), "Android %s (%s)", rel, build);
-#endif
-	snprintf(out, n, "%s, %s", model[0] ? model : "unknown device", os[0] ? os : SDL_GetPlatform());
 }
 
 /* Replaces the mapping for guid in the file (and the comment above it). */
@@ -422,7 +377,7 @@ void mapper_run(const Config* cfg) {
 				for (int i = 0; i < N_STEPS; ++i) n += bind[i][0] != 0;
 				if (keys && n) {
 					char device[300], comment[400], path[600];
-					mapper_device(device, sizeof(device));
+					platform_device(device, sizeof(device));
 					time_t t = time(NULL);
 					char date[16];
 					strftime(date, sizeof(date), "%Y-%m-%d", localtime(&t));
@@ -465,7 +420,7 @@ void mapper_run(const Config* cfg) {
 				}
 				snprintf(line + len, sizeof(line) - len, "platform:%s,", SDL_GetPlatform());
 				char device[300], comment[400], path[600];
-				mapper_device(device, sizeof(device));
+				platform_device(device, sizeof(device));
 				time_t t = time(NULL);
 				char date[16];
 				strftime(date, sizeof(date), "%Y-%m-%d", localtime(&t));

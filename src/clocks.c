@@ -11,6 +11,7 @@
  * launch.sh reads and puts back if SNES DS ends without doing so (a crash,
  * being killed). Only the governors SNES DS changed are ever put back. */
 #include "clocks.h"
+#include "platform.h"
 
 #if defined(__linux__)
 #include <dirent.h>
@@ -34,10 +35,6 @@ static int nChanged;
 static const char* sysfs(void) {
 	const char* r = getenv("SNESDUAL_SYSFS");
 	return r && r[0] ? r : "/sys";
-}
-/* BananaOS sets the governors itself (its banana-perf): SNES DS leaves them */
-static bool on_banana(void) {
-	return access("/etc/banana", F_OK) == 0;
 }
 
 /* printf onto the end of buf (size bytes), *len bytes used: what doesn't fit is cut off */
@@ -139,7 +136,7 @@ static void save_state(void) {
 }
 
 bool clocks_available(void) {
-	if (on_banana()) return false;
+	if (platform_sets_clocks()) return false;
 	char paths[GOV_MAX][160];
 	int n = governors(paths, GOV_MAX);
 	for (int i = 0; i < n; ++i) {
@@ -149,7 +146,7 @@ bool clocks_available(void) {
 }
 
 void clocks_set(bool max) {
-	if (on_banana()) return;
+	if (platform_sets_clocks()) return;
 	char paths[GOV_MAX][160];
 	int n = governors(paths, GOV_MAX);
 	char log[1200] = "";

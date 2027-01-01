@@ -9,7 +9,7 @@
 #include <time.h>
 #include <unistd.h>
 
-#include "mapper.h"
+#include "platform.h"
 #include "paths.h"
 #include "ra.h"
 #include "zip.h"
@@ -162,7 +162,7 @@ bool report_make(const Config* cfg, const char* game, const char* about, const R
 		fprintf(stderr, "report: can't write %s\n", tmp);
 		return false;
 	}
-	mapper_device(device, sizeof(device));
+	platform_device(device, sizeof(device));
 	char text[2400];
 	snprintf(text, sizeof(text), "SNES DS %s\ndevice: %s\nmade: %s\n%s%s%s%s", SNESDUAL_VERSION, device, stamp, game ? "game: " : "", game ? game : "", game ? "\n" : "", about ? about : "");
 	char* clean = report_clean(text, secrets);

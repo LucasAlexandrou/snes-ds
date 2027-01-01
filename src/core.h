@@ -86,6 +86,9 @@ void core_hide_layers(Core* c, uint8_t mask, int y0, int y1);
  * [y0, y1): the second screen's HUD (LAYER_* bits; 0 stops). The split
  * picture is 256x224 0xAARRGGBB, alpha 0 where those layers are empty. */
 void core_split_layers(Core* c, uint8_t mask, int y0, int y1);
+/* background bg (1 to 4; 0: off) only on the lines where the game draws it from the tilemap at this word
+ * address; on the others it stays in the game's picture */
+void core_split_map(Core* c, int bg, uint16_t map);
 const uint32_t* core_split_frame(Core* c);
 /* the split picture as bright as on a lit screen, while the game fades it
  * with the screen's brightness */

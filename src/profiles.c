@@ -118,6 +118,7 @@ int profiles_check(void (*say)(const char* id, const char* what)) {
 		for (int k = 0; k < SPLITS && p->split[k].layers; k++) {
 			if (rule_wrong(p->split[k].when)) bad += wrong(say, p, "a split rule that can't be right");
 			if (word_wrong(&p->split[k].word)) bad += wrong(say, p, "a word in the tilemap that can't be right");
+			if (p->split[k].mapOf > 4 || (p->split[k].mapOf && !(p->split[k].layers & 1 << (p->split[k].mapOf - 1)))) bad += wrong(say, p, "a tilemap of a background that the rule doesn't take");
 			if (rule_thin(p->split[k].when) && !p->split[k].word.bg && !p->thinRule) bad += wrong(say, p, "a split rule on a single byte: add another condition, or say why not (thinRule)");
 		}
 		if (rule_wrong(p->home)) bad += wrong(say, p, "home can't be right");

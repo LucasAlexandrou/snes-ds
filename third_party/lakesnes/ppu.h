@@ -136,6 +136,11 @@ struct Ppu {
   // snes-ds: per-line layers drawn into splitBuffer (ARGB, alpha 0 where
   // none of them has a pixel) instead of the picture
   uint8_t splitMask[240];
+  // snes-ds: background splitBg (1-4; 0: off) goes there only on the lines it
+  // draws from the tilemap at splitMap, for a game that switches tilemaps
+  // down the screen; elsewhere it stays in the picture
+  uint8_t splitBg;
+  uint16_t splitMap;
   // snes-ds: only sprites with these tile numbers (0-1FF, objKeepLo-objKeepHi)
   // are drawn, when objKeep is set; not part of save states
   bool objKeep;

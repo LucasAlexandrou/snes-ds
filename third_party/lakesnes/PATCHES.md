@@ -92,6 +92,11 @@ Only a cartridge of the new type 4 has one, so for every other game nothing runs
 - `ppu.c`: a fence on both sides of the render thread's sleep and wake-up. C orders those accesses without it, but qemu's
   aarch64 doesn't, and a test run there could hang waiting for a line. Nothing drawn changes.
 
+## A HUD with a tilemap of its own (this project)
+
+- `ppu.c`, `ppu.h`: `splitBg` and `splitMap`: a background goes to the split picture only on the lines it draws from that
+  tilemap. Off for every game whose profile doesn't ask for it, and not part of a save state.
+
 ## Save states
 
 LakeSnes' states start with an id, `stateVersion` (in `snes_other.c`), their length and the cartridge's type, and a

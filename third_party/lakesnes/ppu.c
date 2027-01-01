@@ -520,6 +520,13 @@ static const uint8_t ppu_fullLine[32] = {
 };
 static inline const uint8_t* ppu_splitLine(Ppu* ppu) { return ppu->splitLit ? ppu_fullLine : ppu->brightLine; }
 
+// snes-ds: the layers of this line that go to the split picture
+static inline uint8_t ppu_splitOf(Ppu* ppu, int y) {
+  uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
+  if(ppu->splitBg && ppu->bgLayer[ppu->splitBg - 1].tilemapAdr != ppu->splitMap) split &= ~(1 << (ppu->splitBg - 1));
+  return split;
+}
+
 static uint32_t ppu_splitObjColor(Ppu* ppu, int x) {
   uint16_t c = ppu->cgram[ppu->objSplitPixel[x]];
   const uint8_t* bright = ppu_splitLine(ppu);
@@ -528,13 +535,13 @@ static uint32_t ppu_splitObjColor(Ppu* ppu, int x) {
 
 // snes-ds: ppu_handlePixel for a whole (non hi-res, not blanked) line
 static void ppu_composeLineFast(Ppu* ppu, int y) {
-  uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
+  uint8_t split = ppu_splitOf(ppu, y);
   bool objs = ppu->objSplitCount && (split & 0x10); // snes-ds: some of the sprites only
   uint8_t rest = objs ? split & 0x0f : split;
   uint8_t mLay[256], mR[256], mG[256], mB[256];
   uint8_t sLay[256], sR[256], sG[256], sB[256];
   const uint8_t* bright = ppu->brightLine;
-  if(split && y >= 1) {
+  if(y >= 1 && y < 240 && ppu->splitMask[y]) { // (none of them on this line: left empty)
     ppu_composeScreen(ppu, false, ~rest & 0x1f, mLay, mR, mG, mB);
     uint32_t* out = &ppu->splitBuffer[(y - 1) * 256];
     const uint8_t* lit = ppu_splitLine(ppu);
@@ -820,10 +827,10 @@ static void ppu_handlePixel(Ppu* ppu, int x, int y) {
   int g = 0, g2 = 0;
   int b = 0, b2 = 0;
   // snes-ds: the split picture first, then the main one without its layers
-  uint8_t split = y < 240 ? ppu->splitMask[y] : 0;
+  uint8_t split = ppu_splitOf(ppu, y);
   bool objs = ppu->objSplitCount && (split & 0x10); // snes-ds: some of the sprites only
   uint8_t rest = objs ? split & 0x0f : split;
-  if(split && y >= 1) {
+  if(y >= 1 && y < 240 && ppu->splitMask[y]) { // (none of them on this line: left empty)
     uint32_t px = 0;
     if(!ppu->forcedBlank) {
       int sr = 0, sg = 0, sb = 0;

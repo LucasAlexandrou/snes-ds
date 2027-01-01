@@ -32,6 +32,7 @@ Core* core_new(void) {
 	}
 	memset(c->snes->ppu->hideMask, 0, sizeof(c->snes->ppu->hideMask));
 	memset(c->snes->ppu->splitMask, 0, sizeof(c->snes->ppu->splitMask));
+	c->snes->ppu->splitBg = 0;
 	return c;
 }
 
@@ -203,6 +204,11 @@ void core_split_sprites(Core* c, uint8_t count, uint8_t mask, uint8_t attr) {
 }
 
 const uint32_t* core_split_frame(Core* c) { return c->split; }
+
+void core_split_map(Core* c, int bg, uint16_t map) {
+	c->snes->ppu->splitBg = (uint8_t) bg;
+	c->snes->ppu->splitMap = map;
+}
 
 void core_split_lit(Core* c, bool on) { c->snes->ppu->splitLit = on; }
 

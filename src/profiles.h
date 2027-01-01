@@ -87,6 +87,11 @@ typedef struct {
 	 * sprites, among the game's own */
 	uint8_t sprites, spriteMask, spriteAttr;
 	TileSign word; /* and this is in the tilemap */
+	/* of background `mapOf` (1 to 4; 0: off), only the lines that the game draws from the tilemap at word address
+	 * `map`: a HUD with a tilemap of its own, on a layer that has something else (rain, a wave) in another one. Told
+	 * line by line as the picture is drawn, so what isn't the HUD never leaves the game's screen */
+	uint8_t mapOf;
+	uint16_t map;
 } SplitRule;
 
 #define SPLITS 4

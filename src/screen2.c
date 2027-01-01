@@ -191,10 +191,12 @@ void screen2_before_frame(Screen2* s, Core* game) {
 	}
 	core_split_layers(game, 0, 0, 240);
 	core_split_sprites(game, 0, 0, 0);
+	core_split_map(game, 0, 0);
 	core_split_lit(game, true); /* (the second screen fades as a whole: screen2_fade) */
 	if (s->rule) {
 		core_split_layers(game, s->rule->layers, s->rule->y0, s->rule->y1);
 		core_split_sprites(game, s->rule->sprites, s->rule->spriteMask, s->rule->spriteAttr);
+		if (s->rule->mapOf) core_split_map(game, s->rule->mapOf, s->rule->map);
 	}
 	s->began = ms_now() - t0;
 }

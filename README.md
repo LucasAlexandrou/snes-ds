@@ -91,6 +91,7 @@ overlay fills that space instead of black bars.
 | Super Turrican | Score, time, energy, weapon and lives | On a real RG DS |
 | Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
 | Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |
+| Skyblazer | HUD | On a PC only |
 
 These are the USA versions. **[SUPPORTED-GAMES.md](SUPPORTED-GAMES.md)** has the exact versions, what each game shows and
 when, and how to ask for another. Other SNES games are listed in the app too and play on one screen. Games that need an

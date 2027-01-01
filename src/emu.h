@@ -31,6 +31,7 @@ typedef struct {
 	uint8_t *sram, *sramNow; /* as last read or written; scratch */
 	size_t sramSize;
 	int sramQuiet; /* checks since it last changed; -1: nothing to write */
+	unsigned saves; /* times it was written */
 	bool savFound; /* there was one as the game started */
 	bool saveBroken; /* a file is there that can't be the game's: never written over */
 } Emu;

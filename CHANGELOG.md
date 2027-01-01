@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (not released yet)
+
+- Test versions record play sessions (`snes-dual/recordings`): the buttons, now and then the game's state, and what the
+  second screen did, to play them again on a PC. Never in a release. See [docs/TESTING.md](docs/TESTING.md).
+- The log says what the second screen costs: making its picture, copying and drawing it, and the copies for map captures.
+
 ## 0.2.0 (2026-12-31)
 
 - Five more games with a second screen: Metal Warriors (the mission's map), Secret of Evermore (the status page),

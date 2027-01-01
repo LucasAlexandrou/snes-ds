@@ -67,6 +67,26 @@ void screen2_log(Screen2* s, bool all);
  * for, no matter how fast this computer is (0: when it's done) */
 void screen2_set_delay(Screen2* s, int frames);
 
+/* what the last frame did, for a recording of the session (record.h) */
+typedef struct {
+	bool asked;  /* for a map capture */
+	int handed;  /* the MapResult of one handed over; -1: none */
+	int showing; /* 0 the title, 1 the map, 2 the map dimmed, 3 the menu */
+	int hudGap;  /* the HUD is back from this many frames on the game's screen */
+} Screen2Frame;
+void screen2_last_frame(Screen2* s, Screen2Frame* out);
+/* a replay: the next frame asks for a capture, and is handed the one it's
+ * waiting for, when these say so and at no other time (handed: the MapResult it got then, or -1) */
+void screen2_follow(Screen2* s, bool ask, int handed);
+
+/* what it took since the last call, before and after each frame */
+typedef struct {
+	double ms, worst; /* in all, and the worst frame's */
+	int asks;         /* and of that, copying the game's state for a map capture */
+	double askMs, askWorst;
+} Screen2Cost;
+void screen2_cost(Screen2* s, Screen2Cost* out);
+
 /* the state was swapped under it (a save state was loaded) */
 void screen2_reset(Screen2* s);
 void screen2_forget_map(Screen2* s); /* the game starts over */

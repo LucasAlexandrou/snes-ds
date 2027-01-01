@@ -211,6 +211,26 @@ bool core_copy_state(Core* dst, Core* src) {
 	return ok;
 }
 
+uint64_t core_memory_hash(Core* c) {
+	const struct { const void* p; size_t n; } parts[] = {
+		{ c->snes->ram, 0x20000 }, { c->snes->ppu->vram, 0x10000 }, { c->snes->ppu->cgram, 0x200 }, { c->snes->apu->ram, 0x10000 },
+	};
+	uint64_t h[4] = { 1, 2, 3, 4 };
+	for (size_t k = 0; k < 4; k++) {
+		const uint8_t* p = parts[k].p;
+		for (size_t i = 0; i < parts[k].n; i += 32) {
+			uint64_t v[4];
+			memcpy(v, p + i, 32);
+			for (int j = 0; j < 4; j++) {
+				h[j] = (h[j] ^ v[j]) * 0x9E3779B97F4A7C15u;
+				h[j] ^= h[j] >> 32;
+			}
+		}
+	}
+	for (int j = 1; j < 4; j++) h[0] = (h[0] ^ h[j]) * 0x9E3779B97F4A7C15u, h[0] ^= h[0] >> 29;
+	return h[0];
+}
+
 size_t core_sram(Core* c, uint8_t* out) { return (size_t)snes_saveBattery(c->snes, out); }
 
 const uint8_t* core_sram_live(Core* c, uint32_t* size) {

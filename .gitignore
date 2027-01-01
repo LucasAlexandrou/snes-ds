@@ -14,3 +14,7 @@ __pycache__/
 *.bmp
 *.log
 *.cfg
+
+# players' recorded sessions (src/record.h): they hold the game's memory and save
+*.snrec
+recordings/

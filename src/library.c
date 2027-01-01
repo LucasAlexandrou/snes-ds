@@ -921,6 +921,9 @@ static void page_open(int page) {
 	if (page == SP_SYSTEM) {
 		page_add("language");
 		if (banana_present()) page_add("@banana");
+#ifdef SNESDUAL_RECORDER
+		page_add("record_play");
+#endif
 		page_add("@reset"), page_add("@delete");
 		return;
 	}

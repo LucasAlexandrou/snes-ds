@@ -5,6 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <time.h>
 
 #define BACKDROP 0x101418
 #define OPAQUE 0xFF000000u
@@ -55,7 +56,18 @@ struct Screen2 {
 	bool logOn, logAll;
 	int logRoom, logSkipped; /* lines that may still be written, those that weren't */
 	int delay;
+	Screen2Frame last;
+	bool follow, mayAsk;
+	int mayHand;  /* the MapResult to hand over, or -1 */
+	double began; /* before this frame */
+	Screen2Cost cost;
 };
+
+static double ms_now(void) {
+	struct timespec t;
+	clock_gettime(CLOCK_MONOTONIC, &t);
+	return t.tv_sec * 1000.0 + t.tv_nsec / 1e6;
+}
 
 Screen2* screen2_new(const Profile* p, const uint8_t* rom, size_t romSize, bool mapCapture) {
 	Screen2* s = calloc(1, sizeof(Screen2));
@@ -96,6 +108,7 @@ void screen2_forget_map(Screen2* s) {
 	s->haveMap = s->mapDim = false;
 	s->why = "the game starts over";
 	MapResult r;
+	if (s->follow && s->worker) mapworker_wait(s->worker); /* (one that was late then is, by what was handed over) */
 	s->mapLate = s->worker && mapworker_busy(s->worker);
 	if (s->worker && mapworker_poll(s->worker, &r, NULL)) s->mapLate = false;
 }
@@ -119,6 +132,7 @@ void screen2_set_map(Screen2* s, bool on, const uint8_t* rom, size_t romSize) {
 }
 
 void screen2_before_frame(Screen2* s, Core* game) {
+	const double t0 = ms_now();
 	s->rule = s->splitOn ? profile_split(s->p, game) : NULL;
 	s->holding = false;
 	if (s->rule) {
@@ -135,6 +149,7 @@ void screen2_before_frame(Screen2* s, Core* game) {
 		core_split_layers(game, s->rule->layers, s->rule->y0, s->rule->y1);
 		core_split_sprites(game, s->rule->sprites, s->rule->spriteMask, s->rule->spriteAttr);
 	}
+	s->began = ms_now() - t0;
 }
 
 static void schedule_capture(Screen2* s, Core* game) {
@@ -149,8 +164,14 @@ static void schedule_capture(Screen2* s, Core* game) {
 	s->sinceCapture++;
 	if (!probes_match(game, m->live)) return;
 	int refresh = (s->haveMap && s->map->refresh ? s->map->refresh : m->refresh) * s->interval / 60;
-	if (!s->roomChanged && s->sinceCapture < (uint32_t) refresh) return;
+	if (s->follow ? !s->mayAsk : !s->roomChanged && s->sinceCapture < (uint32_t) refresh) return;
+	const double t0 = ms_now();
 	if (mapworker_request(s->worker, game)) {
+		const double ms = ms_now() - t0;
+		s->cost.asks++;
+		s->cost.askMs += ms;
+		if (ms > s->cost.askWorst) s->cost.askWorst = ms;
+		s->last.asked = true;
 		s->roomChanged = false;
 		s->sinceCapture = 0;
 	}
@@ -228,6 +249,7 @@ static void keep_count(Screen2* s, Core* game) {
 	else if (s->rule) {
 		if (s->noRule > 0 && s->noRule < 120 && s->noRuleLit) {
 			s->n.hudGaps++;
+			s->last.hudGap = s->noRuleLit;
 			s->n.hudGapFrames += s->noRuleLit;
 			snprintf(line, sizeof(line), "HUD left on the game screen for %d frame(s)", s->noRuleLit);
 			say(s, line);
@@ -240,6 +262,8 @@ static void keep_count(Screen2* s, Core* game) {
 }
 
 void screen2_after_frame(Screen2* s, Core* game) {
+	const double t0 = ms_now();
+	s->last = (Screen2Frame) { .handed = -1 };
 	s->ticks++;
 	const SplitRule* r = s->rule;
 	s->menuUp = false;
@@ -295,12 +319,30 @@ no_hud:
 		MapResult late; /* one that was still running */
 		mapworker_poll(s->worker, &late, s->map);
 	} else if (s->worker) {
-		schedule_capture(s, game);
-		MapResult res;
-		bool due = !s->delay || s->sinceCapture >= (uint32_t) s->delay;
-		if (s->delay && due) mapworker_wait(s->worker);
-		if (due && mapworker_poll(s->worker, &res, s->mapLate ? NULL : s->map)) {
+		MapResult res = MAPCAP_NO_MAP;
+		bool got;
+		if (s->follow) {
+			/* (the one handed over was there before this frame's was asked for) */
+			if (s->mayHand >= 0 || s->mayAsk) mapworker_wait(s->worker);
+			got = s->mayHand >= 0;
+			if (got && !mapworker_poll(s->worker, &res, s->map)) {
+				/* asked for while rewinding, or before a restart: its map from now will do */
+				res = (MapResult) s->mayHand;
+				if (res == MAPCAP_OK && mapworker_request(s->worker, game)) {
+					mapworker_wait(s->worker);
+					mapworker_poll(s->worker, &res, s->map);
+				}
+			}
+			schedule_capture(s, game);
+		} else {
+			schedule_capture(s, game);
+			bool due = !s->delay || s->sinceCapture >= (uint32_t) s->delay;
+			if (s->delay && due) mapworker_wait(s->worker);
+			got = due && mapworker_poll(s->worker, &res, s->mapLate ? NULL : s->map);
+		}
+		if (got) {
 			if (s->mapLate) res = MAPCAP_NO_MAP;
+			s->last.handed = res;
 			s->mapLate = false;
 			s->sinceCapture = 0; /* the next one counts from now */
 			s->n.captures[res]++;
@@ -317,6 +359,25 @@ no_hud:
 	}
 	keep_count(s, game);
 	compose(s);
+	s->last.showing = s->showing;
+	s->mayAsk = false, s->mayHand = -1;
+	const double ms = s->began + ms_now() - t0;
+	s->began = 0;
+	s->cost.ms += ms;
+	if (ms > s->cost.worst) s->cost.worst = ms;
+}
+
+void screen2_last_frame(Screen2* s, Screen2Frame* out) { *out = s->last; }
+
+void screen2_follow(Screen2* s, bool ask, int handed) {
+	s->follow = true;
+	s->mayAsk = ask;
+	s->mayHand = handed;
+}
+
+void screen2_cost(Screen2* s, Screen2Cost* out) {
+	*out = s->cost;
+	memset(&s->cost, 0, sizeof(s->cost));
 }
 
 void screen2_counts(Screen2* s, Screen2Counts* out) { *out = s->n; }

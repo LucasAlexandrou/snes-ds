@@ -52,6 +52,7 @@ void config_defaults(Config* c) {
 	c->rewind = true;
 	c->rewindSeconds = 30;
 	c->mapInterval = 60;
+	c->recordPlay = true;
 	c->sway = true;
 	c->audioLatency = 64;
 	c->audioAuto = true;
@@ -155,6 +156,7 @@ static bool set_option(Config* c, const char* key, const char* val) {
 	BOOL("fast_forward", fastForward)
 	BOOL("ff_mute", ffMute)
 	BOOL("ff_rewind_signs", ffRewindSigns)
+	BOOL("record_play", recordPlay)
 	STR("save_dir", saveDir)
 	STR("save_ext", saveExt)
 	STR("save_from", saveFrom)
@@ -445,6 +447,10 @@ static const SettingChoice chPerf[] = { { "system", "Up to the system", 0 }, { "
 static const SettingChoice chLanguage[] = { { "auto", "Automatic", 0 }, { "en", "English", 0 }, I18N_CHOICES };
 static const SettingChoice chInterval[] = { { "30", "Every 0.5 s", 30 }, { "60", "Every second", 60 }, { "90", "Every 1.5 s", 90 }, { "180", "Every 3 s", 180 } };
 
+/* (test builds only, so not among the texts to translate) */
+#define RECORD_LABEL "Record play"
+#define RECORD_NOTE "Test versions only: keeps the buttons you press and the game's memory in the recordings folder, so what happened can be played again on a PC. Counts from the next game."
+
 static const Setting settingsTable[] = {
 	{ "language", "Language", SF_STR, OFFB(language), ARR(chLanguage), 0, 0, 0, NULL, "Automatic follows the system. Text that isn't translated yet stays in English." },
 	{ "show_all", "Games shown", SF_BOOL, OFFB(showAll), ARR(chShown), 0, 0, 0, NULL, "Games without second-screen support play on one screen." },
@@ -499,6 +505,9 @@ static const Setting settingsTable[] = {
 
 	{ "map", "Second screen", SF_BOOL, OFFB(map), ARR(chOnOff), 0, 0, 0, NULL, "Off: every game plays like an ordinary SNES game." },
 	{ "logo_background", "Empty screen", SF_BOOL, OFFB(logoBlack), ARR(chLogoBg), 0, 0, 0, NULL, "Behind the game's logo when the second screen has nothing to show." },
+#ifdef SNESDUAL_RECORDER
+	{ "record_play", RECORD_LABEL, SF_BOOL, OFFB(recordPlay), ARR(chOnOff), 0, 0, 0, NULL, RECORD_NOTE },
+#endif
 	{ "map_interval", "Map refresh", SF_INT, OFFB(mapInterval), ARR(chInterval), 0, 0, 0, NULL, "Shorter can make the sound crackle on a slow device." },
 };
 

@@ -14,6 +14,7 @@
 #include "paths.h"
 #include "profiles.h"
 #include "ra.h"
+#include "record.h"
 #include "screen2.h"
 #include "sound.h"
 #include "textfont.h"
@@ -58,12 +59,24 @@ static struct {
 static bool aheadInFlight; /* the thread is emulating the next frame */
 static bool aheadReady;    /* it has: emulated, not yet used */
 
-/* one frame of the game with these buttons (PAD_*) */
-static void run_frame(uint32_t keys) {
+static double now_s(void) { return (double) SDL_GetPerformanceCounter() / (double) SDL_GetPerformanceFrequency(); }
+
+/* one frame of the game with these buttons (PAD_*); kept: it's part of the
+ * session, not a picture of a rewind */
+static void run_frame(uint32_t keys, bool kept) {
+	if (kept) record_frame((uint16_t) keys, 0);
 	core_set_pad(emu.core, 0, (uint16_t) keys);
 	screen2_before_frame(s2, emu.core);
 	core_run_frame(emu.core);
 	screen2_after_frame(s2, emu.core);
+	if (!kept || !record_on()) return;
+	static int showing;
+	Screen2Frame f;
+	screen2_last_frame(s2, &f);
+	if (f.handed >= 0) record_event(REC_HANDED, (uint32_t) f.handed);
+	if (f.asked) record_event(REC_ASKED, 0);
+	if (f.hudGap) record_event(REC_HUD_GAP, (uint32_t) f.hudGap);
+	if (f.showing != showing || !frameNo) record_event(REC_SHOWING, (uint32_t) (showing = f.showing));
 }
 
 static void* ahead_worker(void* arg) {
@@ -75,7 +88,7 @@ static void* ahead_worker(void* arg) {
 		if (ahead.quit) break;
 		uint32_t keys = ahead.keys;
 		pthread_mutex_unlock(&ahead.lock);
-		run_frame(keys);
+		run_frame(keys, true);
 		pthread_mutex_lock(&ahead.lock);
 		ahead.busy = false;
 		pthread_cond_broadcast(&ahead.cond);
@@ -677,17 +690,20 @@ static void save_thumb(void) {
 /* with the RetroAchievements progress beside it (<state>.ra) */
 static bool state_save(const char* path) {
 	bool ok = emu_state_save(&emu, path);
+	if (ok) record_text("# state saved");
 	if (ok) ra_state_saved(path);
 	else fprintf(stderr, "save state: couldn't write %s\n", path);
 	return ok;
 }
 static int stateResult; /* the last load's STATE_* */
 static bool state_load(const char* path) {
+	record_last();
 	stateResult = emu_state_load(&emu, path);
 	static const char* const words[] = { "loaded", "no file", "another game's", "from an older version", "can't be read" };
 	fprintf(stderr, "load state: %s: %s\n", path, words[stateResult]);
 	if (stateResult != STATE_OK) return false;
 	ra_state_loaded(path);
+	record_jump(REC_LOADED);
 	screen2_reset(s2);
 	emu_rewind_clear();
 	aheadReady = false; /* (a frame emulated before the load) */
@@ -717,6 +733,8 @@ static void auto_save(void) {
 }
 static void restart_game(void) {
 	fprintf(stderr, "game restarted\n");
+	record_jump(REC_RESTARTED);
+	record_last();
 	emu_reset(&emu);
 	screen2_reset(s2);
 	screen2_forget_map(s2);
@@ -978,11 +996,15 @@ static void draw_picture(int s, bool second) {
 	}
 }
 
+static double secondDrawn; /* ms, the last time */
 static void draw_game(void) {
+	secondDrawn = 0;
 	for (int s = 0; s < nScreens; ++s) {
 		if (ui_view_held(screens[s].view)) continue;
 		bool showGame = nScreens == 1 ? !singleShowsMap : s == game_screen();
+		const double d0 = now_s();
 		draw_picture(s, !showGame);
+		if (!showGame) secondDrawn = (now_s() - d0) * 1000;
 		if (showGame && cfg->showFps) {
 			char buf[48];
 			snprintf(buf, sizeof(buf), "%.1f FPS  %d%%", fps, (int) (speedPct + 0.5));
@@ -1037,9 +1059,11 @@ static void prefs_file(char* out, size_t n) {
 
 /* a choice made some other way (the hotkeys, the overlay page): kept in the layer
  * in force, this game's own file if it has a value there, else all games' */
+static void record_setting(const Setting* st);
 static void commit_current(const char* key) {
 	const Setting* st = config_setting(key);
 	if (!st) return;
+	record_setting(st);
 	if (game_has(st)) {
 		write_setting(gp.settings, gameHeader, cfg, st);
 	} else {
@@ -1050,10 +1074,38 @@ static void commit_current(const char* key) {
 	}
 }
 
+/* the settings a replay needs, and those that help to see what the player saw;
+ * none that could name a folder or an account */
+static const char* const recorded[] = { "map", "map_interval", "logo_background", "frame_buffer", "rewind", "fast_forward", "match_display", "scale", "map_scale", "shader", "swap" };
+static void record_setting(const Setting* st) {
+	for (size_t i = 0; record_on() && i < sizeof(recorded) / sizeof(*recorded); ++i) {
+		if (strcmp(recorded[i], st->key)) continue;
+		char lines[2][2][SETTING_TEXT];
+		int n = config_setting_lines(cfg, st, lines);
+		for (int k = 0; k < n; ++k) record_text("%s = %s", lines[k][0], lines[k][1]);
+	}
+}
+static void recording_start(void) {
+	const char* env = getenv("SNESDUAL_RECORD");
+	if (env && env[0] ? env[0] != '1' : !cfg->recordPlay) return;
+	char dir[600], info[500], day[32];
+	time_t now = time(NULL);
+	struct tm tm;
+	strftime(day, sizeof(day), "%Y-%m-%d %H:%M", localtime_r(&now, &tm));
+	snprintf(dir, sizeof(dir), "%s/recordings", cfg->assetDir);
+	snprintf(info, sizeof(info), "version: %s\ngame: %s\nrom crc32: %s\nhz: %d\nscreens: %d\nstarted: %s\n", SNESDUAL_VERSION, core_title(emu.core), emu.code, emu.pal ? 50 : 60, nScreens, day);
+	if (!record_start(emu.core, dir, gp.base, info)) return;
+	for (size_t i = 0; i < sizeof(recorded) / sizeof(*recorded); ++i) {
+		const Setting* st = config_setting(recorded[i]);
+		if (st) record_setting(st);
+	}
+}
+
 /* put a changed setting to use in the game now */
 static void setting_applied(const Setting* st) {
 	const char* k = st->key;
 	redrawSecond = true;
+	record_setting(st);
 	if (!strcmp(k, "shader")) {
 		if (cfg->shader != SH_SHARP) cfg->shaderLast = cfg->shader;
 	} else if (!strcmp(k, "swap")) {
@@ -1233,18 +1285,19 @@ static void take_screenshot(void) {
 	ui_osd(ui_screenshot_stacked(path) ? "Screenshot saved" : "Screenshot failed");
 }
 
-static void on_background(void) { ahead_sync(); auto_save(); }
+static void on_background(void) { ahead_sync(); record_flush(); auto_save(); }
 static void on_foreground(void) { if (!menuOpen) open_menu(); }
 
 /* ---------------------------------------------------------------- the log
  * Every 10 s, one line on how it runs: the speed, frames that came late, real
  * gaps in the sound, and where a frame's time goes. */
 static struct {
-	double t0, emu, emuMax, second, draw, drawMax, present, presentMax;
-	int frames, shown, late, ff;
+	/* second: making the second screen's picture (part of emulating); ask: copying the game's state for a map
+	 * capture (part of that); copy: both pictures; secondDraw: drawing it (part of drawing); rec: recording */
+	double t0, emu, emuMax, second, secondMax, ask, askMax, copy, copyMax, secondDraw, secondDrawMax, rec, recMax, draw, drawMax, present, presentMax;
+	int frames, shown, late, ff, asks;
 	bool every;
 } hl;
-static double now_s(void) { return (double) SDL_GetPerformanceCounter() / (double) SDL_GetPerformanceFrequency(); }
 
 /* What drawing the pause menu costs, a log line per pause; s < 0: it closed. */
 static void menu_cost(double s) {
@@ -1282,6 +1335,10 @@ static void health_report(bool last) {
 	if (s.dropped) fprintf(stderr, ", %d samples dropped", s.dropped);
 	fprintf(stderr, ", %.0f-%.0f ms waiting; a frame: emulating %.1f ms (at most %.1f), drawing %.1f (%.1f), showing %.1f (%.1f)", s.loMs, s.hiMs,
 	        hl.emu / hl.shown, hl.emuMax, hl.draw / hl.shown, hl.drawMax, hl.present / hl.shown, hl.presentMax);
+	fprintf(stderr, "; second screen: making it %.2f ms (at most %.1f), copying both %.2f (%.1f), drawing it %.2f (%.1f)", hl.second / SDL_max(hl.frames, 1), hl.secondMax,
+	        hl.copy / hl.shown, hl.copyMax, hl.secondDraw / hl.shown, hl.secondDrawMax);
+	if (hl.asks) fprintf(stderr, ", %d state(s) copied for the map %.2f (%.1f)", hl.asks, hl.ask / hl.asks, hl.askMax);
+	if (record_on()) fprintf(stderr, "; recording %.3f (%.2f)", hl.rec / SDL_max(hl.frames, 1), hl.recMax);
 	if (map) fprintf(stderr, "; map: %d capture(s), %.0f ms each (%.0f)", caps, avg, max);
 	Screen2Counts c;
 	screen2_counts(s2, &c);
@@ -1290,7 +1347,7 @@ static void health_report(bool last) {
 			if (c.captures[i]) fprintf(stderr, ", %d %s", c.captures[i], mapcap_result_name(i));
 		}
 	}
-	if (c.changes || c.hudGaps) fprintf(stderr, "; second screen: %d change(s), %d to the title, HUD left on the game %d time(s)", c.changes, c.toTitle, c.hudGaps);
+	if (c.changes || c.hudGaps) fprintf(stderr, "; it changed %d time(s), %d to the title, HUD left on the game %d time(s)", c.changes, c.toTitle, c.hudGaps);
 	char shader[60];
 	config_setting_text(cfg, config_setting("shader"), shader, sizeof(shader));
 	fprintf(stderr, "; shader: %s", shader);
@@ -1578,6 +1635,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	} else {
 		ui_osd("Tap the screen or press HOME for the menu");
 	}
+	recording_start();
 	if (cfg->barPinned) barOpen = true, barSince = SDL_GetTicks();
 	bool sound = sound_open(cfg->audioLatency);
 
@@ -1586,6 +1644,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	 * handed over if it comes up with nothing pressed */
 	const bool modIsGame = modBtn == B_SELECT || modBtn == B_START;
 	bool comboUsed = false, ffModUsed = false;
+	int rewound = 0; /* steps */
 	bool rewindOn = false, ffOn = false; /* by their on/off hotkeys, until pressed again */
 	int comboHold = -1, comboFrames = 0; /* menu combo: the button held back, frames since */
 	int comboPulse[2] = { 0, 0 }, modPulse = 0; /* SELECT, START handed to the game late */
@@ -1715,6 +1774,8 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 
 		if (menuOpen && menu_buttons(comboOpened, &exitTo)) break;
 		if (menuOpen && !wasMenu) {
+			record_text("# paused");
+			record_flush();
 			health_report(true); /* (what's changed in the menu, a shader say, gets lines of its own) */
 			sound_pause(true);
 			if (!cfg->languageAsked) {
@@ -1778,8 +1839,10 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			/* back one state of the buffer and one frame run to draw it; silent.
 			 * At the buffer's start the picture stays. */
 			aheadReady = false;
+			if (!wasRewinding) record_last();
 			if (emu_rewind_step(&emu)) {
-				run_frame(0);
+				run_frame(0, false);
+				++rewound;
 				rewindBox = 1;
 			} else {
 				rewindBox = 2;
@@ -1791,6 +1854,8 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			if (wasRewinding) {
 				wasRewinding = false;
 				rewindBox = 0;
+				if (rewound) record_jump(REC_REWOUND);
+				rewound = 0;
 				screen2_reset(s2); /* the map, as of where the rewind stopped */
 				sound_pause(false);
 			}
@@ -1807,7 +1872,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			for (int i = 0; i < runs; ++i) {
 				if (ffMax && i > 0 && now_s() - emu0 > frameSec * 0.7) break;
 				if (i == 0 && aheadReady) aheadReady = false; /* emulated while the last frame was shown */
-				else run_frame(keys);
+				else run_frame(keys, true);
 				++ran;
 				ra_frame();
 				int n = core_audio(emu.core, samples, 1000);
@@ -1822,9 +1887,22 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			}
 		}
 		emu_save_tick(&emu);
+		static unsigned saves;
+		if (emu.saves != saves && (saves = emu.saves) && record_on()) record_event(REC_SAVED, rom_crc32(emu.sram, emu.sramSize));
+		{
+			Screen2Cost c;
+			screen2_cost(s2, &c);
+			hl.second += c.ms, hl.ask += c.askMs, hl.asks += c.asks;
+			hl.secondMax = SDL_max(hl.secondMax, c.worst), hl.askMax = SDL_max(hl.askMax, c.askWorst);
+			double ms, worst;
+			record_cost(&ms, &worst);
+			hl.rec += ms, hl.recMax = SDL_max(hl.recMax, worst);
+		}
 		++frameNo;
 		double emu1 = now_s();
 		take_pictures();
+		const double copied = (now_s() - emu1) * 1000;
+		hl.copy += copied, hl.copyMax = SDL_max(hl.copyMax, copied);
 		/* frame buffer: the next frame starts now; this one is drawn from its copy */
 		if (cfg->frameBuffer && !ff && !rewinding && ahead_start(keys)) aheadInFlight = true;
 
@@ -1847,6 +1925,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			ui_hold_view(hold ? screens[other].view : -1);
 			ui_clear();
 			draw_game();
+			hl.secondDraw += secondDrawn, hl.secondDrawMax = SDL_max(hl.secondDrawMax, secondDrawn);
 			if (shotPending) {
 				shotPending = false;
 				take_screenshot();
@@ -1921,7 +2000,9 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	screen2_free(s2);
 	s2 = NULL;
 	emu_rewind_free();
+	record_last();
 	emu_close(&emu); /* writes the battery save */
+	record_stop(); /* (after it: a slow card is waited for) */
 	free_textures();
 	overlay_setup(cfg, NULL);
 	logo_drop();

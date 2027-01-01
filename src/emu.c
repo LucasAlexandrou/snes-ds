@@ -87,6 +87,7 @@ bool emu_save_flush(Emu* e) {
 		return false;
 	}
 	memcpy(e->sram, e->sramNow, e->sramSize);
+	++e->saves;
 	return true;
 }
 

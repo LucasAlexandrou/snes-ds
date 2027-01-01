@@ -49,6 +49,7 @@ typedef struct Config {
 	bool ffRewindSigns; /* the rewind / fast-forward sign while either runs (ff_rewind_signs); on */
 	bool ffMute;       /* no sound while fast-forwarding (ff_mute); on */
 	bool matchDisplay; /* run at the display's refresh rate (if close to the SNES's) instead of 60.10 Hz */
+	bool recordPlay;   /* (test builds) record.h */
 	int mapInterval;   /* frames between periodic map refreshes */
 	char hotkey[16];   /* home | select | start | l3 (older names: guide = home, back = select) */
 	char hotkeyBtn[HK_COUNT][8]; /* each hotkey action's button (hotkey_quit ...), or none */

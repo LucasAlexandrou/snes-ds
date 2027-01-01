@@ -23,7 +23,7 @@ ap.add_argument("--out")
 ap.add_argument("-O", default="-O3")
 a = ap.parse_args()
 if a.target == "harness":
-    src = ["tools/harness.c"] + ["src/%s.c" % f for f in ("core", "mapcap", "screen2", "profiles", "romfile", "logo")]
+    src = ["tools/harness.c"] + ["src/%s.c" % f for f in ("core", "mapcap", "screen2", "profiles", "romfile", "logo")] + ["tools/replay.c"]
     src += glob.glob("games/*.c") + glob.glob("games/*/*.c") + glob.glob("third_party/lakesnes/*.c") + ["third_party/zip/zip.c"]
     os.makedirs("build", exist_ok=True)
     exe = "build/snesds-test.exe" if os.name == "nt" else "build/harness"
@@ -46,6 +46,8 @@ libs += [f for f in glob.glob("third_party/rcheevos/src/**/*.c", recursive=True)
 own, libs = (sorted(x.replace("\\", "/") for x in l) for l in (own, libs))
 inc = ["src", "third_party/lakesnes", "third_party/zip", "third_party/libwebp", "third_party/rcheevos/include", "third_party/rcheevos/src", sdl + "/include/SDL2"]
 base = [a.zig, "cc", *flags, "-std=gnu11", a.O, "-g1", "-ffile-prefix-map=" + R + "=.", "-fno-sanitize=undefined", "-ffunction-sections", "-fdata-sections", "-D_GNU_SOURCE", "-D_REENTRANT", "-DRC_DISABLE_LUA", "-DSNESDUAL_RA"]
+if "-test" in version or "-dev" in version:
+    base.append("-DSNESDUAL_RECORDER") # src/record.h: never in a release
 base += ['-DSNESDUAL_VERSION="%s"' % version] + ["-I" + i for i in inc]
 warn = ["-Wall", "-Wextra", "-Wno-unused-parameter", "-Wno-missing-field-initializers", "-Wno-sign-compare", "-Wno-format-truncation", "-Wno-unknown-warning-option"]
 stamp = hashlib.sha1(" ".join(base + warn).encode()).hexdigest()

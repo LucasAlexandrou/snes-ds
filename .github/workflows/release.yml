@@ -14,7 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - name: The tag, VERSION and the notes agree
-        run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)" && test -s "docs/releases/$GITHUB_REF_NAME.md"
+        run: grep -qxE "[0-9]+\.[0-9]+\.[0-9]+" VERSION && test "$GITHUB_REF_NAME" = "v$(cat VERSION)" && test -s "docs/releases/$GITHUB_REF_NAME.md"
       - name: Tools
         run: command -v ninja || { sudo apt-get update -q && sudo apt-get install -yq ninja-build; }
       - name: Build and test

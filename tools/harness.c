@@ -8,6 +8,8 @@
  *   harness --find ID ROMDIR         print the path of the ROM in ROMDIR (or its
  *                                    subfolders) whose profile is games/ID
  *
+ *   harness --replay ...             a recorded play session (replay.c)
+ *
  * Script commands, one per line (# starts a comment):
  *   wait N                     run N frames, no buttons
  *   hold BUTTONS N             run N frames holding BUTTONS (A+B+UP...; - none)
@@ -659,7 +661,10 @@ static void command(char* line) {
 	fflush(stdout);
 }
 
+int replay_main(int argc, char** argv); /* replay.c */
+
 int main(int argc, char** argv) {
+	if (argc > 1 && !strcmp(argv[1], "--replay")) return replay_main(argc - 1, argv + 1);
 	if (argc < 4) {
 		fprintf(stderr, "usage: harness ROM OUTDIR SCRIPT\n");
 		return 2;

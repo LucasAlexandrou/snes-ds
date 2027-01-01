@@ -15,6 +15,13 @@ files.update({L + "SNES-DS-GPL-3.0.txt": "LICENSE", L + "CREDITS.md": "CREDITS.m
               L + "libwebp-BSD.txt": "third_party/libwebp/COPYING", L + "rcheevos-MIT.txt": "third_party/rcheevos/LICENSE",
               L + "Jost-OFL.txt": "assets/fonts/Jost-OFL.txt", L + "BarlowSemiCondensed-OFL.txt": "assets/fonts/BarlowSemiCondensed-OFL.txt", 
               L + "NotoSans-OFL.txt": "assets/fonts/NotoSansJP-OFL.txt"})
+# nothing of a game's or a player's, whatever gets into the list above; and the recorder (src/record.h) in test versions only
+bad = [n for n in files if n.lower().endswith((".snrec", ".sfc", ".smc", ".zip", ".srm", ".sav", ".state", ".st", ".log", ".cfg", ".bmp")) or "/recordings/" in n or "/states/" in n]
+if bad:
+    raise SystemExit(f"not for a zip: {bad}")
+test = "-test" in v or "-dev" in v
+if (b"SNDSREC1" in open("build/arm/snes-dual", "rb").read()) != test:
+    raise SystemExit(f"build/arm/snes-dual isn't a build of {v}: it " + ("has no recorder" if test else "records play, which only a test version may"))
 out = f"build/snes-ds-v{v}-bananaos-aarch64.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for name, src in files.items():

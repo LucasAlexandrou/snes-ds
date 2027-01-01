@@ -97,6 +97,10 @@ bool core_load_state(Core* c, const uint8_t* data, size_t size);
 /* copy one core's whole state into another core running the same game */
 bool core_copy_state(Core* dst, Core* src);
 
+/* a checksum of the game's memory (WRAM, VRAM, the palettes, the sound CPU's
+ * RAM), quick enough to take while playing */
+uint64_t core_memory_hash(Core* c);
+
 /* battery save (SRAM) */
 size_t core_sram(Core* c, uint8_t* out); /* out NULL: just the size */
 /* the cartridge's RAM as it is now, *size bytes (NULL and 0: none) */

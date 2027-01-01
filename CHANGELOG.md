@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.1
+## 0.3.1 (2027-01-01)
 
 - "Fast forwarding..." and "Rewinding..." could stay on the second screen after the button was let go, in games whose
   second screen doesn't change by itself. The same for the "Swipe up for quick menu" hint.

@@ -1,7 +1,9 @@
 # LakeSnes in snes-ds
 
 Upstream: https://github.com/angelo-wf/LakeSnes (MIT, `LICENSE.txt`), the `snes/` directory, taken 2026-10-20.
-Each change is marked `snes-ds` in the code.
+Each change is marked `snes-ds` in the code. Most come from
+[SNES-DS](https://github.com/lunasvalle02-design/SNES-DS) by lunasvalle02-design, the "snes-ds" of this page; those made
+here say "this project".
 
 None of the speed changes alter what the emulator does: `games/zelda_alttp/tests/core_check.txt` gives the same
 picture, split-picture and WRAM hashes before and after them, with the render thread on and off, on x86-64 and
@@ -17,9 +19,9 @@ aarch64.
 - `skipRender`: lines are not drawn, but sprites are still evaluated, because the game can read the time/range-over
   flags. Used by the hidden map core while the map is opening.
 
-- `ppu.h`, `ppu.c` (snes-ds): `objSplit`, only the first sprites with some attributes go to the split picture, from a
+- `ppu.h`, `ppu.c` (this project): `objSplit`, only the first sprites with some attributes go to the split picture, from a
   line buffer of their own.
-- `ppu.h`, `ppu.c` (snes-ds): `objKeep`, draw only the sprites with some tile numbers or attributes (still evaluated as before).
+- `ppu.h`, `ppu.c` (this project): `objKeep`, draw only the sprites with some tile numbers or attributes (still evaluated as before).
   Used by the hidden core for a map whose marker is a sprite among others. Off for the game.
 
 ## Speed (about 3.7x on the emulation of A Link to the Past, with the render thread)
@@ -100,7 +102,7 @@ holds must raise `stateVersion`**, so that older states are refused instead of l
 The Super FX's registers, caches and timing are saved after the cartridge's RAM, only in a type 4 cartridge's states:
 there were none of those before, and every other game's states hold the same as before, so `stateVersion` stays 2.
 
-## Fades (snes-ds)
+## Fades (this project)
 
 - `ppu.c`, `ppu.h`: each line's brightness is noted as it's run (`lineLight`), and the split picture can be drawn at full
   brightness while the screen's own is turned down (`splitLit`). Neither changes the game's picture or a save state.

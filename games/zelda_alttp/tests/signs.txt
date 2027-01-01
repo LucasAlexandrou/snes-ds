@@ -1,0 +1,111 @@
+# A Link to the Past: the map is known by its picture (the profile's `sign`) everywhere: in the rain, after it, in the
+# dark world and in every dungeon. Going there is a poke: $10 = 08 goes out through the exit of the room in $A0, $040C is
+# the dungeon (times 2) whose map the pause shows.
+load outside
+map rain ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0x12
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map light ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0x63
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map desert ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0xE1
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map lost_woods ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0xFD
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map death_mountain ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0x4A
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map dark ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0x98
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map misery_mire ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0xD6
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map turtle_rock ok
+load outside
+poke 0x7EF3C5 3
+poke 0xA0 0x59
+poke 0xA1 0
+poke 0x10 8
+poke 0x11 0
+wait 300
+map skull_woods ok
+load sanct
+poke 0x40C 0x00
+map dungeon_00 ok
+load sanct
+poke 0x40C 0x02
+map dungeon_02 ok
+load sanct
+poke 0x40C 0x04
+map dungeon_04 ok
+load sanct
+poke 0x40C 0x06
+map dungeon_06 ok
+load sanct
+poke 0x40C 0x08
+map dungeon_08 ok
+load sanct
+poke 0x40C 0x0A
+map dungeon_0a ok
+load sanct
+poke 0x40C 0x0C
+map dungeon_0c ok
+load sanct
+poke 0x40C 0x0E
+map dungeon_0e ok
+load sanct
+poke 0x40C 0x10
+map dungeon_10 ok
+load sanct
+poke 0x40C 0x12
+map dungeon_12 ok
+load sanct
+poke 0x40C 0x14
+map dungeon_14 ok
+load sanct
+poke 0x40C 0x16
+map dungeon_16 ok
+load sanct
+poke 0x40C 0x18
+map dungeon_18 ok
+load sanct
+poke 0x40C 0x1A
+map dungeon_1a ok

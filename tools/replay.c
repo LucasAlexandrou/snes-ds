@@ -14,6 +14,8 @@
  *   --changes            and whenever the second screen changes to something else or something looks wrong
  *   --delay N            captures as the profile now asks for them, N frames each, not when the recording had them
  *                        (after a change to a profile: what would the player have seen?)
+ *   --not-worse          fail if it went back to the title, or the HUD to the game's screen, more often than then, or
+ *                        flickered (changed and back within half a second) more often
  *   --max-title N --max-gaps N   fail if it went back to the title, or the HUD to the game's screen, more often */
 #include <stdio.h>
 #include <stdlib.h>
@@ -240,13 +242,26 @@ static void check_memory(const RecEvent* e, uint64_t f) {
 	if (!wrong++) printf("  %s: the game isn't what it was then (it went another way since the check before this)\n", when(f));
 }
 
+/* changed to something else and back within half a second */
+typedef struct {
+	uint64_t at;
+	uint32_t from;
+	int n;
+} Flicker;
+static bool flicker(Flicker* k, uint32_t was, uint32_t now, uint64_t f) {
+	const bool yes = k->at != UINT64_MAX && f - k->at < 30 && now == k->from;
+	k->n += yes, k->at = f, k->from = was;
+	return yes;
+}
+
 static int cmd_check(const char* romPath, int argc, char** argv) {
 	uint64_t from = 0, to = frames;
 	long shots = 0, delay = 0, maxTitle = -1, maxGaps = -1;
-	bool changes = false;
+	bool changes = false, notWorse = false;
 	for (int i = 0; i < argc; ++i) {
 		const char* v = i + 1 < argc ? argv[i + 1] : NULL;
 		if (!strcmp(argv[i], "--changes")) { changes = true; continue; }
+		if (!strcmp(argv[i], "--not-worse")) { notWorse = true; continue; }
 		if (!v) die("an option without its value", argv[i]);
 		if (!strcmp(argv[i], "--from")) from = strtoull(v, NULL, 10);
 		else if (!strcmp(argv[i], "--to")) to = strtoull(v, NULL, 10);
@@ -276,6 +291,8 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 
 	int gaps = 0, gapsWere = 0, other = 0, captureOther = 0, results[MAPCAP_RESULTS] = { 0 }, blank = 0, pics = 0, saves = 0, savesWrong = 0;
 	uint32_t was = 0, wasThen = 0;
+	int titles = 0, titlesThen = 0;
+	Flicker fl = { .at = UINT64_MAX }, flThen = { .at = UINT64_MAX };
 	bool afterRewind = false;
 	uint64_t otherFrom = 0;
 	for (; f < to; ++f) {
@@ -323,6 +340,7 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 			} else if (e->what == REC_HUD_GAP) {
 				++gapsWere;
 			} else if (e->what == REC_SHOWING) {
+				if (e->a != wasThen && e->frame >= from) titlesThen += !e->a, flicker(&flThen, wasThen, e->a, f);
 				wasThen = e->a;
 			}
 		}
@@ -349,6 +367,8 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 			printf("  %s: the HUD was on the game's screen for %d frames\n", when(f), now.hudGap);
 		}
 		if ((uint32_t) now.showing != was) {
+			titles += !now.showing;
+			if (flicker(&fl, was, (uint32_t) now.showing, f)) printf("  %s: it flickered\n", when(f));
 			was = (uint32_t) now.showing, picked = true;
 			printf("  %s: second screen: %s\n", when(f), shown_name(was));
 		}
@@ -376,14 +396,15 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 	Screen2Counts c;
 	screen2_counts(s2, &c);
 	printf("the game: %d checks, %d wrong; battery saves: %d, %d not the same\n", checks, wrong, saves, savesWrong);
-	printf("second screen: %d changes, %d to the title; the HUD back on the game's screen %d times (then: %d); blank %d times; captures:", c.changes, c.toTitle, gaps, gapsWere, blank);
+	printf("second screen: %d changes, %d to the title; the HUD back on the game's screen %d times (then: %d); blank %d times, flickered %d (then: %d); captures:", c.changes, c.toTitle, gaps, gapsWere, blank, fl.n, flThen.n);
 	for (int i = 0; i < MAPCAP_RESULTS; ++i)
 		if (results[i]) printf(" %d %s", results[i], mapcap_result_name(i));
 	printf("%s", delay ? "\n" : "; ");
 	if (!delay) printf("not as then: %d\n", other + captureOther);
 	if (pics) printf("%d pictures in %s\n", pics, outDir);
 	screen2_free(s2);
-	const bool bad = wrong || savesWrong || blank || other || captureOther || (maxTitle >= 0 && c.toTitle > maxTitle) || (maxGaps >= 0 && gaps > maxGaps);
+	const bool worse = notWorse && (titles > titlesThen || gaps > gapsWere || fl.n > flThen.n);
+	const bool bad = worse || wrong || savesWrong || blank || other || captureOther || (maxTitle >= 0 && c.toTitle > maxTitle) || (maxGaps >= 0 && gaps > maxGaps);
 	puts(bad ? "replay: NOT ok" : "replay: ok");
 	return bad;
 }

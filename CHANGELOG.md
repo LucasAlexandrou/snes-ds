@@ -4,6 +4,12 @@
 
 - Test versions record play sessions (`snes-dual/recordings`): the buttons, now and then the game's state, and what the
   second screen did, to play them again on a PC. Never in a release. See [docs/TESTING.md](docs/TESTING.md).
+- Every map and menu is known by its picture before it's shown, so another screen can't get through: new for A Link to
+  the Past, Super Metroid, Cybernator and Illusion of Gaia. Not checked for Super Mario World and Yoshi's Island (no ROM
+  to take it from); they work as before.
+- Super Star Wars' and Incantation's HUD rules look at a second place in memory too.
+- For developers: profiles' rules can say any of, not, from-to and or; the tests run side by side, take recorded
+  sessions, and can run only what a change touches.
 - The log says what the second screen costs: making its picture, copying and drawing it, and the copies for map captures.
 
 ## 0.2.0 (2026-12-31)

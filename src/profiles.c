@@ -48,11 +48,77 @@ bool profile_has_header(const char* title) {
 }
 
 bool probes_match(Core* c, const MemProbe* p) {
+	bool all = true;
 	for (int i = 0; i < PROBES && p[i].addr; i++) {
-		uint8_t b = core_peek(c, p[i].addr) & p[i].mask;
-		if (b != p[i].val && !(p[i].hasAlt && b == p[i].alt)) return false;
+		if (p[i].addr == OR_ADDR) {
+			if (all) return true;
+			all = true;
+			continue;
+		}
+		if (!all) continue;
+		const uint8_t b = core_probe(c, p[i].addr) & p[i].mask;
+		bool is = p[i].range && b >= p[i].v[0] && b <= p[i].v[1];
+		for (int k = 0; k < p[i].n && k < 8; k++) is = is || b == p[i].v[k];
+		all = is != p[i].not;
 	}
-	return true;
+	return all;
+}
+
+static int rule_wrong(const MemProbe* p) {
+	if (p[PROBES - 1].addr == OR_ADDR) return 1; /* nothing after it */
+	for (int i = 0; i < PROBES && p[i].addr; i++) {
+		if (p[i].addr == OR_ADDR) {
+			if (!i || p[i - 1].addr == OR_ADDR || !p[i + 1].addr) return 1;
+			continue;
+		}
+		if (p[i].addr > AT_VRAM(0xFFFF) || !p[i].mask || p[i].n > 8 || (!p[i].n && !p[i].range) || (p[i].range && p[i].v[0] > p[i].v[1])) return 1;
+		for (int k = 0; k < p[i].n; k++)
+			if (p[i].v[k] & ~p[i].mask) return 1; /* (never) */
+	}
+	return 0;
+}
+/* does any of its alternatives rest on a single byte? */
+static bool rule_thin(const MemProbe* p) {
+	int n = 0;
+	for (int i = 0; i < PROBES && p[i].addr; i++) {
+		if (p[i].addr != OR_ADDR) { n++; continue; }
+		if (n < 2) return true;
+		n = 0;
+	}
+	return n < 2;
+}
+
+static int wrong(void (*say)(const char*, const char*), const Profile* p, const char* what) {
+	say(p->id, what);
+	return 1;
+}
+int profiles_check(void (*say)(const char* id, const char* what)) {
+	int bad = 0;
+	for (int i = 0; games[i]; i++) {
+		const Profile* p = games[i];
+		for (int k = 0; k < SPLITS && p->split[k].layers; k++) {
+			if (rule_wrong(p->split[k].when)) bad += wrong(say, p, "a split rule that can't be right");
+			if (rule_thin(p->split[k].when) && !p->thinRule) bad += wrong(say, p, "a split rule on a single byte: add another condition, or say why not (thinRule)");
+		}
+		if (rule_wrong(p->home)) bad += wrong(say, p, "home can't be right");
+		int depth = 0;
+		for (const MapSpec* m = p->map.enabled ? &p->map : NULL; m; m = m->orElse) {
+			if (++depth > 4) {
+				bad += wrong(say, p, "orElse goes round in circles");
+				break;
+			}
+			if (rule_wrong(m->live) || rule_wrong(m->shown) || rule_wrong(m->open2If)) bad += wrong(say, p, "a rule of the map that can't be right");
+			if (!m->live[0].addr || !m->shown[0].addr) bad += wrong(say, p, "a map without `live` or `shown`");
+			if (!m->sign[0].w && !m->noSign) bad += wrong(say, p, "a map without a picture sign: add one (the harness's `sign`), or say why not (noSign)");
+			for (int k = 0; k < SIGNS && m->sign[k].w; k++) {
+				const PictureSign* s = &m->sign[k];
+				if (s->x < 0 || s->y < 0 || s->h < 1 || s->x + s->w > CORE_W || s->y + s->h > CORE_H || !s->is) bad += wrong(say, p, "a picture sign outside the picture, or without its checksum");
+			}
+			if (m->noSign) say(p->id, m->noSign);
+		}
+		if (p->thinRule) say(p->id, p->thinRule);
+	}
+	return bad;
 }
 
 const SplitRule* profile_split(const Profile* p, Core* c) {

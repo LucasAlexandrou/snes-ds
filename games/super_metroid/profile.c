@@ -10,8 +10,10 @@
  * pause screen (map or equipment), 10 darkening it, 11 loading the room
  * again, 12 brightening back to play */
 #define STATE 0x7E0998
-/* 08-0B: play and doors */
-#define IN_PLAY { STATE, 0xFC, 0x08, false, 0 }
+
+/* the most energy Samus can have (99, 199, ...: this byte is never 0 then):
+ * a game is loaded */
+#define IN_GAME PROBE_NOT(0x7E09C4, 0x00)
 
 /* the HUD: BG3, lines 0-30 in play (31 on the pause screen); an IRQ at line
  * 31 changes the layers, so BG3 below it is the room's fog, water or lava
@@ -35,9 +37,7 @@ const Profile game_super_metroid = {
 	 * screen keeps the last HUD instead of blinking; the HUD is on the pause
 	 * screen too, so it stays down there while paused */
 	.split = {
-		{ .when = { IN_PLAY }, HUD },
-		{ .when = { PROBE_EITHER(STATE, 0x0C, 0x0F) }, HUD },
-		{ .when = { PROBE_EITHER(STATE, 0x10, 0x12) }, HUD },
+		{ .when = { IN_GAME, PROBE_IN(STATE, 0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0F, 0x10, 0x12) }, HUD },
 	},
 	/* pausing: 0D and 0E bring the pause screen up, with the HUD already on
 	 * it for their last 28 frames */
@@ -64,6 +64,8 @@ const Profile game_super_metroid = {
 		 * elevator or on Ceres Station: no map there (the last one dims) */
 		.openWithin = 100, .settleMax = 200, .stableFrames = 4, .maxDiff = 400,
 		.minForeground = 2000, .bgColor = 0x000000,
+		/* the buttons EXIT and START under it, in every area */
+		.sign = { { 97, 200, 62, 14, 150, 0x940EE168 } },
 		/* Samus's marker blinks */
 		.animFrames = 8, .animStep = 8,
 		/* a capture runs ~110 frames on the hidden core */

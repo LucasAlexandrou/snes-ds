@@ -40,6 +40,7 @@ const Profile game_super_mario_world = {
 	.split = {
 		{ .when = { PROBE(MODE, 0x14) }, HUD },
 	},
+	.thinRule = "the status bar's rule is a single byte, as it always was: no ROM here to try another with",
 	.hudShowY0 = 0, .hudShowY1 = 37,
 	.map = {
 		.enabled = true,
@@ -56,6 +57,7 @@ const Profile game_super_mario_world = {
 		.openWithin = 1, .settleMax = 200, .stableFrames = 4, .maxDiff = 400,
 		.minForeground = 2000, .bgColor = 0x000000,
 		.animFrames = 1, .animStep = 4,
+		.noSign = "the world map has no picture sign: no ROM here to take it from",
 		.refresh = 120,
 		/* the world map's own top line, under the status bar: BG3 on lines
 		 * 0-39 (its frame, Mario's lives, the tile's name), Mario's face

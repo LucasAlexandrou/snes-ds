@@ -32,6 +32,8 @@ static const MapSpec items = {
 	/* the stone, without the menu under it */
 	.cutX = 0, .cutY = 10, .cutW = 256, .cutH = 140,
 	.atX = 0, .atY = 60, .zoom = 1,
+	/* the stone's carved front, under its holes: no sea, no items */
+	.sign = { { 84, 176, 88, 22, 150, 0xF266DD42 } },
 };
 
 const Profile game_illusion_of_gaia = {
@@ -65,6 +67,8 @@ const Profile game_illusion_of_gaia = {
 		.minForeground = 3000, .bgColor = 0x000000,
 		/* Will and the force's gem fade between blue and white */
 		.brightestOf = 32,
+		/* the label ENEMY (FORCE isn't in every room) */
+		.sign = { { 20, 99, 44, 12, 150, 0x261E0286 } },
 		.refresh = 45,
 		/* the radar is all on BG3; on black, without the room behind it */
 		.onlyLayers = LAYER_BG3,

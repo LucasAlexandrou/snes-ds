@@ -40,7 +40,7 @@ const Profile game_secret_of_evermore = {
 		.minForeground = 20000, .bgColor = 0x000000,
 		/* its labels "HP:", "Level:", "Exp:", "Needed:". SCREEN is 3 in scenes
 		 * too, and their picture holds still while someone talks */
-		.sign = { 14, 36, 48, 44, 150, { 0x183DA60D } },
+		.sign = { { 14, 36, 48, 44, 150, 0x183DA60D } },
 		.refresh = 60,
 		.keep = true,
 	},

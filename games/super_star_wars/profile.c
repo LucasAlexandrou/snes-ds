@@ -21,9 +21,11 @@ const Profile game_super_star_wars = {
 	/* $7E00BB counts up and down as parts of a frame nest: 3 in a stage, 2
 	 * for a few frames whenever it gets busy, rarely less for one; 0 on the
 	 * title, in the opening and at the game over (hudHold bridges those) */
+	/* $7E038D: 01 from a stage's loading to the game over, 00 on the title
+	 * and in the opening */
 	.hudHold = 6,
 	.split = {
-		{ .when = { { 0x7E00BB, 0x02, 0x02, false, 0 } }, .kind = SPLIT_HUD, .layers = LAYER_BG3 | LAYER_OBJ, .y0 = 0, .y1 = 31,
+		{ .when = { PROBE_BITS(0x7E00BB, 0x02, 0x02), PROBE_NOT(0x7E038D, 0x00) }, .kind = SPLIT_HUD, .layers = LAYER_BG3 | LAYER_OBJ, .y0 = 0, .y1 = 31,
 		  .sprites = 1, .spriteMask = 0x3E, .spriteAttr = 0x3E },
 	},
 	.hudShowY0 = 0, .hudShowY1 = 31,

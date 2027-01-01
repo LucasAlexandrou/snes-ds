@@ -42,14 +42,19 @@ const Profile game_zelda_alttp = {
 		/* on the world map, X again: the whole world, which doesn't scroll
 		 * along with Link like the close-up does */
 		.open2If = { PROBE(0x7E0011, 0x07) }, .open2Delay = 20, .open2 = { { PAD_X, 4 } },
-		.live = { PROBE_EITHER(0x7E0010, 0x07, 0x09), PROBE(0x7E0011, 0x00) },
+		.live = { PROBE_IN(0x7E0010, 0x07, 0x09), PROBE(0x7E0011, 0x00) },
 		/* world map or dungeon map; the dungeon map comes up on a black
 		 * screen after the fade, which the capture waits out */
-		.shown = { PROBE(0x7E0010, 0x0E), PROBE_EITHER(0x7E0011, 0x07, 0x03) },
+		.shown = { PROBE(0x7E0010, 0x0E), PROBE_IN(0x7E0011, 0x07, 0x03) },
 		/* overworld area, dungeon room, indoors */
 		.room = { 0x7E008A, 0x7E00A0, 0x7E001B },
 		.openWithin = 40, .settleMax = 200, .stableFrames = 4, .maxDiff = 400,
 		.minForeground = 2000, .bgColor = 0x000000,
+		/* the world map's clouds along the bottom, below any marker (the same
+		 * in the light and the rainy, darkened world; the dark world), and the
+		 * top edge of a dungeon map's wooden frame, the same in all of them */
+		.sign = { { 0, 204, 256, 18, 200, 0x5425B245 }, { 0, 204, 256, 18, 95, 0x5425B245 }, { 0, 204, 256, 18, 200, 0x6D6EF001 },
+		          { 14, 12, 84, 8, 150, 0x2A25D94B } },
 		.animFrames = 8, .animStep = 4,
 		.refresh = 90,
 	},

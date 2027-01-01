@@ -88,12 +88,12 @@ static bool settle(Core* c, const MapSpec* m, uint32_t* prev, uint32_t* now) {
 	return false;
 }
 
-uint32_t mapcap_sign(const MapSpec* m, const uint32_t* f) {
+uint32_t mapcap_sign(const PictureSign* s, const uint32_t* f) {
 	uint32_t h = 2166136261u;
-	for (int y = m->sign.y; y < m->sign.y + m->sign.h; y++) {
-		for (int x = m->sign.x; x < m->sign.x + m->sign.w; x++) {
+	for (int y = s->y; y < s->y + s->h; y++) {
+		for (int x = s->x; x < s->x + s->w; x++) {
 			uint32_t c = f[y * CORE_W + x];
-			bool lit = (c >> 16 & 255) >= m->sign.bright || (c >> 8 & 255) >= m->sign.bright || (c & 255) >= m->sign.bright;
+			bool lit = (c >> 16 & 255) >= s->bright || (c >> 8 & 255) >= s->bright || (c & 255) >= s->bright;
 			h = (h ^ (lit ? 1 : 2)) * 16777619u;
 		}
 	}
@@ -101,12 +101,10 @@ uint32_t mapcap_sign(const MapSpec* m, const uint32_t* f) {
 }
 
 static bool sign_ok(const MapSpec* m, const uint32_t* f) {
-	if (!m->sign.w) return true;
-	uint32_t h = mapcap_sign(m, f);
-	for (int i = 0; i < 3 && m->sign.is[i]; i++) {
-		if (h == m->sign.is[i]) return true;
+	for (int i = 0; i < SIGNS && m->sign[i].w; i++) {
+		if (mapcap_sign(&m->sign[i], f) == m->sign[i].is) return true;
 	}
-	return false;
+	return !m->sign[0].w;
 }
 
 static MapResult capture_one(Core* hidden, const MapSpec* m, const uint8_t* state, size_t size, MapImage* out) {

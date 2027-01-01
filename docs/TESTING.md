@@ -3,7 +3,19 @@
 Everything here runs on a PC without a window, with your own ROMs. `python build.py harness` makes the harness
 (`build/snesds-test.exe`, elsewhere `build/harness`); what it can do is at the top of [tools/harness.c](../tools/harness.c).
 
-- `python tools/check.py ROMDIR [ID...]` runs the games' own tests (`games/<id>/tests`).
+- `python tools/check.py ROMDIR [ID...]` runs the games' own tests (`games/<id>/tests`), five at once (`-j N`: N).
+  - `--changed [REF]`: only the games that what changed since REF (left out: since the last commit) can touch. A change
+    to `games/<id>` is that game's; one to the engine is every game's.
+  - `--recordings DIR`: the recorded sessions in DIR (`*.snrec`, below) too. Each must play exactly as it did, and its
+    second screen must be no worse with the profiles as they are now: the HUD back on the game's screen, back to the
+    title, flickering (changed and back within half a second).
+- `harness --profiles` checks every profile without a ROM: rules that can't be right, a rule that rests on a single byte
+  of memory, a map or menu without a picture sign. What a profile says isn't verified (`noSign`, `thinRule`) is listed.
+  `check.py` and the release build (`tools/ci.sh`, with `tools/test_rules.c`) run the same check.
+
+A picture sign (`.sign` in a profile) is a part of a map that's always the same, such as a label. A capture without it
+is some other screen and isn't shown. `map NAME` and then `sign X Y W H` in a harness script print one; take it from as many
+places in the game as you can reach, and let a test go to them (`games/zelda_alttp/tests/signs.txt`).
 
 ## Recorded sessions
 

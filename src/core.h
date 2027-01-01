@@ -69,6 +69,11 @@ void core_apu_ports(Core* c, uint8_t toApu[4], uint8_t fromApu[4]);
 /* any CPU address (bus read with no side effects is not guaranteed for I/O;
  * use it for WRAM, ROM and SRAM) */
 uint8_t core_peek(Core* c, uint32_t addr);
+/* the same, and what a rule may also ask for: */
+#define AT_LAYERS 0x1000001u       /* the layers on screen, main or sub (LAYER_*) */
+#define AT_MODE 0x1000002u         /* the background mode, 0 to 7 */
+#define AT_VRAM(byte) (0x2000000u + (byte)) /* video memory, up to 0xFFFF */
+uint8_t core_probe(Core* c, uint32_t addr);
 void core_poke(Core* c, uint32_t addr, uint8_t val);
 
 /* leave layers out of the picture on lines [y0, y1) (LAYER_* bits);

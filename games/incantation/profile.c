@@ -6,7 +6,9 @@
 
 /* $7E0052: 1 from a stage's loading to its end, paused, dying and starting
  * again included; 0 on the title and on "Press Start to continue" */
-#define IN_STAGE PROBE(0x7E0052, 1)
+/* $7E0000: the address of the stage's data, its bank ($7E0002) never 00 in a
+ * stage; all 00 on the title */
+#define IN_STAGE PROBE(0x7E0052, 1), PROBE_NOT(0x7E0002, 0x00)
 
 const Profile game_incantation = {
 	.id = "incantation",

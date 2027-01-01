@@ -36,9 +36,7 @@ const Profile game_super_castlevania_iv = {
 	 * with the screen off and have no rule, so the second screen keeps the
 	 * last HUD instead of going blank */
 	.split = {
-		{ .when = { IN_GAME, PROBE_EITHER(STAGE, 0x05, 0x06) }, HUD },
-		{ .when = { IN_GAME, PROBE_EITHER(STAGE, 0x04, 0x0A) }, HUD },
-		{ .when = { IN_GAME, PROBE(STAGE, 0x0C) }, HUD },
+		{ .when = { IN_GAME, PROBE_IN(STAGE, 0x04, 0x05, 0x06, 0x0A, 0x0C) }, HUD },
 	},
 	.hudShowY0 = 0, .hudShowY1 = 32,
 	/* the game has no map: .map stays off */

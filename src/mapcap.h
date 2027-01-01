@@ -35,8 +35,8 @@ typedef enum {
 /* run a capture on `hidden` (same game loaded) from a save state */
 MapResult mapcap_capture(Core* hidden, const MapSpec* m, const uint8_t* state, size_t size, MapImage* out);
 const char* mapcap_result_name(MapResult r);
-/* MapSpec.sign of this picture */
-uint32_t mapcap_sign(const MapSpec* m, const uint32_t* picture);
+/* PictureSign.is of this picture, for the sign's place */
+uint32_t mapcap_sign(const PictureSign* s, const uint32_t* picture);
 
 /* the same in a background thread */
 typedef struct MapWorker MapWorker;

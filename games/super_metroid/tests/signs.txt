@@ -1,0 +1,19 @@
+# Super Metroid: the pause map of every area ($079F) is known by its picture (the profile's `sign`)
+load landing
+poke 0x79F 0
+map area_0 ok
+load landing
+poke 0x79F 1
+map area_1 ok
+load landing
+poke 0x79F 2
+map area_2 ok
+load landing
+poke 0x79F 3
+map area_3 ok
+load landing
+poke 0x79F 4
+map area_4 ok
+load landing
+poke 0x79F 5
+map area_5 ok

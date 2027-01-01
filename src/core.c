@@ -147,6 +147,16 @@ uint8_t core_peek(Core* c, uint32_t addr) {
 	return cart_read(c->snes->cart, bank, a);
 }
 
+uint8_t core_probe(Core* c, uint32_t addr) {
+	if (addr < 0x1000000) return core_peek(c, addr);
+	const Ppu* p = c->snes->ppu;
+	if (addr >= AT_VRAM(0)) return addr < AT_VRAM(0x10000) ? p->vram[(addr & 0xFFFF) >> 1] >> (addr & 1 ? 8 : 0) & 0xFF : 0;
+	if (addr == AT_MODE) return p->mode;
+	uint8_t on = 0;
+	for (int i = 0; addr == AT_LAYERS && i < 5; i++) on |= (p->layer[i].mainScreenEnabled || p->layer[i].subScreenEnabled) << i;
+	return on;
+}
+
 void core_poke(Core* c, uint32_t addr, uint8_t val) {
 	uint8_t* w = wram_at(c, addr);
 	if (w) *w = val;

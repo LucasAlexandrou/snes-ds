@@ -20,6 +20,7 @@
 
 | Address | What it is | Values seen |
 |---|---|---|
+| `$7E0000` (24-bit) | The stage's data | `8BBD19` in stage 1, `000000` on the title |
 | `$7E0052` | In a stage | `01` from a stage's loading on, paused and dying too; `00` title, continue |
 | `$7E0056` | Layers shown | `13` in a stage |
 | `$7E0702` / `$7E0703` | Leaving to the title / the game's own free-flight test mode | used to look around |

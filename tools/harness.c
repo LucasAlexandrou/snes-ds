@@ -8,6 +8,7 @@
  *   harness --find ID ROMDIR         print the path of the ROM in ROMDIR (or its
  *                                    subfolders) whose profile is games/ID
  *
+ *   harness --profiles               check every profile's rules and picture signs (profiles_check)
  *   harness --replay ...             a recorded play session (replay.c)
  *
  * Script commands, one per line (# starts a comment):
@@ -39,6 +40,7 @@
  *   map NAME [RESULT]          run the profile's map capture on a hidden core:
  *                              NAME_0..N.png and the result; fail unless it's
  *                              RESULT (ok, not_live, no_map, unsettled, empty)
+ *   sign X Y W H [BRIGHT]      that part of the last map, as a PictureSign (profiles.h)
  *   both N NAME [BUTTONS|empty|full]
  *                              run N frames (holding BUTTONS) with the second
  *                              screen as the app does, and save both screens,
@@ -60,7 +62,8 @@
  *   threads on|off             draw on a thread of its own (core_set_threaded)
  *   echo TEXT / frame / quit
  * ADDR is hex; below 0x20000 it's an offset into WRAM ($7E0000), so 0x10
- * means $7E0010. Full addresses ($7EF36D, 0x00FFC0) work too.
+ * means $7E0010. 1000001: the layers on screen, 1000002: the background mode, 2000000 and on: video memory (core.h core_probe).
+ * Full addresses ($7EF36D, 0x00FFC0) work too.
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -86,6 +89,9 @@ static size_t romSize;
 static const char* outdir;
 static int scale = 1;
 static int lineNo;
+
+static uint32_t lastMap[CORE_W * CORE_H]; /* the last map captured, for sign */
+static bool haveLastMap;
 
 #define MAX_WATCH 16
 static struct { uint32_t addr; int len; uint8_t last[16]; } watches[MAX_WATCH];
@@ -381,7 +387,7 @@ static void command(char* line) {
 		long len = argv[2] ? parse_num(argv[2]) : 1;
 		for (long i = 0; i < len; i++) {
 			if (i % 16 == 0) printf("%s$%06X:", i ? "\n" : "", a + (uint32_t)i);
-			printf(" %02X", core_peek(core, a + (uint32_t)i));
+			printf(" %02X", core_probe(core, a + (uint32_t)i));
 		}
 		printf("\n");
 	} else if (!strcmp(cmd, "expect")) {
@@ -476,7 +482,12 @@ static void command(char* line) {
 		printf("map: %s, %d frames, %u game frames, %.0f ms\n", mapcap_result_name(r), img.frames,
 		       core_frame_count(hidden) - f0, ms);
 		static const char* codes[] = { "ok", "not_live", "no_map", "unsettled", "empty", "wrong" };
-		if (profile->map.sign.w && r >= MAPCAP_WRONG) printf("sign: 0x%08X\n", mapcap_sign(&profile->map, img.pixels[0]));
+		if (r == MAPCAP_OK || r == MAPCAP_WRONG) memcpy(lastMap, img.pixels[0], sizeof(lastMap)), haveLastMap = true;
+		if (r == MAPCAP_WRONG) {
+			for (const MapSpec* m = &profile->map; m; m = m->orElse)
+				for (int k = 0; k < SIGNS && m->sign[k].w; k++) printf("sign %d is 0x%08X here\n", k, mapcap_sign(&m->sign[k], lastMap));
+			img.frames = 1; /* (to see it) */
+		}
 		if (argv[2] && strcmp(argv[2], codes[r])) fail("map: expected", argv[2]);
 		for (int k = 0; k < img.frames; k++) {
 			char full[256], p[1024];
@@ -495,6 +506,11 @@ static void command(char* line) {
 				memcpy(sheetFrames[sheetCount++], img.pixels[k], sizeof(img.pixels[k]));
 			}
 		}
+	} else if (!strcmp(cmd, "sign")) {
+		if (!haveLastMap || !argv[4]) fail("sign: after a map, with X Y W H [BRIGHT]", NULL);
+		const PictureSign s = { (int)parse_num(argv[1]), (int)parse_num(argv[2]), (int)parse_num(argv[3]), (int)parse_num(argv[4]), argv[5] ? (uint8_t)parse_num(argv[5]) : 150, 0 };
+		if (s.x < 0 || s.y < 0 || s.x + s.w > CORE_W || s.y + s.h > CORE_H) fail("sign: outside the picture", NULL);
+		printf("sign: { %d, %d, %d, %d, %d, 0x%08X }\n", s.x, s.y, s.w, s.h, s.bright, mapcap_sign(&s, lastMap));
 	} else if (!strcmp(cmd, "long")) {
 		int n = (int)parse_num(argv[1]);
 		if (!second) second = screen2_new(profile, romData, romSize, true);
@@ -661,9 +677,16 @@ static void command(char* line) {
 	fflush(stdout);
 }
 
+static void say_profile(const char* id, const char* what) { printf("%s: %s\n", id, what); }
+
 int replay_main(int argc, char** argv); /* replay.c */
 
 int main(int argc, char** argv) {
+	if (argc > 1 && !strcmp(argv[1], "--profiles")) {
+		const int bad = profiles_check(say_profile);
+		printf("profiles: %d wrong\n", bad);
+		return bad > 0;
+	}
 	if (argc > 1 && !strcmp(argv[1], "--replay")) return replay_main(argc - 1, argv + 1);
 	if (argc < 4) {
 		fprintf(stderr, "usage: harness ROM OUTDIR SCRIPT\n");

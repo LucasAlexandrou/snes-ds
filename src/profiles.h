@@ -15,20 +15,42 @@
 /* the languages a profile's `about` is written in */
 enum { LANG_EN, LANG_ES, LANGS };
 
-#define PROBES 4
+#define PROBES 8
 
-/* a byte in memory: (byte & mask) == val, or == alt when hasAlt.
- * addr 0 ends a list; lists match when every probe matches */
+/* A rule: a list of probes, each a question about a byte in memory. It holds
+ * when all of them do; with OR between them, when all of them on either side
+ * of an OR do: { PROBE(A, 1), PROBE(B, 2), OR, PROBE(C, 3) } is (A and B) or C.
+ * An empty list always holds. Write them with the macros below only. */
 typedef struct {
-	uint32_t addr; /* full address, $7E0010 */
-	uint8_t mask, val;
-	bool hasAlt;
-	uint8_t alt;
+	uint32_t addr; /* full address, $7E0010, or AT_LAYERS, AT_MODE, AT_VRAM (core.h); 0 ends a list */
+	uint8_t mask;  /* of the byte, these bits */
+	bool not, range;
+	uint8_t n, v[8]; /* one of these n; range: v[0] to v[1] */
 } MemProbe;
 
-/* a byte equal to v (or to v or w) */
-#define PROBE(a, v) { (a), 0xFF, (v), false, 0 }
-#define PROBE_EITHER(a, v, w) { (a), 0xFF, (v), true, (w) }
+#define PROBE_COUNT(...) (sizeof((uint8_t[]) { __VA_ARGS__ }))
+/* the byte is v */
+#define PROBE(a, value) { .addr = (a), .mask = 0xFF, .n = 1, .v = { (value) } }
+/* it's one of these (up to 8); none of them */
+#define PROBE_IN(a, ...) { .addr = (a), .mask = 0xFF, .n = PROBE_COUNT(__VA_ARGS__), .v = { __VA_ARGS__ } }
+#define PROBE_NOT(a, ...) { .addr = (a), .mask = 0xFF, .not = true, .n = PROBE_COUNT(__VA_ARGS__), .v = { __VA_ARGS__ } }
+/* it's from lo to hi, both included; outside of that */
+#define PROBE_RANGE(a, lo, hi) { .addr = (a), .mask = 0xFF, .range = true, .v = { (lo), (hi) } }
+#define PROBE_OUTSIDE(a, lo, hi) { .addr = (a), .mask = 0xFF, .not = true, .range = true, .v = { (lo), (hi) } }
+/* its bits `bits` are v */
+#define PROBE_BITS(a, bits, value) { .addr = (a), .mask = (bits), .n = 1, .v = { (value) } }
+#define OR_ADDR 0xFFFFFFFFu
+#define OR { .addr = OR_ADDR }
+
+/* A part of a picture that is always the same on the screen it's from, such as
+ * a label: which of its pixels are lit (red, green or blue at least `bright`),
+ * as a checksum (the harness's `sign` finds it) */
+typedef struct {
+	int x, y, w, h;
+	uint8_t bright;
+	uint32_t is;
+} PictureSign;
+#define SIGNS 4
 
 /* buttons held for some frames (buttons 0: just wait) */
 typedef struct {
@@ -79,11 +101,11 @@ typedef struct MapSpec {
 	/* one steady picture of a map with a blinking marker: the brightest of
 	 * this many frames (0: record animFrames instead) */
 	int brightestOf;
-	/* a part of the capture that's always the same on this screen, such as
-	 * its labels: which of its pixels are lit (red, green or blue at
-	 * least `bright`), as a checksum (the harness's `map` prints it). Any
-	 * other and it's another screen, not to be shown (w 0: not checked) */
-	struct { int x, y, w, h; uint8_t bright; uint32_t is[3]; } sign;
+	/* what says that the picture is this screen: any of these in it, as it's
+	 * shown (after cut, at and zoom). Without one it's another screen, never to be seen.
+	 * Every map has one; or noSign says why not, and it isn't checked */
+	PictureSign sign[SIGNS];
+	const char* noSign;
 	int refresh;               /* frames between captures in normal play */
 	/* layers the capture leaves out on lines [hideY0, hideY1): for a map
 	 * screen that has something of its own where the HUD strip is drawn
@@ -133,6 +155,7 @@ typedef struct {
 	const char* header; /* the title in the ROM's own header */
 	uint32_t crc32[4]; /* of the ROM without a copier header */
 	SplitRule split[SPLITS]; /* first match wins */
+	const char* thinRule;    /* why one of them rests on a single byte (else that's an error) */
 	/* the lines of a SPLIT_HUD worth showing (its strip on the second
 	 * screen); 0, 0: the rule's lines */
 	int hudShowY0, hudShowY1;
@@ -173,6 +196,9 @@ bool profile_has_header(const char* title);
 uint32_t rom_crc32(const uint8_t* rom, size_t size);
 
 bool probes_match(Core* c, const MemProbe* p);
+/* every profile: rules that can't be right, maps without a picture sign.
+ * How many; say() gets each, and what profiles say isn't checked */
+int profiles_check(void (*say)(const char* id, const char* what));
 /* the split rule that matches now, or NULL */
 const SplitRule* profile_split(const Profile* p, Core* c);
 

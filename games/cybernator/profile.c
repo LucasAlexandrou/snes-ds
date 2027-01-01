@@ -45,6 +45,9 @@ const Profile game_cybernator = {
 		/* there is no pausing during a stage's opening or a radio message */
 		.openWithin = 40, .settleMax = 60, .stableFrames = 4, .maxDiff = 500, /* the marker blinks */
 		.minForeground = 1800, /* more than the empty window */ .bgColor = 0x000000,
+		/* the window's top left corner, or its bottom right one (the marker
+		 * may be over either) */
+		.sign = { { 36, 64, 20, 5, 150, 0xCB90FD6B }, { 198, 178, 22, 6, 150, 0xB79F3A81 } },
 		.brightestOf = 8, /* with the marker: 4 frames on, 4 off */
 		.refresh = 60,
 		/* the map's window (BG3) with the marker (the only sprite with tile

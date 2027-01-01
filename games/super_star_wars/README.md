@@ -21,6 +21,7 @@
 | Address | What it is | Values seen |
 |---|---|---|
 | `$7E00BB` | How deep the parts of a frame are nested | `03` in a stage from its title card on, `02` on busy frames, rarely `00`, `01` or `FF` for one; `00` title, opening, game over |
+| `$7E038D` | In a stage | `01` from its loading to the game over; `00` title, opening |
 | `$7E08C0` | Where the stage starts again | `01` further on in the Dune Sea |
 
 ## Findings

@@ -39,6 +39,7 @@ typedef struct {
 	uint32_t why, size;
 } RecState;
 
+/* (recordings of test versions are about: new ones go at the end) */
 enum {
 	REC_CHECK,   /* a, b: core_memory_hash before the frame */
 	REC_TIME,    /* a: ms since the session started, before the frame */

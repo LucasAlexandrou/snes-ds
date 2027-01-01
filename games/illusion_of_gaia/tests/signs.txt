@@ -1,0 +1,62 @@
+# Illusion of Gaia: radars and item stones of many rooms ($0642, the room to go to) are known by their picture
+# (the profile's `sign`)
+load play
+poke 0x642 0x11
+wait 700
+map room_11
+load play
+poke 0x642 0x12
+wait 700
+map room_12
+load play
+poke 0x642 0x1D
+wait 700
+map room_1d
+load play
+poke 0x642 0x1E
+wait 700
+map room_1e
+load play
+poke 0x642 0x25
+wait 700
+map room_25
+load play
+poke 0x642 0x29
+wait 700
+map room_29
+load play
+poke 0x642 0x3F
+wait 700
+map room_3f
+load play
+poke 0x642 0x40
+wait 700
+map room_40
+load play
+poke 0x642 0x56
+wait 700
+map room_56
+load play
+poke 0x642 0x6B
+wait 700
+map room_6b
+load play
+poke 0x642 0x84
+wait 700
+map room_84
+load play
+poke 0x642 0xA0
+wait 700
+map room_a0
+load play
+poke 0x642 0xB6
+wait 700
+map room_b6
+load play
+poke 0x642 0xCC
+wait 700
+map room_cc
+load play
+poke 0x642 0xD0
+wait 700
+map room_d0

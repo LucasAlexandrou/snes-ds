@@ -49,7 +49,7 @@ const Profile game_super_mario_world_2_yoshis_island = {
 		/* the panel all up: $0B0F 10-13 (mask FC), not waiting for 13, as
 		 * the title is left out anyway. Earlier would draw the black frames
 		 * on the hidden core, which costs more than it saves */
-		.shown = { PROBE(PAUSED, 0x01), { PAUSE_IN, 0xFC, 0x10, false, 0 } },
+		.shown = { PROBE(PAUSED, 0x01), PROBE_RANGE(PAUSE_IN, 0x10, 0x13) },
 		/* coins, red coins, flowers, lives: each change shows at once. The
 		 * stars are $03B6 in tenths (6D with 10 stars, 19 with 2), which
 		 * changes every few frames while the countdown runs: they go by
@@ -58,6 +58,7 @@ const Profile game_super_mario_world_2_yoshis_island = {
 		.openWithin = 60, .settleMax = 60, .stableFrames = 3, .maxDiff = 200,
 		.minForeground = 2000, .bgColor = 0x000000,
 		.animFrames = 1, .animStep = 4,
+		.noSign = "the pause screen has no picture sign: no ROM here to take it from",
 		.refresh = 300,
 		/* the title, PAUSE, left out: on the second screen the game isn't
 		 * paused. It's the only thing in sprites above the counts (lines

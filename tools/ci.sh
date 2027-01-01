@@ -40,6 +40,7 @@ cc tools/test_sound.c src/sound.c $T/nosdl.c -o $T/sound; $T/sound
 cc tools/test_i18n.c src/i18n.c src/textfont.c src/fonts_data.c -o $T/i18n; $T/i18n
 cc tools/test_banana.c src/{esinteg,fileutil,i18n,i18n_data,profiles,romfile,core}.c third_party/lakesnes/*.c games/*.c games/*/*.c third_party/zip/zip.c -o $T/banana
 rm -rf "$T/root"; mkdir "$T/root"; SNESDUAL_BANANA_ROOT="$PWD/$T/root" SNESDUAL_HOME="/x/it's here" $T/banana "$PWD/$T/root"
+cc tools/test_rules.c src/{core,profiles}.c third_party/lakesnes/*.c games/*.c games/*/*.c -o $T/rules; $T/rules
 echo "== the zip"
 python3 tools/package.py
 (cd build && sha256sum snes-ds-v*-bananaos-aarch64.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)

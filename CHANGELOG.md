@@ -1,7 +1,11 @@
 # Changelog
 
-## 0.3.0 (not released yet)
+## 0.3.0 (2027-01-01)
 
+- The folder in roms/ports is called `snes-ds` now, not `snes-dual`, and the entry "SNES DS". The first start copies the
+  player's files from the old folder, compares every copy with the original, and leaves the old folder as a backup. With
+  a full card, or if anything fails, it goes on using the old one. Starting from BananaOS's list is taken over too.
+- Files of the other program called SNES-DS, which has the same folder name, are moved into `snes-ds/other-snes-ds`.
 - Super Castlevania IV, Super Star Wars, Incantation and Super Turrican: behind the HUD and the logo, a darkened still
   picture of the stage instead of a plain colour, taken again when the stage changes. Display > Stage behind the HUD.
   Round Cybernator's small map and in Super Metroid's space station (no map there yet) too.
@@ -12,9 +16,9 @@
 - Starting a game over (Restart, or with Load on start off) keeps the place from before: Load > Before starting over.
 - The button that starts a game isn't a press in it until it's let go.
 - Bug report, in the pause menu (and Settings > System): one file with the last logs, the settings, a picture of both
-  screens, the version and the device, in `snes-dual/reports`. Your saved game and the session's recording only if you
+  screens, the version and the device, in `snes-ds/reports`. Your saved game and the session's recording only if you
   add them; never the game or your RetroAchievements account. Nothing is sent.
-- Test versions record play sessions (`snes-dual/recordings`): the buttons, now and then the game's state, and what the
+- Test versions record play sessions (`snes-ds/recordings`): the buttons, now and then the game's state, and what the
   second screen did, to play them again on a PC. Never in a release. See [docs/TESTING.md](docs/TESTING.md).
 - Every map and menu is known by its picture before it's shown, so another screen can't get through: new for A Link to
   the Past, Super Metroid, Cybernator and Illusion of Gaia. Not checked for Super Mario World and Yoshi's Island (no ROM

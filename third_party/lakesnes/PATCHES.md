@@ -80,13 +80,13 @@ Only a cartridge of the new type 4 has one, so for every other game nothing runs
   `STOP` flushes the pixel cache.
 - `src/core.c` (outside the core) reads the title of a type 4 cartridge from the LoROM header.
 
-## Sound ports (snes-ds)
+## Sound ports (this project)
 
 - `apu.c`, `snes.c`: the sound CPU runs whole instructions, so it can be a few cycles ahead when the CPU reads
   `$2140-$2143`; a value it wrote in those cycles is now seen only once the CPU gets there (`apu_portRead`). Before,
   the CPU could see an acknowledge early and send the next byte before the sound CPU had read the last one: Illusion
   of Gaia's sound data came out wrong and the game hung at "Start Journey". This changes what the core does, so its
-  hashes are not snes-ds's any more. Nothing is added to save states.
+  hashes are not those of lunasvalle02's SNES-DS any more. Nothing is added to save states.
 - `ppu.c`: a fence on both sides of the render thread's sleep and wake-up. C orders those accesses without it, but qemu's
   aarch64 doesn't, and a test run there could hang waiting for a line. Nothing drawn changes.
 

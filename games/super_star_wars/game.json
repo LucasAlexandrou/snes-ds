@@ -4,6 +4,6 @@
  "second": "In a stage: the character, lives, health, score, time and weapon",
  "short": "Character, health, score, time and weapon",
  "checked": "On a real RG DS",
- "checked_short": "On a real RG DS (only the first stage was checked closely)",
- "notes": "The game has no map to show. Only the first stage was checked closely. The landspeeder and X-wing stages may differ"
+ "checked_short": "On a real RG DS (the first two stages were checked closely)",
+ "notes": "The game has no map to show. The first two stages were checked closely. Later ones, such as the X-wing's, may differ"
 }

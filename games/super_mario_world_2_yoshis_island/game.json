@@ -1,0 +1,9 @@
+{
+ "order": 120,
+ "version": "USA, Rev 1 (v1.1)",
+ "second": "In a level: the pause screen, kept up to date, with stars, red coins, flowers, points, lives, coins and items",
+ "short": "The pause screen's stars, coins and flowers",
+ "checked": "Not tested here",
+ "checked_short": "Not tested here. Its support comes from SNES-DS",
+ "notes": "Support comes from SNES-DS. Uses the Super FX 2 chip, is heavy to emulate and may slow down"
+}

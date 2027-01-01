@@ -20,6 +20,12 @@
  *   untiltap ADDR MASK VAL MAX BUTTONS
  *                              tap BUTTONS every 30 frames until it matches
  *                              (fails after MAX frames)
+ *   mash BUTTONS[,BUTTONS...] EVERY N
+ *                              N frames, tapping the next of these every EVERY frames
+ *   control                    whether the player moves something: RIGHT, LEFT and nothing for 45
+ *                              frames each, from here, and back (for tools/newgame.py)
+ *   layers NAME                OUTDIR/NAME.lay: each layer alone, a byte a pixel (0: nothing there)
+ *   signhere X Y W H [BRIGHT]  that part of the game's picture now, as a PictureSign
  *   shot NAME                  OUTDIR/NAME.png
  *   layershot NAME             NAME_bg1..bg4, _obj, _nobg3 (next frame, each alone)
  *   hide MASK [Y0 Y1]          leave layers out (1 BG1, 2 BG2, 4 BG3, 8 BG4, 16 OBJ)
@@ -338,6 +344,63 @@ static void layershot(const char* name) {
 	free(st);
 }
 
+/* The player is in control if holding RIGHT takes some 16-bit value one way, and LEFT
+ * the other way, from where it is without a button; a start at the left edge counts too */
+static void control(void) {
+	const int frames = 45;
+	const uint16_t pads[3] = { 0, PAD_RIGHT, PAD_LEFT };
+	size_t n = core_state_size(core);
+	uint8_t* st = malloc(n);
+	uint8_t* ram[3];
+	uint32_t* pic[3];
+	core_save_state(core, st);
+	for (int i = 0; i < 3; i++) {
+		core_load_state(core, st, n);
+		core_set_pad(core, 0, pads[i]);
+		for (int k = 0; k < frames; k++) core_run_frame(core);
+		ram[i] = malloc(0x20000), pic[i] = malloc(sizeof(uint32_t) * CORE_W * CORE_H);
+		memcpy(ram[i], core_wram(core), 0x20000);
+		memcpy(pic[i], core_frame(core), sizeof(uint32_t) * CORE_W * CORE_H);
+	}
+	core_set_pad(core, 0, 0);
+	core_load_state(core, st, n);
+	int both = 0, one = 0, px = 0;
+	uint32_t at = 0;
+	for (uint32_t a = 0; a + 1 < 0x20000; a++) {
+		const int16_t v = (int16_t)(ram[0][a] | ram[0][a + 1] << 8);
+		const int r = (int16_t)((ram[1][a] | ram[1][a + 1] << 8) - v), l = (int16_t)((ram[2][a] | ram[2][a + 1] << 8) - v);
+		if (r < 16 || r > 300) continue;
+		if (l <= -16 && l >= -300) {
+			if (!both++) at = a;
+		} else if (l > -16 && l <= 0) one++;
+	}
+	for (int i = 0; i < CORE_W * CORE_H; i++) px += pic[1][i] != pic[2][i];
+	printf("control: %s, %d both ways (first $%06X), %d to the right only, %d pixels\n",
+	       px > 300 && (both || one > 1) ? "yes" : "no", both, 0x7E0000 + at, one, px);
+	for (int i = 0; i < 3; i++) free(ram[i]), free(pic[i]);
+	free(st);
+}
+
+static void write_layers(const char* name) {
+	size_t n = core_state_size(core);
+	uint8_t* st = malloc(n);
+	uint8_t* out = malloc(5 * CORE_W * CORE_H);
+	core_save_state(core, st);
+	for (int i = 0; i < 5; i++) {
+		core_load_state(core, st, n);
+		core_split_layers(core, (uint8_t)(1 << i), 0, 240);
+		core_set_pad(core, 0, 0);
+		core_run_frame(core);
+		const uint32_t* f = core_split_frame(core);
+		for (int k = 0; k < CORE_W * CORE_H; k++) /* (black is something too) */
+			out[i * CORE_W * CORE_H + k] = f[k] >> 24 ? 1 + ((f[k] >> 3 & 31) + (f[k] >> 11 & 31) * 7 + (f[k] >> 19 & 31) * 49) % 255 : 0;
+	}
+	core_split_layers(core, 0, 0, 240);
+	core_load_state(core, st, n);
+	write_file(name, ".lay", out, 5 * CORE_W * CORE_H);
+	free(out), free(st);
+}
+
 static void command(char* line) {
 	char* hash = strchr(line, '#');
 	if (hash) *hash = 0;
@@ -354,6 +417,30 @@ static void command(char* line) {
 	} else if (!strcmp(cmd, "tap")) {
 		run(parse_buttons(argv[1]), 4);
 		run(0, 4);
+	} else if (!strcmp(cmd, "mash")) {
+		uint16_t seq[8];
+		int count = 0;
+		char buf[128];
+		snprintf(buf, sizeof(buf), "%s", argv[1] ? argv[1] : "");
+		for (char* b = buf; b && *b && count < 8;) {
+			char* next = strchr(b, ',');
+			if (next) *next++ = 0;
+			seq[count++] = parse_buttons(b);
+			b = next;
+		}
+		const long every = parse_num(argv[2]), n = parse_num(argv[3]);
+		if (!count || every < 8) fail("mash BUTTONS[,BUTTONS...] EVERY N", NULL);
+		for (long i = 0; i < n; i++) step(i % every < 4 ? seq[i / every % count] : 0);
+		core_set_pad(core, 0, 0);
+	} else if (!strcmp(cmd, "control")) {
+		control();
+	} else if (!strcmp(cmd, "layers")) {
+		write_layers(argv[1] ? argv[1] : "layers");
+	} else if (!strcmp(cmd, "signhere")) {
+		if (!argv[4]) fail("signhere X Y W H [BRIGHT]", NULL);
+		const PictureSign s = { (int)parse_num(argv[1]), (int)parse_num(argv[2]), (int)parse_num(argv[3]), (int)parse_num(argv[4]), argv[5] ? (uint8_t)parse_num(argv[5]) : 150, 0 };
+		if (s.x < 0 || s.y < 0 || s.x + s.w > CORE_W || s.y + s.h > CORE_H) fail("signhere: outside the picture", NULL);
+		printf("sign: { %d, %d, %d, %d, %d, 0x%08X }\n", s.x, s.y, s.w, s.h, s.bright, mapcap_sign(&s, core_frame(core)));
 	} else if (!strcmp(cmd, "until")) {
 		uint32_t a = parse_addr(argv[1]);
 		uint8_t mask = (uint8_t)parse_num(argv[2]), val = (uint8_t)parse_num(argv[3]);

@@ -17,6 +17,19 @@ A picture sign (`.sign` in a profile) is a part of a map that's always the same,
 is some other screen and isn't shown. `map NAME` and then `sign X Y W H` in a harness script print one; take it from as many
 places in the game as you can reach, and let a test go to them (`games/zelda_alttp/tests/signs.txt`).
 
+## A new game
+
+`python tools/newgame.py ROM ID` plays a ROM by itself until the player is in control, compares the game's memory there with
+its title and menus, and suggests the rule for "in play", the HUD's layer and lines, the logo, the stage's layers, and the
+screens that a button opens, with a picture sign. Everything is in `build/newgame/ID`: `report.txt` and the pictures it
+decided from. With `--write` it makes `games/ID` (profile, README, `game.json`, tests) and the lists.
+
+It's a draft, from the first minute of play. Look at every picture, play much further, and do what's marked TO DO. If it
+can't get to play by itself (a long intro, a name to enter), its `way_*.png` say how far it got: `--way` and `--at`.
+
+`games/ID/game.json` is the one place for what README.md and SUPPORTED-GAMES.md say about a game.
+`python tools/gamelists.py` makes both tables and `games/games.c` from these files; the release build checks them.
+
 ## Recorded sessions
 
 Test versions (a `VERSION` with `-test` or `-dev`) record every game played, from its start to its end, in

@@ -1,0 +1,9 @@
+{
+ "order": 20,
+ "version": "USA",
+ "second": "In a stage: the stage's map with where you are, twice its size, under the score, armor and weapon. The map updates while you play",
+ "short": "Stage map, score, armor and weapon",
+ "checked": "On a real RG DS",
+ "checked_short": "On a real RG DS (only the first stage's map was checked closely)",
+ "notes": "Only the first stage was checked closely. Later stages should work the same way"
+}

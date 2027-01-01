@@ -1,0 +1,9 @@
+{
+ "order": 90,
+ "version": "USA",
+ "second": "In a stage: the character, lives, health, score, time and weapon",
+ "short": "Character, health, score, time and weapon",
+ "checked": "On a real RG DS",
+ "checked_short": "On a real RG DS (only the first stage was checked closely)",
+ "notes": "The game has no map to show. Only the first stage was checked closely. The landspeeder and X-wing stages may differ"
+}

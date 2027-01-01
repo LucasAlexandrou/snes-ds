@@ -1,0 +1,8 @@
+{
+ "order": 40,
+ "version": "Japan and USA (the same game), v1.0",
+ "second": "The map of the area you're in, under the energy, ammo and minimap",
+ "short": "Area map, energy, ammo and minimap",
+ "checked": "On a PC only",
+ "notes": "Where the game can't be paused, such as in elevators, the last map stays, dimmed"
+}

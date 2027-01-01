@@ -19,7 +19,7 @@ Strings reach the template three ways (all in src/*.c):
   - a literal passed straight to a text-drawing call (DRAW_CALLS below);
   - the rows of config.c's settings tables, read by their shape.
 """
-import argparse, glob, os, re, sys
+import argparse, glob, os, re, struct, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
@@ -581,8 +581,59 @@ def load_langs(pot_msgs, problems, warnings):
         except Err as e:
             problems.append(str(e)); continue
         L.stats = check_lang(L, pot_msgs, problems, warnings)
+        if L.status != "test":
+            check_letters(L, problems)
         langs.append(L)
     return langs
+
+
+# the faces each script's texts are drawn in (src/textfont.c): every letter of a translation must be in its own ones.
+# Another language's face would stand in for a missing one, in another weight or shape
+FACES = {"han-sc": "NotoSansSC", "han-tc": "NotoSansTC", "jp": "NotoSansJP", "ko": "NotoSansKR"}
+
+
+def font_chars(name, cache={}):
+    """the characters a font in assets/fonts has (its cmap table, formats 4 and 12)"""
+    if name in cache:
+        return cache[name]
+    b, out = open(os.path.join(ROOT, "assets", "fonts", name), "rb").read(), set()
+    u = lambda f, o: struct.unpack_from(">" + f, b, o)
+    for i in range(u("H", 4)[0]):
+        tag, _, at, _ = u("4sIII", 12 + i * 16)
+        if tag != b"cmap":
+            continue
+        for j in range(u("H", at + 2)[0]):
+            s = at + u("HHI", at + 4 + j * 8)[2]
+            kind = u("H", s)[0]
+            if kind == 12:
+                for k in range(u("I", s + 12)[0]):
+                    lo, hi, _ = u("III", s + 16 + k * 12)
+                    out.update(range(lo, hi + 1))
+            elif kind == 4:
+                n = u("H", s + 6)[0] // 2
+                ends, starts = u("%dH" % n, s + 14), u("%dH" % n, s + 16 + n * 2)
+                deltas, offs = u("%dH" % n, s + 16 + n * 4), u("%dH" % n, s + 16 + n * 6)
+                for k in range(n):
+                    for c in range(starts[k], ends[k] + 1):
+                        g = c + deltas[k]
+                        if offs[k]:
+                            p = s + 16 + n * 6 + k * 2 + offs[k] + (c - starts[k]) * 2
+                            g = u("H", p)[0] if p + 2 <= len(b) else 0
+                        if g & 0xFFFF and c != 0xFFFF:
+                            out.add(c)
+    cache[name] = out
+    return out
+
+
+def check_letters(L, problems):
+    latin = font_chars("BarlowSemiCondensed-Medium.ttf") & font_chars("BarlowSemiCondensed-SemiBold.ttf") & font_chars("BarlowSemiCondensed-Bold.ttf")
+    latin = latin | (font_chars("Jost-500-MediumItalic.ttf") & font_chars("Jost-700-BoldItalic.ttf"))
+    own = [font_chars("%s-%s-subset.ttf" % (FACES[L.script], w)) for w in ("Regular", "Bold")] if L.script in FACES else [set()]
+    for e in L.entries:
+        text = "".join(e.str.values())
+        lacks = sorted({c for c in text if c not in "\n\t" and any(ord(c) not in latin and ord(c) not in f for f in own)})
+        if lacks:
+            problems.append("%s:%d: the fonts lack %s: %s" % (L.where, e.line, "".join(lacks), "tools/make_cjk_fonts.py" if L.script in FACES else "use another letter"))
 
 
 def check_lang(L, pot, problems, warnings):

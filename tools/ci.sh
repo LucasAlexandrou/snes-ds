@@ -32,6 +32,7 @@ echo "== the program"
 python3 build.py arm --sdl $B/out
 echo "== tests"
 python3 tools/i18n.py check
+python3 tools/gamelists.py --check
 T=build/tests; mkdir -p $T
 cc() { "$ZIG" cc -target x86_64-linux-gnu.2.31 -std=gnu11 -O1 -w -D_GNU_SOURCE -Isrc -I$B/out/include/SDL2 -Ithird_party/lakesnes -Ithird_party/zip "$@" -lm -lpthread; }
 # (it opens no sound device: SDL's functions are there only to link)

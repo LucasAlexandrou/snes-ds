@@ -1,0 +1,8 @@
+{
+ "order": 50,
+ "version": "USA",
+ "second": "The health bars and DP are always at the top. In dungeons: the radar with you, the enemies and what's left to find. In towns and houses: your items",
+ "short": "Dungeon radar, items, health",
+ "checked": "On a PC only",
+ "notes": "While someone talks, the last picture stays"
+}

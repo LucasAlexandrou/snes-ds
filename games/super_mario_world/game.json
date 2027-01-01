@@ -1,0 +1,9 @@
+{
+ "order": 110,
+ "version": "USA, v1.0",
+ "second": "The world map, showing where you entered the level, under the lives, time, coins and score",
+ "short": "World map, status bar",
+ "checked": "Not tested here",
+ "checked_short": "Not tested here. Its support comes from SNES-DS",
+ "notes": "Support comes from SNES-DS. The item in reserve stays on the game's screen"
+}

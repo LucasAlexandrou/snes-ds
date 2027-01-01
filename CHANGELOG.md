@@ -19,7 +19,10 @@
 - Every map and menu is known by its picture before it's shown, so another screen can't get through: new for A Link to
   the Past, Super Metroid, Cybernator and Illusion of Gaia. Not checked for Super Mario World and Yoshi's Island (no ROM
   to take it from); they work as before.
-- Super Star Wars' and Incantation's HUD rules look at a second place in memory too.
+- Super Star Wars: in the landspeeder's stage the HUD jumped back to the game screen all the time, and the second screen
+  lost it. It's known by what it's drawn from now, in every stage, and stays below from one stage to the next. The same for
+  Super Castlevania IV, where it could be on the game screen while a new stage faded in.
+- Incantation's HUD rule looks at a second place in memory too.
 - Japanese, Korean and Chinese menus: letters that were missing or came from another font are there now.
 - For developers: `tools/newgame.py` drafts a new game's support, the game lists are made from `games/<id>/game.json`,
   and the biggest source files are in smaller ones, with what BananaOS does its own way behind `src/platform.h`.

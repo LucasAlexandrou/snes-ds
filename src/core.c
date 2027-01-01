@@ -157,6 +157,11 @@ uint8_t core_probe(Core* c, uint32_t addr) {
 	return on;
 }
 
+uint16_t core_tile(Core* c, int bg, int column, int row) {
+	const Ppu* p = c->snes->ppu;
+	return p->vram[(p->bgLayer[bg - 1].tilemapAdr + row * 32 + column) & 0x7fff];
+}
+
 void core_poke(Core* c, uint32_t addr, uint8_t val) {
 	uint8_t* w = wram_at(c, addr);
 	if (w) *w = val;

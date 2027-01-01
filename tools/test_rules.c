@@ -2,6 +2,7 @@
 /* The rules of the profiles (src/profiles.h): what the macros mean, and that every game's are in order
  * (profiles_check: a map without a picture sign fails). Needs no ROM. */
 #include <stdio.h>
+#include <string.h>
 
 #include "profiles.h"
 
@@ -46,6 +47,18 @@ int main(void) {
 	core_wram(c)[0x10] = 0;
 	IS(false, PROBE_IN(A, 1, 2));
 	IS(false, PROBE_RANGE(A, 1, 2));
+	/* a word in a tilemap, wherever its letters are: BG3's is at 0 here */
+	uint16_t* v = (uint16_t*) core_vram(c);
+	static const TileSign word = { .bg = 3, .y0 = 1, .y1 = 2, .n = 5, .from = { 0, -16, 8, -1, -14 } };
+	static const uint16_t at[] = { 0x295E, 0x29CA };
+	for (int k = 0; k < 2; k++) {
+		for (int i = 0; i < 5; i++) v[2 * 32 + 27 + i] = (uint16_t) (at[k] + word.from[i]); /* (at the row's end) */
+		if (!tiles_match(c, &word)) printf("FAIL  the word isn't found\n"), ++bad;
+	}
+	v[2 * 32 + 30]++;
+	if (tiles_match(c, &word)) printf("FAIL  another word is taken for it\n"), ++bad;
+	v[2 * 32 + 30]--, memmove(v + 3 * 32, v + 2 * 32, 64), memset(v + 2 * 32, 0, 64);
+	if (tiles_match(c, &word)) printf("FAIL  the word is found on a row it isn't asked for on\n"), ++bad;
 	core_free(c);
 	const int wrong = profiles_check(say);
 	printf("rules: %s\n", bad + wrong ? "NOT ok" : "ok");

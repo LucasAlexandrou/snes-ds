@@ -86,7 +86,7 @@ def script(i, s, rom, needs):
 
 def recording(f, rom):
     t0 = time.time()
-    r = subprocess.run([harness, "--replay", "check", rom, f, "--delay", "50", "--not-worse"], capture_output=True, text=True)
+    r = subprocess.run([harness, "--replay", "check", rom, f, "--delay", "50", "--not-worse", "--max-gaps", "0"], capture_output=True, text=True)
     os.makedirs("build/check", exist_ok=True)
     open(f"build/check/{os.path.basename(f)}.log", "w").write(r.stdout + r.stderr)
     why = "; ".join(l.strip() for l in r.stdout.splitlines() if "isn't" in l or "blank while" in l or "on the game's screen for" in l or "flickered\n" in l + "\n") or last(r.stderr, "see build/check")

@@ -14,6 +14,9 @@
 /* see-through: the HUD's lines, over the background, so it reads */
 #define HUD_SHADE 0xC0101418u
 
+/* on the game's title, the last HUD goes this soon, however long idleAfter is */
+#define HOME_IDLE 300
+
 static void compose(Screen2* s);
 
 enum { SHOW_TITLE, SHOW_MAP, SHOW_DIM, SHOW_MENU };
@@ -478,12 +481,14 @@ void screen2_after_frame(Screen2* s, Core* game) {
 	}
 no_hud:
 	if (!s->splitOn) s->noHud = 0; /* the HUD is on the game screen then */
-	else if (++s->noHud == (s->p ? s->p->idleAfter : 0) && s->noHud > 0) {
+	else s->noHud++;
+	const bool home = s->p && s->p->home[0].addr && probes_match(game, s->p->home);
+	const int idle = s->p ? s->p->idleAfter : 0, enough = home && idle > HOME_IDLE ? HOME_IDLE : idle;
+	if (idle && s->noHud >= enough && (s->haveHud || s->noHud == enough)) {
 		s->haveHud = s->haveMap = false;
 		s->roomChanged = true;
 		s->why = "no HUD for a while";
 	}
-	bool home = s->p && s->p->home[0].addr && probes_match(game, s->p->home);
 	if (home) {
 		if (s->haveMap) s->why = "not in play (home)";
 		s->haveMap = false;
@@ -548,6 +553,10 @@ no_hud:
 }
 
 void screen2_last_frame(Screen2* s, Screen2Frame* out) { *out = s->last; }
+
+int screen2_hud_rule(Screen2* s) { return !s->rule || s->rule->kind != SPLIT_HUD ? 0 : s->holding ? 2 : 1; }
+
+bool screen2_has_hud(Screen2* s) { return s->haveHud; }
 
 void screen2_follow(Screen2* s, bool ask, int handed) {
 	s->follow = true;

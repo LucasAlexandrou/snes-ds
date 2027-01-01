@@ -32,13 +32,14 @@ const Profile game_super_castlevania_iv = {
 	.crc32 = { 0xB64FFB12 }, /* USA, v1.0 */
 	/* the title screen's logo */
 	.logo = { .steps = { { 0, 2300 } }, .layers = LAYER_BG1 },
-	/* while the HUD is drawn; state 03 (and the first frames of 04) load
-	 * with the screen off and have no rule, so the second screen keeps the
-	 * last HUD instead of going blank */
+	/* while the HUD's "SCORE" is on BG3, whatever STAGE says: a list of its
+	 * states left the HUD on the game screen in one that wasn't in it (07) */
 	.split = {
-		{ .when = { IN_GAME, PROBE_IN(STAGE, 0x04, 0x05, 0x06, 0x0A, 0x0C) }, HUD },
+		{ .when = { IN_GAME }, HUD, .word = { .bg = 3, .y0 = 0, .y1 = 3, .n = 5, .from = { 0, -0x10, -0x04, -0x01, -0x0E } } },
 	},
 	.hudShowY0 = 0, .hudShowY1 = 32,
+	/* a stage loads with the screen off: the last HUD stays (it has some 2500 pixels) */
+	.hudMin = 400,
 	/* the block Simon is in: its two layers, below the HUD's strip */
 	.back = { .take = { IN_GAME, PROBE(STAGE, 0x05) }, .room = { 0x7E0086 }, .layers = LAYER_BG1 | LAYER_BG2, .y = 32, .w = 256, .h = 192 },
 	/* the game has no map: .map stays off */

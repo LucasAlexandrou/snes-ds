@@ -1,5 +1,7 @@
 # Super Star Wars: a minute and a half of busy play: the HUD must never be back on the game screen
 load play
+# the HUD's "SCORE:" in BG3's tilemap, the rule's
+tiles 3 13 1 6
 long 2 0
 long 10 0 RIGHT+Y
 long 4 0

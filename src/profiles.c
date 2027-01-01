@@ -64,6 +64,25 @@ bool probes_match(Core* c, const MemProbe* p) {
 	return all;
 }
 
+bool tiles_match(Core* c, const TileSign* t) {
+	if (!t->bg) return true;
+	for (int y = t->y0; y <= t->y1; y++) {
+		for (int x = 0; x + t->n <= 32; x++) {
+			const uint16_t first = core_tile(c, t->bg, x, y);
+			int k = 1;
+			while (k < t->n && core_tile(c, t->bg, x + k, y) == (uint16_t) (first + t->from[k])) k++;
+			if (k == t->n) return true;
+		}
+	}
+	return false;
+}
+/* too short, or the same tile over and over, as an empty row has */
+static bool word_wrong(const TileSign* t) {
+	int other = 0;
+	for (int k = 1; k < t->n && k < 8; k++) other += t->from[k] != t->from[k - 1];
+	return t->bg && (t->bg > 4 || t->y1 > 31 || t->y0 > t->y1 || t->n < 4 || t->n > 8 || t->from[0] || other < 3);
+}
+
 static int rule_wrong(const MemProbe* p) {
 	if (p[PROBES - 1].addr == OR_ADDR) return 1; /* nothing after it */
 	for (int i = 0; i < PROBES && p[i].addr; i++) {
@@ -98,7 +117,8 @@ int profiles_check(void (*say)(const char* id, const char* what)) {
 		const Profile* p = games[i];
 		for (int k = 0; k < SPLITS && p->split[k].layers; k++) {
 			if (rule_wrong(p->split[k].when)) bad += wrong(say, p, "a split rule that can't be right");
-			if (rule_thin(p->split[k].when) && !p->thinRule) bad += wrong(say, p, "a split rule on a single byte: add another condition, or say why not (thinRule)");
+			if (word_wrong(&p->split[k].word)) bad += wrong(say, p, "a word in the tilemap that can't be right");
+			if (rule_thin(p->split[k].when) && !p->split[k].word.bg && !p->thinRule) bad += wrong(say, p, "a split rule on a single byte: add another condition, or say why not (thinRule)");
 		}
 		if (rule_wrong(p->home)) bad += wrong(say, p, "home can't be right");
 		int depth = 0;
@@ -124,7 +144,7 @@ int profiles_check(void (*say)(const char* id, const char* what)) {
 const SplitRule* profile_split(const Profile* p, Core* c) {
 	if (!p) return NULL;
 	for (int i = 0; i < SPLITS && p->split[i].layers; i++) {
-		if (probes_match(c, p->split[i].when)) return &p->split[i];
+		if (probes_match(c, p->split[i].when) && tiles_match(c, &p->split[i].word)) return &p->split[i];
 	}
 	return NULL;
 }

@@ -72,6 +72,11 @@ expect 0x70 06
 until 0x70 0xFF 0x05 300
 expect 0x70 05
 expect 0x7C 03
+# stage state 07, the next stage (poked): the HUD is never back on the game screen
+load play
+poke 0x70 7
+long 400 0
+counts 0 0
 # the stage behind the HUD, without anyone in it
 load play
 both 160 stage back

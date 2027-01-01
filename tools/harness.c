@@ -22,9 +22,11 @@
  *                              (fails after MAX frames)
  *   mash BUTTONS[,BUTTONS...] EVERY N
  *                              N frames, tapping the next of these every EVERY frames
+ *   pad2 BUTTONS               the second controller holds these from now on (- none)
  *   control                    whether the player moves something: RIGHT, LEFT and nothing for 45
  *                              frames each, from here, and back (for tools/newgame.py)
  *   layers NAME                OUTDIR/NAME.lay: each layer alone, a byte a pixel (0: nothing there)
+ *   tiles BG X Y N             N tiles of that background's tilemap from there, minus the first (for a TileSign)
  *   signhere X Y W H [BRIGHT]  that part of the game's picture now, as a PictureSign
  *   shot NAME                  OUTDIR/NAME.png
  *   layershot NAME             NAME_bg1..bg4, _obj, _nobg3 (next frame, each alone)
@@ -432,6 +434,8 @@ static void command(char* line) {
 		if (!count || every < 8) fail("mash BUTTONS[,BUTTONS...] EVERY N", NULL);
 		for (long i = 0; i < n; i++) step(i % every < 4 ? seq[i / every % count] : 0);
 		core_set_pad(core, 0, 0);
+	} else if (!strcmp(cmd, "pad2")) {
+		core_set_pad(core, 1, parse_buttons(argv[1]));
 	} else if (!strcmp(cmd, "control")) {
 		control();
 	} else if (!strcmp(cmd, "layers")) {
@@ -441,6 +445,12 @@ static void command(char* line) {
 		const PictureSign s = { (int)parse_num(argv[1]), (int)parse_num(argv[2]), (int)parse_num(argv[3]), (int)parse_num(argv[4]), argv[5] ? (uint8_t)parse_num(argv[5]) : 150, 0 };
 		if (s.x < 0 || s.y < 0 || s.x + s.w > CORE_W || s.y + s.h > CORE_H) fail("signhere: outside the picture", NULL);
 		printf("sign: { %d, %d, %d, %d, %d, 0x%08X }\n", s.x, s.y, s.w, s.h, s.bright, mapcap_sign(&s, core_frame(core)));
+	} else if (!strcmp(cmd, "tiles")) {
+		const int bg = (int)parse_num(argv[1]), x = (int)parse_num(argv[2]), y = (int)parse_num(argv[3]), n = (int)parse_num(argv[4]);
+		const uint16_t first = core_tile(core, bg, x, y);
+		printf("tiles: BG%d %d,%d first %04X, minus it:", bg, x, y, first);
+		for (int i = 0; i < n; i++) printf(" %d", (int16_t) (core_tile(core, bg, x + i, y) - first));
+		printf("\n");
 	} else if (!strcmp(cmd, "until")) {
 		uint32_t a = parse_addr(argv[1]);
 		uint8_t mask = (uint8_t)parse_num(argv[2]), val = (uint8_t)parse_num(argv[3]);

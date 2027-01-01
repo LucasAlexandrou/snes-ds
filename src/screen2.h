@@ -87,6 +87,9 @@ typedef struct {
 	int hudGap;  /* the HUD is back from this many frames on the game's screen */
 } Screen2Frame;
 void screen2_last_frame(Screen2* s, Screen2Frame* out);
+/* for tests: a HUD rule held for the last frame (1), or held on (2); the second screen has a HUD */
+int screen2_hud_rule(Screen2* s);
+bool screen2_has_hud(Screen2* s);
 /* a replay: the next frame asks for a capture, and is handed the one it's
  * waiting for, when these say so and at no other time (handed: the MapResult it got then, or -1) */
 void screen2_follow(Screen2* s, bool ask, int handed);

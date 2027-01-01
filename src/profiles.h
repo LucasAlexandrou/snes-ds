@@ -52,6 +52,17 @@ typedef struct {
 } PictureSign;
 #define SIGNS 4
 
+/* A word in a background's tilemap, such as a HUD's "SCORE:", wherever it is on rows y0 to y1 (both included).
+ * Its tiles are told by how far each is from the first, as a stage may keep its letters, and its tilemap,
+ * somewhere else in video memory: a HUD is there when what it's drawn from is, whatever a counter in
+ * memory says (the harness's `tiles` prints them) */
+typedef struct {
+	uint8_t bg;      /* 1 to 4; 0: none */
+	uint8_t y0, y1;
+	uint8_t n;       /* tiles in a row (up to 8) */
+	int16_t from[8]; /* minus the first one: from[0] is 0 */
+} TileSign;
+
 /* buttons held for some frames (buttons 0: just wait) */
 typedef struct {
 	uint16_t buttons;
@@ -75,6 +86,7 @@ typedef struct {
 	 * attributes (vhoopppN) & spriteMask are spriteAttr: a HUD made of
 	 * sprites, among the game's own */
 	uint8_t sprites, spriteMask, spriteAttr;
+	TileSign word; /* and this is in the tilemap */
 } SplitRule;
 
 #define SPLITS 4
@@ -184,7 +196,8 @@ typedef struct {
 	 * flag that drops for a frame now and then */
 	uint8_t hudHold;
 	/* no HUD for this many frames: the game is somewhere else (a title, a
-	 * briefing), so the second screen goes back to the title (0: never) */
+	 * briefing), so the second screen goes back to the title (0: never;
+	 * 300 at most while `home` matches) */
 	int idleAfter;
 	/* while a SPLIT_HUD is on the second screen, the game screen's lines
 	 * worth showing: for a game whose HUD has a strip of its own, with
@@ -212,6 +225,7 @@ bool profile_has_header(const char* title);
 uint32_t rom_crc32(const uint8_t* rom, size_t size);
 
 bool probes_match(Core* c, const MemProbe* p);
+bool tiles_match(Core* c, const TileSign* t); /* (one without a bg always does) */
 /* every profile: rules that can't be right, maps without a picture sign.
  * How many; say() gets each, and what profiles say isn't checked */
 int profiles_check(void (*say)(const char* id, const char* what));

@@ -12,6 +12,9 @@
  *   --out DIR            where pictures go
  *   --shots N            both screens every N frames
  *   --changes            and whenever the second screen changes to something else or something looks wrong
+ *   --watch FILE A,B..   what each frame ran with, a line each, into FILE: its number, if a HUD rule held (1) or held
+ *                        on (2), the lit pixels the split picture has, and of them those as bright as hudBright, if
+ *                        the second screen has a HUD, how often its picture was made so far, then the bytes at these addresses (hex; core.h's AT_* too)
  *   --delay N            captures as the profile now asks for them, N frames each, not when the recording had them
  *                        (after a change to a profile: what would the player have seen?)
  *   --not-worse          fail if it went back to the title, or the HUD to the game's screen, more often than then, or
@@ -259,10 +262,19 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 	uint64_t from = 0, to = frames;
 	long shots = 0, delay = 0, maxTitle = -1, maxGaps = -1;
 	bool changes = false, notWorse = false;
+	FILE* watch = NULL;
+	uint32_t at[40];
+	int nAt = 0;
 	for (int i = 0; i < argc; ++i) {
 		const char* v = i + 1 < argc ? argv[i + 1] : NULL;
 		if (!strcmp(argv[i], "--changes")) { changes = true; continue; }
 		if (!strcmp(argv[i], "--not-worse")) { notWorse = true; continue; }
+		if (!strcmp(argv[i], "--watch") && i + 2 < argc) {
+			if (!(watch = fopen(argv[i + 1], "w"))) die("can't write", argv[i + 1]);
+			for (const char* a = argv[i + 2]; a && nAt < 40; a = strchr(a, ','), a = a ? a + 1 : a) at[nAt++] = (uint32_t) strtoul(a, NULL, 16);
+			i += 2;
+			continue;
+		}
 		if (!v) die("an option without its value", argv[i]);
 		if (!strcmp(argv[i], "--from")) from = strtoull(v, NULL, 10);
 		else if (!strcmp(argv[i], "--to")) to = strtoull(v, NULL, 10);
@@ -348,9 +360,22 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 		}
 		if (!delay) screen2_follow(s2, ask, handed);
 		core_set_pad(core, 0, pads[f][0]), core_set_pad(core, 1, pads[f][1]);
+		uint8_t byte[40];
+		for (int i = 0; i < nAt; ++i) byte[i] = core_probe(core, at[i]);
 		screen2_before_frame(s2, core);
 		core_run_frame(core);
 		screen2_after_frame(s2, core);
+		if (watch && f >= from) {
+			int lit = 0, bright = 0;
+			const uint32_t* p = core_split_frame(core);
+			for (int i = 0; i < CORE_W * CORE_H; ++i) {
+				const int b = prof ? prof->hudBright : 0;
+				if (p[i] >> 24) ++lit, bright += (int) (p[i] >> 16 & 255) >= b || (int) (p[i] >> 8 & 255) >= b || (int) (p[i] & 255) >= b;
+			}
+			fprintf(watch, "%llu %d %d %d %d %u", (unsigned long long) f, screen2_hud_rule(s2), lit, bright, screen2_has_hud(s2), screen2_pictures(s2));
+			for (int i = 0; i < nAt; ++i) fprintf(watch, " %02X", byte[i]);
+			fputc('\n', watch);
+		}
 		if (f < from) { Screen2Frame x; screen2_last_frame(s2, &x); was = (uint32_t) x.showing; continue; }
 
 		Screen2Frame now;
@@ -404,6 +429,7 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 	printf("%s", delay ? "\n" : "; ");
 	if (!delay) printf("not as then: %d\n", other + captureOther);
 	if (pics) printf("%d pictures in %s\n", pics, outDir);
+	if (watch) fclose(watch);
 	screen2_free(s2);
 	const bool worse = notWorse && (titles > titlesThen || gaps > gapsWere || fl.n > flThen.n);
 	const bool bad = worse || wrong || savesWrong || blank || other || captureOther || (maxTitle >= 0 && c.toTitle > maxTitle) || (maxGaps >= 0 && gaps > maxGaps);

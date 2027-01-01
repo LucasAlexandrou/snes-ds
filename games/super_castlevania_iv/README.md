@@ -12,8 +12,7 @@
 
 - **HUD** (score, Simon's and the enemy's health, the subweapon box, block, hearts, lives, time): BG3 lines 0-31 and
   the sprites on them (the subweapon's icon in the box is a sprite). It leaves the game screen in the game
-  (`$0032` = `04`) while the stage state `$0070` is `04` fading in, `05` play (paused too), `06` dying, `0A` hit or
-  `0C` falling into a pit; the game screen's top 32 lines are left with the backdrop colour.
+  (`$0032` = `04`) whenever its word "SCORE" is there; the game screen's top 32 lines are left with the backdrop colour.
 - **Behind it and the logo:** the block Simon is in (BG1 and BG2 from line 32 on, so nobody is in it), darkened, held
   still, taken again when `$7E0086` changes.
 - **Map:** the game has none; the map capture is off.
@@ -36,8 +35,9 @@ In play, BG1 is the stage's front and BG2 its back from line 32 down; BG3 holds 
 
 ## Findings
 
-- The HUD is drawn in every stage state but `03` (and the first frame or two of `04`): those load with the screen
-  off and have no rule, so the second screen keeps the last HUD instead of going blank.
+- The rule is the HUD's "SCORE" in BG3's tilemap (profiles.h, `TileSign`), not a list of stage states: one that wasn't
+  listed (`07`) fades in with the HUD on the game screen. While a stage loads, with the screen off, the second screen
+  keeps the last HUD (`hudMin`).
 - Pausing doesn't change `$0070`: the HUD stays on the second screen while paused.
 - The stage's sprites can be drawn over the HUD's lines (a poked position shows it), but none went there in play; one
   that did would show on the second screen with the HUD.

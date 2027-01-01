@@ -74,6 +74,8 @@ uint8_t core_peek(Core* c, uint32_t addr);
 #define AT_MODE 0x1000002u         /* the background mode, 0 to 7 */
 #define AT_VRAM(byte) (0x2000000u + (byte)) /* video memory, up to 0xFFFF */
 uint8_t core_probe(Core* c, uint32_t addr);
+/* an entry of a background's tilemap (bg: 1 to 4; its first 32x32): the tile, its palette and flips */
+uint16_t core_tile(Core* c, int bg, int column, int row);
 void core_poke(Core* c, uint32_t addr, uint8_t val);
 
 /* leave layers out of the picture on lines [y0, y1) (LAYER_* bits);

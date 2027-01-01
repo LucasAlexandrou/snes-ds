@@ -12,7 +12,8 @@
 
 - **SSW-1** In a stage: the whole HUD (character, lives, health, score, time, weapon), over the game's logo.
 - **SSW-2** It is taken off the game screen. The stage's title card and the enemies that fly behind the HUD stay there.
-- **SSW-3** Paused: the HUD stays. Dying, while the stage starts again: the last whole HUD stays, without fading.
+- **SSW-3** Paused: the HUD stays. Dying, while the stage starts again, and from one stage to the next (the bonuses, the
+  scene, loading): the last whole HUD stays, without fading.
 - **SSW-4** Title, opening and game over: the game's logo, five seconds after the HUD has gone.
 - **SSW-5** Behind the HUD and the logo: the stage where it starts, without anyone in it (BG1 and BG2), darkened and
   still, taken again after each black screen.
@@ -22,8 +23,9 @@
 
 | Address | What it is | Values seen |
 |---|---|---|
-| `$7E00BB` | How deep the parts of a frame are nested | `03` in a stage from its title card on, `02` on busy frames, rarely `00`, `01` or `FF` for one; `00` title, opening, game over |
+| `$7E00BB` | How deep the parts of a frame are nested: **no use as a rule** | `03` or `02` in the Dune Sea; anything from `EA` to `FF` in the landspeeder's stage, as it drifts |
 | `$7E038D` | In a stage | `01` from its loading to the game over; `00` title, opening |
+| `$7E086E` | Jawas left in the landspeeder's stage | `0C` at its start; `00`: "Head towards Sandcrawler" |
 | `$7E08C0` | Where the stage starts again | `01` further on in the Dune Sea |
 
 ## Findings
@@ -32,8 +34,12 @@
   is on BG3 as well, from line 32.
 - Between lives the HUD fades to black by its palette, so only a HUD with enough bright pixels is taken (`hudBright`).
 
-- `$7E00BB` drops on busy frames, so the rule tests only its second bit, and the HUD is kept off the game screen for 6
-  frames after it stops matching (`hudHold`). Testing for `03` alone let the HUD jump back about 12 times a minute.
+- The HUD is known by its word "SCORE:" in BG3's tilemap (profiles.h, `TileSign`), not by a byte. The landspeeder's stage
+  has its tilemap at word `$4800`, not `$1000`, and its letters `$6C` tiles further on, but the same font, so how far each
+  letter is from the S is the same.
+- Up to 0.3.0-test2 the rule was `$7E00BB`'s second bit. In the landspeeder's stage that left the HUD on the game screen
+  in 2146 of a session's 6634 frames, once for 11 seconds, after which the second screen had lost it too.
+- "STAGE CLEAR" is on BG3 from line 24: with no HUD there, all of it stays on the game screen now.
 
 ## Tests
 
@@ -43,5 +49,5 @@ never be back on the game screen).
 
 ## To do
 
-- **Only the first stage, the Dune Sea, has been seen.** To check: the other characters, the stages in the landspeeder
-  and the X-wing, whose HUD may be another one, and the bosses.
+- Seen: the Dune Sea, the landspeeder, outside the Sandcrawler. To check: the other characters, the X-wing's stages and the
+  later bosses. A HUD without the word "SCORE:" would stay on the game screen, whole.

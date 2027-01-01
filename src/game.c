@@ -167,7 +167,7 @@ static void take_pictures(void) {
 		diff |= c ^ shown.second[i];
 		shown.second[i] = c;
 	}
-	bool empty = screen2_empty(s2);
+	bool empty = screen2_wants_title(s2);
 	int y0, y1;
 	screen2_free_lines(s2, &y0, &y1);
 	if (diff || empty != shown.empty || !shown.have || y0 != shown.freeY0 || y1 != shown.freeY1) shown.secondNew = true;
@@ -1582,6 +1582,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	screen2_set_backdrop(s2, cfg->logoBlack ? 0 : 0x101418);
 	screen2_set_see_through(s2, false);
 	screen2_set_refresh(s2, cfg->mapInterval);
+	screen2_set_back(s2, getenv("SNESDUAL_BACKDROP") ? atoi(getenv("SNESDUAL_BACKDROP")) : 0);
 	screen2_log(s2, false);
 	fprintf(stderr, "game %s (%s), %s; second screen: %s; save %s\n", gp.base, emu.code, emu.pal ? "50 Hz" : "60 Hz", prof ? prof->id : "none for this game", gp.sav);
 

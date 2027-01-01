@@ -41,6 +41,12 @@ void screen2_free_lines(Screen2* s, int* y0, int* y1);
  * HUD's lines half dark), for a background drawn under it */
 void screen2_set_see_through(Screen2* s, bool on);
 
+/* how a game with a backdrop (BackdropSpec) has its HUD */
+enum { BACK_OFF, BACK_PLAIN, BACK_LOGO }; /* as games without; over the place it's in; with room for the logo too */
+void screen2_set_back(Screen2* s, int style);
+/* room for the logo or the game's name: screen2_empty, and not a backdrop without them */
+bool screen2_wants_title(Screen2* s);
+
 /* the colour (0xRRGGBB) where it has nothing */
 void screen2_set_backdrop(Screen2* s, uint32_t rgb);
 

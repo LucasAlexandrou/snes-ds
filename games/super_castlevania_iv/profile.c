@@ -39,5 +39,13 @@ const Profile game_super_castlevania_iv = {
 		{ .when = { IN_GAME, PROBE_IN(STAGE, 0x04, 0x05, 0x06, 0x0A, 0x0C) }, HUD },
 	},
 	.hudShowY0 = 0, .hudShowY1 = 32,
+	/* the block Simon is in, its two layers below the HUD's strip; the
+	 * health bars across the top, the subweapon and the numbers under them */
+	.back = {
+		.take = { IN_GAME, PROBE(STAGE, 0x05) },
+		.room = { 0x7E0086 },
+		.layers = LAYER_BG1 | LAYER_BG2, .y = 32, .w = 256, .h = 192,
+		.pieces = { { 8, 7, 120, 25, 8, 8, 2 }, { 132, 0, 32, 32, 12, 64, 2 }, { 168, 7, 80, 25, 88, 72, 2 } },
+	},
 	/* the game has no map: .map stays off */
 };

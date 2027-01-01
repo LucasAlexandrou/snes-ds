@@ -461,7 +461,8 @@ void screen2_after_frame(Screen2* s, Core* game) {
 				uint8_t b = s->p->hudBright;
 				lit += f[i] >> 24 && (!b || (f[i] >> 16 & 255) >= b || (f[i] >> 8 & 255) >= b || (f[i] & 255) >= b);
 			}
-			if (lit < s->p->hudMin) {
+			const bool whole = !s->p->hudWhole || core_split_whole(game, s->p->hudShowY0, s->p->hudShowY1);
+			if (lit < s->p->hudMin || (!whole && !s->haveHud)) {
 				s->cropHold = 0;
 				goto no_hud;
 			}
@@ -473,7 +474,7 @@ void screen2_after_frame(Screen2* s, Core* game) {
 			s->hudY0 = show ? s->p->hudShowY0 : r->y0 < 0 ? 0 : r->y0;
 			s->hudY1 = show ? s->p->hudShowY1 : r->y1 > CORE_H ? CORE_H : r->y1;
 			const size_t from = (size_t) s->hudY0 * CORE_W, bytes = s->hudY1 > s->hudY0 ? (size_t) (s->hudY1 - s->hudY0) * CORE_W * sizeof(*f) : 0;
-			if ((!fading || !had) && memcmp(s->hud + from, f + from, bytes)) memcpy(s->hud + from, f + from, bytes), s->now.hud++;
+			if (whole && (!fading || !had) && memcmp(s->hud + from, f + from, bytes)) memcpy(s->hud + from, f + from, bytes), s->now.hud++;
 			for (int y = s->hudY0; y < s->hudY1; y++) {
 				const bool was = s->hudLine[y];
 				for (int x = 0; x < CORE_W && !s->hudLine[y]; x++) s->hudLine[y] = f[y * CORE_W + x] >> 24;

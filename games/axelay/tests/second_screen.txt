@@ -1,0 +1,16 @@
+# Axelay: the HUD while shooting, paused, and after the game is over
+load play
+both 90 start back
+hold RIGHT+Y 60
+hold LEFT+Y 90
+both 5 moving
+tap START
+wait 30
+both 60 paused
+tap START
+wait 30
+both 60 on
+trial over 6
+random 7 5000
+trialend 0
+sheet s

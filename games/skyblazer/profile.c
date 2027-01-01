@@ -27,9 +27,9 @@ const Profile game_skyblazer = {
 	.split = {
 		{ .when = { HUD_TILES }, .kind = SPLIT_HUD, .layers = LAYER_BG3, .y0 = 8, .y1 = 32, .mapOf = 3, .map = HUD_MAP },
 	},
-	.hudShowY0 = 8, .hudShowY1 = 32,
+	.hudShowY0 = 15, .hudShowY1 = 31,
 	/* (2100 pixels at least; a stage starts again 2 seconds after the HUD has gone) */
-	.hudMin = 530, .idleAfter = 180,
+	.hudMin = 530, .hudWhole = true, .idleAfter = 180,
 	/* the place where it starts (after each black screen) */
 	.back = { .take = { HUD_TILES }, .wait = 60, .layers = LAYER_BG1 | LAYER_BG2 },
 	/* the game's own map is the world's, between stages: nothing opens it in one, so .map stays off */

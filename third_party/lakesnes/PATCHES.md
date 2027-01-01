@@ -95,7 +95,7 @@ Only a cartridge of the new type 4 has one, so for every other game nothing runs
 ## A HUD with a tilemap of its own (this project)
 
 - `ppu.c`, `ppu.h`: `splitBg` and `splitMap`: a background goes to the split picture only on the lines it draws from that
-  tilemap. Off for every game whose profile doesn't ask for it, and not part of a save state.
+  tilemap, and `splitOff` says on which lines it didn't. If it's only on the sub screen there, it's taken from that. Off for every game whose profile doesn't ask for it, and not part of a save state.
 
 ## Save states
 

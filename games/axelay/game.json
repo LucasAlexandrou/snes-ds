@@ -1,8 +1,8 @@
 {
- "order": 1000,
- "version": "TO DO: region",
- "second": "In play: the HUD",
- "short": "HUD",
+ "order": 15,
+ "version": "USA",
+ "second": "In a stage: score, high score, lives and the three weapons",
+ "short": "Score, lives and weapons",
  "checked": "On a PC only",
- "notes": "Only the start of the game was checked"
+ "notes": "The game has no map to show"
 }

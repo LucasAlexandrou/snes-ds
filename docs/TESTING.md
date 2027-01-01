@@ -27,6 +27,21 @@ decided from. With `--write` it makes `games/ID` (profile, README, `game.json`, 
 It's a draft, from the first minute of play. Look at every picture, play much further, and do what's marked TO DO. If it
 can't get to play by itself (a long intro, a name to enter), its `way_*.png` say how far it got: `--way` and `--at`.
 
+What a draft is worth, from Skyblazer, Axelay and Sparkster (version 0.4.0), two to three minutes each:
+
+- Right each time: the HUD's background and lines, the stage's layers, that START only pauses, and the logo (but for Axelay's,
+  whose frame is on a second layer: look at it beside the title screen).
+- Wrong each time at first: the rule. Bytes of memory that are the same all through a minute of play are mostly chance. Now it
+  takes tiles of the HUD itself, in the tilemap that the game draws it from, and keeps the split to that tilemap. Redone from
+  nothing, it found the same as by hand for all three. Look out for a number or a weapon among the tiles it picked, such as
+  Axelay's high score.
+- Never there: the rest of the game. That is most of the work, and goes like this:
+  1. Find the byte that says which stage to load: compare `dumpram` of two stages for bytes that went up by one or so, and
+     `freeze` each on the title while starting a game. Passwords do it too.
+  2. From every stage, with the lives or energy frozen, `trial NAME 20`, `random SEED 24000` and `trialend`, and look at every
+     picture. That is what found a boss with its HUD elsewhere, and a HUD half drawn for one frame after a black screen
+     (`.hudWhole`).
+
 `games/ID/game.json` is the one place for what README.md and SUPPORTED-GAMES.md say about a game.
 `python tools/gamelists.py` makes both tables and `games/games.c` from these files; the release build checks them.
 

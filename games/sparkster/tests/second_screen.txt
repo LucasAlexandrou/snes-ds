@@ -1,0 +1,16 @@
+# Sparkster: the HUD while moving, paused, and when the lives are gone
+load play
+hold RIGHT 50
+hold RIGHT+B 50
+hold RIGHT+Y 50
+both 90 moving back
+tap START
+wait 30
+both 60 paused
+tap START
+wait 30
+both 60 on
+trial random 6
+random 3 8000
+trialend 0
+sheet s

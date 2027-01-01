@@ -1,0 +1,174 @@
+# Sparkster: places of the other levels (on foot only: the ones on something to ride need the level's own start)
+load title
+freeze 88 1
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place1 back
+load title
+freeze 88 2
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place2 back
+load title
+freeze 88 3
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place3 back
+load title
+freeze 88 4
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place4 back
+load title
+freeze 88 8
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place8 back
+load title
+freeze 88 9
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place9 back
+load title
+freeze 88 A
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place10 back
+load title
+freeze 88 C
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place12 back
+load title
+freeze 88 E
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place14 back
+load title
+freeze 88 F
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place15 back
+load title
+freeze 88 11
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place17 back
+load title
+freeze 88 14
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place20 back
+load title
+freeze 88 16
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place22 back
+load title
+freeze 88 17
+tap START
+wait 100
+tap START
+wait 500
+unfreeze
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+both 120 place23 back
+# one that goes black between rooms
+trial last 6
+random 5 3000
+trialend 0
+sheet stages

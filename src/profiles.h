@@ -193,6 +193,9 @@ typedef struct {
 	int hudShowY0, hudShowY1;
 	/* a SPLIT_HUD with fewer pixels than this isn't up (0: always is) */
 	int hudMin;
+	/* a HUD is taken only from a frame that has all of hudShowY0 to hudShowY1, lit and from the rule's tilemap
+	 * (a game may switch the screen on, or the tilemap, a few lines late): else the last whole one stays */
+	bool hudWhole;
 	/* hudMin counts only pixels at least this bright (their brightest colour,
 	 * 0-255): while the HUD fades out or in, the last whole one stays */
 	uint8_t hudBright;

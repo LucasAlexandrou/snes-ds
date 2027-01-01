@@ -1,0 +1,14 @@
+# Skyblazer: from power-on to the first stage, in control. Leaves in OUTDIR:
+#   start    the title, before a new game
+#   play     the start of the first stage
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+save start
+both 1 title empty
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+wait 1
+expect 0x200F082 3A
+save play
+both 60 play empty

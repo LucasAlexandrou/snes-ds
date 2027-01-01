@@ -80,6 +80,7 @@ overlay fills that space instead of black bars.
 | Game | Second screen | Checked |
 |---|---|---|
 | The Legend of Zelda: A Link to the Past | World map, dungeon map, item menu | On a real RG DS |
+| Axelay | Score, lives and weapons | On a PC only |
 | Cybernator | Stage map, score, armor and weapon | On a real RG DS (only the first stage's map was checked closely) |
 | Super Castlevania IV | Score, health, hearts, time and subweapon | On a real RG DS |
 | Super Metroid | Area map, energy, ammo and minimap | On a PC only |
@@ -88,11 +89,11 @@ overlay fills that space instead of black bars.
 | Secret of Evermore | Status page of the boy or the dog | On a real RG DS (only the start of the game was checked closely) |
 | Incantation | Lives, energy, coins and items | On a real RG DS (only the first stage was checked closely) |
 | Super Star Wars | Character, health, score, time and weapon | On a real RG DS (the first two stages were checked closely) |
+| Skyblazer | Energy, magic and lives | On a PC only |
+| Sparkster | Score, lives, rocket power and hearts | On a PC only |
 | Super Turrican | Score, time, energy, weapon and lives | On a real RG DS |
 | Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
 | Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |
-| Axelay | HUD | On a PC only |
-| Skyblazer | HUD | On a PC only |
 
 These are the USA versions. **[SUPPORTED-GAMES.md](SUPPORTED-GAMES.md)** has the exact versions, what each game shows and
 when, and how to ask for another. Other SNES games are listed in the app too and play on one screen. Games that need an

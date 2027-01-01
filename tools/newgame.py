@@ -179,6 +179,7 @@ for _, adr, v, seen in found:
 if len(rule) < 2:
     say("TO DO: fewer than two bytes tell play from the rest: compare more places by hand")
 probes = ", ".join(f"PROBE({full(x)}, 0x{v:02X})" for x, v in rule) or "PROBE(0, 0)"
+what = [f"/* TO DO: what these are. The same all through the first {len(MOVES) * 50} frames of play, and", f" * never so at {len(O)} stops on the title and in the menus */"]
 
 # ---------------------------------------------------------------- the HUD: lines of a layer that stay while the rest moves
 SZ = W * H
@@ -239,6 +240,48 @@ if hud:
     play("hudpic", [f"load w{way}_{at}", f"split {1 << L} {y0} {y1}", "wait 1", "splitshot hud", "shot hud_gone"])
 else:
     L, y0, y1, least = 2, 0, 32, 0
+
+# ---------------------------------------------------------------- the HUD's own tiles: a better rule than any byte of memory
+# A game often draws its HUD from a tilemap of its own, and something else (rain, water, text) from another one on the
+# lines below, or instead of the HUD. So: which tilemap the HUD's lines come from, and which of its tiles never change.
+hudmap = None
+if hud and L < 4:
+    s = []
+    for m in [None, *range(0, 0x8000, 0x400)]:
+        s += [f"load w{way}_{at}", f"split {1 << L} {y0} {y1}", f"splitmap {0 if m is None else L + 1} {m or 0:x}", "wait 1", "echo of", "splitbox"]
+    n = [sum(map(int, re.findall(r"line +\d+: (\d+) px", part))) for part in play("hudmap", s).split("of\n")[1:]]
+    if len(n) == 33 and n[0] and max(n[1:]) > n[0] * 0.6:  # (rain on some of the lines comes from another)
+        hudmap = n.index(max(n[1:]), 1) * 0x400 - 0x400
+        say(f"the HUD's tilemap: word ${hudmap:04X} of video memory, {max(n[1:]) / n[0]:.0%} of what's on those lines")
+        VI = [read(x + ".vram") for x in INS]
+        VO = [read(f"out{f}.vram") for f in outs] + [read(f"{r}{f}.vram") for r in RUNS for f in IDLE]
+        cell = lambda v, w: v[w * 2:w * 2 + 2]
+        words = [hudmap + r * 32 + c for r in range(y0 // 8, y1 // 8) for c in range(32)]
+        often = collections.Counter(cell(VI[0], w) for w in words)  # (blanks and bars say little)
+        fixed = [w for w in words if len({cell(v, w) for v in VI}) == 1 and often[cell(VI[0], w)] <= 2 and VI[0][w * 2]]
+        # the other times it was in control, where most of these are there: a score or a weapon is another by then
+        for v in (read(f"more{n}_{f}.vram") for n, f in more):
+            still = [w for w in fixed if cell(v, w) == cell(VI[0], w)]
+            if len(still) > len(fixed) / 2:
+                fixed = still
+        tiles = []
+        for apart in (3, 1):  # the most telling first, and not all beside each other
+            for w in sorted(fixed, key=lambda w: (sum(v[w * 2] == VI[0][w * 2] for v in VO), w)):
+                if len(tiles) < 4 and all(abs(w - t) >= apart for t in tiles):
+                    tiles.append(w)
+        tiles.sort()
+        fooled = sum(all(v[w * 2] == VI[0][w * 2] for w in tiles) for v in VO)
+        say(f"tiles of the HUD that never change: {len(fixed)}; the rule's: " + " ".join(f"${w:04X}={VI[0][w * 2]:02X}" for w in tiles)
+            + f"; there too at {fooled} of the {len(VO)} stops outside play")
+        if len(tiles) >= 3:
+            rule = [(0x2000000 + w * 2, VI[0][w * 2]) for w in tiles]
+            probes = ", ".join(f"PROBE(AT_VRAM(0x{x - 0x2000000:04X}), 0x{v:02X})" for x, v in rule)
+            what = [f"/* the HUD's own tiles, in its tilemap at word ${hudmap:04X} of video memory. TO DO: are they all of words,",
+                    " * and none a number or a picture that changes later? Is the tilemap the same in every stage? */"]
+            if fooled:
+                what.insert(0, f"/* TO DO: these were there at {fooled} of {len(VO)} stops outside play too. Was the HUD up? */")
+    else:
+        say("the HUD's lines don't come from one tilemap")
 
 # ---------------------------------------------------------------- the stage's own layers
 back = [k for k in range(4) if not (hud and k == hud[0]) and sum(c != 0 for c in lay[0][k * SZ:(k + 1) * SZ]) > SZ // 20]
@@ -346,14 +389,14 @@ P = [f"/* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0. */",
      " * (README.md: the rules, the memory and how each value was found; tests/:",
      " * harness scripts). A draft by tools/newgame.py: TO DO says what's to check. */",
      '#include "profiles.h"', "",
-     f"/* TO DO: what these are. The same all through the first {len(MOVES) * 50} frames of play, and", f" * never so at {len(O)} stops on the title and in the menus */",
+     *what,
      f"#define IN_PLAY {probes}", "", f"const Profile game_{a.id} = {{", f'\t.id = "{a.id}",', f'\t.title = "{sym(title)}",', '\t.brief = "HUD",',
      "\t.about = {", '\t\t[LANG_EN] = "The HUD on the bottom screen.",', '\t\t[LANG_ES] = "El HUD en la pantalla de abajo.",', "\t},",
      f'\t.header = "{sym(header)}",', f"\t.crc32 = {{ 0x{crc} }},"]
 if logo:
     P.append(f"\t.logo = {{ .steps = {{ {', '.join('{ %s, %d }' % x for x in logo[0])} }}, .layers = {LAYERS[logo[1]]}, .y0 = {logo[2]}, .y1 = {logo[3]} }},")
 if hud:
-    P += ["\t.split = {", f"\t\t{{ .when = {{ IN_PLAY }}, .kind = SPLIT_HUD, .layers = {LAYERS[L]}, .y0 = {y0}, .y1 = {y1} }},", "\t},",
+    P += ["\t.split = {", f"\t\t{{ .when = {{ IN_PLAY }}, .kind = SPLIT_HUD, .layers = {LAYERS[L]}, .y0 = {y0}, .y1 = {y1}" + (f", .mapOf = {L + 1}, .map = 0x{hudmap:04X}" if hudmap is not None else "") + " },", "\t},",
           f"\t.hudShowY0 = {y0}, .hudShowY1 = {y1},", f"\t/* ({least} pixels at least) */", f"\t.hudMin = {max(1, least // 4)}, .idleAfter = 120,"]
 if back:
     P += ["\t/* TO DO: .room, what changes with the place; without it: when the screen has been black */",
@@ -391,7 +434,7 @@ files["README.md"] = f"""# {title}
 
 | Address | What it is | Values seen |
 |---|---|---|
-""" + "".join(f"| `${0x7E0000 + x:06X}` | In play (TO DO: what it is) | `{v:02X}` in play |\n" for x, v in rule) + f"""
+""" + "".join(f"| video memory, word `${(x - 0x2000000) // 2:04X}` | A tile of the HUD | `{v:02X}` in play |\n" if x >= 0x2000000 else f"| `${0x7E0000 + x:06X}` | In play (TO DO: what it is) | `{v:02X}` in play |\n" for x, v in rule) + f"""
 ## Tests
 
 `python tools/check.py ROMDIR {a.id}` (`new_game.txt`: from power-on to play; `second_screen.txt`: moving, paused; `logo.txt`).
@@ -400,7 +443,7 @@ files["README.md"] = f"""# {title}
 
 - Everything marked TO DO, and every place past the first minute of play.
 """
-exp = [f"expect 0x{0x7E0000 + x:06X} {v:02X}" for x, v in rule]
+exp = [f"expect 0x{x if x >= 0x2000000 else 0x7E0000 + x:06X} {v:02X}" for x, v in rule]
 files["tests/order"] = "new_game.txt\nsecond_screen.txt\n" + ("logo.txt\n" if logo else "")
 files["tests/new_game.txt"] = "\n".join([f"# {title}: from power-on to play. Leaves in OUTDIR:", "#   play     the start of play", route, *exp, "save play", "both 60 play empty", ""])
 files["tests/second_screen.txt"] = "\n".join([f"# {title}: the second screen while moving, paused and on", "load play", *(f"hold {b} 50" for b in MOVES[:6]), *exp, "both 90 moving" + (" back" if back else ""),

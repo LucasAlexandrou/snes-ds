@@ -95,6 +95,9 @@ const uint32_t* core_split_frame(Core* c);
 void core_split_lit(Core* c, bool on);
 /* the screen's brightness in the last frame: its brightest line's, 0 (off) to 15 */
 int core_light(Core* c);
+/* whether the last frame had the lines y0 to y1 - 1 all lit, and core_split_map's background on all of them from
+ * its tilemap: not as when a game switches the screen on, or the tilemap, a few lines late */
+bool core_split_whole(Core* c, int y0, int y1);
 
 /* draw only the sprites whose tile number (0-$1FF) is lo-hi; hi 0: all */
 void core_keep_sprites(Core* c, int lo, int hi);

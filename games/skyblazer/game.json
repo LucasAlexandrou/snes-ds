@@ -1,8 +1,8 @@
 {
- "order": 1000,
- "version": "TO DO: region",
- "second": "In play: the HUD",
- "short": "HUD",
+ "order": 95,
+ "version": "USA",
+ "second": "In a stage: energy, magic, lives and gems",
+ "short": "Energy, magic and lives",
  "checked": "On a PC only",
- "notes": "Only the start of the game was checked"
+ "notes": "The world map is only up between stages, so it stays on the game's screen"
 }

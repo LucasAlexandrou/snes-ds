@@ -287,6 +287,7 @@ void ppu_runLine(Ppu* ppu, int line) {
   memset(ppu->objPixelBuffer, 0, sizeof(ppu->objPixelBuffer));
   ppu->objSplitHas = false; // snes-ds
   if(line < 240) ppu->lineLight[line] = ppu->forcedBlank ? 0 : ppu->brightness;
+  if(line < 240) ppu->splitOff[line] = ppu->splitBg && ppu->bgLayer[ppu->splitBg - 1].tilemapAdr != ppu->splitMap;
   if(!ppu->forcedBlank) ppu_evaluateSprites(ppu, line - 1);
   // actual line
   if(ppu->mode == 7) ppu_calculateMode7Starts(ppu, line);
@@ -527,6 +528,14 @@ static inline uint8_t ppu_splitOf(Ppu* ppu, int y) {
   return split;
 }
 
+// snes-ds: splitBg is only on the sub screen (see-through, added to what's
+// on the main one): the split picture takes it from there
+static inline bool ppu_splitSub(Ppu* ppu, uint8_t split) {
+  if(!ppu->splitBg || !(split >> (ppu->splitBg - 1) & 1)) return false;
+  const Layer* l = &ppu->layer[ppu->splitBg - 1];
+  return l->subScreenEnabled && !l->mainScreenEnabled;
+}
+
 static uint32_t ppu_splitObjColor(Ppu* ppu, int x) {
   uint16_t c = ppu->cgram[ppu->objSplitPixel[x]];
   const uint8_t* bright = ppu_splitLine(ppu);
@@ -542,7 +551,7 @@ static void ppu_composeLineFast(Ppu* ppu, int y) {
   uint8_t sLay[256], sR[256], sG[256], sB[256];
   const uint8_t* bright = ppu->brightLine;
   if(y >= 1 && y < 240 && ppu->splitMask[y]) { // (none of them on this line: left empty)
-    ppu_composeScreen(ppu, false, ~rest & 0x1f, mLay, mR, mG, mB);
+    ppu_composeScreen(ppu, ppu_splitSub(ppu, split), ~rest & 0x1f, mLay, mR, mG, mB);
     uint32_t* out = &ppu->splitBuffer[(y - 1) * 256];
     const uint8_t* lit = ppu_splitLine(ppu);
     for(int x = 0; x < 256; x++) {
@@ -835,7 +844,7 @@ static void ppu_handlePixel(Ppu* ppu, int x, int y) {
     if(!ppu->forcedBlank) {
       int sr = 0, sg = 0, sb = 0;
       ppu->curHide = ~rest & 0x1f;
-      if(ppu_getPixel(ppu, x, y, false, &sr, &sg, &sb) != 5) {
+      if(ppu_getPixel(ppu, x, y, ppu_splitSub(ppu, split), &sr, &sg, &sb) != 5) {
         const uint8_t* lit = ppu_splitLine(ppu);
         px = 0xff000000 | (lit[sr] << 16) | (lit[sg] << 8) | lit[sb];
       }

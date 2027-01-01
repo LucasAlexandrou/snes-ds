@@ -32,12 +32,15 @@
  *   layershot NAME             NAME_bg1..bg4, _obj, _nobg3 (next frame, each alone)
  *   hide MASK [Y0 Y1]          leave layers out (1 BG1, 2 BG2, 4 BG3, 8 BG4, 16 OBJ)
  *   split MASK [Y0 Y1]         draw those layers in the split picture instead
+ *   splitmap BG MAP            the split picture takes that background (1-4; 0: any) only where it's drawn
+ *                              from the tilemap at this word of video memory (hex)
  *   splitbox                   where the split picture has pixels
  *   splitshot NAME             the split picture: NAME.png (transparent where
  *                              empty; on dark grey in the sheet)
  *   peek ADDR [LEN]            print bytes
  *   expect ADDR HEX...         fail (exit 1) unless the bytes from ADDR are these
  *   poke ADDR VAL              write a byte
+ *   freeze ADDR VAL            write it before every frame from now on (unfreeze: stop)
  *   watch ADDR [LEN]           print those bytes whenever they change (unwatch: stop)
  *   dumpram NAME               NAME.wram / .vram / .cgram / .oam
  *   save NAME / load NAME      OUTDIR/NAME.state
@@ -64,6 +67,13 @@
  *                              and pictures of both screens at it (chg_*.png)
  *   logo NAME [WxH CRC]        the game's logo as the app makes it (logo.h), NAME.png; fail
  *                              unless it has this size and this CRC32 of its pixels
+ *   random SEED N [EVERY NAME [DIRS [BUTTONS]]]
+ *                              N frames of random play, the same for the same SEED; a shot NAME_FRAME every
+ *                              EVERY. DIRS: r l u d, i right and up, j right and down, - none, each as often as
+ *                              it's there; BUTTONS: A B X Y L R -
+ *   trial NAME PICS            the second screen runs along from now on: both screens as NAME_00.png ...
+ *                              whenever its HUD comes, goes or has hardly a pixel, at most PICS
+ *   trialend [MAXGAPS]         what it came to; fail if the HUD was back on the game's screen more often
  *   counts [MAXTITLE MAXGAPS]  what changed since the last counts; fail if it
  *                              went back to the title, or the HUD to the game
  *                              screen, more often
@@ -208,8 +218,44 @@ static void log_fade(void) {
 	write_both(p);
 }
 
+/* freeze: bytes written before every frame */
+static struct { uint32_t addr; uint8_t val; } frozen[16];
+static int frozenCount;
+
+/* trial: the second screen runs along, and what it does is counted */
+static struct { bool on; char name[64]; int pics, maxPics; int hud, hudDim, none; int was; } trial;
+
+static void trial_frame(void) {
+	static int nth;
+	struct timespec t = { 0, 1000000 };
+	if (++nth % 8 == 0) nanosleep(&t, NULL); /* (the hidden copy's thread gets its turn) */
+	const uint32_t* f = core_split_frame(core);
+	int lit = 0;
+	for (int i = 0; i < CORE_W * CORE_H; i++) lit += f[i] >> 24 != 0;
+	int now = !screen2_has_hud(second) ? 0 : lit < (profile ? profile->hudMin : 1) ? 1 : 2;
+	++*(now == 0 ? &trial.none : now == 1 ? &trial.hudDim : &trial.hud);
+	if (now != trial.was && trial.pics < trial.maxPics) {
+		char name[96], p[1024];
+		snprintf(name, sizeof(name), "%s_%02d", trial.name, trial.pics++);
+		path(p, sizeof(p), name, ".png");
+		write_both(p);
+		printf("trial %s: frame %u, %s (%d pixels)\n", name, core_frame_count(core),
+			now == 0 ? "no HUD" : now == 1 ? "the last HUD" : "HUD", lit);
+	}
+	trial.was = now;
+}
+
 static void step(uint16_t pad) {
 	core_set_pad(core, 0, pad);
+	for (int i = 0; i < frozenCount; i++) core_poke(core, frozen[i].addr, frozen[i].val);
+	if (trial.on) {
+		screen2_before_frame(second, core);
+		core_run_frame(core);
+		screen2_after_frame(second, core);
+		trial_frame();
+		check_watches();
+		return;
+	}
 	if (getenv("FADES") && !second) second = screen2_new(profile, romData, romSize, true);
 	if (getenv("FADES")) screen2_before_frame(second, core);
 	core_run_frame(core);
@@ -493,6 +539,8 @@ static void command(char* line) {
 		int y0 = argv[2] ? (int)parse_num(argv[2]) : 0, y1 = argv[3] ? (int)parse_num(argv[3]) : 240;
 		core_split_layers(core, 0, 0, 240);
 		core_split_layers(core, (uint8_t)parse_num(argv[1]), y0, y1);
+	} else if (!strcmp(cmd, "splitmap")) {
+		core_split_map(core, (int)parse_num(argv[1]), argv[2] ? (uint16_t)strtoul(argv[2], NULL, 16) : 0);
 	} else if (!strcmp(cmd, "splitbox")) {
 		/* where the split picture has pixels: per band of 8 lines, and overall */
 		const uint32_t* f = core_split_frame(core);
@@ -512,6 +560,55 @@ static void command(char* line) {
 		printf("splitbox: x %d-%d, y %d-%d\n", x0, x1, y0, y1);
 	} else if (!strcmp(cmd, "splitshot")) {
 		write_split(argv[1] ? argv[1] : "split");
+	} else if (!strcmp(cmd, "freeze")) {
+		if (frozenCount == (int)(sizeof(frozen) / sizeof(frozen[0]))) fail("freeze: too many", NULL);
+		frozen[frozenCount].addr = parse_addr(argv[1]);
+		frozen[frozenCount++].val = (uint8_t)strtoul(argv[2], NULL, 16);
+	} else if (!strcmp(cmd, "unfreeze")) {
+		frozenCount = 0;
+	} else if (!strcmp(cmd, "random")) {
+		uint32_t r = (uint32_t)parse_num(argv[1]) * 2654435761u + 1;
+		long n = parse_num(argv[2]), every = argv[3] && argv[4] ? parse_num(argv[3]) : 0;
+		const char* dirs = every && argv[5] ? argv[5] : "rrrrrlud-ij";
+		const char* btns = every && argv[5] && argv[6] ? argv[6] : "BBYYA-XB";
+		uint16_t held = 0;
+		int left = 0;
+		bool tap = false;
+		for (long i = 0; i < n; i++) {
+			if (!left--) {
+				r = r * 1664525 + 1013904223;
+				char d = dirs[(r >> 16) % strlen(dirs)], b = btns[(r >> 24) % strlen(btns)];
+				held = d == 'r' ? PAD_RIGHT : d == 'l' ? PAD_LEFT : d == 'u' ? PAD_UP : d == 'd' ? PAD_DOWN
+					: d == 'i' ? PAD_RIGHT | PAD_UP : d == 'j' ? PAD_RIGHT | PAD_DOWN : 0;
+				held |= b == 'A' ? PAD_A : b == 'B' ? PAD_B : b == 'X' ? PAD_X : b == 'Y' ? PAD_Y : b == 'L' ? PAD_L : b == 'R' ? PAD_R : 0;
+				left = 7 + (r >> 8) % 50;
+				tap = r >> 5 & 1;
+			}
+			step(tap && i % 10 < 5 ? held & ~(PAD_Y | PAD_A | PAD_X) : held);
+			if (every && i % every == every - 1) {
+				char name[128];
+				snprintf(name, sizeof(name), "%s_%ld", argv[4], i + 1);
+				write_png(name);
+			}
+		}
+		core_set_pad(core, 0, 0);
+	} else if (!strcmp(cmd, "trial")) {
+		if (!second) second = screen2_new(profile, romData, romSize, true);
+		screen2_set_back(second, true);
+		memset(&trial, 0, sizeof(trial));
+		snprintf(trial.name, sizeof(trial.name), "%s", argv[1]);
+		trial.maxPics = (int)parse_num(argv[2]);
+		trial.was = -1;
+		trial.on = true;
+		Screen2Counts c;
+		screen2_counts(second, &c); /* (from here on) */
+	} else if (!strcmp(cmd, "trialend")) {
+		Screen2Counts c;
+		screen2_counts(second, &c);
+		trial.on = false;
+		printf("trial %s: %d frames with the HUD, %d with the last one, %d without; back on the game's screen %d times (%d frames)\n",
+			trial.name, trial.hud, trial.hudDim, trial.none, c.hudGaps, c.hudGapFrames);
+		if (argv[1] && c.hudGaps > parse_num(argv[1])) fail("trialend: the HUD was back on the game's screen more often than", argv[1]);
 	} else if (!strcmp(cmd, "peek")) {
 		uint32_t a = parse_addr(argv[1]);
 		long len = argv[2] ? parse_num(argv[2]) : 1;
@@ -524,7 +621,7 @@ static void command(char* line) {
 		/* expect ADDR VAL...: consecutive bytes, or the script fails */
 		uint32_t a = parse_addr(argv[1]);
 		for (int i = 2; i < argc; i++) {
-			uint8_t want = (uint8_t)strtoul(argv[i], NULL, 16), got = core_peek(core, a + i - 2);
+			uint8_t want = (uint8_t)strtoul(argv[i], NULL, 16), got = core_probe(core, a + i - 2);
 			if (got != want) {
 				char msg[64];
 				snprintf(msg, sizeof(msg), "$%06X is %02X, expected %02X", a + i - 2, got, want);

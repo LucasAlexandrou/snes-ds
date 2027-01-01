@@ -1,0 +1,17 @@
+# Axelay: from power-on to the first stage. Leaves in OUTDIR:
+#   title    the title screen
+#   play     the start of the first stage
+wait 700
+tap START
+wait 300
+tap START
+wait 200
+save title
+both 60 title empty
+mash START 90 500
+both 10 weapons empty
+mash START 90 90
+wait 420
+expect 0x200B042 02 20 1A
+save play
+both 60 play empty

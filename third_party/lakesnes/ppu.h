@@ -141,6 +141,7 @@ struct Ppu {
   // down the screen; elsewhere it stays in the picture
   uint8_t splitBg;
   uint16_t splitMap;
+  bool splitOff[240]; // the lines of the last frame where it did not
   // snes-ds: only sprites with these tile numbers (0-1FF, objKeepLo-objKeepHi)
   // are drawn, when objKeep is set; not part of save states
   bool objKeep;

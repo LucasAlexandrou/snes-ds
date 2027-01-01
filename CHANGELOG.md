@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 (not released)
+
+- New games: Skyblazer, Axelay and Sparkster (USA). Their HUD is on the second screen, over a darkened still picture of the
+  stage, with the game's logo in the menus. Checked on a PC only so far.
+- For games whose HUD shares a background with rain, water or stars: only the HUD moves to the second screen.
+- `tools/newgame.py` takes the rule for "in play" from the HUD's own tiles, and the harness can freeze bytes, play at random and
+  watch the second screen meanwhile (docs/TESTING.md).
+
 ## 0.3.1 (2027-01-01)
 
 - "Fast forwarding..." and "Rewinding..." could stay on the second screen after the button was let go, in games whose

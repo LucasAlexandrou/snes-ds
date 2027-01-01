@@ -776,7 +776,7 @@ msgstr ""
 msgid "How the pixels are enlarged, on both screens. Sharp: every pixel the same size."
 msgstr ""
 
-#: games/incantation/profile.c games/super_castlevania_iv/profile.c games/super_star_wars/profile.c games/super_turrican/profile.c
+#: games/axelay/profile.c games/incantation/profile.c games/skyblazer/profile.c games/sparkster/profile.c ...
 msgid "HUD"
 msgstr ""
 

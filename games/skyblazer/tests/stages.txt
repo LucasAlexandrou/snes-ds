@@ -1,0 +1,150 @@
+# Skyblazer: every stage but 16, which doesn't open this way: the HUD over a picture of it
+load start
+freeze 1F02 1
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage1 back
+load start
+freeze 1F02 2
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage2 back
+load start
+freeze 1F02 3
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage3 back
+load start
+freeze 1F02 4
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage4 back
+load start
+freeze 1F02 5
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage5 back
+load start
+freeze 1F02 6
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage6 back
+load start
+freeze 1F02 7
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage7 back
+load start
+freeze 1F02 8
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage8 back
+load start
+freeze 1F02 9
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage9 back
+load start
+freeze 1F02 A
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage10 back
+load start
+freeze 1F02 B
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage11 back
+load start
+freeze 1F02 C
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage12 back
+load start
+freeze 1F02 D
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage13 back
+load start
+freeze 1F02 E
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage14 back
+load start
+freeze 1F02 F
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage15 back
+load start
+freeze 1F02 11
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+mash START,A,B,-,- 90 300
+unfreeze
+wait 360
+expect 0x200F082 3A
+both 120 stage17 back
+# the ship: waves wash over the whole screen and the game draws no HUD then, the last one stays
+trial ship 6
+random 5 3000
+trialend 0
+sheet stages

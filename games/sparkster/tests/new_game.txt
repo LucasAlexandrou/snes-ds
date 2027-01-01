@@ -1,0 +1,16 @@
+# Sparkster: from power-on to the first level. Leaves in OUTDIR:
+#   title    before the title screen's menu
+#   play     the start of the first level
+wait 400
+save title
+both 60 title empty
+tap START
+wait 100
+tap START
+wait 500
+expect 0x200B042 1D
+expect 0x200B048 1C
+expect 0x200B052 1C
+expect 0x200B058 1E
+save play
+both 60 play empty

@@ -212,6 +212,12 @@ void core_split_map(Core* c, int bg, uint16_t map) {
 
 void core_split_lit(Core* c, bool on) { c->snes->ppu->splitLit = on; }
 
+bool core_split_whole(Core* c, int y0, int y1) {
+	const Ppu* p = c->snes->ppu;
+	for (int y = y0 + 1; y <= y1; y++) if (!p->lineLight[y] || p->splitOff[y]) return false;
+	return true;
+}
+
 int core_light(Core* c) {
 	const uint8_t* l = c->snes->ppu->lineLight;
 	int most = 0;

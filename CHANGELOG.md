@@ -4,6 +4,9 @@
 
 - Super Castlevania IV, Super Star Wars, Incantation and Super Turrican: behind the HUD and the logo, a darkened still
   picture of the stage instead of a plain colour, taken again when the stage changes. Display > Stage behind the HUD.
+  Round Cybernator's small map and in Super Metroid's space station (no map there yet) too.
+- The second screen fades to black and white with the game.
+- The second screen is made, copied and drawn only when something on it changes; with RetroAchievements too.
 - Test versions record play sessions (`snes-dual/recordings`): the buttons, now and then the game's state, and what the
   second screen did, to play them again on a PC. Never in a release. See [docs/TESTING.md](docs/TESTING.md).
 - Every map and menu is known by its picture before it's shown, so another screen can't get through: new for A Link to

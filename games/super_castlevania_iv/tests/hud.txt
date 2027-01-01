@@ -80,3 +80,11 @@ poke 0x86 2
 poke 0x13F4 0
 poke 0x70 6
 both 420 block2 back
+
+# to another stage: the second screen goes dark and comes back with the game
+load play
+wait 60
+poke 0x86 2
+poke 0x13F4 0
+poke 0x70 6
+fades 500

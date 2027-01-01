@@ -56,3 +56,11 @@ until 0x727 0xFF 0x01 120
 expect 0x998 0F
 hold START 12
 until 0x998 0xFF 0x08 300
+
+# the pause: the second screen goes dark and comes back with the game
+load landing
+wait 200
+tap START
+wait 120
+hold START 6
+fades 400

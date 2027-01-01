@@ -29,6 +29,8 @@ void screen2_after_frame(Screen2* s, Core* game);
  * with the HUD over it where the game has it. Opaque, but for what's left
  * empty when see-through (screen2_set_see_through) */
 const uint32_t* screen2_picture(Screen2* s);
+/* how often it was made again: while this stays, so does the picture */
+unsigned screen2_pictures(Screen2* s);
 
 /* nothing of its own behind the HUD now: no map (a game without one, or
  * before the first capture) and no menu */
@@ -45,6 +47,11 @@ void screen2_set_see_through(Screen2* s, bool on);
  * BackdropSpec (off: the plain colour) */
 void screen2_set_back(Screen2* s, bool on);
 bool screen2_has_back(Screen2* s); /* it has one, of the place the game is in */
+
+/* the game fades its picture to black or white, or back: how much white goes
+ * over the second screen, and then how much black, both 0 to 255. Not over
+ * the logo alone */
+void screen2_fade(Screen2* s, int* white, int* black);
 
 /* the colour (0xRRGGBB) where it has nothing */
 void screen2_set_backdrop(Screen2* s, uint32_t rgb);

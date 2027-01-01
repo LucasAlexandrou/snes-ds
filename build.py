@@ -23,7 +23,7 @@ ap.add_argument("--out")
 ap.add_argument("-O", default="-O3")
 a = ap.parse_args()
 if a.target == "harness":
-    src = ["tools/harness.c"] + ["src/%s.c" % f for f in ("core", "mapcap", "screen2", "profiles", "romfile", "logo")] + ["tools/replay.c"]
+    src = ["tools/harness.c"] + ["src/%s.c" % f for f in ("core", "mapcap", "screen2", "fade", "profiles", "romfile", "logo")] + ["tools/replay.c"]
     src += glob.glob("games/*.c") + glob.glob("games/*/*.c") + glob.glob("third_party/lakesnes/*.c") + ["third_party/zip/zip.c"]
     os.makedirs("build", exist_ok=True)
     exe = "build/snesds-test.exe" if os.name == "nt" else "build/harness"

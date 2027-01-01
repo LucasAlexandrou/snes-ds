@@ -15,3 +15,9 @@ both 4 press SELECT
 both 120 items full
 expect 0x7F0786 49 20 74 20
 map items not_live
+
+# into another room: the second screen goes dark and comes back with the game
+load play
+wait 60
+poke 0x642 0x12
+fades 700

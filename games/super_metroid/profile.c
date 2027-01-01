@@ -49,6 +49,8 @@ const Profile game_super_metroid = {
 	 * at the IRQ of line 31), so the game screen shows lines 32-223 alone:
 	 * 256x192, which fills a 4:3 panel at 4x */
 	.gameShowY0 = 32, .gameShowY1 = CORE_H,
+	/* where there is no map yet (Ceres Station): the room */
+	.back = { .take = { PROBE(STATE, 0x08) }, .wait = 30, .room = { 0x7E079B }, .layers = LAYER_BG1 | LAYER_BG2, .y = 32, .w = 256, .h = 192 },
 	.map = {
 		.enabled = true,
 		/* Start pauses: 0C 6 frames later, the map (0F) 60 frames after that */

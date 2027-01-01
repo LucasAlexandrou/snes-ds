@@ -56,6 +56,8 @@ void ra_state_saved(const char* statePath);
 void ra_state_loaded(const char* statePath);
 /* Popups, at the top of the given screen. */
 void ra_draw(int screen);
+/* it has something to draw now */
+bool ra_showing(void);
 /* Signed in (or trying): the pause menu offers the achievement list. */
 bool ra_enabled(void);
 bool ra_loading(void); /* the game's achievements are still loading (see ra.c) */

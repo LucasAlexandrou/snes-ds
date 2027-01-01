@@ -2,6 +2,8 @@
  * Changed in December 2026 from SNES-DS (github.com/lunasvalle02-design/SNES-DS). */
 #include "screen2.h"
 
+#include "fade.h"
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -58,6 +60,18 @@ struct Screen2 {
 	uint32_t ticks;
 	int interval; /* the player's Map refresh, in 60ths of the profile's */
 	uint32_t picture[CORE_W * CORE_H];
+	/* what it was made of: it's made again only when this changes */
+	struct Made {
+		unsigned map, back, hud, menu; /* each grows with a change of its own picture */
+		int frame, y0, y1;             /* of the map's pictures; the HUD's lines */
+		bool menuUp, over, haveMap, dim, haveHud, see;
+		uint32_t backdrop;
+	} now, made;
+	unsigned pictures;
+	/* the game's fades */
+	Fade fade;
+	float fadeWhite, fadeBlack; /* over the second screen */
+	int darkFor; /* frames */
 	/* the log */
 	Screen2Counts n;
 	int showing;      /* SHOW_* */
@@ -87,6 +101,7 @@ Screen2* screen2_new(const Profile* p, const uint8_t* rom, size_t romSize, bool 
 	s->splitOn = true;
 	s->backdrop = BACKDROP;
 	s->interval = 60;
+	fade_start(&s->fade);
 	s->map = calloc(1, sizeof(MapImage));
 	if (p && p->map.enabled && mapCapture) s->worker = mapworker_new(rom, romSize, &p->map);
 	if (p && p->back.layers && mapCapture) {
@@ -121,6 +136,7 @@ void screen2_free(Screen2* s) {
 void screen2_reset(Screen2* s) {
 	s->noRule = -1;
 	s->held = NULL;
+	fade_start(&s->fade);
 	s->haveHud = false;
 	s->cropHold = 0;
 	s->menuUp = false;
@@ -172,6 +188,7 @@ void screen2_before_frame(Screen2* s, Core* game) {
 	}
 	core_split_layers(game, 0, 0, 240);
 	core_split_sprites(game, 0, 0, 0);
+	core_split_lit(game, true); /* (the second screen fades as a whole: screen2_fade) */
 	if (s->rule) {
 		core_split_layers(game, s->rule->layers, s->rule->y0, s->rule->y1);
 		core_split_sprites(game, s->rule->sprites, s->rule->spriteMask, s->rule->spriteAttr);
@@ -204,7 +221,8 @@ static void schedule_capture(Screen2* s, Core* game) {
 	}
 }
 
-static bool over_back(const Screen2* s) { return s->backOn && s->haveBack && s->haveHud; }
+static bool no_map(const Screen2* s) { return !(s->haveMap && s->map->frames); }
+static bool over_back(const Screen2* s) { return s->backOn && s->haveBack && s->haveHud && (no_map(s) || s->p->back.underMap); }
 
 /* the place's picture, filling the screen: smoothly enlarged, darkened */
 static void make_back(Screen2* s) {
@@ -231,6 +249,7 @@ static void make_back(Screen2* s) {
 		}
 	}
 	s->haveBack = s->backShade = true;
+	s->now.back++;
 }
 
 /* darker behind the HUD's lines, and less and less so next to them */
@@ -248,6 +267,7 @@ static void shade_back(Screen2* s) {
 		}
 	}
 	s->backShade = false;
+	s->now.back++;
 }
 
 static bool black(const uint32_t* f) {
@@ -259,6 +279,7 @@ static bool black(const uint32_t* f) {
 
 static void follow_back(Screen2* s, Core* game) {
 	const BackdropSpec* b = &s->p->back;
+	const bool seen = no_map(s) || b->underMap; /* (none is taken to lie under a map) */
 	for (int i = 0; i < 4 && b->room[i]; i++) {
 		const uint16_t v = core_peek(game, b->room[i]) | core_peek(game, b->room[i] + 1) << 8;
 		if (v != s->backRoom[i]) s->backRoom[i] = v, s->backDue = true, s->backWait = 0;
@@ -271,7 +292,7 @@ static void follow_back(Screen2* s, Core* game) {
 	s->backLit = in ? s->backLit + 1 : 0;
 	MapResult r;
 	if (s->backWait > 0) s->backWait--;
-	else if (s->backDue && in && s->backLit > b->wait && mapworker_request(s->backWorker, game)) s->backDue = false;
+	else if (s->backDue && seen && in && s->backLit > b->wait && mapworker_request(s->backWorker, game)) s->backDue = false;
 	if (s->delay || s->follow) mapworker_wait(s->backWorker); /* (the same every time) */
 	if (!mapworker_poll(s->backWorker, &r, s->backImg)) return;
 	if (r == MAPCAP_OK && !s->backDue) make_back(s); /* (due again: it's of the place before) */
@@ -280,11 +301,32 @@ static void follow_back(Screen2* s, Core* game) {
 
 static void compose(Screen2* s) {
 	uint32_t* out = s->picture;
+	const bool back = !s->menuUp && over_back(s);
+	if (back && s->backShade) shade_back(s);
+	s->now.menuUp = s->menuUp, s->now.over = back, s->now.haveMap = !no_map(s), s->now.dim = s->mapDim;
+	s->now.frame = no_map(s) ? 0 : (int) (s->ticks / s->map->step % s->map->frames);
+	s->now.haveHud = s->haveHud, s->now.y0 = s->hudY0, s->now.y1 = s->hudY1;
+	s->now.see = s->seeThrough, s->now.backdrop = s->backdrop;
+	if (s->pictures && !memcmp(&s->now, &s->made, sizeof(s->now))) return;
+	memcpy(&s->made, &s->now, sizeof(s->now));
+	s->pictures++;
 	if (s->menuUp) {
 		for (int i = 0; i < CORE_W * CORE_H; i++) out[i] = OPAQUE | (s->menu[i] >> 24 ? s->menu[i] & 0xFFFFFF : s->backdrop);
 		return;
 	}
-	if (s->haveMap && s->map->frames) {
+	if (back) memcpy(out, s->back, sizeof(s->picture));
+	if (back && !no_map(s)) {
+		/* the map's window, as it is */
+		const MapSpec* m = &s->p->map;
+		const uint32_t* src = s->map->pixels[(s->ticks / s->map->step) % s->map->frames];
+		const int z = m->zoom < 1 ? 1 : m->zoom, x1 = m->atX + m->cutW * z, y1 = m->atY + m->cutH * z;
+		for (int y = m->atY; y < y1 && y < CORE_H; y++) {
+			for (int x = m->atX; x < x1 && x < CORE_W; x++) {
+				const uint32_t p = src[y * CORE_W + x];
+				out[y * CORE_W + x] = OPAQUE | (s->mapDim ? (p >> 2) & 0x3F3F3F : p);
+			}
+		}
+	} else if (s->haveMap && s->map->frames) {
 		int k = (s->ticks / s->map->step) % s->map->frames;
 		const uint32_t* src = s->map->pixels[k];
 		if (s->mapDim) {
@@ -292,9 +334,7 @@ static void compose(Screen2* s) {
 		} else {
 			for (int i = 0; i < CORE_W * CORE_H; i++) out[i] = OPAQUE | src[i];
 		}
-	} else if (over_back(s)) {
-		if (s->backShade) shade_back(s);
-		memcpy(out, s->back, sizeof(s->picture));
+	} else if (back) {
 	} else if (s->seeThrough) {
 		memset(out, 0, sizeof(s->picture));
 		if (s->haveHud) {
@@ -365,12 +405,41 @@ static void keep_count(Screen2* s, Core* game) {
 	}
 }
 
+static void follow_fade(Screen2* s, Core* game) {
+	FadeFrame f;
+	fade_look(&f, core_frame(game), s->rule ? core_split_frame(game) : NULL, CORE_W * CORE_H, core_light(game));
+	fade_step(&s->fade, &f);
+}
+/* the logo alone doesn't fade: it's no part of the game's picture. But if the
+ * HUD goes while all is black, it comes up with the game's next picture, not
+ * in the dark (unless that lasts) */
+static void show_fade(Screen2* s) {
+	const bool own = s->menuUp || s->haveHud || !no_map(s);
+	const float black = 1 - s->fade.black, ease = 0.05f;
+	s->darkFor = s->fade.black < 0.02f ? s->darkFor + 1 : 0;
+	if (own) {
+		s->fadeWhite = s->fade.white;
+		s->fadeBlack = black < s->fadeBlack + 0.25f ? black : s->fadeBlack + 0.25f;
+	} else {
+		s->fadeWhite = s->fadeWhite > ease ? s->fadeWhite - ease : 0;
+		const float less = s->fadeBlack > ease ? s->fadeBlack - ease : 0;
+		s->fadeBlack = s->darkFor > 0 && s->darkFor < 600 ? s->fadeBlack : less;
+	}
+}
+void screen2_fade(Screen2* s, int* white, int* black) {
+	*white = (int) (s->fadeWhite * 255 + 0.5f);
+	*black = (int) (s->fadeBlack * 255 + 0.5f);
+}
+
 void screen2_after_frame(Screen2* s, Core* game) {
 	const double t0 = ms_now();
 	s->last = (Screen2Frame) { .handed = -1 };
 	s->ticks++;
 	const SplitRule* r = s->rule;
-	s->menuUp = false;
+	follow_fade(s, game);
+	/* while its colours fade, the last whole HUD and menu do with the rest */
+	const bool fading = s->fade.colours;
+	s->menuUp = s->menuUp && fading && r && r->kind == SPLIT_FULL;
 	/* the crop stays through a few frames of no rule (a game's screen-off
 	 * frames between two HUD screens), so the picture doesn't jump */
 	if (r && r->kind == SPLIT_HUD) s->cropHold = 30;
@@ -379,7 +448,7 @@ void screen2_after_frame(Screen2* s, Core* game) {
 	if (r && !s->holding) {
 		const uint32_t* f = core_split_frame(game);
 		if (r->kind == SPLIT_FULL) {
-			memcpy(s->menu, f, sizeof(s->menu));
+			if (!s->menuUp && memcmp(s->menu, f, sizeof(s->menu))) memcpy(s->menu, f, sizeof(s->menu)), s->now.menu++;
 			s->menuUp = true;
 		} else {
 			int lit = 0;
@@ -391,13 +460,15 @@ void screen2_after_frame(Screen2* s, Core* game) {
 				s->cropHold = 0;
 				goto no_hud;
 			}
-			memcpy(s->hud, f, sizeof(s->hud));
 			if (!s->haveHud) memset(s->hudLine, 0, sizeof(s->hudLine)), s->backShade = true;
+			const bool had = s->haveHud;
 			s->haveHud = true;
 			s->noHud = -1;
 			bool show = s->p->hudShowY1 > s->p->hudShowY0;
 			s->hudY0 = show ? s->p->hudShowY0 : r->y0 < 0 ? 0 : r->y0;
 			s->hudY1 = show ? s->p->hudShowY1 : r->y1 > CORE_H ? CORE_H : r->y1;
+			const size_t from = (size_t) s->hudY0 * CORE_W, bytes = s->hudY1 > s->hudY0 ? (size_t) (s->hudY1 - s->hudY0) * CORE_W * sizeof(*f) : 0;
+			if ((!fading || !had) && memcmp(s->hud + from, f + from, bytes)) memcpy(s->hud + from, f + from, bytes), s->now.hud++;
 			for (int y = s->hudY0; y < s->hudY1; y++) {
 				const bool was = s->hudLine[y];
 				for (int x = 0; x < CORE_W && !s->hudLine[y]; x++) s->hudLine[y] = f[y * CORE_W + x] >> 24;
@@ -454,6 +525,7 @@ no_hud:
 			s->n.captures[res]++;
 			s->why = mapcap_result_name(res);
 			if (res == MAPCAP_OK) {
+				s->now.map++;
 				s->haveMap = true;
 				s->mapDim = false;
 				s->noMaps = 0;
@@ -464,6 +536,7 @@ no_hud:
 		}
 	}
 	if (s->backWorker && s->backOn) follow_back(s, game);
+	show_fade(s);
 	keep_count(s, game);
 	compose(s);
 	s->last.showing = s->showing;
@@ -497,6 +570,8 @@ void screen2_log(Screen2* s, bool all) {
 void screen2_set_delay(Screen2* s, int frames) { s->delay = frames; }
 
 const uint32_t* screen2_picture(Screen2* s) { return s->picture; }
+
+unsigned screen2_pictures(Screen2* s) { return s->pictures; }
 
 bool screen2_empty(Screen2* s) { return !s->menuUp && !(s->haveMap && s->map->frames); }
 

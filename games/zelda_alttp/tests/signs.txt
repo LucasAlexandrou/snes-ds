@@ -109,3 +109,8 @@ map dungeon_18 ok
 load sanct
 poke 0x40C 0x1A
 map dungeon_1a ok
+
+# through a door: the second screen goes dark and comes back with the game
+load outside
+wait 200
+fades 400 UP

@@ -19,3 +19,9 @@ sheet s
 # the stage behind the HUD, without anyone in it
 load play
 both 160 stage back
+
+# the next stage: the second screen goes dark and comes back with the game
+load play
+wait 60
+poke 0x70A 1
+fades 600

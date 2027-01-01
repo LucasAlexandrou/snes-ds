@@ -142,6 +142,8 @@ static struct {
 	bool empty;       /* the second screen has nothing of its own behind the HUD */
 	int freeY0, freeY1; /* the lines the HUD leaves then */
 	bool have, secondNew;
+	unsigned pictures; /* screen2_pictures of `second` */
+	int white, black; /* over the second screen (screen2_fade) */
 } shown;
 static SDL_Texture *gameTex[2], *secondTex[2]; /* per view */
 static int gameTexH;
@@ -160,19 +162,25 @@ static void take_pictures(void) {
 	screen2_game_lines(s2, &shown.y0, &shown.y1);
 	const uint32_t* g = core_frame(emu.core) + shown.y0 * SNES_W;
 	for (int i = 0; i < (shown.y1 - shown.y0) * SNES_W; ++i) shown.game[i] = swap_rb(g[i]);
-	const uint32_t* p = screen2_picture(s2);
 	uint32_t diff = 0;
-	for (int i = 0; i < SNES_W * SNES_H; ++i) {
-		uint32_t c = swap_rb(p[i]);
-		diff |= c ^ shown.second[i];
-		shown.second[i] = c;
+	if (!shown.have || shown.pictures != screen2_pictures(s2)) {
+		const uint32_t* p = screen2_picture(s2);
+		for (int i = 0; i < SNES_W * SNES_H; ++i) {
+			uint32_t c = swap_rb(p[i]);
+			diff |= c ^ shown.second[i];
+			shown.second[i] = c;
+		}
+		shown.pictures = screen2_pictures(s2);
 	}
 	bool empty = screen2_empty(s2);
+	int white, black;
+	screen2_fade(s2, &white, &black);
 	int y0, y1;
 	screen2_free_lines(s2, &y0, &y1);
-	if (diff || empty != shown.empty || !shown.have || y0 != shown.freeY0 || y1 != shown.freeY1) shown.secondNew = true;
+	if (diff || white != shown.white || black != shown.black || empty != shown.empty || !shown.have || y0 != shown.freeY0 || y1 != shown.freeY1) shown.secondNew = true;
 	shown.freeY0 = y0, shown.freeY1 = y1;
 	shown.empty = empty;
+	shown.white = white, shown.black = black;
 	shown.have = true;
 }
 
@@ -873,9 +881,9 @@ static void upload(void) {
 	int gameView = screens[game_screen()].view;
 	for (int i = 0; i < nViews; ++i) {
 		if (!secondTex[i]) secondTex[i] = picture_tex(i, SNES_H);
-		bool both = texAll || nViews == 1;
-		if (both || i == gameView) ui_update_texture(gameTex[i], shown.game, SNES_W * 4);
-		if (both || (i != gameView && shown.secondNew)) ui_update_texture(secondTex[i], shown.second, SNES_W * 4);
+		const bool one = nViews == 1;
+		if (texAll || one || i == gameView) ui_update_texture(gameTex[i], shown.game, SNES_W * 4);
+		if (texAll || ((one || i != gameView) && shown.secondNew)) ui_update_texture(secondTex[i], shown.second, SNES_W * 4);
 	}
 	if (texAll) redrawSecond = true;
 	texAll = false;
@@ -989,6 +997,9 @@ static void draw_picture(int s, bool second) {
 	if (second) {
 		ui_image_pixels(s, secondTex, SNES_W, SNES_H, cfg->mapScale);
 		if (shown.empty || !cfg->map) draw_idle(s);
+		const SDL_Rect pic = ui_image_rect(s, SNES_W, SNES_H, cfg->mapScale);
+		if (shown.white) ui_fill(s, pic, (SDL_Color) { 255, 255, 255, (Uint8) shown.white });
+		if (shown.black) ui_fill(s, pic, (SDL_Color) { 0, 0, 0, (Uint8) shown.black });
 		overlay_draw(s, SNES_W, SNES_H, cfg->mapScale);
 	} else {
 		ui_image_pixels(s, gameTex, SNES_W, gameTexH, cfg->scale);
@@ -1297,7 +1308,7 @@ static struct {
 	/* second: making the second screen's picture (part of emulating); ask: copying the game's state for a map
 	 * capture (part of that); copy: both pictures; secondDraw: drawing it (part of drawing); rec: recording */
 	double t0, emu, emuMax, second, secondMax, ask, askMax, copy, copyMax, secondDraw, secondDrawMax, rec, recMax, draw, drawMax, present, presentMax;
-	int frames, shown, late, ff, asks;
+	int frames, shown, late, ff, asks, secondDraws;
 	bool every;
 } hl;
 
@@ -1337,8 +1348,8 @@ static void health_report(bool last) {
 	if (s.dropped) fprintf(stderr, ", %d samples dropped", s.dropped);
 	fprintf(stderr, ", %.0f-%.0f ms waiting; a frame: emulating %.1f ms (at most %.1f), drawing %.1f (%.1f), showing %.1f (%.1f)", s.loMs, s.hiMs,
 	        hl.emu / hl.shown, hl.emuMax, hl.draw / hl.shown, hl.drawMax, hl.present / hl.shown, hl.presentMax);
-	fprintf(stderr, "; second screen: making it %.2f ms (at most %.1f), copying both %.2f (%.1f), drawing it %.2f (%.1f)", hl.second / SDL_max(hl.frames, 1), hl.secondMax,
-	        hl.copy / hl.shown, hl.copyMax, hl.secondDraw / hl.shown, hl.secondDrawMax);
+	fprintf(stderr, "; second screen: making it %.2f ms (at most %.1f), copying both %.2f (%.1f), drawing it %.2f (%.1f), in %.0f%% of the frames", hl.second / SDL_max(hl.frames, 1), hl.secondMax,
+	        hl.copy / hl.shown, hl.copyMax, hl.secondDraw / hl.shown, hl.secondDrawMax, 100.0 * hl.secondDraws / hl.shown);
 	if (hl.asks) fprintf(stderr, ", %d state(s) copied for the map %.2f (%.1f)", hl.asks, hl.ask / hl.asks, hl.askMax);
 	if (record_on()) fprintf(stderr, "; recording %.3f (%.2f)", hl.rec / SDL_max(hl.frames, 1), hl.recMax);
 	if (map) fprintf(stderr, "; map: %d capture(s), %.0f ms each (%.0f)", caps, avg, max);
@@ -1918,7 +1929,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			/* the second screen is left as it is while nothing on it changes */
 			const char* osd = ui_osd_text();
 			static bool overlayWas;
-			bool overlay = osd || barOpen || barShown > 0 || rewindBox || ffBox || ra_enabled() || hintState != 2 || shotPending;
+			bool overlay = osd || barOpen || barShown > 0 || rewindBox || ffBox || ra_showing() || hintState != 2 || shotPending;
 			bool hold = other >= 0 && !shown.secondNew && !redrawSecond && !overlay && !overlayWas;
 			/* (two frames drawn after a change: both of the window's buffers) */
 			static int settle;
@@ -1928,7 +1939,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 			ui_hold_view(hold ? screens[other].view : -1);
 			ui_clear();
 			draw_game();
-			hl.secondDraw += secondDrawn, hl.secondDrawMax = SDL_max(hl.secondDrawMax, secondDrawn);
+			hl.secondDraws += secondDrawn > 0, hl.secondDraw += secondDrawn, hl.secondDrawMax = SDL_max(hl.secondDrawMax, secondDrawn);
 			if (shotPending) {
 				shotPending = false;
 				take_screenshot();

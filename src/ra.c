@@ -997,6 +997,7 @@ static void draw_overlays(int s) {
 	}
 }
 
+bool ra_showing(void) { return nPopups || nTrackers || nChallenges || progressOn; }
 void ra_draw(int s) {
 	draw_popup(s);
 	draw_overlays(s);

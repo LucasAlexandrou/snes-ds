@@ -35,6 +35,10 @@ const Profile game_cybernator = {
 	/* its tiles are there some time before the HUD slides in: it's up once
 	 * it's drawn (about 900 pixels) */
 	.hudMin = 300, .idleAfter = 120,
+	/* the stage where it starts, round the map's window (no stage number is
+	 * known: after each black screen) */
+	.back = { .take = { PROBE(SCORE_S, 0x1D), PROBE(PAUSED, 0) }, .wait = 90, .layers = LAYER_BG1 | LAYER_BG2, .y = 8, .w = 256, .h = 208,
+		.underMap = true },
 	.map = {
 		.enabled = true,
 		/* Start pauses; the window comes up at once, the map in it 22

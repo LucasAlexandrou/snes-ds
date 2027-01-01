@@ -47,6 +47,9 @@
  *                              one over the other; `back` / `noback`: fail unless it has a
  *                              picture of this stage behind the HUD / has none; `full` / `empty`: fail
  *                              unless the second screen has a map / has none
+ *   fades N [BUTTONS]          run up to N frames (holding BUTTONS) until the game has
+ *                              faded out and in again; fail if the second screen didn't
+ *                              go along: dark when the game is, lit when it's back
  *   long N DELAY [BUTTONS]     run N frames with the second screen, a capture
  *                              being handed over DELAY frames after it was asked
  *                              for (as on a slower device); prints each change,
@@ -160,9 +163,49 @@ static void check_watches(void) {
 	}
 }
 
+/* both screens, one over the other */
+static void write_both(const char* p) {
+	static uint8_t rgb[CORE_W * CORE_H * 2 * 3];
+	const uint32_t* pics[2] = { core_frame(core), screen2_picture(second) };
+	int white, black;
+	screen2_fade(second, &white, &black);
+	for (int i = 0; i < CORE_W * CORE_H * 2; i++) {
+		uint32_t v = pics[i / (CORE_W * CORE_H)][i % (CORE_W * CORE_H)];
+		for (int c = 0; c < 3; c++) {
+			int p = v >> (16 - c * 8) & 255;
+			if (i >= CORE_W * CORE_H) p = (p + (255 - p) * white / 255) * (255 - black) / 255;
+			rgb[i * 3 + c] = (uint8_t) p;
+		}
+	}
+	stbi_write_png(p, CORE_W, CORE_H * 2, 3, rgb, CORE_W * 3);
+}
+
+/* FADES=1: when the second screen fades, and both screens then, every 6th frame (fade_*.png) */
+static void log_fade(void) {
+	static int pics, since;
+	static bool on;
+	if (!getenv("FADES")) return;
+	int white, black;
+	screen2_fade(second, &white, &black);
+	if (!white && !black) {
+		if (on) printf("fade: over at frame %u, after %d\n", core_frame_count(core), since);
+		on = false, since = 0;
+		return;
+	}
+	on = true;
+	if (since++ % 6 || pics >= 400) return;
+	char p[1024], name[64];
+	snprintf(name, sizeof(name), "fade_%03d_%u_w%d_b%d", pics++, core_frame_count(core), white, black);
+	path(p, sizeof(p), name, ".png");
+	write_both(p);
+}
+
 static void step(uint16_t pad) {
 	core_set_pad(core, 0, pad);
+	if (getenv("FADES") && !second) second = screen2_new(profile, romData, romSize, true);
+	if (getenv("FADES")) screen2_before_frame(second, core);
 	core_run_frame(core);
+	if (getenv("FADES")) screen2_after_frame(second, core), log_fade();
 	check_watches();
 }
 
@@ -197,17 +240,6 @@ static void write_png(const char* name) {
 	if (!stbi_write_png(p, w, h, 3, rgb, w * 3)) fail("can't write", p);
 	free(rgb);
 	printf("shot %s\n", p);
-}
-
-/* both screens, one over the other */
-static void write_both(const char* p) {
-	static uint8_t rgb[CORE_W * CORE_H * 2 * 3];
-	const uint32_t* pics[2] = { core_frame(core), screen2_picture(second) };
-	for (int i = 0; i < CORE_W * CORE_H * 2; i++) {
-		uint32_t v = pics[i / (CORE_W * CORE_H)][i % (CORE_W * CORE_H)];
-		rgb[i * 3] = v >> 16, rgb[i * 3 + 1] = v >> 8, rgb[i * 3 + 2] = v;
-	}
-	stbi_write_png(p, CORE_W, CORE_H * 2, 3, rgb, CORE_W * 3);
 }
 
 static void write_split(const char* name) {
@@ -528,6 +560,7 @@ static void command(char* line) {
 			core_run_frame(core);
 			check_watches();
 			screen2_after_frame(second, core);
+			log_fade();
 			screen2_counts(second, &b);
 			if (getenv("LIT")) { /* LIT=x0,x1,y0,y1: lit split pixels there, when they change by a third */
 				int x0, x1, y0, y1, n = 0;
@@ -586,6 +619,7 @@ static void command(char* line) {
 			screen2_before_frame(second, core);
 			core_run_frame(core);
 			screen2_after_frame(second, core);
+			log_fade();
 			/* about the app's pace: the captures run beside it */
 			struct timespec t = { 0, 4000000 };
 			nanosleep(&t, NULL);
@@ -601,6 +635,31 @@ static void command(char* line) {
 		printf("both: second screen %s, %d captures, %.0f ms each\n", screen2_empty(second) ? "empty" : "full", caps, avg);
 		if ((full && screen2_empty(second)) || (empty && !screen2_empty(second))) fail("second screen: expected", want);
 		if ((back && !screen2_has_back(second)) || (noback && screen2_has_back(second))) fail("second screen: expected", want);
+	} else if (!strcmp(cmd, "fades")) {
+		const int n = (int)parse_num(argv[1]);
+		const uint16_t pad = argv[2] ? parse_buttons(argv[2]) : 0;
+		if (!second) second = screen2_new(profile, romData, romSize, true);
+		int dark = 0, off = 0, lit = 0, white, black;
+		for (int i = 0; i < n && lit < 30; i++) {
+			screen2_before_frame(second, core);
+			core_set_pad(core, 0, pad);
+			core_run_frame(core);
+			screen2_after_frame(second, core);
+			log_fade();
+			screen2_fade(second, &white, &black);
+			dark = core_light(core) ? 0 : dark + 1;
+			if (dark > 9) { /* (a short gap isn't followed, and the way there is a step a frame) */
+				++off;
+				if (black < 250) fail("fades: the second screen is lit while the game is", "black");
+			}
+			lit = off && core_light(core) == 15 && !black ? lit + 1 : 0;
+			struct timespec t = { 0, 4000000 };
+			nanosleep(&t, NULL);
+		}
+		core_set_pad(core, 0, 0);
+		if (!off) fail("fades: the game didn't fade in", argv[1]);
+		if (lit < 30) fail("fades: the second screen stayed dark for", argv[1]);
+		printf("fades: %d frames of black\n", off);
 	} else if (!strcmp(cmd, "audio")) {
 		/* N frames of sound into OUTDIR/NAME.wav (48 kHz stereo), and per
 		 * frame its loudest sample and how much it jumps between samples

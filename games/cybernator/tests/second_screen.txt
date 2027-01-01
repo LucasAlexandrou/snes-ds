@@ -16,3 +16,7 @@ expect 0x1FC 01
 expect 0x7E8378 6C 20   # the window's top left corner
 expect 0x7E8538 6E 20   # and its bottom left
 map paused not_live
+
+# the stage behind the map
+load play
+both 200 stage back

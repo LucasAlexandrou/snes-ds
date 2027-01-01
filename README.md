@@ -105,12 +105,28 @@ extra chip in the cartridge mostly don't work, except the Super FX.
 
 ## Install
 
+SNES DS is an emulator of its own, started from **Ports** on BananaOS. Your games stay in the SNES folder you already have.
+
 1. Download `snes-ds-v0.3.1-bananaos-aarch64.zip` from the
    [releases page](https://github.com/LucasAlexandrou/snes-ds/releases/latest).
-2. Unzip it into the `roms/ports` folder of your SD card. `SNES DS.sh` and the folder `snes-ds` should both be
-   directly inside `ports`.
-3. Put your own games (`.sfc`, `.smc` or `.zip`) in `roms/snes`.
-4. On the device, start **SNES DS** from Ports.
+2. Unzip it into the `roms/ports` folder of your SD card. That adds `SNES DS.sh` and the folder `snes-ds`, which is the
+   emulator itself. **Don't put games in `snes-ds`.**
+3. Your games (`.sfc`, `.smc` or `.zip`) go in `roms/snes`, BananaOS's usual SNES folder. If they're already there, you
+   don't need to move anything.
+4. On the device, open **Ports** and start **SNES DS**. It lists the games from `roms/snes`.
+
+Your SD card then looks like this:
+
+```
+roms/
+├── ports/
+│   ├── SNES DS.sh     starts the emulator
+│   └── snes-ds/       the emulator's own files, no games
+└── snes/              your games
+```
+
+To start games with second screen support from BananaOS's normal Super Nintendo list instead, see
+[below](#start-games-from-bananaoss-super-nintendo-list).
 
 In a game, press **HOME** for the menu, or swipe up on the bottom screen.
 

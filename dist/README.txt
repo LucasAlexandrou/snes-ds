@@ -1,8 +1,8 @@
 SNES DS for the Anbernic RG DS and RG DS Plus on BananaOS
 
 Install: unzip this into the ports folder of the SD card (roms/ports, /data/roms/ports on the device), so that
-"SNES DS.sh" and the folder "snes-ds" are both in it. Put your games in roms/snes. Start "SNES DS" from
-Ports.
+"SNES DS.sh" and the folder "snes-ds" are both in it. Then start "SNES DS" from Ports.
+Your games stay in roms/snes, BananaOS's usual SNES folder: "snes-ds" is the emulator itself, so don't put games in it.
 
 Start games from BananaOS's own Super Nintendo list: in SNES DS, Settings > System > "Start from BananaOS's list", then restart
 BananaOS. Games with a second screen then open in SNES DS; the rest stay in BananaOS's emulator. The same row

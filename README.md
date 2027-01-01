@@ -24,7 +24,7 @@
 | Secret of Evermore | Super Metroid | Super Castlevania IV |
 |:---:|:---:|:---:|
 | <img src="docs/images/secret-of-evermore.png" alt="Secret of Evermore: the boy in the forest above, his status page below" width="260"> | <img src="docs/images/super-metroid.png" alt="Super Metroid: Samus on her ship above, the area map and the HUD below" width="260"> | <img src="docs/images/super-castlevania-iv.png" alt="Super Castlevania IV: the first stage above, the HUD and the game's logo below" width="260"> |
-| **Cybernator** | **Illusion of Gaia** | **A Link to the Past, in a dungeon** |
+| **Cybernator** | **Illusion of Gaia** | **A Link to the Past** |
 | <img src="docs/images/cybernator.png" alt="Cybernator: the first stage above, its map and the HUD below" width="260"> | <img src="docs/images/illusion-of-gaia.png" alt="Illusion of Gaia: a dungeon above, its radar and the HUD below" width="260"> | <img src="docs/images/zelda-dungeon.png" alt="A Link to the Past: the Sanctuary above, the dungeon map below" width="260"> |
 
 ## Menus

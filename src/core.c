@@ -199,6 +199,15 @@ void core_split_sprites(Core* c, uint8_t count, uint8_t mask, uint8_t attr) {
 
 const uint32_t* core_split_frame(Core* c) { return c->split; }
 
+void core_split_lit(Core* c, bool on) { c->snes->ppu->splitLit = on; }
+
+int core_light(Core* c) {
+	const uint8_t* l = c->snes->ppu->lineLight;
+	int most = 0;
+	for (int y = 1; y <= CORE_H; y++) most = l[y] > most ? l[y] : most;
+	return most;
+}
+
 size_t core_state_size(Core* c) { return (size_t)snes_saveState(c->snes, NULL); }
 
 bool core_save_state(Core* c, uint8_t* out) {

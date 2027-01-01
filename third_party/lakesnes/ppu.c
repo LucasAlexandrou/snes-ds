@@ -286,6 +286,7 @@ void ppu_runLine(Ppu* ppu, int line) {
   // evaluate sprites
   memset(ppu->objPixelBuffer, 0, sizeof(ppu->objPixelBuffer));
   ppu->objSplitHas = false; // snes-dual
+  if(line < 240) ppu->lineLight[line] = ppu->forcedBlank ? 0 : ppu->brightness;
   if(!ppu->forcedBlank) ppu_evaluateSprites(ppu, line - 1);
   // actual line
   if(ppu->mode == 7) ppu_calculateMode7Starts(ppu, line);
@@ -511,9 +512,18 @@ static void ppu_composeScreen(Ppu* ppu, bool sub, uint8_t hide, uint8_t* lay, ui
 }
 
 // snes-dual: a sprite pixel of the split picture
+// snes-dual: 5-bit colours at full brightness
+#define PPU_FULL4(c) PPU_FULL(c), PPU_FULL((c) + 1), PPU_FULL((c) + 2), PPU_FULL((c) + 3)
+#define PPU_FULL(c) (((c) << 3) | ((c) >> 2))
+static const uint8_t ppu_fullLine[32] = {
+  PPU_FULL4(0), PPU_FULL4(4), PPU_FULL4(8), PPU_FULL4(12), PPU_FULL4(16), PPU_FULL4(20), PPU_FULL4(24), PPU_FULL4(28)
+};
+static inline const uint8_t* ppu_splitLine(Ppu* ppu) { return ppu->splitLit ? ppu_fullLine : ppu->brightLine; }
+
 static uint32_t ppu_splitObjColor(Ppu* ppu, int x) {
   uint16_t c = ppu->cgram[ppu->objSplitPixel[x]];
-  return 0xff000000 | (ppu->brightLine[c & 0x1f] << 16) | (ppu->brightLine[(c >> 5) & 0x1f] << 8) | ppu->brightLine[(c >> 10) & 0x1f];
+  const uint8_t* bright = ppu_splitLine(ppu);
+  return 0xff000000 | (bright[c & 0x1f] << 16) | (bright[(c >> 5) & 0x1f] << 8) | bright[(c >> 10) & 0x1f];
 }
 
 // snes-ds: ppu_handlePixel for a whole (non hi-res, not blanked) line
@@ -527,8 +537,9 @@ static void ppu_composeLineFast(Ppu* ppu, int y) {
   if(split && y >= 1) {
     ppu_composeScreen(ppu, false, ~rest & 0x1f, mLay, mR, mG, mB);
     uint32_t* out = &ppu->splitBuffer[(y - 1) * 256];
+    const uint8_t* lit = ppu_splitLine(ppu);
     for(int x = 0; x < 256; x++) {
-      out[x] = mLay[x] == 5 ? 0 : 0xff000000 | (bright[mR[x]] << 16) | (bright[mG[x]] << 8) | bright[mB[x]];
+      out[x] = mLay[x] == 5 ? 0 : 0xff000000 | (lit[mR[x]] << 16) | (lit[mG[x]] << 8) | lit[mB[x]];
     }
     if(objs && ppu->objSplitHas && ppu->layer[4].mainScreenEnabled) {
       for(int x = 0; x < 256; x++) {
@@ -818,7 +829,8 @@ static void ppu_handlePixel(Ppu* ppu, int x, int y) {
       int sr = 0, sg = 0, sb = 0;
       ppu->curHide = ~rest & 0x1f;
       if(ppu_getPixel(ppu, x, y, false, &sr, &sg, &sb) != 5) {
-        px = 0xff000000 | (ppu->brightLine[sr] << 16) | (ppu->brightLine[sg] << 8) | ppu->brightLine[sb];
+        const uint8_t* lit = ppu_splitLine(ppu);
+        px = 0xff000000 | (lit[sr] << 16) | (lit[sg] << 8) | lit[sb];
       }
       if(objs && ppu->objSplitHas && ppu->objSplitPixel[x] && ppu->layer[4].mainScreenEnabled) px = ppu_splitObjColor(ppu, x);
     }

@@ -14,6 +14,8 @@
   power lines at the bottom), over the game's logo.
 - **ST-2** It is taken off the game screen; every other sprite stays there, whole.
 - **ST-3** Paused: the HUD stays. Title, continue and game over: the game's logo, two seconds later.
+- **ST-4** Behind the HUD and the logo: the stage where it starts, without anyone in it (everything but sprites),
+  darkened and still. Seen in all 13 stages.
 - The game has no map and no inventory screen, so there is nothing for a silent copy to open.
 
 ## Memory (WRAM, checked with the harness)

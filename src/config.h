@@ -43,6 +43,7 @@ typedef struct Config {
 	bool frameBuffer; /* emulate a frame ahead on a second thread: smoother, a frame more input delay */
 	bool map;          /* enable the second-screen map */
 	bool logoBlack;    /* the idle logo on black instead of dark grey (logo_background = black: OLED screens) */
+	bool backdrop;     /* behind the HUD and the logo, a picture of the stage, for the games that have one (profiles.h BackdropSpec) */
 	bool rewind;       /* keep a rewind buffer (hold L2 to rewind) */
 	int rewindSeconds; /* how far back */
 	bool fastForward;  /* hold R2 to fast-forward */

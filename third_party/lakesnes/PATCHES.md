@@ -99,3 +99,8 @@ holds must raise `stateVersion`**, so that older states are refused instead of l
 
 The Super FX's registers, caches and timing are saved after the cartridge's RAM, only in a type 4 cartridge's states:
 there were none of those before, and every other game's states hold the same as before, so `stateVersion` stays 2.
+
+## Fades (snes-dual)
+
+- `ppu.c`, `ppu.h`: each line's brightness is noted as it's run (`lineLight`), and the split picture can be drawn at full
+  brightness while the screen's own is turned down (`splitLit`). Neither changes the game's picture or a save state.

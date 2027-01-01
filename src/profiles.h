@@ -133,22 +133,17 @@ typedef struct MapSpec {
 	const struct MapSpec* orElse;
 } MapSpec;
 
-/* a part of the HUD (x, y, w, h: in the game's picture) and where it goes,
- * `zoom` times its size */
-typedef struct { int x, y, w, h, atX, atY, zoom; } HudPiece;
-#define HUD_PIECES 6
-
-/* For a game whose second screen is its HUD alone: the HUD's pieces laid out
- * over a picture of the place the game is in. It's taken in a hidden copy,
+/* For a game whose second screen is its HUD alone: behind the HUD and the
+ * logo, a picture of the place the game is in. It's taken in a hidden copy,
  * without the player, enemies or anything else that moves, darkened, held
  * still, and taken again when the place changes */
 typedef struct {
-	MemProbe take[PROBES]; /* in play, fully lit */
-	uint32_t room[4];      /* 16-bit values whose change is another place */
+	MemProbe take[PROBES]; /* in play... */
+	int wait;              /* ...and for this many frames: lit by then */
+	uint32_t room[4];      /* 16-bit values whose change is another place; none: when the screen has been black */
 	uint8_t layers;        /* LAYER_*: the place's own; 0: no backdrop */
 	int x, y, w, h;        /* the part of the picture it's in (w 0: all) */
 	uint8_t bright;        /* of 255 (0: 102) */
-	HudPiece pieces[HUD_PIECES]; /* from the top down, as far up as they go */
 } BackdropSpec;
 
 #define LOGO_STEPS 8

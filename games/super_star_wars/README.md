@@ -14,6 +14,8 @@
 - **SSW-2** It is taken off the game screen. The stage's title card and the enemies that fly behind the HUD stay there.
 - **SSW-3** Paused: the HUD stays. Dying, while the stage starts again: the last whole HUD stays, without fading.
 - **SSW-4** Title, opening and game over: the game's logo, five seconds after the HUD has gone.
+- **SSW-5** Behind the HUD and the logo: the stage where it starts, without anyone in it (BG1 and BG2), darkened and
+  still, taken again after each black screen.
 - The game has no map and no inventory screen, so there is nothing for a silent copy to open.
 
 ## Memory (WRAM, checked with the harness)

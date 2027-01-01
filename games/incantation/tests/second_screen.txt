@@ -16,3 +16,6 @@ wait 400
 expect 0x52 01
 both 60 again
 sheet s
+# the stage behind the HUD, without anyone in it
+load play
+both 160 stage back

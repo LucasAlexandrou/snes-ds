@@ -44,7 +44,8 @@
  *   both N NAME [BUTTONS|empty|full]
  *                              run N frames (holding BUTTONS) with the second
  *                              screen as the app does, and save both screens,
- *                              one over the other; `full` / `empty`: fail
+ *                              one over the other; `back` / `noback`: fail unless it has a
+ *                              picture of this stage behind the HUD / has none; `full` / `empty`: fail
  *                              unless the second screen has a map / has none
  *   long N DELAY [BUTTONS]     run N frames with the second screen, a capture
  *                              being handed over DELAY frames after it was asked
@@ -436,6 +437,7 @@ static void command(char* line) {
 			if (!st || !core_load_state(core, st, n)) fail("can't load state", p);
 			free(st);
 		}
+		if (second) screen2_reset(second); /* as the app does */
 	} else if (!strcmp(cmd, "savesram") || !strcmp(cmd, "loadsram")) {
 		char p[1024];
 		const char* n = argv[1] ? argv[1] : "game";
@@ -514,6 +516,7 @@ static void command(char* line) {
 	} else if (!strcmp(cmd, "long")) {
 		int n = (int)parse_num(argv[1]);
 		if (!second) second = screen2_new(profile, romData, romSize, true);
+		screen2_set_back(second, true);
 		screen2_log(second, true);
 		screen2_set_delay(second, (int)parse_num(argv[2]));
 		core_set_pad(core, 0, parse_buttons(argv[3]));
@@ -574,9 +577,11 @@ static void command(char* line) {
 	} else if (!strcmp(cmd, "both")) {
 		int n = (int)parse_num(argv[1]);
 		const char* want = argv[3];
+		bool back = want && !strcmp(want, "back"), noback = want && !strcmp(want, "noback");
 		bool full = want && !strcmp(want, "full"), empty = want && !strcmp(want, "empty");
 		if (!second) second = screen2_new(profile, romData, romSize, true);
-		core_set_pad(core, 0, want && !full && !empty ? parse_buttons(want) : 0);
+		screen2_set_back(second, true);
+		core_set_pad(core, 0, want && !full && !empty && !back && !noback ? parse_buttons(want) : 0);
 		for (int i = 0; i < n; i++) {
 			screen2_before_frame(second, core);
 			core_run_frame(core);
@@ -595,6 +600,7 @@ static void command(char* line) {
 		screen2_map_stats(second, &caps, &avg, &max);
 		printf("both: second screen %s, %d captures, %.0f ms each\n", screen2_empty(second) ? "empty" : "full", caps, avg);
 		if ((full && screen2_empty(second)) || (empty && !screen2_empty(second))) fail("second screen: expected", want);
+		if ((back && !screen2_has_back(second)) || (noback && screen2_has_back(second))) fail("second screen: expected", want);
 	} else if (!strcmp(cmd, "audio")) {
 		/* N frames of sound into OUTDIR/NAME.wav (48 kHz stereo), and per
 		 * frame its loudest sample and how much it jumps between samples

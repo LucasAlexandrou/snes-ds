@@ -196,6 +196,7 @@ static void setting(const char* s, const uint8_t* rom, size_t size) {
 	int v;
 	if (sscanf(s, "map = %d", &v) == 1) screen2_set_map(s2, v != 0, rom, size);
 	else if (sscanf(s, "map_interval = %d", &v) == 1) screen2_set_refresh(s2, v);
+	else if (sscanf(s, "backdrop = %d", &v) == 1) screen2_set_back(s2, v != 0);
 	else if (!strncmp(s, "logo_background = ", 18)) screen2_set_backdrop(s2, !strcmp(s + 18, "black") ? 0 : 0x101418);
 }
 
@@ -281,6 +282,7 @@ static int cmd_check(const char* romPath, int argc, char** argv) {
 	rom_open(romPath, &rom, &size);
 	const Profile* prof = profile_find(rom, size);
 	s2 = screen2_new(prof, rom, size, true);
+	screen2_set_back(s2, true);
 	if (delay) screen2_set_delay(s2, (int) delay);
 
 	int si = state_before(from), ei = 0, ti = 0;

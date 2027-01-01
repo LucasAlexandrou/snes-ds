@@ -17,3 +17,6 @@ wait 6000
 both 400 over
 expect 0xBB 00
 sheet s
+# the stage behind the HUD, without anyone in it
+load play
+both 160 stage back

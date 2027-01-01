@@ -53,6 +53,7 @@ void config_defaults(Config* c) {
 	c->rewindSeconds = 30;
 	c->mapInterval = 60;
 	c->recordPlay = true;
+	c->backdrop = true;
 	c->sway = true;
 	c->audioLatency = 64;
 	c->audioAuto = true;
@@ -150,6 +151,7 @@ static bool set_option(Config* c, const char* key, const char* val) {
 	STR("menu_combo", menuCombo)
 	INT("home_button", homeButton)
 	BOOL("show_fps", showFps)
+	BOOL("backdrop", backdrop)
 	BOOL("sway", sway)
 	INT("audio_latency", audioLatency)
 	INT("ff_speed", ffSpeed)
@@ -256,7 +258,7 @@ static int nCliKeys;
  * touch panel) is for all games. */
 static const char* const perGameKeys[] = {
 	"swap", "scale", "map_scale", "overlay", "overlay_screens", "border_color", "shader", "lcd_strength", "frame_buffer", "match_display", "map", "map_interval",
-	"logo_background", "rewind", "rewind_seconds", "fast_forward", "ff_speed", "ff_mute", "ff_rewind_signs", "show_fps", "audio_latency",
+	"logo_background", "backdrop", "rewind", "rewind_seconds", "fast_forward", "ff_speed", "ff_mute", "ff_rewind_signs", "show_fps", "audio_latency",
 	"screen_match", "screen_placement", "save_on_quit", "auto_load", "left_stick_dpad", "pause_menu", "turbo_rate", "brightness_top",
 	"brightness_bottom", "button_right", "button_bottom", "button_top", "button_left", "button_l", "button_r", "button_dpad_up",
 	"button_dpad_down", "button_dpad_left", "button_dpad_right",
@@ -504,6 +506,7 @@ static const Setting settingsTable[] = {
 	{ "performance", "Performance", SF_BOOL, OFFB(perfMax), ARR(chPerf), 0, 0, 0, NULL, "Max: full speed, a warmer device and a shorter battery." },
 
 	{ "map", "Second screen", SF_BOOL, OFFB(map), ARR(chOnOff), 0, 0, 0, NULL, "Off: every game plays like an ordinary SNES game." },
+	{ "backdrop", "Stage behind the HUD", SF_BOOL, OFFB(backdrop), ARR(chOnOff), 0, 0, 0, NULL, "A darkened picture of the stage, in games that only show a HUD." },
 	{ "logo_background", "Empty screen", SF_BOOL, OFFB(logoBlack), ARR(chLogoBg), 0, 0, 0, NULL, "Behind the game's logo when the second screen has nothing to show." },
 #ifdef SNESDUAL_RECORDER
 	{ "record_play", RECORD_LABEL, SF_BOOL, OFFB(recordPlay), ARR(chOnOff), 0, 0, 0, NULL, RECORD_NOTE },
@@ -514,7 +517,7 @@ static const Setting settingsTable[] = {
 /* the settings pages the pause menu and Settings share, in order */
 const char* const* config_page(int page) {
 	static const char* const display[] = { "look", "scale", "map_scale", "overlay", "overlay_screens", "shader", "lcd_strength", "swap", "brightness_top", "brightness_bottom", "screen_placement",
-		                                   "screen_match", "single_layout", "single_size", "map", "map_interval", "logo_background", NULL };
+		                                   "screen_match", "single_layout", "single_size", "map", "map_interval", "backdrop", "logo_background", NULL };
 	static const char* const controls[] = { "left_stick_dpad", "button_right", "button_bottom", "button_top", "button_left", "button_l", "button_r", "button_dpad_up",
 		                                    "button_dpad_down", "button_dpad_left", "button_dpad_right", "turbo_rate", "pause_menu", NULL };
 	static const char* const speed[] = { "fast_forward", "rewind", "rewind_seconds", "ff_mute", "ff_rewind_signs", "show_fps", "match_display", "frame_buffer",

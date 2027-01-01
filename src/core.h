@@ -85,6 +85,11 @@ void core_hide_layers(Core* c, uint8_t mask, int y0, int y1);
  * picture is 256x224 0xAARRGGBB, alpha 0 where those layers are empty. */
 void core_split_layers(Core* c, uint8_t mask, int y0, int y1);
 const uint32_t* core_split_frame(Core* c);
+/* the split picture as bright as on a lit screen, while the game fades it
+ * with the screen's brightness */
+void core_split_lit(Core* c, bool on);
+/* the screen's brightness in the last frame: its brightest line's, 0 (off) to 15 */
+int core_light(Core* c);
 
 /* draw only the sprites whose tile number (0-$1FF) is lo-hi; hi 0: all */
 void core_keep_sprites(Core* c, int lo, int hi);

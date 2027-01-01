@@ -14,6 +14,8 @@
 - **INC-2** It is taken off the game screen. "Stage 1, get ready" stays there.
 - **INC-3** Paused, dying and starting again: the HUD stays.
 - **INC-4** Title and "Press Start to continue": the game's logo, two seconds after the HUD has gone.
+- **INC-5** Behind the HUD and the logo: the stage where it starts, without anyone in it (BG1 and BG2; coins and
+  feathers are on BG1), darkened and still.
 - The game has no map and no inventory screen, so there is nothing for a silent copy to open.
 
 ## Memory (WRAM, checked with the harness)

@@ -23,12 +23,14 @@ struct Screen2 {
 	uint32_t backdrop;
 	MapWorker* worker;
 	/* the backdrop (BackdropSpec) */
-	int backStyle; /* BACK_* */
+	bool backOn;
 	MapSpec backSpec;
 	MapWorker* backWorker;
 	MapImage* backImg;
-	uint32_t* back; /* as it's shown */
-	bool haveBack, backDue;
+	uint32_t* back; /* as it's shown... */
+	uint32_t* backPlain; /* ...and before it's darker behind the HUD */
+	bool haveBack, backDue, backShade;
+	int backLit, backDark; /* frames in play; with the screen black */
 	uint16_t backRoom[4];
 	int backWait;
 	/* the map: the last good capture, dimmed when the game has none here */
@@ -94,8 +96,9 @@ Screen2* screen2_new(const Profile* p, const uint8_t* rom, size_t romSize, bool 
 		m->settleMax = 8, m->stableFrames = 1, m->maxDiff = CORE_W * CORE_H, m->minForeground = 4000;
 		s->backImg = calloc(1, sizeof(MapImage));
 		s->back = malloc(sizeof(s->picture));
+		s->backPlain = malloc(sizeof(s->picture));
 		s->backDue = true;
-		if (s->backImg && s->back) s->backWorker = mapworker_new(rom, romSize, m);
+		if (s->backImg && s->back && s->backPlain) s->backWorker = mapworker_new(rom, romSize, m);
 	}
 	s->sinceCapture = 1000000;
 	s->noRule = -1;
@@ -110,6 +113,7 @@ void screen2_free(Screen2* s) {
 	mapworker_free(s->backWorker);
 	free(s->backImg);
 	free(s->back);
+	free(s->backPlain);
 	free(s->map);
 	free(s);
 }
@@ -200,20 +204,7 @@ static void schedule_capture(Screen2* s, Core* game) {
 	}
 }
 
-/* the HUD is laid out over its backdrop now */
-static bool over_back(const Screen2* s) { return s->backStyle && s->haveBack && s->haveHud; }
-
-/* the pieces as they're laid out: how far down they go, and what they're
- * moved down by: to the middle, without a logo under them */
-static int pieces_end(const Screen2* s, int* down) {
-	int end = 0, top = CORE_H;
-	for (const HudPiece* h = s->p->back.pieces; h < s->p->back.pieces + HUD_PIECES && h->w; h++) {
-		if (h->atY + h->h * h->zoom > end) end = h->atY + h->h * h->zoom;
-		if (h->atY < top) top = h->atY;
-	}
-	*down = s->backStyle == BACK_PLAIN ? (CORE_H - end - top) / 2 : 0;
-	return end + *down;
-}
+static bool over_back(const Screen2* s) { return s->backOn && s->haveBack && s->haveHud; }
 
 /* the place's picture, filling the screen: smoothly enlarged, darkened */
 static void make_back(Screen2* s) {
@@ -236,10 +227,34 @@ static void make_back(Screen2* s) {
 				const int lo = (src[yb * CORE_W + xa] >> c & 255) * (256 - wx) + (src[yb * CORE_W + xb] >> c & 255) * wx;
 				px |= (uint32_t) (((up * (256 - wy) + lo * wy) >> 16) * light / 255) << c;
 			}
-			s->back[y * CORE_W + x] = px;
+			s->backPlain[y * CORE_W + x] = px;
 		}
 	}
-	s->haveBack = true;
+	s->haveBack = s->backShade = true;
+}
+
+/* darker behind the HUD's lines, and less and less so next to them */
+static void shade_back(Screen2* s) {
+	enum { SOFT = 20 };
+	for (int y = 0; y < CORE_H; y++) {
+		int near = SOFT;
+		for (int d = 0; d < SOFT && near == SOFT; d++) {
+			if ((y >= d && s->hudLine[y - d]) || (y + d < CORE_H && s->hudLine[y + d])) near = d;
+		}
+		const uint32_t k = 128 + 128 * near / SOFT;
+		for (int i = y * CORE_W; i < (y + 1) * CORE_W; i++) {
+			const uint32_t p = s->backPlain[i];
+			s->back[i] = OPAQUE | ((p & 0xFF00FF) * k >> 8 & 0xFF00FF) | ((p & 0xFF00) * k >> 8 & 0xFF00);
+		}
+	}
+	s->backShade = false;
+}
+
+static bool black(const uint32_t* f) {
+	for (int i = 0; i < CORE_W * CORE_H; i += 7) {
+		if (f[i] & 0xF0F0F0) return false;
+	}
+	return true;
 }
 
 static void follow_back(Screen2* s, Core* game) {
@@ -248,13 +263,19 @@ static void follow_back(Screen2* s, Core* game) {
 		const uint16_t v = core_peek(game, b->room[i]) | core_peek(game, b->room[i] + 1) << 8;
 		if (v != s->backRoom[i]) s->backRoom[i] = v, s->backDue = true, s->backWait = 0;
 	}
+	if (!b->room[0]) {
+		s->backDark = black(core_frame(game)) ? s->backDark + 1 : 0;
+		if (s->backDark == 8) s->backDue = true, s->backWait = 0;
+	}
+	const bool in = !s->noHud && probes_match(game, b->take) && !s->backDark; /* (with its HUD, whole) */
+	s->backLit = in ? s->backLit + 1 : 0;
 	MapResult r;
 	if (s->backWait > 0) s->backWait--;
-	else if (s->backDue && probes_match(game, b->take) && mapworker_request(s->backWorker, game)) s->backDue = false;
+	else if (s->backDue && in && s->backLit > b->wait && mapworker_request(s->backWorker, game)) s->backDue = false;
 	if (s->delay || s->follow) mapworker_wait(s->backWorker); /* (the same every time) */
 	if (!mapworker_poll(s->backWorker, &r, s->backImg)) return;
-	if (r == MAPCAP_OK) make_back(s);
-	else s->backDue = true, s->backWait = 60;
+	if (r == MAPCAP_OK && !s->backDue) make_back(s); /* (due again: it's of the place before) */
+	else if (!s->backDue) s->backDue = true, s->backWait = 60;
 }
 
 static void compose(Screen2* s) {
@@ -272,19 +293,8 @@ static void compose(Screen2* s) {
 			for (int i = 0; i < CORE_W * CORE_H; i++) out[i] = OPAQUE | src[i];
 		}
 	} else if (over_back(s)) {
+		if (s->backShade) shade_back(s);
 		memcpy(out, s->back, sizeof(s->picture));
-		int down;
-		pieces_end(s, &down);
-		for (const HudPiece* h = s->p->back.pieces; h < s->p->back.pieces + HUD_PIECES && h->w; h++) {
-			for (int y = 0; y < h->h * h->zoom; y++) {
-				const uint32_t* row = s->hud + (h->y + y / h->zoom) * CORE_W + h->x;
-				uint32_t* to = out + (h->atY + down + y) * CORE_W + h->atX;
-				for (int x = 0; x < h->w * h->zoom; x++) {
-					if (row[x / h->zoom] >> 24) to[x] = OPAQUE | (row[x / h->zoom] & 0xFFFFFF);
-				}
-			}
-		}
-		return;
 	} else if (s->seeThrough) {
 		memset(out, 0, sizeof(s->picture));
 		if (s->haveHud) {
@@ -382,14 +392,16 @@ void screen2_after_frame(Screen2* s, Core* game) {
 				goto no_hud;
 			}
 			memcpy(s->hud, f, sizeof(s->hud));
-			if (!s->haveHud) memset(s->hudLine, 0, sizeof(s->hudLine));
+			if (!s->haveHud) memset(s->hudLine, 0, sizeof(s->hudLine)), s->backShade = true;
 			s->haveHud = true;
 			s->noHud = -1;
 			bool show = s->p->hudShowY1 > s->p->hudShowY0;
 			s->hudY0 = show ? s->p->hudShowY0 : r->y0 < 0 ? 0 : r->y0;
 			s->hudY1 = show ? s->p->hudShowY1 : r->y1 > CORE_H ? CORE_H : r->y1;
 			for (int y = s->hudY0; y < s->hudY1; y++) {
+				const bool was = s->hudLine[y];
 				for (int x = 0; x < CORE_W && !s->hudLine[y]; x++) s->hudLine[y] = f[y * CORE_W + x] >> 24;
+				if (s->hudLine[y] != was) s->backShade = true;
 			}
 		}
 	}
@@ -451,7 +463,7 @@ no_hud:
 			}
 		}
 	}
-	if (s->backWorker && s->backStyle) follow_back(s, game);
+	if (s->backWorker && s->backOn) follow_back(s, game);
 	keep_count(s, game);
 	compose(s);
 	s->last.showing = s->showing;
@@ -488,19 +500,17 @@ const uint32_t* screen2_picture(Screen2* s) { return s->picture; }
 
 bool screen2_empty(Screen2* s) { return !s->menuUp && !(s->haveMap && s->map->frames); }
 
-void screen2_set_back(Screen2* s, int style) { s->backStyle = s->backWorker ? style : BACK_OFF; }
+bool screen2_has_back(Screen2* s) { return over_back(s) && !s->backDue; }
 
-bool screen2_wants_title(Screen2* s) { return screen2_empty(s) && !(over_back(s) && s->backStyle == BACK_PLAIN); }
+void screen2_set_back(Screen2* s, bool on) {
+	s->backOn = on && s->backWorker;
+	compose(s);
+}
 
 void screen2_free_lines(Screen2* s, int* y0, int* y1) {
 	*y0 = 0;
 	*y1 = CORE_H;
 	if (!s->haveHud) return;
-	if (over_back(s)) {
-		int down;
-		*y0 = pieces_end(s, &down);
-		return;
-	}
 	int best = 0;
 	for (int y = 0, from = 0; y <= CORE_H; y++) {
 		if (y < CORE_H && !s->hudLine[y]) continue;

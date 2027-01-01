@@ -14,6 +14,8 @@
   the sprites on them (the subweapon's icon in the box is a sprite). It leaves the game screen in the game
   (`$0032` = `04`) while the stage state `$0070` is `04` fading in, `05` play (paused too), `06` dying, `0A` hit or
   `0C` falling into a pit; the game screen's top 32 lines are left with the backdrop colour.
+- **Behind it and the logo:** the block Simon is in (BG1 and BG2 from line 32 on, so nobody is in it), darkened, held
+  still, taken again when `$7E0086` changes.
 - **Map:** the game has none; the map capture is off.
 
 ## Memory (WRAM, checked with the harness)
@@ -22,6 +24,7 @@
 |---|---|---|
 | `$7E0032` | Main mode | `02` Konami logo, title and prologue, `01` play select, `03` fading out of it, `04` name entry and the game |
 | `$7E0070` | Stage state | `00` name entry and the castle gate's scene, `01`-`03` loading (screen off), `04` fading in, `05` play, `06` dying, `0A` hit (knocked back, Simon blinking), `0C` falling into a pit |
+| `$7E0086` | The block | `00` and `01` block 1-1, `02` 1-2, `05` 1-3, `08` 2-1, `0B` 2-3, `10` 3-3 (poked, then dying) |
 | `$7E0066` | Paused | `01` paused, `00` not |
 | `$7E007C` | Lives | `05` at the start: the HUD shows one fewer (`P=04`) |
 | `$7E008E` | Subweapon | `00` none, `01` dagger, `02` axe, `03` holy water, `04` cross, `05` stopwatch (poked, seen in the box) |

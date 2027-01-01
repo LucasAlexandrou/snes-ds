@@ -167,7 +167,7 @@ static void take_pictures(void) {
 		diff |= c ^ shown.second[i];
 		shown.second[i] = c;
 	}
-	bool empty = screen2_wants_title(s2);
+	bool empty = screen2_empty(s2);
 	int y0, y1;
 	screen2_free_lines(s2, &y0, &y1);
 	if (diff || empty != shown.empty || !shown.have || y0 != shown.freeY0 || y1 != shown.freeY1) shown.secondNew = true;
@@ -607,7 +607,7 @@ static void draw_pause_top(int o) {
 	const MenuRow* r = &rows[list.sel];
 	const char* key = !achOpen && r->item == M_SETTING ? r->key : "";
 	bool display = !achOpen && curTab == TB_DISPLAY;
-	bool second = display && (!strncmp(key, "map", 3) || !strcmp(key, "logo_background") || (!strcmp(key, "swap") && o != game_screen()));
+	bool second = display && (!strncmp(key, "map", 3) || !strcmp(key, "logo_background") || !strcmp(key, "backdrop") || (!strcmp(key, "swap") && o != game_screen()));
 	draw_picture(o, second);
 	float w = look_w(o), h = look_h(o), y = h;
 	if (!display) {
@@ -1076,7 +1076,7 @@ static void commit_current(const char* key) {
 
 /* the settings a replay needs, and those that help to see what the player saw;
  * none that could name a folder or an account */
-static const char* const recorded[] = { "map", "map_interval", "logo_background", "frame_buffer", "rewind", "fast_forward", "match_display", "scale", "map_scale", "shader", "swap" };
+static const char* const recorded[] = { "map", "map_interval", "logo_background", "backdrop", "frame_buffer", "rewind", "fast_forward", "match_display", "scale", "map_scale", "shader", "swap" };
 static void record_setting(const Setting* st) {
 	for (size_t i = 0; record_on() && i < sizeof(recorded) / sizeof(*recorded); ++i) {
 		if (strcmp(recorded[i], st->key)) continue;
@@ -1132,6 +1132,8 @@ static void setting_applied(const Setting* st) {
 		screen2_set_map(s2, cfg->map, emu.rom, emu.romSize);
 	} else if (!strcmp(k, "map_interval")) {
 		screen2_set_refresh(s2, cfg->mapInterval);
+	} else if (!strcmp(k, "backdrop")) {
+		screen2_set_back(s2, cfg->backdrop);
 	} else if (!strcmp(k, "logo_background")) {
 		screen2_set_backdrop(s2, cfg->logoBlack ? 0 : 0x101418);
 	} else if (!strcmp(k, "audio_latency")) {
@@ -1582,7 +1584,7 @@ static enum GameExit game_run_inner(const char* rom, bool fromLibrary) {
 	screen2_set_backdrop(s2, cfg->logoBlack ? 0 : 0x101418);
 	screen2_set_see_through(s2, false);
 	screen2_set_refresh(s2, cfg->mapInterval);
-	screen2_set_back(s2, getenv("SNESDUAL_BACKDROP") ? atoi(getenv("SNESDUAL_BACKDROP")) : 0);
+	screen2_set_back(s2, cfg->backdrop);
 	screen2_log(s2, false);
 	fprintf(stderr, "game %s (%s), %s; second screen: %s; save %s\n", gp.base, emu.code, emu.pal ? "50 Hz" : "60 Hz", prof ? prof->id : "none for this game", gp.sav);
 

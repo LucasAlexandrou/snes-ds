@@ -2,6 +2,8 @@
 
 ## 0.3.0 (not released yet)
 
+- Super Castlevania IV, Super Star Wars, Incantation and Super Turrican: behind the HUD and the logo, a darkened still
+  picture of the stage instead of a plain colour, taken again when the stage changes. Display > Stage behind the HUD.
 - Test versions record play sessions (`snes-dual/recordings`): the buttons, now and then the game's state, and what the
   second screen did, to play them again on a PC. Never in a release. See [docs/TESTING.md](docs/TESTING.md).
 - Every map and menu is known by its picture before it's shown, so another screen can't get through: new for A Link to

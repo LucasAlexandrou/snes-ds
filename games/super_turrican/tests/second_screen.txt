@@ -72,78 +72,91 @@ hold LEFT+Y 10
 wait 60
 both 5 continue
 save continue
-wait 1500
+both 300 continue2 noback
+wait 1200
 both 5 over empty
 # every other stage, from the continue screen
 load continue
 poke 0x49E 2
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage2
+both 100 stage2 back
 load continue
 poke 0x49E 3
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage3
+both 100 stage3 back
 load continue
 poke 0x49E 4
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage4
+both 100 stage4 back
 load continue
 poke 0x49E 5
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage5
+both 100 stage5 back
 load continue
 poke 0x49E 6
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage6
+both 100 stage6 back
 load continue
 poke 0x49E 7
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage7
+both 100 stage7 back
 load continue
 poke 0x49E 8
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage8
+both 100 stage8 back
 load continue
 poke 0x49E 9
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage9
+both 100 stage9 back
 load continue
 poke 0x49E 10
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage10
+both 100 stage10 back
 load continue
 poke 0x49E 11
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage11
+both 100 stage11 back
 load continue
 poke 0x49E 12
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage12
+both 100 stage12 back
 load continue
 poke 0x49E 13
+wait 120
 tap START
 wait 420
 expect 0x431C 04
-both 60 stage13
+both 100 stage13 back

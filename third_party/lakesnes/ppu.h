@@ -150,6 +150,7 @@ struct Ppu {
   uint8_t objSplitCount, objSplitMask, objSplitAttr;
   bool objSplitHas; // the line has some
   uint8_t objSplitPixel[256];
+  bool splitLit; // snes-dual: splitBuffer is drawn at full brightness, whatever the register says
   // snes-ds: everything above is what drawing a line needs (copied for the
   // render thread); everything below is that drawing's own work
   uint8_t snapEnd;
@@ -164,6 +165,7 @@ struct Ppu {
   bool winLine[6][256];            // ppu_getWindowState(layer, x)
   uint8_t brightLine[32];          // 5-bit colour -> 8-bit at this line's brightness
   struct PpuAsync* async;          // snes-ds: the render thread, when on
+  uint8_t lineLight[240];          // snes-dual: each line's brightness, 0-15 (0 too: the screen off); not part of save states
 };
 
 enum { ppu_pixelOutputFormatXBGR = 0, ppu_pixelOutputFormatBGRX = 1 };

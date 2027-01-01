@@ -72,3 +72,11 @@ expect 0x70 06
 until 0x70 0xFF 0x05 300
 expect 0x70 05
 expect 0x7C 03
+# the stage behind the HUD, without anyone in it
+load play
+both 160 stage back
+# another block ($86, read after dying): its own picture
+poke 0x86 2
+poke 0x13F4 0
+poke 0x70 6
+both 420 block2 back

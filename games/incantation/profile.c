@@ -30,5 +30,7 @@ const Profile game_incantation = {
 	.hudShowY0 = 0, .hudShowY1 = 32,
 	/* (some 1200 pixels; none while a stage loads with the screen off) */
 	.hudMin = 300, .idleAfter = 120,
+	/* the stage where it starts; the lines from 205 on are black */
+	.back = { .take = { IN_STAGE }, .wait = 30, .room = { 0x7E0000 }, .layers = LAYER_BG1 | LAYER_BG2, .w = 256, .h = 204 },
 	/* the game has no map: .map stays off */
 };

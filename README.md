@@ -105,7 +105,7 @@ extra chip in the cartridge mostly don't work, except the Super FX.
 
 ## Install
 
-1. Download `snes-ds-v0.3.0-bananaos-aarch64.zip` from the
+1. Download `snes-ds-v0.3.1-bananaos-aarch64.zip` from the
    [releases page](https://github.com/LucasAlexandrou/snes-ds/releases/latest).
 2. Unzip it into the `roms/ports` folder of your SD card. `SNES DS.sh` and the folder `snes-ds` should both be
    directly inside `ports`.
@@ -144,6 +144,8 @@ approved this app for hardcore.
 ## Known issues
 
 - Some of the menus' newer texts are in English in every language.
+- Cybernator: the RetroAchievements achievement "Axis Lunar Mining Colony" can unlock before the first mission is done.
+  As far as we can tell, that comes from the achievement itself, not from SNES DS.
 - The RG DS Plus hasn't been tested, and Super Metroid and Illusion of Gaia haven't been tested on a real device.
 - In Cybernator, Incantation, Super Star Wars and Secret of Evermore, later parts of the game may not show everything
   correctly.

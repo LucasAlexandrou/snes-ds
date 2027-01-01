@@ -23,6 +23,8 @@
 | Address | What it is | Values seen |
 |---|---|---|
 | `$7E01FC` | Paused | `01` paused, `00` not |
+| `$7E19C6` | The mission, from 0 | `00` in the first |
+| `$7E072A` | Flags of the object in the third slot of the object list (`$7E06B4`, `$3A` bytes each); which object that is depends on play | `83`, `81`, `00` |
 | `$7E8000`- | BG3's tilemap before it goes to video memory, 64 bytes a row | |
 | `$7E8294` | Its row 10, column 10: the S of SCORE | `1D 20` in a stage, also in the last scene before the HUD shows |
 | `$7E8378` / `$7E8538` | The pause window's top left / bottom left corner | `6C 20` / `6E 20` with the window up |
@@ -33,6 +35,11 @@
   tile `$06A`, 4 frames on and 4 off. The window's frame comes up at once, the map in it 22 frames after the press.
 - The HUD's tiles are written some time before it slides in, so it counts as up once it's drawn (`hudMin`).
 - "L1" beside the weapon is the weapon's level.
+
+- RetroAchievements: the set's mission achievements look at `$7E19C6` and at `$7E072A` being `$81` (read for two of them;
+  for the first mission it follows from those). `$81` isn't "mission done" but an object's flags, which 19 places in the
+  game set. In a run from power-on with no state loaded, it came up in a fight in the first mission, and "Axis Lunar
+  Mining Colony" would unlock there. Nothing SNES DS can change.
 
 ## Tests
 

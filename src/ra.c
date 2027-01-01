@@ -1,6 +1,7 @@
 /* snes-ds (github.com/LucasAlexandrou/snes-ds), GPL-3.0.
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 #include "ra_int.h"
+#include "ra_progress.h"
 
 /* RetroAchievements (see ra.h). */
 
@@ -94,7 +95,17 @@ static char gameHash[33];
 
 /* gameWanted: a game is running and should be loaded once signed in; loadFailed: this
  * game's achievements won't load (ra_loading is over) */
-static char pendingProgress[1100]; /* a state loaded before the game was */
+static char pendingProgress[1100]; /* a state loaded before the game was, and no frame since */
+
+/* the last jump, for the log: an unlock right after one is worth a look (ra_progress.h) */
+static const char* jumpKind = "the start";
+static unsigned long long framesSince;
+
+static void jumped(const char* kind, const char* how) {
+	jumpKind = kind;
+	framesSince = 0;
+	fprintf(stderr, "ra: after %s the achievements' progress %s\n", kind, how);
+}
 
 static bool loginRejected; /* the server said no to every credential (don't retry) */
 static int loginStep;
@@ -192,25 +203,7 @@ static void start_login(void) {
 }
 
 static void apply_progress(const char* statePath) {
-	char path[1200];
-	snprintf(path, sizeof(path), "%s.ra", statePath);
-	FILE* f = fopen(path, "rb");
-	uint8_t* buf = NULL;
-	long n = 0;
-	if (f) {
-		fseek(f, 0, SEEK_END);
-		n = ftell(f);
-		fseek(f, 0, SEEK_SET);
-		if (n > 0 && (buf = malloc((size_t) n)) && fread(buf, 1, (size_t) n, f) != (size_t) n) {
-			free(buf);
-			buf = NULL;
-		}
-		fclose(f);
-	}
-	/* no progress file: start the achievements over (as if just loaded) */
-	int rc = rc_client_deserialize_progress_sized(client, buf, buf ? (size_t) n : 0);
-	if (rc != RC_OK) fprintf(stderr, "ra: progress in %s not used (%s)\n", path, rc_error_str(rc));
-	free(buf);
+	jumped("a loaded state", ra_progress_word(ra_progress_load(client, statePath)));
 }
 
 /* The banner at the top of the second screen: the game, its progress and the mode
@@ -250,6 +243,10 @@ static void load_done(int result, const char* error, rc_client_t* c, void* ud) {
 	if (pendingProgress[0]) {
 		apply_progress(pendingProgress);
 		pendingProgress[0] = 0;
+	} else {
+		/* (the game may have been running for a while: nothing counts that came before) */
+		ra_progress_clean(client);
+		jumped(framesSince ? "the set came late" : "the start", "started clean");
 	}
 	const rc_client_game_t* g = rc_client_get_game_info(client);
 	rc_client_user_game_summary_t sum;
@@ -288,7 +285,8 @@ static void on_event(const rc_client_event_t* ev, rc_client_t* c) {
 			fprintf(stderr, "ra: server warning: %s (%s)\n", a->title, a->description ? a->description : "");
 			break;
 		}
-		fprintf(stderr, "ra: unlocked \"%s\" (%u points)\n", a->title, a->points);
+		fprintf(stderr, "ra: unlocked \"%s\" (%u points), %llu frame(s) after %s\n", a->title, a->points, framesSince, jumpKind);
+		ra_progress_log(client, a->id);
 		popup_add(POP_UNLOCK, tr("ACHIEVEMENT UNLOCKED"), a->title, a->description, (int) a->points, a->badge_url);
 		break;
 	}
@@ -567,6 +565,8 @@ void ra_game_start(Emu* e, const char* romPath) {
 	loadFailed = false;
 	gameWanted = true;
 	pendingProgress[0] = 0;
+	jumpKind = "the start";
+	framesSince = 0;
 	nPopups = 0;
 	overlays_clear();
 	snprintf(listStatus, sizeof(listStatus), tr("Loading the achievements..."));
@@ -624,6 +624,8 @@ void ra_game_end(void) {
 
 void ra_frame(void) {
 	if (!client) return;
+	pendingProgress[0] = 0; /* (a set that comes now is too late for it: the game has gone on) */
+	++framesSince;
 	pump();
 	rc_client_do_frame(client);
 }
@@ -635,32 +637,23 @@ void ra_idle(void) {
 }
 
 void ra_reset(void) {
-	if (client && gameLoaded) rc_client_reset(client);
+	if (!client) return;
+	pendingProgress[0] = 0; /* (that place was left) */
+	if (!gameLoaded) return;
+	rc_client_reset(client);
+	ra_progress_clean(client);
+	jumped("a restart", "started clean");
+}
+
+void ra_rewound(void) {
+	if (!client || !gameLoaded) return;
+	ra_progress_clean(client);
+	jumped("a rewind", "started clean");
 }
 
 void ra_state_saved(const char* statePath) {
-	if (!client) return;
-	if (!gameLoaded) {
-		/* nothing to save yet: don't leave an older state's progress beside it */
-		char path[1200];
-		snprintf(path, sizeof(path), "%s.ra", statePath);
-		unlink(path);
-		return;
-	}
-	size_t n = rc_client_progress_size(client);
-	uint8_t* buf = n ? malloc(n) : NULL;
-	if (!buf) return;
-	if (rc_client_serialize_progress_sized(client, buf, n) == RC_OK) {
-		char path[1200];
-		snprintf(path, sizeof(path), "%s.ra", statePath);
-		FILE* f = fopen(path, "wb");
-		if (f) {
-			bool ok = fwrite(buf, 1, n, f) == n;
-			if (fclose(f)) ok = false;
-			if (!ok) unlink(path); /* (a full card: no progress rather than half of it) */
-		}
-	}
-	free(buf);
+	/* (no set loaded: none is left beside it, least of all an older state's) */
+	if (client) ra_progress_save(client, statePath);
 }
 
 void ra_state_loaded(const char* statePath) {

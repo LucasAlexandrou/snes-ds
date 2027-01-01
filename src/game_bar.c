@@ -129,6 +129,9 @@ void hint_dismiss(void) {
 	if (hintState == 1) hintState = 2;
 }
 
+/* not only until it's told to go: until it has gone (the second screen is left as it is after that) */
+bool hint_showing(void) { return hintState != 2 || hintShown > 0; }
+
 void draw_hint(void) {
 	if (hintState == 0) {
 		if (gameCfg->barPinned || !gameCfg->barHint) {
@@ -168,6 +171,9 @@ static const char* rewindText = N_("Rewinding...");
 static void draw_rewind_sign(int s, float x, float cy, float h, bool right, SDL_Color c) {
 	for (int t = 0; t < 2; ++t) ui_shape(s, SHAPE_ARROW, look_rect(s, x + t * h * 0.75f, cy - h / 2, h * 0.75f, h), c, right ? 0 : 180);
 }
+
+/* up, or still fading */
+bool rewind_showing(void) { return rewindShown > 0; }
 
 void draw_rewind(void) {
 	if (rewindBox) {

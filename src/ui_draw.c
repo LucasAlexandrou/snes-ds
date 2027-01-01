@@ -143,6 +143,17 @@ void ui_present(void) {
 		Uint64 vt0 = SDL_GetPerformanceCounter();
 		if (i != heldView) {
 			touch_ren(views[i].ren);
+			/* testing: SNESDS_TEST_PRESENTED=PREFIX keeps what each window was last given, held or not, in PREFIX0/1.bmp */
+			const char* keep = getenv("SNESDS_TEST_PRESENTED");
+			if (keep) {
+				char path[300];
+				snprintf(path, sizeof(path), "%s%d.bmp", keep, i);
+				int w, h;
+				SDL_GetRendererOutputSize(views[i].ren, &w, &h);
+				SDL_Surface* sf = SDL_CreateRGBSurfaceWithFormat(0, w, h, 32, SDL_PIXELFORMAT_ARGB8888);
+				if (sf && SDL_RenderReadPixels(views[i].ren, NULL, sf->format->format, sf->pixels, sf->pitch) == 0) SDL_SaveBMP(sf, path);
+				SDL_FreeSurface(sf);
+			}
 			SDL_RenderPresent(views[i].ren);
 			lastRedraws |= 1 << i;
 		}

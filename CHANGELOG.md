@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.1
+
+- "Fast forwarding..." and "Rewinding..." could stay on the second screen after the button was let go, in games whose
+  second screen doesn't change by itself. The same for the "Swipe up for quick menu" hint.
+- RetroAchievements: after a jump (a state loaded, a rewind, Restart, a set that arrives late) achievements go on only
+  with progress that was saved with exactly that state; otherwise they start clean, with nothing counted and every
+  watched address as it is then. Before, what was remembered from before the jump could count as something the player did.
+  Progress saved by older versions doesn't say which state it belongs to: what an achievement had counted so far starts
+  again once, the first time such a state is loaded. Unlocked achievements aren't touched.
+- A state saved with the frame buffer on has the achievements' progress of the same frame, not the one before.
+- The log says how achievements go on after each jump, and what an unlocked one looked at.
+- Known: Cybernator's "Axis Lunar Mining Colony" can unlock before the first mission is done. That comes from what the
+  achievement looks at, not from SNES DS (games/cybernator/README.md).
+
 ## 0.3.0 (2027-01-01)
 
 - The folder in roms/ports is called `snes-ds` now, not `snes-dual`, and the entry "SNES DS". The first start copies the

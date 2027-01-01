@@ -98,11 +98,13 @@ void bar_toggle(void);
 void clock_text(char* out, size_t n);
 void draw_bar(void);
 extern int hintState;
+bool hint_showing(void);
 void hint_dismiss(void);
 void draw_hint(void);
 extern int rewindBox;
 extern bool ffBox;
 void draw_rewind(void);
+bool rewind_showing(void);
 bool play_touch(const Pointer* p);
 /* game_draw.c */
 typedef struct {

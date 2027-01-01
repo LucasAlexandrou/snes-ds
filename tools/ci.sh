@@ -44,6 +44,8 @@ rm -rf "$T/root"; mkdir "$T/root"; SNESDS_BANANA_ROOT="$PWD/$T/root" SNESDS_HOME
 cc tools/test_oldfolder.c -o $T/oldfolder; rm -rf "$T/it's a card"; mkdir "$T/it's a card"; $T/oldfolder "$T/it's a card"
 cc tools/test_rules.c src/{core,profiles}.c third_party/lakesnes/*.c games/*.c games/*/*.c -o $T/rules; $T/rules
 cc tools/test_fade.c src/fade.c -o $T/fade; $T/fade
+cc -DRC_DISABLE_LUA -Ithird_party/rcheevos/include -Ithird_party/rcheevos/src tools/test_ra.c src/{ra_progress,fileutil}.c $(find third_party/rcheevos/src -name '*.c' ! -name rc_client_external.c) -o $T/ra
+rm -rf $T/rad; mkdir $T/rad; $T/ra $T/rad
 printf '#include "ra.h"\n#include "platform.h"\nvoid ra_secrets(const char** o, int n) { o[0] = 0; } void platform_device(char* o, size_t n) { *o = 0; } const char* tr(const char* s) { return s; }\n' > $T/nora.c
 cc -DSNESDS_VERSION='""' tools/test_report.c src/{report,paths,fileutil}.c $T/nora.c third_party/zip/zip.c -o $T/report; $T/report
 echo "== the zip"

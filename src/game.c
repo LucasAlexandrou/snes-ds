@@ -30,6 +30,15 @@ static struct {
 } ahead = { .lock = PTHREAD_MUTEX_INITIALIZER, .cond = PTHREAD_COND_INITIALIZER };
 static bool aheadInFlight; /* the thread is emulating the next frame */
 static bool aheadReady;    /* it has: emulated, not yet used */
+static bool aheadCounted;  /* the achievements have seen that frame already */
+static bool raStale;       /* rewound, and the achievements don't know yet */
+
+/* The achievements as far as the core is, which can be a frame ahead of the picture: before a state is saved
+ * (its progress has to be of the same frame), and before that frame is dropped. */
+static void achievements_catch_up(void) {
+	if (aheadReady && !aheadCounted) ra_frame(), aheadCounted = true;
+	if (raStale) ra_rewound(), raStale = false;
+}
 
 double now_s(void) { return (double) SDL_GetPerformanceCounter() / (double) SDL_GetPerformanceFrequency(); }
 
@@ -98,6 +107,7 @@ static void ahead_sync(void) {
 
 static void ahead_stop(void) {
 	ahead_sync();
+	achievements_catch_up();
 	aheadReady = false;
 	pthread_mutex_lock(&ahead.lock);
 	bool started = ahead.started;
@@ -161,6 +171,7 @@ static void pic_due_tick(void) {
 bool state_save(const char* path) {
 	statepic_finish();
 	picDue.age = -1;
+	achievements_catch_up();
 	bool ok = emu_state_save(&emu, path);
 	if (ok) record_text("# state saved");
 	if (ok) ra_state_saved(path);
@@ -178,6 +189,7 @@ bool state_load(const char* path) {
 	static const char* const words[] = { "loaded", "no file", "another game's", "from an older version", "can't be read" };
 	fprintf(stderr, "load state: %s: %s\n", path, words[stateResult]);
 	if (stateResult != STATE_OK) return false;
+	raStale = false;
 	ra_state_loaded(path);
 	record_jump(REC_LOADED);
 	screen2_reset(s2);
@@ -242,7 +254,7 @@ void restart_game(void) {
 	screen2_reset(s2);
 	screen2_forget_map(s2);
 	emu_rewind_clear();
-	aheadReady = false;
+	aheadReady = raStale = false;
 	sinceReset = 0;
 	ra_reset();
 }
@@ -586,7 +598,7 @@ static bool session_open(const char* rom, bool fromLibrary) {
 	barOpen = false, barShown = 0;
 	singleShowsMap = false;
 	memset(&shown, 0, sizeof(shown));
-	aheadReady = aheadInFlight = false;
+	aheadReady = aheadInFlight = aheadCounted = raStale = false;
 	texAll = redrawSecond = true;
 	rewindBox = 0, wasRewinding = false;
 	pacedFallback = false;
@@ -821,10 +833,12 @@ static void loop_keys(void) {
 /* back one state of the buffer and one frame run to draw it; silent.
  * At the buffer's start the picture stays. */
 static void run_back(void) {
+	if (!raStale) achievements_catch_up(); /* (a frame that was played; told of the rewind once, at its end) */
 	aheadReady = false;
 	if (!wasRewinding) record_last();
 	if (emu_rewind_step(&emu)) {
 		run_frame(0, false);
+		raStale = true;
 		++L.rewound;
 		rewindBox = 1;
 	} else {
@@ -850,6 +864,7 @@ static void run_on(void) {
 		screen2_reset(s2); /* the map, as of where the rewind stopped */
 		sound_pause(false);
 	}
+	if (raStale) ra_rewound(), raStale = false;
 	if (L.ff) {
 		double t = now_s();
 		if (L.ffAt > 0 && t > L.ffAt) L.ffRate += (SDL_clamp(L.ffRan * frameSec / (t - L.ffAt), 0.5, FF_MAX_RUNS) - L.ffRate) / 8;
@@ -862,10 +877,11 @@ static void run_on(void) {
 	double speedUp = L.ff ? L.ffRate * (1 + over / 4) : 1;
 	for (int i = 0; i < runs; ++i) {
 		if (ffMax && i > 0 && now_s() - L.emu0 > frameSec * 0.7) break;
+		const bool counted = i == 0 && aheadReady && aheadCounted;
 		if (i == 0 && aheadReady) aheadReady = false; /* emulated while the last frame was shown */
 		else run_frame(L.keys, true);
 		++L.ran;
-		ra_frame();
+		if (!counted) ra_frame();
 		int n = core_audio(emu.core, samples, 1000);
 		bool mute = (L.ff && gameCfg->ffMute) || (prof && sinceReset < (uint32_t) prof->bootMuteFrames);
 		if (L.sound) sound_push(samples, n, soundSpeed * speedUp, mute ? 0 : ui_volume());
@@ -905,7 +921,7 @@ static void loop_emulate(void) {
 	const double copied = (now_s() - L.emu1) * 1000;
 	hl.copy += copied, hl.copyMax = SDL_max(hl.copyMax, copied);
 	/* frame buffer: the next frame starts now; this one is drawn from its copy */
-	if (gameCfg->frameBuffer && !L.ff && !L.rewinding && ahead_start(L.keys)) aheadInFlight = true;
+	if (gameCfg->frameBuffer && !L.ff && !L.rewinding && ahead_start(L.keys)) aheadInFlight = true, aheadCounted = false;
 }
 
 static void loop_draw(void) {
@@ -917,7 +933,7 @@ static void loop_draw(void) {
 		/* the second screen is left as it is while nothing on it changes */
 		const char* osd = ui_osd_text();
 		static bool overlayWas;
-		bool overlay = osd || barOpen || barShown > 0 || rewindBox || ffBox || ra_showing() || hintState != 2 || shotPending || reportPending;
+		bool overlay = osd || barOpen || barShown > 0 || rewindBox || ffBox || rewind_showing() || ra_showing() || hint_showing() || shotPending || reportPending;
 		bool hold = other >= 0 && !shown.secondNew && !redrawSecond && !overlay && !overlayWas;
 		/* (two frames drawn after a change: both of the window's buffers) */
 		static int settle;

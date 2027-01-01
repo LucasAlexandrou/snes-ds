@@ -51,6 +51,8 @@ void ra_frame(void);
 void ra_idle(void);
 /* The game was restarted. */
 void ra_reset(void);
+/* A rewind ended: the game goes on from an earlier place. */
+void ra_rewound(void);
 /* Save states: the achievement progress goes in <state>.ra beside them. */
 void ra_state_saved(const char* statePath);
 void ra_state_loaded(const char* statePath);

@@ -61,3 +61,9 @@ maps as the profile asks for them now, each after 50 frames, and not when the re
 
 Tests and debugging of the recorder itself: `SNESDUAL_RECORD_SLOW` (a card this slow, KB a second),
 `SNESDUAL_RECORD_MAX_KB` (the folder) and `SNESDUAL_RECORD_FREE_MB` (what is left free).
+
+`--watch FILE A,B..` writes a line per frame: whether the HUD rule holds, how many pixels are lit in the HUD's lines on the
+game screen, whether the second screen has a HUD, and the bytes at those addresses. It shows which byte a rule got wrong.
+
+A HUD that is letters on a background is best known by a word of it (`TileSign` in `src/profiles.h`): the harness's
+`tiles BG X Y N` prints the numbers to put there.

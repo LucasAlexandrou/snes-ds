@@ -5,6 +5,7 @@ CRC32. **Any other version of these games plays on one screen.**
 
 | Game | Version and CRC32 | Second screen | Checked | Notes |
 |---|---|---|---|---|
+| [Axelay](games/axelay/README.md) | TO DO: region<br>`F812B533` | In play: the HUD | On a PC only | Only the start of the game was checked |
 | [Cybernator](games/cybernator/README.md) | USA<br>`4DFA05B3` | In a stage: the stage's map with where you are, twice its size, under the score, armor and weapon. The map updates while you play | On a real RG DS | Only the first stage was checked closely. Later stages should work the same way |
 | [Illusion of Gaia](games/illusion_of_gaia/README.md) | USA<br>`1C3848C0` | The health bars and DP are always at the top. In dungeons: the radar with you, the enemies and what's left to find. In towns and houses: your items | On a PC only | While someone talks, the last picture stays |
 | [Incantation](games/incantation/README.md) | USA<br>`D0FF7E9F` | In a stage: lives, energy, a boss's power, feathers, coins and potions | On a real RG DS | The game has no map to show. Only the first stage was checked closely |

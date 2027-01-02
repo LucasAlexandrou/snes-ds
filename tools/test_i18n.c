@@ -219,7 +219,7 @@ static void test_fallback(const char* ttfPath) {
 	/* a fallback past the limit is refused, not a crash */
 	int added = 0;
 	for (int i = 0; i < 11; ++i) added += tf_fallback_add(TF_BODY, ttf);
-	CHECK(added == 9); /* (CHAIN_MAX 10: Jost and nine) */
+	CHECK(added == 10); /* CHAIN_MAX 12: Barlow and Jost occupy the first two slots. */
 	tf_fallback_clear();
 	CHECK(!tf_fallback_add(TF_BODY, (const unsigned char*) "not a font"));
 	tf_free(&latinBefore), tf_free(&greekBefore), tf_free(&greekAfter), tf_free(&latinAfter), tf_free(&mixed);

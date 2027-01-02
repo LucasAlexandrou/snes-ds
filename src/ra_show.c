@@ -2,6 +2,7 @@
  * Changed in December 2026 from GBA DS (github.com/kyannon/gba-ds, by kyannon and contributors). */
 /* RetroAchievements (see ra.h): what is drawn: popups, leaderboards, challenges, the list. */
 #include "ra_int.h"
+#include "ra_signs.h"
 
 /* ------------------------------------------------------------ popups */
 
@@ -91,13 +92,13 @@ static void draw_popup(int s) {
 
 /* ------------------------------------------------------------ leaderboards, challenges, progress */
 
-/* What stays on the screen while it's true, in the corners of the screen the
- * popups use: a leaderboard's running value (bottom right), the badge of an
- * achievement whose challenge is under way (bottom left) and, for a few
- * seconds, how far a measured achievement has got (above it). */
+/* In the corners of the screen the popups use: a leaderboard's running value
+ * (bottom right, while it runs), and for a few seconds (ra_signs.h) the badge
+ * of an achievement whose challenge began (bottom left) and how far a measured
+ * achievement has got (above it). The pause menu's list has the challenges
+ * under way. */
 #define MAX_TRACKERS 4
 #define MAX_INDICATORS 6
-#define PROGRESS_MS 4000
 
 typedef struct {
 	uint32_t id;
@@ -105,6 +106,7 @@ typedef struct {
 	SDL_Texture* tex[2];
 	int w, h;
 	bool tried;
+	Uint32 until;
 } BadgeIcon;
 
 static struct {
@@ -117,7 +119,6 @@ static int nChallenges;
 static BadgeIcon progressIcon;
 static char progressText[32];
 bool progressOn;
-static Uint32 progressUntil;
 
 static void icon_set(BadgeIcon* ic, const rc_client_achievement_t* a) {
 	ui_free_image(ic->tex);
@@ -136,6 +137,7 @@ void overlays_clear(void) {
 	ui_free_image(progressIcon.tex);
 	memset(&progressIcon, 0, sizeof(progressIcon));
 	progressOn = false;
+	signs_clear();
 }
 
 void tracker_set(uint32_t id, const char* text) {
@@ -161,15 +163,17 @@ void tracker_hide(uint32_t id) {
 	}
 }
 
-void challenge_show(const rc_client_achievement_t* a) {
+void challenge_show(const rc_client_achievement_t* a, bool settled) {
+	if (!signs_challenge_begins(a->id, SDL_GetTicks(), settled)) return;
 	for (int i = 0; i < nChallenges; ++i) {
 		if (challenges[i].id == a->id) return;
 	}
 	if (nChallenges == MAX_INDICATORS) return;
-	icon_set(&challenges[nChallenges++], a);
+	icon_set(&challenges[nChallenges], a);
+	challenges[nChallenges++].until = SDL_GetTicks() + SIGN_MS;
 }
 
-void challenge_hide(uint32_t id) {
+static void challenge_remove(uint32_t id) {
 	for (int i = 0; i < nChallenges; ++i) {
 		if (challenges[i].id == id) {
 			ui_free_image(challenges[i].tex);
@@ -180,11 +184,20 @@ void challenge_hide(uint32_t id) {
 	}
 }
 
-void progress_show(const rc_client_achievement_t* a) {
+void challenge_hide(uint32_t id) {
+	signs_challenge_ends(id, SDL_GetTicks());
+	challenge_remove(id);
+}
+
+void progress_show(const rc_client_achievement_t* a, bool settled) {
+	const bool comes = signs_counter(a->id, a->measured_percent, SDL_GetTicks(), settled);
+	/* (one that's up goes on counting, but no longer for it) */
+	if (!comes && (!progressOn || progressIcon.id != a->id)) return;
 	if (progressIcon.id != a->id) icon_set(&progressIcon, a);
 	snprintf(progressText, sizeof(progressText), "%s", a->measured_progress);
+	if (!comes) return;
 	progressOn = true;
-	progressUntil = SDL_GetTicks() + PROGRESS_MS;
+	progressIcon.until = SDL_GetTicks() + SIGN_MS;
 }
 
 static void icon_draw(int s, BadgeIcon* ic, SDL_Rect box) {
@@ -197,7 +210,11 @@ static void icon_draw(int s, BadgeIcon* ic, SDL_Rect box) {
 }
 
 static void draw_overlays(int s) {
-	if (progressOn && SDL_GetTicks() >= progressUntil) progressOn = false;
+	const Uint32 now = SDL_GetTicks();
+	if (progressOn && SDL_TICKS_PASSED(now, progressIcon.until)) progressOn = false;
+	for (int i = nChallenges - 1; i >= 0; --i) {
+		if (SDL_TICKS_PASSED(now, challenges[i].until)) challenge_remove(challenges[i].id);
+	}
 	if (!nTrackers && !nChallenges && !progressOn) return;
 	const LookPal* p = look_pal();
 	float w = look_w(s), h = look_h(s), y = h - 12;

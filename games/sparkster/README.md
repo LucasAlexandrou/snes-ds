@@ -37,7 +37,7 @@
 random play; `stages.txt`: 14 more places; `logo.txt`).
 
 Seen: all nine levels from their real start (by password), 24,000 frames of random play in each: on foot, riding, flying
-upwards, several bosses.
+upwards, several bosses. On a real RG DS: the first level and a part of the second.
 
 ## To do
 

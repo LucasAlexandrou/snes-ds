@@ -23,6 +23,13 @@ ACH = [
   # what the real server adds for clients it doesn't know (SNES DS hides it)
   dict(ID=101000001, Title="Warning: Unknown Emulator", Description="Hardcore unlocks cannot be earned using this emulator.", Points=0, MemAddr="1=1", BadgeName="00000"),
 ] + [dict(ID=110 + i, Title=f"Filler {i}", Description=f"Locked achievement number {i}, to fill the list and test scrolling", Points=i, MemAddr="0=1", BadgeName=f"0011{i}") for i in range(1, 9)]
+# the signs in the corner, each on its own: RA_MOCK_SIGNS=106,104 gives a set of only those
+SIGNS = [
+  dict(ID=106, Title="Untouched", Description="A challenge under way from the third second on, and for good", Points=5, MemAddr="1=1.180._T:0=1", BadgeName="00106"),
+  dict(ID=107, Title="On and off", Description="A challenge that comes and goes every second", Points=5, MemAddr="1=1.30._R:1=1.90._T:0=1", BadgeName="00107"),
+]
+if os.environ.get("RA_MOCK_SIGNS"):
+    ACH = [a for a in ACH + SIGNS if str(a["ID"]) in os.environ["RA_MOCK_SIGNS"].split(",")]
 DOWN = os.environ.get("RA_MOCK_DOWN", "/tmp/ra_mock_down")
 RICH = "Format:Pts\nFormatType=VALUE\n\nDisplay:\nSkating in the hangar, byte 0 is @Pts(0xH0000)\n"
 LBOARDS = [dict(ID=501, Title="Hangar high score", Description="The most points in a run", Mem="STA:1=1.30.::CAN:0=1::SUB:1=1.100.::VAL:0xH0000",

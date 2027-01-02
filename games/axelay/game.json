@@ -3,6 +3,7 @@
  "version": "USA",
  "second": "In a stage: score, high score, lives and the three weapons",
  "short": "Score, lives and weapons",
- "checked": "On a PC only",
+ "checked": "On a real RG DS: the start of the game. The rest on a PC",
+ "checked_short": "On a real RG DS (only the start was checked closely)",
  "notes": "The game has no map to show"
 }

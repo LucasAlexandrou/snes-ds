@@ -107,17 +107,17 @@ msgstr ""
 msgid "%s: %s"
 msgstr ""
 
-#: src/ra.c:222
+#: src/ra.c:223
 #, c-format
 msgid "%u of %u achievements unlocked"
 msgstr ""
 
-#: src/ra_show.c:343
+#: src/ra_show.c:360
 #, c-format
 msgid "%u of %u unlocked · %u of %u points · casual"
 msgstr ""
 
-#: src/ra_show.c:342
+#: src/ra_show.c:359
 #, c-format
 msgid "%u of %u unlocked · %u of %u points · hardcore"
 msgstr ""
@@ -222,7 +222,7 @@ msgstr ""
 msgid "About SNES DS"
 msgstr ""
 
-#: src/ra.c:290
+#: src/ra.c:291
 msgid "ACHIEVEMENT UNLOCKED"
 msgstr ""
 
@@ -238,7 +238,7 @@ msgstr ""
 msgid "Add this session's recording"
 msgstr ""
 
-#: src/ra.c:220 src/ra.c:298
+#: src/ra.c:221 src/ra.c:299
 #, c-format
 msgid "All %u achievements unlocked"
 msgstr ""
@@ -303,7 +303,7 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
-#: src/ra.c:357
+#: src/ra.c:358
 msgid "Back online"
 msgstr ""
 
@@ -402,11 +402,11 @@ msgstr ""
 msgid "Changes are saved for all games, this one too. Other games keep the values you gave them on their own."
 msgstr ""
 
-#: src/ra.c:196
+#: src/ra.c:197
 msgid "Check ra_username and ra_password in snes-ds.cfg"
 msgstr ""
 
-#: src/ra.c:196
+#: src/ra.c:197
 msgid "Check the account in the system's settings"
 msgstr ""
 
@@ -477,11 +477,11 @@ msgstr ""
 msgid "Couldn't change %s."
 msgstr ""
 
-#: src/ra.c:169
+#: src/ra.c:170
 msgid "Couldn't connect"
 msgstr ""
 
-#: src/ra.c:238
+#: src/ra.c:239
 msgid "Couldn't load the achievements"
 msgstr ""
 
@@ -680,7 +680,7 @@ msgstr ""
 msgid "Game below"
 msgstr ""
 
-#: src/ra.c:299
+#: src/ra.c:300
 msgid "GAME COMPLETED"
 msgstr ""
 
@@ -837,19 +837,19 @@ msgstr ""
 msgid "LCD subpixels"
 msgstr ""
 
-#: src/ra.c:320
+#: src/ra.c:321
 msgid "LEADERBOARD ATTEMPT FAILED"
 msgstr ""
 
-#: src/ra.c:317
+#: src/ra.c:318
 msgid "LEADERBOARD ATTEMPT STARTED"
 msgstr ""
 
-#: src/ra.c:335
+#: src/ra.c:336
 msgid "LEADERBOARD RANK"
 msgstr ""
 
-#: src/ra.c:326
+#: src/ra.c:327
 msgid "LEADERBOARD SUBMITTED"
 msgstr ""
 
@@ -890,7 +890,7 @@ msgstr ""
 msgid "Loading games..."
 msgstr ""
 
-#: src/ra.c:572 src/ra_show.c:331
+#: src/ra.c:573 src/ra_show.c:348
 msgid "Loading the achievements..."
 msgstr ""
 
@@ -1018,7 +1018,7 @@ msgstr ""
 msgid "Newer save found: started from it."
 msgstr ""
 
-#: src/ra.c:235
+#: src/ra.c:236
 #, c-format
 msgid "No achievements for this ROM (MD5 %s)"
 msgstr ""
@@ -1083,7 +1083,7 @@ msgstr ""
 msgid "off"
 msgstr ""
 
-#: src/ra.c:610
+#: src/ra.c:611
 msgid "Off while a patch is on"
 msgstr ""
 
@@ -1099,7 +1099,7 @@ msgstr ""
 msgid "Off: the left stick does nothing in games."
 msgstr ""
 
-#: src/ra.c:354
+#: src/ra.c:355
 msgid "Offline"
 msgstr ""
 
@@ -1191,7 +1191,7 @@ msgstr ""
 msgid "Play"
 msgstr ""
 
-#: src/ra.c:169
+#: src/ra.c:170
 msgid "Playing without achievements this time"
 msgstr ""
 
@@ -1199,11 +1199,11 @@ msgstr ""
 msgid "PM"
 msgstr ""
 
-#: src/ra_show.c:399
+#: src/ra_show.c:416
 msgid "point"
 msgstr ""
 
-#: src/ra_show.c:399
+#: src/ra_show.c:416
 msgid "points"
 msgstr ""
 
@@ -1308,7 +1308,7 @@ msgstr ""
 msgid "Raise it if the sound crackles."
 msgstr ""
 
-#: src/ra.c:333
+#: src/ra.c:334
 #, c-format
 msgid "Rank %u of %u · your score %s · best %s"
 msgstr ""
@@ -1350,23 +1350,23 @@ msgstr ""
 msgid "Resumed. Tap or HOME for the menu"
 msgstr ""
 
-#: src/ra.c:462
+#: src/ra.c:463
 msgid "RetroAchievements couldn't start"
 msgstr ""
 
-#: src/ra.c:610
+#: src/ra.c:611
 msgid "RetroAchievements doesn't allow patched games"
 msgstr ""
 
-#: src/ra_show.c:331
+#: src/ra_show.c:348
 msgid "RetroAchievements is off"
 msgstr ""
 
-#: src/ra.c:224
+#: src/ra.c:225
 msgid "RETROACHIEVEMENTS · CASUAL"
 msgstr ""
 
-#: src/ra.c:224
+#: src/ra.c:225
 msgid "RETROACHIEVEMENTS · HARDCORE"
 msgstr ""
 
@@ -1435,7 +1435,7 @@ msgstr ""
 msgid "Scaling"
 msgstr ""
 
-#: src/ra.c:325
+#: src/ra.c:326
 #, c-format
 msgid "Score: %s"
 msgstr ""
@@ -1553,7 +1553,7 @@ msgstr ""
 msgid "Side by side"
 msgstr ""
 
-#: src/ra.c:196
+#: src/ra.c:197
 msgid "Sign-in failed"
 msgstr ""
 
@@ -1869,7 +1869,7 @@ msgstr ""
 msgid "This game differs"
 msgstr ""
 
-#: src/ra.c:218 src/ra_show.c:339
+#: src/ra.c:219 src/ra_show.c:356
 msgid "This game has no achievements yet"
 msgstr ""
 
@@ -1921,19 +1921,19 @@ msgstr ""
 msgid "Turn second screen"
 msgstr ""
 
-#: src/ra.c:236
+#: src/ra.c:237
 msgid "Unknown version of this game"
 msgstr ""
 
-#: src/ra_show.c:399
+#: src/ra_show.c:416
 msgid "Unlocked"
 msgstr ""
 
-#: src/ra.c:357
+#: src/ra.c:358
 msgid "Unlocks sent"
 msgstr ""
 
-#: src/ra.c:354
+#: src/ra.c:355
 msgid "Unlocks will be sent when the connection is back"
 msgstr ""
 

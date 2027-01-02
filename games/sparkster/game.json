@@ -3,6 +3,7 @@
  "version": "USA",
  "second": "In a level: score, lives, gems, rocket power and hearts",
  "short": "Score, lives, rocket power and hearts",
- "checked": "On a PC only",
+ "checked": "On a real RG DS: the start of the game. The rest on a PC",
+ "checked_short": "On a real RG DS (only the start was checked closely)",
  "notes": "The game has no map to show"
 }

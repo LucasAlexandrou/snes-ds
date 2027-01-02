@@ -80,7 +80,7 @@ overlay fills that space instead of black bars.
 | Game | Second screen | Checked |
 |---|---|---|
 | The Legend of Zelda: A Link to the Past | World map, dungeon map, item menu | On a real RG DS |
-| Axelay | Score, lives and weapons | On a PC only |
+| Axelay | Score, lives and weapons | On a real RG DS (only the start was checked closely) |
 | Cybernator | Stage map, score, armor and weapon | On a real RG DS (only the first stage's map was checked closely) |
 | Super Castlevania IV | Score, health, hearts, time and subweapon | On a real RG DS |
 | Super Metroid | Area map, energy, ammo and minimap | On a PC only |
@@ -89,8 +89,8 @@ overlay fills that space instead of black bars.
 | Secret of Evermore | Status page of the boy or the dog | On a real RG DS (only the start of the game was checked closely) |
 | Incantation | Lives, energy, coins and items | On a real RG DS (only the first stage was checked closely) |
 | Super Star Wars | Character, health, score, time and weapon | On a real RG DS (the first two stages were checked closely) |
-| Skyblazer | Energy, magic and lives | On a PC only |
-| Sparkster | Score, lives, rocket power and hearts | On a PC only |
+| Skyblazer | Energy, magic and lives | On a real RG DS (only the start was checked closely) |
+| Sparkster | Score, lives, rocket power and hearts | On a real RG DS (only the start was checked closely) |
 | Super Turrican | Score, time, energy, weapon and lives | On a real RG DS |
 | Super Mario World | World map, status bar | Not tested here. Its support comes from SNES-DS |
 | Super Mario World 2: Yoshi's Island | The pause screen's stars, coins and flowers | Not tested here. Its support comes from SNES-DS |

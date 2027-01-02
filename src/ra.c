@@ -100,6 +100,7 @@ static char pendingProgress[1100]; /* a state loaded before the game was, and no
 /* the last jump, for the log: an unlock right after one is worth a look (ra_progress.h) */
 static const char* jumpKind = "the start";
 static unsigned long long framesSince;
+#define SETTLED 120 /* frames after one: what comes up sooner was there already */
 
 static void jumped(const char* kind, const char* how) {
 	jumpKind = kind;
@@ -300,14 +301,14 @@ static void on_event(const rc_client_event_t* ev, rc_client_t* c) {
 		break;
 	}
 	case RC_CLIENT_EVENT_ACHIEVEMENT_CHALLENGE_INDICATOR_SHOW:
-		if (ev->achievement->id < WARNING_ID) challenge_show(ev->achievement);
+		if (ev->achievement->id < WARNING_ID) challenge_show(ev->achievement, framesSince > SETTLED);
 		break;
 	case RC_CLIENT_EVENT_ACHIEVEMENT_CHALLENGE_INDICATOR_HIDE:
 		challenge_hide(ev->achievement->id);
 		break;
 	case RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_SHOW:
 	case RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_UPDATE:
-		if (ev->achievement->id < WARNING_ID) progress_show(ev->achievement);
+		if (ev->achievement->id < WARNING_ID) progress_show(ev->achievement, framesSince > SETTLED);
 		break;
 	case RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_HIDE:
 		progressOn = false;

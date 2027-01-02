@@ -3,6 +3,7 @@
  "version": "USA",
  "second": "In a stage: energy, magic, lives and gems",
  "short": "Energy, magic and lives",
- "checked": "On a PC only",
+ "checked": "On a real RG DS: the start of the game. The rest on a PC",
+ "checked_short": "On a real RG DS (only the start was checked closely)",
  "notes": "The world map is only up between stages, so it stays on the game's screen"
 }

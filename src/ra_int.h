@@ -94,8 +94,8 @@ extern bool progressOn;
 void overlays_clear(void);
 void tracker_set(uint32_t id, const char* text);
 void tracker_hide(uint32_t id);
-void challenge_show(const rc_client_achievement_t* a);
+void challenge_show(const rc_client_achievement_t* a, bool settled); /* settled: see ra_signs.h */
 void challenge_hide(uint32_t id);
-void progress_show(const rc_client_achievement_t* a);
+void progress_show(const rc_client_achievement_t* a, bool settled);
 
 #endif

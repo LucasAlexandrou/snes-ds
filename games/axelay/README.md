@@ -41,7 +41,8 @@
 `python tools/check.py ROMDIR axelay` (`new_game.txt`: from power-on over WEAPON SELECT to the first stage; `second_screen.txt`:
 shooting, paused, until the game is over; `stages.txt`: the other five stages; `logo.txt`).
 
-Seen: all six stages from start to end with their bosses, 36,000 frames twice in each, up to the last boss.
+Seen: all six stages from start to end with their bosses, 36,000 frames twice in each, up to the last boss. On
+a real RG DS: the first stage up to its boss, game over and continuing.
 
 ## To do
 

@@ -7,6 +7,7 @@
 #include <string.h>
 
 #include "ra_progress.h"
+#include "ra_signs.h"
 #include "rc_consoles.h"
 
 /* the game: 0 the mode (0 title, 1 in a stage, 2 stage cleared), 1 the stage, 2 the boss's health, 3 coins,
@@ -14,7 +15,8 @@
 static uint8_t mem[0x20000];
 enum { MODE, STAGE, BOSS, COINS, CLOCK, MOVING, CLEARED };
 
-static const struct { int id; const char* name; const char* def; } set[] = {
+typedef struct { int id; const char* name; const char* def; } Ach;
+static const Ach set[] = {
 	{ 1, "delta: the count of cleared stages goes up", "d0xH0006=0_0xH0006=1_0xH0000=2" },
 	{ 2, "prior: the stage was another one, in play and moving", "p0xH0001=0_0xH0001=1_0xH0000=1_0xH0005=1" },
 	{ 3, "a hit kept: the stage came up, then the player moves", "d0xH0001<0xH0001.1._0xH0005=1" },
@@ -25,6 +27,19 @@ static const struct { int id; const char* name; const char* def; } set[] = {
 	{ 8, "a made value: the coins and the stage together go up", "A:d0xH0003_d0xH0001=0_A:0xH0003_0xH0001>1_0xH0005=1.1." },
 };
 #define N_SET ((int) (sizeof(set) / sizeof(*set)))
+
+/* the signs in the corner: what real sets do with them. 7 and 8: bytes of the game's for the challenges, 9 a count
+ * of 10, 10 and 11 one that runs without end, of 6000 */
+enum { NO_HIT = 7, FLICKER, KILLS, RUNS };
+static const Ach signSet[] = {
+	{ 1, "a stage without being hit", "0xH0007=1_T:0=1" },
+	{ 2, "one that comes and goes", "0xH0008=1_T:0=1" },
+	{ 3, "ten of them", "M:0xH0009>=10" },
+	{ 4, "a clock", "M:0x 000a>=6000" },
+};
+#define N_SIGNS ((int) (sizeof(signSet) / sizeof(*signSet)))
+static const Ach* served = set;
+static int nServed = N_SET;
 
 static bool got[16];
 static uint32_t peek(uint32_t at, uint8_t* out, uint32_t n, rc_client_t* c) {
@@ -40,8 +55,8 @@ static void server(const rc_api_request_t* rq, rc_client_server_callback_t cb, v
 		strcpy(b, "{\"Success\":true,\"User\":\"t\",\"Token\":\"t\",\"Score\":0,\"SoftcoreScore\":0,\"Messages\":0}");
 	} else if (strstr(rq->post_data, "r=achievementsets")) {
 		int n = sprintf(b, "{\"Success\":true,\"GameId\":7,\"Title\":\"T\",\"ConsoleId\":3,\"ImageIconUrl\":\"\",\"RichPresenceGameId\":7,\"RichPresencePatch\":\"\",\"Sets\":[{\"AchievementSetId\":9,\"GameId\":7,\"Title\":null,\"Type\":\"core\",\"ImageIconUrl\":\"\",\"Leaderboards\":[],\"Achievements\":[");
-		for (int i = 0; i < N_SET; ++i)
-			n += sprintf(b + n, "%s{\"ID\":%d,\"Title\":\"a\",\"Description\":\"a\",\"Points\":1,\"MemAddr\":\"%s\",\"BadgeName\":\"1\",\"Flags\":3,\"Author\":\"a\",\"Created\":1,\"Modified\":1}", i ? "," : "", set[i].id, set[i].def);
+		for (int i = 0; i < nServed; ++i)
+			n += sprintf(b + n, "%s{\"ID\":%d,\"Title\":\"a\",\"Description\":\"a\",\"Points\":1,\"MemAddr\":\"%s\",\"BadgeName\":\"1\",\"Flags\":3,\"Author\":\"a\",\"Created\":1,\"Modified\":1}", i ? "," : "", served[i].id, served[i].def);
 		strcpy(b + n, "]}]}");
 	} else if (strstr(rq->post_data, "r=startsession")) {
 		strcpy(b, "{\"Success\":true,\"Unlocks\":[],\"HardcoreUnlocks\":[],\"ServerNow\":1}");
@@ -121,6 +136,78 @@ static void session_before(void) {
 	state_save(statePath);
 }
 static void resume(void) { memcpy(mem, kept, 64); }
+
+/* ---- the signs: a minute is 3600 frames, and ms come from them */
+static unsigned signFrame, jumpFrame;
+static struct { int times; unsigned until, frames; } sign[5];
+static uint32_t ms(void) { return (uint32_t) (signFrame * 1000ull / 60); }
+/* what ra.c and ra_show.c do with the events */
+static void sign_event(const rc_client_event_t* e, rc_client_t* cl) {
+	(void) cl;
+	const bool settled = signFrame - jumpFrame > 120;
+	switch (e->type) {
+	case RC_CLIENT_EVENT_ACHIEVEMENT_CHALLENGE_INDICATOR_SHOW:
+		if (signs_challenge_begins(e->achievement->id, ms(), settled)) ++sign[e->achievement->id].times, sign[e->achievement->id].until = ms() + SIGN_MS;
+		break;
+	case RC_CLIENT_EVENT_ACHIEVEMENT_CHALLENGE_INDICATOR_HIDE:
+		signs_challenge_ends(e->achievement->id, ms()), sign[e->achievement->id].until = 0;
+		break;
+	case RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_SHOW:
+	case RC_CLIENT_EVENT_ACHIEVEMENT_PROGRESS_INDICATOR_UPDATE:
+		if (signs_counter(e->achievement->id, e->achievement->measured_percent, ms(), settled)) ++sign[e->achievement->id].times, sign[e->achievement->id].until = ms() + SIGN_MS;
+		break;
+	}
+}
+static void sign_start(void) {
+	served = signSet, nServed = N_SIGNS;
+	launch(false);
+	rc_client_set_event_handler(c, sign_event);
+	set_comes(), ra_progress_clean(c);
+	signs_clear(), memset(sign, 0, sizeof(sign)), signFrame = jumpFrame = 0;
+}
+/* every: what the game does each frame; seconds of it */
+static void sign_run(int seconds, void (*every)(void)) {
+	for (int i = 0; i < seconds * 60; ++i) {
+		if (every) every();
+		++signFrame, rc_client_do_frame(c);
+		for (int k = 1; k < 5; ++k) sign[k].frames += sign[k].until > ms();
+	}
+}
+static void flickers(void) { mem[FLICKER] = signFrame / 7 % 2; }
+static void clock_runs(void) { uint16_t v = (uint16_t) (signFrame % 7000); memcpy(mem + RUNS, &v, 2); }
+static void expect_sign(const char* what, int id, int times, int seconds) {
+	if (sign[id].times != times || sign[id].frames > (unsigned) seconds * 60 || sign[id].until > ms())
+		++failed, printf("FAIL  %s: up %d time(s), %u frames%s, not %d and at most %d s\n", what, sign[id].times, sign[id].frames, sign[id].until > ms() ? ", and still there" : "", times, seconds);
+	printf("%s: looked at\n", what);
+}
+static void signs(void) {
+	sign_start(), sign_run(5, NULL);
+	mem[NO_HIT] = 1, sign_run(300, NULL);
+	expect_sign("a challenge under way for five minutes", 1, 1, 4);
+	mem[NO_HIT] = 0, sign_run(2, NULL), mem[NO_HIT] = 1, sign_run(30, NULL);
+	expect_sign("hit, and at once again", 1, 1, 4);
+	mem[NO_HIT] = 0, sign_run(70, NULL), mem[NO_HIT] = 1, sign_run(30, NULL);
+	expect_sign("begun again over a minute later", 1, 2, 8);
+	ra_progress_clean(c), jumpFrame = signFrame, sign_run(200, NULL);
+	expect_sign("rewound in the middle of it", 1, 2, 8);
+
+	sign_start(), mem[NO_HIT] = 1, sign_run(60, NULL);
+	expect_sign("under way as the game goes on from a state", 1, 0, 0);
+	sign_start(), sign_run(5, NULL), sign_run(600, flickers), mem[FLICKER] = 0, sign_run(5, NULL);
+	expect_sign("one that comes and goes for ten minutes", 2, 1, 4);
+
+	sign_start(), sign_run(5, NULL);
+	for (int i = 0; i < 5; ++i) ++mem[KILLS], sign_run(20, NULL);
+	expect_sign("a count, now and then", 3, 5, 20);
+	for (int i = 0; i < 4; ++i) ++mem[KILLS], sign_run(1, NULL);
+	sign_run(20, NULL);
+	expect_sign("four more in a row: one sign", 3, 6, 24);
+
+	sign_start(), sign_run(5, NULL), sign_run(100, clock_runs), sign_run(5, NULL);
+	if (sign[4].frames > 110 * 60 / 3) ++failed, printf("FAIL  a clock: its sign was up %u frames of %d\n", sign[4].frames, 110 * 60);
+	expect_sign("a clock that never stands still", 4, sign[4].times, 32);
+	if (!sign[4].times) ++failed, printf("FAIL  a clock: never a sign\n");
+}
 
 int main(int argc, char** argv) {
 	if (argc != 2) return fprintf(stderr, "test_ra DIR\n"), 2;
@@ -223,6 +310,8 @@ int main(int argc, char** argv) {
 	run(5), ++mem[COINS], run(2);
 	expect("three coins, a state between them", "6");
 
-	printf(failed ? "%d FAILED\n" : "achievements across jumps: ok\n", failed);
+	signs();
+
+	printf(failed ? "%d FAILED\n" : "achievements across jumps, and their signs: ok\n", failed);
 	return failed != 0;
 }

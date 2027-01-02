@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.0 (not released)
+## 0.4.0 (2027-01-02)
 
 - New games: Skyblazer, Axelay and Sparkster (USA). Their HUD is on the second screen, over a darkened still picture of the
   stage, with the game's logo in the menus. The start of each was played on a real RG DS, the other stages on a PC.

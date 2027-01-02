@@ -26,6 +26,8 @@
 | <img src="docs/images/secret-of-evermore.png" alt="Secret of Evermore: the boy in the forest above, his status page below" width="260"> | <img src="docs/images/super-metroid.png" alt="Super Metroid: Samus on her ship above, the area map and the HUD below" width="260"> | <img src="docs/images/super-turrican.png" alt="Super Turrican: a stage above; below, the HUD and the game's logo over a darkened picture of the stage" width="260"> |
 | **Cybernator** | **Illusion of Gaia** | **A Link to the Past** |
 | <img src="docs/images/cybernator.png" alt="Cybernator: the first stage above, its map and the HUD below" width="260"> | <img src="docs/images/illusion-of-gaia.png" alt="Illusion of Gaia: a dungeon above, its radar and the HUD below" width="260"> | <img src="docs/images/zelda-dungeon.png" alt="A Link to the Past: the Sanctuary above, the dungeon map below" width="260"> |
+| **Axelay** | **Skyblazer** | **Sparkster** |
+| <img src="docs/images/axelay.png" alt="Axelay: a giant made of lava above; below, the HUD and the game's logo over a darkened picture of the stage" width="260"> | <img src="docs/images/skyblazer.png" alt="Skyblazer: a stage by the water above; below, the HUD and the game's logo over a darkened picture of the stage" width="260"> | <img src="docs/images/sparkster.png" alt="Sparkster: a desert level above; below, the HUD and the game's logo over a darkened picture of it" width="260"> |
 
 ## Menus
 
@@ -110,7 +112,7 @@ extra chip in the cartridge mostly don't work, except the Super FX.
 
 SNES DS is an emulator of its own, started from **Ports** on BananaOS. Your games stay in the SNES folder you already have.
 
-1. Download `snes-ds-v0.3.1-bananaos-aarch64.zip` from the
+1. Download `snes-ds-v0.4.0-bananaos-aarch64.zip` from the
    [releases page](https://github.com/LucasAlexandrou/snes-ds/releases/latest).
 2. Unzip it into the `roms/ports` folder of your SD card. That adds `SNES DS.sh` and the folder `snes-ds`, which is the
    emulator itself. **Don't put games in `snes-ds`.**

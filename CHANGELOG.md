@@ -8,7 +8,7 @@
   the second screen for as long as that lasted. It shows for four seconds when it begins, and again only if it hasn't been
   under way for a minute. The same four seconds for an achievement's counter, and one that never stands still doesn't
   keep coming back: a sign each tenth of the way, ten seconds apart at least. Not right after a state, a rewind or a start. The
-  pause menu's Achievements page lists the ones under way.
+  pause menu's Achievements page lists the ones under way. Tried on a real RG DS with Cybernator and Skyblazer.
 - For games whose HUD shares a background with rain, water or stars: only the HUD moves to the second screen.
 - `tools/newgame.py` takes the rule for "in play" from the HUD's own tiles, and the harness can freeze bytes, play at random and
   watch the second screen meanwhile (docs/TESTING.md).

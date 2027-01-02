@@ -1317,3 +1317,240 @@ msgstr "没有丢失任何东西：在此之前 SNES DS 使用旧文件夹。请
 
 msgid "Continue"
 msgstr "继续"
+
+msgid "%s: %s"
+msgstr "%s：%s"
+
+msgid "00:00"
+msgstr "00:00"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "A"
+msgstr "A"
+
+msgid "A SNES emulator for handhelds with two screens. Free software under the GNU GPL, version 3: the source code is free to use, study, share and change."
+msgstr "专为双屏掌机设计的 SNES 模拟器。按 GNU GPL 第 3 版授权，可自由使用、研究、分享和修改源码。"
+
+msgid "Area map and HUD"
+msgstr "区域地图与 HUD"
+
+msgid "B"
+msgstr "B"
+
+msgid "BananaOS's list of systems couldn't be read."
+msgstr "无法读取 BananaOS 的系统列表。"
+
+msgid "Barlow by Jeremy Tribby, Jost by indestructible type and Noto by Google. Licence: SIL Open Font License."
+msgstr "Barlow 由 Jeremy Tribby 设计，Jost 来自 indestructible type，Noto 来自 Google。授权协议为 SIL Open Font License。"
+
+msgid "Behind the game's logo when the second screen has nothing to show."
+msgstr "副屏无内容时，游戏标志后方的背景。"
+
+msgid "Both screens"
+msgstr "双屏"
+
+msgid "Bottom screen"
+msgstr "下屏"
+
+msgid "By rcheevos, from the RetroAchievements team. Licence: MIT."
+msgstr "由 RetroAchievements 团队的 rcheevos 提供，采用 MIT 许可。"
+
+msgid "Can't save files here: no states or screenshots"
+msgstr "此处无法写入文件，不能即时存档或截图"
+
+msgid "Check the account in the system's settings"
+msgstr "请检查系统设置中的账号"
+
+msgid "CRT"
+msgstr "CRT"
+
+msgid "Empty screen"
+msgstr "空闲副屏"
+
+msgid "Fast forward, rewind, and what keeps the picture and the sound smooth."
+msgstr "快进、倒带和保持画面与声音流畅的设置。"
+
+msgid "Four colors dark"
+msgstr "四色深色版"
+
+msgid "Four colors light"
+msgstr "四色浅色版"
+
+msgid "Games with a second screen start in SNES DS when picked in BananaOS's own Super Nintendo list. All others keep starting in its usual emulator. Restart BananaOS after switching this."
+msgstr "从 BananaOS 的 Super Nintendo 列表启动游戏时，支持双屏的游戏由 SNES DS 运行，其余游戏仍用原模拟器。更改后请重启 BananaOS。"
+
+msgid "How dark the grid, scanlines, LCD and CRT patterns are."
+msgstr "调整网格、扫描线、LCD 和 CRT 纹理的深浅。"
+
+msgid "How dark the grid, scanlines, LCD and CRT patterns are. The other shaders have no pattern."
+msgstr "调整网格、扫描线、LCD 和 CRT 纹理的深浅。其他着色器没有纹理。"
+
+msgid "How the map or menu fills its screen."
+msgstr "地图或菜单在屏幕上的缩放方式。"
+
+msgid "How the pixels are enlarged, on both screens. Sharp: every pixel the same size."
+msgstr "双屏的像素放大方式。选择「锐利」可让所有像素大小一致。"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "L"
+msgstr "L"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "LCD"
+msgstr "LCD"
+
+msgid "LCD subpixels"
+msgstr "LCD 子像素"
+
+msgid "Lettering"
+msgstr "文字样式"
+
+msgid "Logos, 2 columns"
+msgstr "标志，2 列"
+
+msgid "Logos, 3 columns"
+msgstr "标志，3 列"
+
+msgid "My own"
+msgstr "自定义"
+
+msgid "Names, or logos: from your logo folder, or made from the game's title screen."
+msgstr "显示游戏名称或标志。标志可从标志文件夹读取，也可由游戏标题画面生成。"
+
+msgid "Off: every game plays like an ordinary SNES game."
+msgstr "关闭后，所有游戏都按普通 SNES 游戏的方式运行。"
+
+msgid "One screen: SNES DS uses only one screen, as on a device that has one. Counts from the next start of SNES DS."
+msgstr "单屏模式下，SNES DS 只使用一个屏幕，如同在单屏设备上运行。下次启动 SNES DS 时生效。"
+
+msgid "Overlay"
+msgstr "遮罩"
+
+msgid "Overlay on"
+msgstr "遮罩位置"
+
+msgid "Pause screen, live"
+msgstr "实时暂停画面"
+
+msgid "Purple dark"
+msgstr "深紫色"
+
+msgid "Purple light"
+msgstr "浅紫色"
+
+msgid "Puts every setting back to how it started. The games' own settings, saves and states stay."
+msgstr "恢复所有默认设置，保留各游戏的独立设置、游戏存档和即时存档。"
+
+msgid "R"
+msgstr "R"
+
+msgid "Radar, items and HUD"
+msgstr "雷达、道具与 HUD"
+
+msgid "Scaling"
+msgstr "缩放"
+
+msgid "Second screens"
+msgstr "副屏功能"
+
+msgid "Settings > Games > Games shown lists them all."
+msgstr "在「设置 → 游戏 → 显示的游戏」中可列出全部游戏。"
+
+msgid "Sharp + grid"
+msgstr "锐利 + 网格"
+
+msgid "Sharp + scanlines"
+msgstr "锐利 + 扫描线"
+
+msgid "Sharp-Shimmerless by Woohyun Kang. Licence: CC0."
+msgstr "Sharp-Shimmerless 由 Woohyun Kang 开发，采用 CC0 许可。"
+
+msgid "SNES core"
+msgstr "SNES 核心"
+
+msgid "SNES DS"
+msgstr "SNES DS"
+
+msgid "SNES DS is made from GBA DS by kyannon and contributors: its settings, achievements, BananaOS support and much more. Licence: GPL-3.0."
+msgstr "SNES DS 基于 kyannon 和贡献者开发的 GBA DS，沿用了设置、成就、BananaOS 支持等功能。采用 GPL-3.0 许可。"
+
+msgid "Soft"
+msgstr "柔和"
+
+msgid "Stage map and HUD"
+msgstr "关卡地图与 HUD"
+
+msgid "Swapping the screens doesn't move it."
+msgstr "交换上下屏画面时，遮罩位置不变。"
+
+msgid "The game's folder and file name at the bottom of the top screen, on the game list and in the pause menu, in four sizes."
+msgstr "在游戏列表和暂停菜单的上屏底部显示游戏文件夹和文件名，有四种字号可选。"
+
+msgid "The language, BananaOS's game list, and starting over."
+msgstr "语言、BananaOS 游戏列表和重置设置。"
+
+msgid "The menus' colors, after the two SNES consoles. For all games."
+msgstr "菜单配色取自两款 SNES 主机，适用于所有游戏。"
+
+msgid "The menus' look, the size of the pictures, shaders, the two screens and the map."
+msgstr "菜单外观、画面大小、着色器、双屏和地图设置。"
+
+msgid "The picture fills this screen, so there is no room for an overlay. Choose Square pixels or Whole number as the Picture size."
+msgstr "画面已占满屏幕，没有空间显示遮罩。请将「游戏画面缩放」设为「方形像素」或「整数倍」。"
+
+msgid "The sign on the second screen while rewinding or fast-forwarding."
+msgstr "倒带或快进时在副屏显示的标记。"
+
+msgid "The SNES itself is emulated by LakeSnes, by angelo_wf and contributors. Licence: MIT."
+msgstr "SNES 模拟由 angelo_wf 和贡献者开发的 LakeSnes 提供，采用 MIT 许可。"
+
+msgid "The version, and whose work it is made from."
+msgstr "版本信息和项目致谢。"
+
+msgid "The way a game's map and HUD get to the second screen, and most games' support, come from SNES-DS by lunasvalle02-design, a project of its own. Licence: GPL-3.0 or later."
+msgstr "将地图和 HUD 显示在副屏的技术以及大部分游戏适配来自 lunasvalle02-design 的独立项目 SNES-DS，采用 GPL-3.0 或更高版本许可。"
+
+msgid "This game plays on one screen, as on a SNES."
+msgstr "此游戏与原版 SNES 一样，使用单屏游玩。"
+
+msgid "Top screen"
+msgstr "上屏"
+
+msgid "Turbo X"
+msgstr "X 连发"
+
+msgid "Turbo Y"
+msgstr "Y 连发"
+
+msgid "What each button does, the hotkeys and the left stick."
+msgstr "按键功能、快捷键和左摇杆设置。"
+
+msgid "What is around the picture when Picture size or Map size leaves room. Your own PNG files and folders from the overlays folder are here too."
+msgstr "「游戏画面缩放」或「副屏缩放」留有空白时显示的边框。也可选择 overlays 文件夹中的自定义 PNG 文件和子文件夹。"
+
+msgid "What was changed for one game only is forgotten, for every game. Saves and states stay."
+msgstr "清除所有游戏的独立设置，保留游戏存档和即时存档。"
+
+msgid "Which games are listed and how, and what happens when one starts and ends."
+msgstr "选择列出哪些游戏、如何显示，以及游戏启动和退出时的操作。"
+
+msgid "Whole number"
+msgstr "整数倍"
+
+msgid "World map and status bar"
+msgstr "世界地图与状态栏"
+
+msgid "World map, dungeon map"
+msgstr "世界地图、迷宫地图"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"

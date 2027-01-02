@@ -38,8 +38,9 @@
 random play; `stages.txt`: all other stages but 16, and the ship's waves; `logo.txt`).
 
 Seen: the start of all 18 stages and a shrine, and 8,000 frames of random play in each, without the HUD once back on the
-game's screen or half drawn.
+game's screen or half drawn. On a real RG DS: the ship with Ashura at its end, the old man's story, the forest and the
+start of a third stage.
 
 ## To do
 
-- The bosses and the ending: random play doesn't get to them.
+- The other bosses and the ending: random play doesn't get to them.

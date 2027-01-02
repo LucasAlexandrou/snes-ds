@@ -103,7 +103,7 @@ extra chip in the cartridge mostly don't work, except the Super FX.
 
 | Device | System | Status |
 |---|---|---|
-| Anbernic RG DS | BananaOS | Tested with eight games. The seven whose speed was measured run at 60 frames a second: Zelda, Cybernator, Super Castlevania IV, Metal Warriors, Secret of Evermore, Incantation and Super Star Wars |
+| Anbernic RG DS | BananaOS | Tested with eleven games. The seven whose speed was measured run at 60 frames a second: Zelda, Cybernator, Super Castlevania IV, Metal Warriors, Secret of Evermore, Incantation and Super Star Wars |
 | Anbernic RG DS Plus | BananaOS | Should work, but nobody has tested it yet |
 
 ## Install
